@@ -1,0 +1,160 @@
+{
+ "seed": 21918,
+ "n": 40,
+ "weights": [
+  0.5,
+  0.5
+ ],
+ "alphas": [
+  0.5,
+  0.2,
+  0.1,
+  0.05,
+  0.01,
+  0.001
+ ],
+ "eta": {
+  "gauss": 0.3870227560204949,
+  "bern": 0.9592002890848523
+ },
+ "substrates": {
+  "gauss": {
+   "log_Z_n": -0.9900582977524315,
+   "log_Z_n_note": "theta-free (location family); adaptive quadrature",
+   "budgets_nats": {
+    "0.5": 0.6931471805599453,
+    "0.2": 1.6094379124341003,
+    "0.1": 2.302585092994046,
+    "0.05": 2.995732273553991,
+    "0.01": 4.605170185988092,
+    "0.001": 6.907755278982137
+   },
+   "coverage_at_truth": {
+    "0.5": 0.8983475863373173,
+    "0.2": 0.9740296218311149,
+    "0.1": 0.9922223416007363,
+    "0.05": 0.997989134665044,
+    "0.01": 0.9999511131650665,
+    "0.001": 0.9999999429665608
+   },
+   "coverage_method": "one-dimensional quadrature",
+   "region_area_in_window": {
+    "0.5": {
+     "per_candidate_normalizer": 0.37016057096964006,
+     "normalizer_held_at_truth": 0.37016057096964006,
+     "relative_change": 0.0
+    },
+    "0.2": {
+     "per_candidate_normalizer": 0.6048322805178917,
+     "normalizer_held_at_truth": 0.6048322805178917,
+     "relative_change": 0.0
+    },
+    "0.1": {
+     "per_candidate_normalizer": 0.8220431644841517,
+     "normalizer_held_at_truth": 0.8220431644841517,
+     "relative_change": 0.0
+    },
+    "0.05": {
+     "per_candidate_normalizer": 1.06805771213426,
+     "normalizer_held_at_truth": 1.06805771213426,
+     "relative_change": 0.0
+    },
+    "0.01": {
+     "per_candidate_normalizer": 1.7638559816816073,
+     "normalizer_held_at_truth": 1.7638559816816073,
+     "relative_change": 0.0
+    },
+    "0.001": {
+     "per_candidate_normalizer": 3.067880451808819,
+     "normalizer_held_at_truth": 3.067880451808819,
+     "relative_change": 0.0
+    }
+   },
+   "xbar": [
+    0.3494669107827728,
+    -0.13748058956176046
+   ],
+   "window": [
+    [
+     -1.05,
+     1.75
+    ],
+    [
+     -1.6,
+     1.2
+    ]
+   ],
+   "grid_points_per_axis": 420
+  },
+  "bern": {
+   "log_Z_n_at_truth": -0.9583072226925216,
+   "log_Z_n_min_over_window": -1.5713454257804318,
+   "log_Z_n_max_over_window": -0.0020228334711206233,
+   "log_Z_n_note": "per candidate, finite sum over both binomial counts",
+   "budgets_nats": {
+    "0.5": 0.6931471805599453,
+    "0.2": 1.6094379124341003,
+    "0.1": 2.302585092994046,
+    "0.05": 2.995732273553991,
+    "0.01": 4.605170185988092,
+    "0.001": 6.907755278982137
+   },
+   "coverage_at_truth": {
+    "0.5": 0.9030496686318029,
+    "0.2": 0.972706665953825,
+    "0.1": 0.9931803274784934,
+    "0.05": 0.997399242318391,
+    "0.01": 0.9999742151287314,
+    "0.001": 0.9999999110792358
+   },
+   "coverage_method": "double sum over both binomial counts",
+   "region_area_in_window": {
+    "0.5": {
+     "per_candidate_normalizer": 0.055653698993511955,
+     "normalizer_held_at_truth": 0.05835300157779889,
+     "relative_change": -0.04625816172777497
+    },
+    "0.2": {
+     "per_candidate_normalizer": 0.08647733121820864,
+     "normalizer_held_at_truth": 0.09101426976378536,
+     "relative_change": -0.04984865073742506
+    },
+    "0.1": {
+     "per_candidate_normalizer": 0.11276988657503605,
+     "normalizer_held_at_truth": 0.11853484660032637,
+     "relative_change": -0.04863514983681139
+    },
+    "0.05": {
+     "per_candidate_normalizer": 0.1414833148250459,
+     "normalizer_held_at_truth": 0.14827406844914232,
+     "relative_change": -0.0457986598406831
+    },
+    "0.01": {
+     "per_candidate_normalizer": 0.2168586284653187,
+     "normalizer_held_at_truth": 0.22499756796213172,
+     "relative_change": -0.03617345543122874
+    },
+    "0.001": {
+     "per_candidate_normalizer": 0.33977800999082775,
+     "normalizer_held_at_truth": 0.345270402002721,
+     "relative_change": -0.015907508955401273
+    }
+   },
+   "xbar": [
+    0.1,
+    0.625
+   ],
+   "window": [
+    [
+     0.001,
+     0.6
+    ],
+    [
+     0.14,
+     0.999
+    ]
+   ],
+   "grid_points_per_axis": 420
+  }
+ }
+}

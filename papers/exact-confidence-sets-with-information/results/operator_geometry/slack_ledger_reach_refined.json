@@ -1,0 +1,457 @@
+{
+ "alpha": 0.05,
+ "threshold": 2.995732273553991,
+ "note": "The plain fiber's refined tilt, selected by its reach. For each dataset and sample size: the grid tilt that minimizes the reach on the run's 24-point grid (grid_eta), the bracket between that tilt's grid neighbours, and the tilt the run's bounded search finds in it with the reach as its objective (tolerance 1e-5 in log eta), with log Z_n(+eta), log Z_n(-eta), the reach and Gamma_dim(n log E e^{eta W}) at that tilt. rank_one_refined repeats the run's own refine, by the larger of the two rank-one radii: its tilt, that radius and the reach at that tilt. bound_intrinsic is the oracle intrinsic-dimension radius, and phi_refined_radius the shifted fiber's radius at its own refined tilt.",
+ "configs": [
+  {
+   "dataset": "digits",
+   "n": 50,
+   "d": 61,
+   "grid_eta": 0.002321244231862854,
+   "bracket": [
+    0.0016790822075048166,
+    0.0032089999881325733
+   ],
+   "rank_one_refined": {
+    "eta": 0.002095828903278281,
+    "radius": 80.44736477083347,
+    "reach": 80.46594148519056
+   },
+   "reach_refined": {
+    "eta": 0.0020951044611509954,
+    "reach": 80.46587646670426,
+    "log_Z_pos": 4.775965418071568,
+    "log_Z_neg": 4.126251966685784,
+    "gamma_dim": 0.9124678455085489
+   },
+   "bound_intrinsic": 161.9373567604321,
+   "log_intrinsic_dimension": 1.3563495914136905,
+   "phi_refined_radius": 57.792515913565374
+  },
+  {
+   "dataset": "digits",
+   "n": 200,
+   "d": 61,
+   "grid_eta": 0.0016790822075048166,
+   "bracket": [
+    0.0012145714875063701,
+    0.002321244231862854
+   ],
+   "rank_one_refined": {
+    "eta": 0.0015504293349640835,
+    "radius": 27.79095973912009,
+    "reach": 27.79975478502333
+   },
+   "reach_refined": {
+    "eta": 0.001549686555054348,
+    "reach": 27.799721809769004,
+    "log_Z_pos": 4.95934884142401,
+    "log_Z_neg": 4.150314409222772,
+    "gamma_dim": 0.76980894994976
+   },
+   "bound_intrinsic": 43.7328206142588,
+   "log_intrinsic_dimension": 1.3563495914136905,
+   "phi_refined_radius": 22.022287453754252
+  },
+  {
+   "dataset": "digits",
+   "n": 1000,
+   "d": 61,
+   "grid_eta": 0.0008785656185682646,
+   "bracket": [
+    0.0006355142978985746,
+    0.0012145714875063701
+   ],
+   "rank_one_refined": {
+    "eta": 0.0010007898420343908,
+    "radius": 8.92525697121215,
+    "reach": 8.929049880472238
+   },
+   "reach_refined": {
+    "eta": 0.0010001144984230327,
+    "reach": 8.929035667133821,
+    "log_Z_pos": 5.2676330850633555,
+    "log_Z_neg": 4.220648540491019,
+    "gamma_dim": 0.6034167175526628
+   },
+   "bound_intrinsic": 11.300922175414614,
+   "log_intrinsic_dimension": 1.3563495914136905,
+   "phi_refined_radius": 7.636965979189143
+  },
+  {
+   "dataset": "covtype",
+   "n": 50,
+   "d": 50,
+   "grid_eta": 0.000984448794265147,
+   "bracket": [
+    0.0007287509695355233,
+    0.001329863655821676
+   ],
+   "rank_one_refined": {
+    "eta": 0.001114296808892854,
+    "radius": 146.70556177125948,
+    "reach": 146.73636065296557
+   },
+   "reach_refined": {
+    "eta": 0.0011139382837234175,
+    "reach": 146.73625350721937,
+    "log_Z_pos": 4.52055883287616,
+    "log_Z_neg": 3.919145533202825,
+    "gamma_dim": 1.4255226393586011
+   },
+   "bound_intrinsic": 338.2576752424656,
+   "log_intrinsic_dimension": 1.3108329082067147,
+   "phi_refined_radius": 91.91565288659808
+  },
+  {
+   "dataset": "covtype",
+   "n": 200,
+   "d": 50,
+   "grid_eta": 0.0007287509695355233,
+   "bracket": [
+    0.0005394673432409401,
+    0.000984448794265147
+   ],
+   "rank_one_refined": {
+    "eta": 0.0008601627375232083,
+    "radius": 48.38112928092126,
+    "reach": 48.39493447013185
+   },
+   "reach_refined": {
+    "eta": 0.0008597859598793025,
+    "reach": 48.39488259497675,
+    "log_Z_pos": 4.666808203378114,
+    "log_Z_neg": 3.9313697767563722,
+    "gamma_dim": 1.298829034685494
+   },
+   "bound_intrinsic": 87.1840013932359,
+   "log_intrinsic_dimension": 1.3108329082067147,
+   "phi_refined_radius": 35.55481408197708
+  },
+  {
+   "dataset": "covtype",
+   "n": 1000,
+   "d": 50,
+   "grid_eta": 0.0005394673432409401,
+   "bracket": [
+    0.0003993476874671271,
+    0.0007287509695355233
+   ],
+   "rank_one_refined": {
+    "eta": 0.000592452966134428,
+    "radius": 14.504705868039716,
+    "reach": 14.510623293955637
+   },
+   "reach_refined": {
+    "eta": 0.0005920715778093963,
+    "reach": 14.510599867745318,
+    "log_Z_pos": 4.931447514034226,
+    "log_Z_neg": 3.9696858342461114,
+    "gamma_dim": 1.1397646637532115
+   },
+   "bound_intrinsic": 19.833673803286832,
+   "log_intrinsic_dimension": 1.3108329082067147,
+   "phi_refined_radius": 11.874744688158522
+  },
+  {
+   "dataset": "breast_cancer",
+   "n": 50,
+   "d": 30,
+   "grid_eta": 0.007921443610345726,
+   "bracket": [
+    0.005496500750426378,
+    0.011416221287156119
+   ],
+   "rank_one_refined": {
+    "eta": 0.00771579057285077,
+    "radius": 21.10840714696369,
+    "reach": 21.117188551269788
+   },
+   "reach_refined": {
+    "eta": 0.007710745094858961,
+    "reach": 21.11715675508068,
+    "log_Z_pos": 4.479736235488312,
+    "log_Z_neg": 3.5021591918826838,
+    "gamma_dim": 0.520931997798046
+   },
+   "bound_intrinsic": 30.642572251955617,
+   "log_intrinsic_dimension": 0.7598309740047219,
+   "phi_refined_radius": 17.46923386230367
+  },
+  {
+   "dataset": "breast_cancer",
+   "n": 200,
+   "d": 30,
+   "grid_eta": 0.005496500750426378,
+   "bracket": [
+    0.0038138907483959406,
+    0.007921443610345726
+   ],
+   "rank_one_refined": {
+    "eta": 0.004972533025998254,
+    "radius": 8.513005568553517,
+    "reach": 8.516646701316262
+   },
+   "reach_refined": {
+    "eta": 0.004969041271686484,
+    "reach": 8.516636384303187,
+    "log_Z_pos": 4.79640379149772,
+    "log_Z_neg": 3.6587038759346306,
+    "gamma_dim": 0.3869057120768069
+   },
+   "bound_intrinsic": 10.582896173145855,
+   "log_intrinsic_dimension": 0.7598309740047219,
+   "phi_refined_radius": 7.460377222399884
+  },
+  {
+   "dataset": "breast_cancer",
+   "n": 1000,
+   "d": 30,
+   "grid_eta": 0.0026463678076586836,
+   "bracket": [
+    0.0018362514910417096,
+    0.0038138907483959406
+   ],
+   "rank_one_refined": {
+    "eta": 0.0026722328351172636,
+    "radius": 3.29948054690154,
+    "reach": 3.3003012147874435
+   },
+   "reach_refined": {
+    "eta": 0.0026712785438094693,
+    "reach": 3.3003004902057067,
+    "log_Z_pos": 5.1417715719201365,
+    "log_Z_neg": 4.065455519933063,
+    "gamma_dim": 0.2854065419764824
+   },
+   "bound_intrinsic": 3.7460159042179866,
+   "log_intrinsic_dimension": 0.7598309740047219,
+   "phi_refined_radius": 3.01400839980901
+  },
+  {
+   "dataset": "wine",
+   "n": 50,
+   "d": 13,
+   "grid_eta": 0.052381679621997246,
+   "bracket": [
+    0.036346397893292054,
+    0.07549139719641795
+   ],
+   "rank_one_refined": {
+    "eta": 0.05516006296206203,
+    "radius": 3.2335250461989467,
+    "reach": 3.2340880810339554
+   },
+   "reach_refined": {
+    "eta": 0.05515596162553117,
+    "reach": 3.234088060887997,
+    "log_Z_pos": 5.2364309958560495,
+    "log_Z_neg": 3.867326731293097,
+    "gamma_dim": 0.46556407656994026
+   },
+   "bound_intrinsic": 4.575104303923153,
+   "log_intrinsic_dimension": 1.2302482113496158,
+   "phi_refined_radius": 3.0231670008132205
+  },
+  {
+   "dataset": "wine",
+   "n": 200,
+   "d": 13,
+   "grid_eta": 0.025219898433015076,
+   "bracket": [
+    0.017499485886852673,
+    0.036346397893292054
+   ],
+   "rank_one_refined": {
+    "eta": 0.02981790793020972,
+    "radius": 1.5229292719093475,
+    "reach": 1.523004238544163
+   },
+   "reach_refined": {
+    "eta": 0.029818346038790737,
+    "reach": 1.5230042381685596,
+    "log_Z_pos": 5.39809292666644,
+    "log_Z_neg": 4.492665626103742,
+    "gamma_dim": 0.3532297958647357
+   },
+   "bound_intrinsic": 1.9043586057832615,
+   "log_intrinsic_dimension": 1.2302482113496158,
+   "phi_refined_radius": 1.4496973568706124
+  },
+  {
+   "dataset": "wine",
+   "n": 1000,
+   "d": 13,
+   "grid_eta": 0.012142475796146393,
+   "bracket": [
+    0.008425374288896807,
+    0.017499485886852673
+   ],
+   "rank_one_refined": {
+    "eta": 0.01397477896790142,
+    "radius": 0.657864154500715,
+    "reach": 0.6578706004291609
+   },
+   "reach_refined": {
+    "eta": 0.013974910832869681,
+    "reach": 0.6578706003759107,
+    "log_Z_pos": 5.507902092019546,
+    "log_Z_neg": 5.027186710025693,
+    "gamma_dim": 0.30374987253615426
+   },
+   "bound_intrinsic": 0.7671521058378598,
+   "log_intrinsic_dimension": 1.2302482113496158,
+   "phi_refined_radius": 0.6380701427461133
+  },
+  {
+   "dataset": "california_housing",
+   "n": 50,
+   "d": 8,
+   "grid_eta": 0.0006569046195352988,
+   "bracket": [
+    0.00048601100165725637,
+    0.0008878887055958751
+   ],
+   "rank_one_refined": {
+    "eta": 0.000699688203496259,
+    "radius": 183.38443936438048,
+    "reach": 183.43654274965397
+   },
+   "reach_refined": {
+    "eta": 0.0006993958236042781,
+    "reach": 183.43638223887677,
+    "log_Z_pos": 2.7573840905474922,
+    "log_Z_neg": 2.0882796427806394,
+    "gamma_dim": 0.5914618253359789
+   },
+   "bound_intrinsic": 384.7666338616408,
+   "log_intrinsic_dimension": 0.11320091074277115,
+   "phi_refined_radius": 79.27668087915809
+  },
+  {
+   "dataset": "california_housing",
+   "n": 200,
+   "d": 8,
+   "grid_eta": 0.00048601100165725637,
+   "bracket": [
+    0.00035957532753991706,
+    0.0006569046195352988
+   ],
+   "rank_one_refined": {
+    "eta": 0.0005360716082515451,
+    "radius": 61.382396460923125,
+    "reach": 61.40551879940451
+   },
+   "reach_refined": {
+    "eta": 0.0005357748994779767,
+    "reach": 61.40544423436119,
+    "log_Z_pos": 2.9198124393669627,
+    "log_Z_neg": 2.104828230646378,
+    "gamma_dim": 0.4806303126771714
+   },
+   "bound_intrinsic": 100.13074962217233,
+   "log_intrinsic_dimension": 0.11320091074277115,
+   "phi_refined_radius": 39.50527080787388
+  },
+  {
+   "dataset": "california_housing",
+   "n": 1000,
+   "d": 8,
+   "grid_eta": 0.00035957532753991706,
+   "bracket": [
+    0.0002660318711604377,
+    0.00048601100165725637
+   ],
+   "rank_one_refined": {
+    "eta": 0.0003650236251873501,
+    "radius": 18.799236374345828,
+    "reach": 18.808561702690703
+   },
+   "reach_refined": {
+    "eta": 0.00036474804371306477,
+    "reach": 18.80853152836273,
+    "log_Z_pos": 3.1958317633121647,
+    "log_Z_neg": 2.160647898151784,
+    "gamma_dim": 0.3464697008394517
+   },
+   "bound_intrinsic": 23.499047618315476,
+   "log_intrinsic_dimension": 0.11320091074277115,
+   "phi_refined_radius": 14.653951027848244
+  },
+  {
+   "dataset": "olivetti_faces",
+   "n": 50,
+   "d": 64,
+   "grid_eta": 0.009926985952346298,
+   "bracket": [
+    0.006888098738124084,
+    0.014306567580492983
+   ],
+   "rank_one_refined": {
+    "eta": 0.010727800160463099,
+    "radius": 17.54878500414553,
+    "reach": 17.55547180027115
+   },
+   "reach_refined": {
+    "eta": 0.01072085441606172,
+    "reach": 17.55545658058141,
+    "log_Z_pos": 5.74030558524789,
+    "log_Z_neg": 4.530541968608109,
+    "gamma_dim": 0.3133044903503581
+   },
+   "bound_intrinsic": 22.23840919008459,
+   "log_intrinsic_dimension": 1.1649779986434168,
+   "phi_refined_radius": 15.82440977119761
+  },
+  {
+   "dataset": "olivetti_faces",
+   "n": 200,
+   "d": 64,
+   "grid_eta": 0.006888098738124084,
+   "bracket": [
+    0.0047794873946540185,
+    0.009926985952346298
+   ],
+   "rank_one_refined": {
+    "eta": 0.00581988207502686,
+    "radius": 8.202190177186527,
+    "reach": 8.20371952191422
+   },
+   "reach_refined": {
+    "eta": 0.005818396994280629,
+    "reach": 8.2037185478368,
+    "log_Z_pos": 5.872169943201456,
+    "log_Z_neg": 4.8973436560535415,
+    "gamma_dim": 0.27271627896515405
+   },
+   "bound_intrinsic": 9.597220308714016,
+   "log_intrinsic_dimension": 1.1649779986434168,
+   "phi_refined_radius": 7.564639002485368
+  },
+  {
+   "dataset": "olivetti_faces",
+   "n": 1000,
+   "d": 64,
+   "grid_eta": 0.003316372285609522,
+   "bracket": [
+    0.002301151614932775,
+    0.0047794873946540185
+   ],
+   "rank_one_refined": {
+    "eta": 0.0027518465718636576,
+    "radius": 3.5128271324342712,
+    "reach": 3.5130053433006583
+   },
+   "reach_refined": {
+    "eta": 0.002751747717285094,
+    "reach": 3.5130053365703096,
+    "log_Z_pos": 5.98874627005653,
+    "log_Z_neg": 5.387815870359306,
+    "gamma_dim": 0.24285146370584965
+   },
+   "bound_intrinsic": 3.950233826254023,
+   "log_intrinsic_dimension": 1.1649779986434168,
+   "phi_refined_radius": 3.3154473277914853
+  }
+ ]
+}

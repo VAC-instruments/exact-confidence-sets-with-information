@@ -1,0 +1,58 @@
+\begin{tabular}{@{}p{0.15\linewidth}p{0.52\linewidth}p{0.30\linewidth}@{}}
+    \toprule
+    \textbf{Setting} & \textbf{Principal finding} & \textbf{Governing quantity} \\
+    \midrule
+    \multicolumn{3}{@{}l}{\textbf{Calibration and width against baselines}} \\
+    \midrule
+    Coverage pivotality (across $\theta$)
+      & With $\sigma$ known, Wald and Bellman intervals are pivotal in
+        $\theta$ by construction; an informative-prior Bayesian credible
+        interval undercovers under prior--data conflict, isolating the
+        frequentist-coverage cost of prior misspecification that the
+        Bellman interval avoids.
+      & Coverage independent of $\theta$ for Wald/Bellman; a prior with
+        $\tau \le 0.3$ undercovers away from the prior mean,
+        and $\tau = 1$ mildly ($0.941$ at $|\theta| = 3$) \\
+    \midrule
+    GLM confidence sequence (Bernoulli)
+      & The published likelihood-ratio confidence sequence and the
+        calibrated-threshold set are sublevel sets of one statistic. On two real
+        design matrices under a planted logistic null the published
+        set and its ellipsoidal relaxation cover $1.0000$ in all 24
+        configurations while the calibrated-threshold member holds nominal
+        coverage. A parametric bootstrap estimates that threshold
+        without the null. \emph{Negative result:} the plug-in calibrated member,
+        at that bootstrap's threshold, undercovers, its Wilson interval on $500$ replicates wholly below $0.95$, in seven of the 24
+        configurations, at both horizons and down to $0.900$. At the measured
+        Lipschitz constant the published set is the whole parameter ball in
+        11 of the 24.
+      & Published threshold, valid uniformly in time, $3.0$--$6.2\times$ the
+        fixed-horizon calibrated-threshold one at the measured Lipschitz constant
+        ($6.8$--$51\times$ at the tabulated one); the mixture threshold between them is $\log(1/\alpha)$ plus the realized code
+        regret \\
+    \midrule
+    \textbf{Distributional robustness}
+      & On eight real columns the Gaussian-CGF fiber at the true variance keeps
+        its level at $\alpha = 0.05$ for $n \le 500$ and under-covers at
+        $\alpha \le 0.025$ on the column of skewness $97.6$.
+        On the two near-symmetric real columns at $n$ from $100$ to $1000$, hedged capital is
+        $10$ to $13$ percent narrower than the fiber and deterministic
+        Gaussian-efficient betting $17$ to $25$ percent narrower.
+        \emph{Negative result:} at infinite variance ($t_2$) the fiber fails;
+        the $p$-Catoni intervals at the population moment of order $1.5$
+        cover at $4.3$ to $5.3$ times its width.
+      & $t_2$ coverage $0.667$ (vs.\ nominal $0.95$); on real data, a largest
+        value $119$ standard deviations above the mean \\
+    \midrule
+    \textbf{Dimension and geometry}
+      & Calibrated ellipsoidal set is super-exponentially smaller in $d$ than the
+        Bonferroni / \v{S}id\'ak hyperrectangles at nominal coverage, on six real
+        clouds as with independent coordinates; the same statistic at the
+        dimension-free radius, for which no Markov guarantee holds, under-covers
+        catastrophically. \emph{Negative result:} with the exact covariance of
+        the cloud the $\chi^2_d$ threshold under-covers on heavy-tailed clouds,
+        by up to $0.15$ on MNIST pixels at $d = 653$.
+      & Volume ratio to the Bonferroni box $1.69\!\times\!10^{-1}$ ($d{=}10$),
+        $1.14\!\times\!10^{-8}$ ($d{=}50$) with independent coordinates;
+        dimension-free-radius coverage $0.88$--$0.90$ ($d{=}3$) to $0$ ($d \ge 30$) on real clouds \\
+    \bottomrule\end{tabular}

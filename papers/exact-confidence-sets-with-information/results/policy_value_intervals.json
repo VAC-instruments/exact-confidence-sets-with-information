@@ -1,0 +1,440 @@
+{
+  "alpha": 0.05,
+  "reps": 400,
+  "cells": {
+    "n100|wmax7|ips": {
+      "c_source": "results/bounded_mean_observations/composition_thresholds_n100.json",
+      "psi_true": 0.5287499999999999,
+      "var01_mean": 0.1358235846715561,
+      "composition": {
+        "E_width_psi": 0.3901486213333334,
+        "coverage": 0.97
+      },
+      "hedged": {
+        "E_width_psi": 0.4183063220000001,
+        "coverage": 0.9725
+      },
+      "prpl_eb": {
+        "E_width_psi": 0.567480213423717,
+        "coverage": 1.0
+      },
+      "maurer_pontil": {
+        "E_width_psi": 0.9780085135365456,
+        "coverage": 1.0
+      },
+      "hoeffding": {
+        "E_width_psi": 0.63364548802641,
+        "coverage": 1.0
+      }
+    },
+    "n100|wmax7|dr_crossfit": {
+      "c_source": "results/bounded_mean_observations/composition_thresholds_n100.json",
+      "psi_true": 0.5287499999999999,
+      "var01_mean": 0.013618587038437864,
+      "composition": {
+        "E_width_psi": 0.4324076678333334,
+        "coverage": 1.0
+      },
+      "hedged": {
+        "E_width_psi": 0.45559386300000004,
+        "coverage": 1.0
+      },
+      "prpl_eb": {
+        "E_width_psi": 0.8932420304806172,
+        "coverage": 1.0
+      },
+      "maurer_pontil": {
+        "E_width_psi": 1.562580094773179,
+        "coverage": 1.0
+      },
+      "hoeffding": {
+        "E_width_psi": 1.5391817178393692,
+        "coverage": 1.0
+      }
+    },
+    "n100|wmax7|dr_oracle": {
+      "c_source": "results/bounded_mean_observations/composition_thresholds_n100.json",
+      "psi_true": 0.5287499999999999,
+      "var01_mean": 0.013083063685290063,
+      "composition": {
+        "E_width_psi": 0.4293624436666667,
+        "coverage": 1.0
+      },
+      "hedged": {
+        "E_width_psi": 0.4528035878333334,
+        "coverage": 1.0
+      },
+      "prpl_eb": {
+        "E_width_psi": 0.8906749894063171,
+        "coverage": 1.0
+      },
+      "maurer_pontil": {
+        "E_width_psi": 1.5551343054050193,
+        "coverage": 1.0
+      },
+      "hoeffding": {
+        "E_width_psi": 1.5391817178393692,
+        "coverage": 1.0
+      }
+    },
+    "n100|wmax7|dr_null": {
+      "c_source": "results/bounded_mean_observations/composition_thresholds_n100.json",
+      "psi_true": 0.5287499999999999,
+      "var01_mean": 0.023134492802227503,
+      "composition": {
+        "E_width_psi": 0.4737377335000001,
+        "coverage": 0.995
+      },
+      "hedged": {
+        "E_width_psi": 0.4978304140000001,
+        "coverage": 0.9975
+      },
+      "prpl_eb": {
+        "E_width_psi": 0.9317315683250993,
+        "coverage": 1.0
+      },
+      "maurer_pontil": {
+        "E_width_psi": 1.6819515218891001,
+        "coverage": 1.0
+      },
+      "hoeffding": {
+        "E_width_psi": 1.5391817178393692,
+        "coverage": 1.0
+      }
+    },
+    "n100|wmax2|ips": {
+      "c_source": "results/bounded_mean_observations/composition_thresholds_n100.json",
+      "psi_true": 0.45949999999999996,
+      "var01_mean": 0.14911590139597505,
+      "composition": {
+        "E_width_psi": 0.24611276760000003,
+        "coverage": 0.9675
+      },
+      "hedged": {
+        "E_width_psi": 0.2586017693,
+        "coverage": 0.9725
+      },
+      "prpl_eb": {
+        "E_width_psi": 0.35119890415545124,
+        "coverage": 1.0
+      },
+      "maurer_pontil": {
+        "E_width_psi": 0.6106135622014063,
+        "coverage": 1.0
+      },
+      "hoeffding": {
+        "E_width_psi": 0.3802684244073734,
+        "coverage": 1.0
+      }
+    },
+    "n100|wmax2|dr_crossfit": {
+      "c_source": "results/bounded_mean_observations/composition_thresholds_n100.json",
+      "psi_true": 0.45949999999999996,
+      "var01_mean": 0.01915241375749459,
+      "composition": {
+        "E_width_psi": 0.3038822114,
+        "coverage": 0.9975
+      },
+      "hedged": {
+        "E_width_psi": 0.32008597,
+        "coverage": 0.9975
+      },
+      "prpl_eb": {
+        "E_width_psi": 0.6139030302333478,
+        "coverage": 1.0
+      },
+      "maurer_pontil": {
+        "E_width_psi": 1.0973590101869393,
+        "coverage": 1.0
+      },
+      "hoeffding": {
+        "E_width_psi": 1.0321571519628705,
+        "coverage": 1.0
+      }
+    },
+    "n100|wmax2|dr_oracle": {
+      "c_source": "results/bounded_mean_observations/composition_thresholds_n100.json",
+      "psi_true": 0.45949999999999996,
+      "var01_mean": 0.01795486674908385,
+      "composition": {
+        "E_width_psi": 0.3016406598,
+        "coverage": 1.0
+      },
+      "hedged": {
+        "E_width_psi": 0.31770194690000003,
+        "coverage": 1.0
+      },
+      "prpl_eb": {
+        "E_width_psi": 0.6111770225048989,
+        "coverage": 1.0
+      },
+      "maurer_pontil": {
+        "E_width_psi": 1.0877494137523502,
+        "coverage": 1.0
+      },
+      "hoeffding": {
+        "E_width_psi": 1.0321571519628705,
+        "coverage": 1.0
+      }
+    },
+    "n100|wmax2|dr_null": {
+      "c_source": "results/bounded_mean_observations/composition_thresholds_n100.json",
+      "psi_true": 0.45949999999999996,
+      "var01_mean": 0.020196134406740535,
+      "composition": {
+        "E_width_psi": 0.30641820410000004,
+        "coverage": 0.9875
+      },
+      "hedged": {
+        "E_width_psi": 0.32264095890000005,
+        "coverage": 0.99
+      },
+      "prpl_eb": {
+        "E_width_psi": 0.6167965203638063,
+        "coverage": 1.0
+      },
+      "maurer_pontil": {
+        "E_width_psi": 1.1059332151648091,
+        "coverage": 1.0
+      },
+      "hoeffding": {
+        "E_width_psi": 1.0321571519628705,
+        "coverage": 1.0
+      }
+    },
+    "n1000|wmax7|ips": {
+      "c_source": "results/bounded_mean_observations/composition_thresholds_scale.json",
+      "psi_true": 0.5287499999999999,
+      "var01_mean": 0.13748343632075893,
+      "composition": {
+        "E_width_psi": 0.1240735136666667,
+        "coverage": 0.955
+      },
+      "hedged": {
+        "E_width_psi": 0.12860510716666668,
+        "coverage": 0.9625
+      },
+      "prpl_eb": {
+        "E_width_psi": 0.14600415747076742,
+        "coverage": 0.985
+      },
+      "maurer_pontil": {
+        "E_width_psi": 0.20977560128766456,
+        "coverage": 1.0
+      },
+      "hoeffding": {
+        "E_width_psi": 0.20041905722847758,
+        "coverage": 1.0
+      }
+    },
+    "n1000|wmax7|dr_crossfit": {
+      "c_source": "results/bounded_mean_observations/composition_thresholds_scale.json",
+      "psi_true": 0.5287499999999999,
+      "var01_mean": 0.013159440524278438,
+      "composition": {
+        "E_width_psi": 0.08869392433333326,
+        "coverage": 0.95
+      },
+      "hedged": {
+        "E_width_psi": 0.0927022891666666,
+        "coverage": 0.965
+      },
+      "prpl_eb": {
+        "E_width_psi": 0.13246669204759706,
+        "coverage": 0.9925
+      },
+      "maurer_pontil": {
+        "E_width_psi": 0.2377276301628043,
+        "coverage": 1.0
+      },
+      "hoeffding": {
+        "E_width_psi": 0.4867319961263027,
+        "coverage": 1.0
+      }
+    },
+    "n1000|wmax7|dr_oracle": {
+      "c_source": "results/bounded_mean_observations/composition_thresholds_scale.json",
+      "psi_true": 0.5287499999999999,
+      "var01_mean": 0.01309901487417719,
+      "composition": {
+        "E_width_psi": 0.08860894133333325,
+        "coverage": 0.945
+      },
+      "hedged": {
+        "E_width_psi": 0.0926173061666666,
+        "coverage": 0.9525
+      },
+      "prpl_eb": {
+        "E_width_psi": 0.13215891654452855,
+        "coverage": 0.9975
+      },
+      "maurer_pontil": {
+        "E_width_psi": 0.23744992254839536,
+        "coverage": 1.0
+      },
+      "hoeffding": {
+        "E_width_psi": 0.4867319961263027,
+        "coverage": 1.0
+      }
+    },
+    "n1000|wmax7|dr_null": {
+      "c_source": "results/bounded_mean_observations/composition_thresholds_scale.json",
+      "psi_true": 0.5287499999999999,
+      "var01_mean": 0.023269091664505838,
+      "composition": {
+        "E_width_psi": 0.11894787233333327,
+        "coverage": 0.9275
+      },
+      "hedged": {
+        "E_width_psi": 0.12383439483333326,
+        "coverage": 0.9425
+      },
+      "prpl_eb": {
+        "E_width_psi": 0.1684489875872135,
+        "coverage": 0.9975
+      },
+      "maurer_pontil": {
+        "E_width_psi": 0.2778688386206082,
+        "coverage": 1.0
+      },
+      "hoeffding": {
+        "E_width_psi": 0.4867319961263027,
+        "coverage": 1.0
+      }
+    },
+    "n1000|wmax2|ips": {
+      "c_source": "results/bounded_mean_observations/composition_thresholds_scale.json",
+      "psi_true": 0.45949999999999996,
+      "var01_mean": 0.15097924432858562,
+      "composition": {
+        "E_width_psi": 0.07659617770000002,
+        "coverage": 0.9375
+      },
+      "hedged": {
+        "E_width_psi": 0.07950059670000002,
+        "coverage": 0.9525
+      },
+      "prpl_eb": {
+        "E_width_psi": 0.08982482875870708,
+        "coverage": 0.985
+      },
+      "maurer_pontil": {
+        "E_width_psi": 0.13054859808611252,
+        "coverage": 1.0
+      },
+      "hoeffding": {
+        "E_width_psi": 0.12025143433708657,
+        "coverage": 1.0
+      }
+    },
+    "n1000|wmax2|dr_crossfit": {
+      "c_source": "results/bounded_mean_observations/composition_thresholds_scale.json",
+      "psi_true": 0.45949999999999996,
+      "var01_mean": 0.018314874356298617,
+      "composition": {
+        "E_width_psi": 0.07023844950000012,
+        "coverage": 0.96
+      },
+      "hedged": {
+        "E_width_psi": 0.07312587190000013,
+        "coverage": 0.975
+      },
+      "prpl_eb": {
+        "E_width_psi": 0.10116284373269516,
+        "coverage": 1.0
+      },
+      "maurer_pontil": {
+        "E_width_psi": 0.17411290414572,
+        "coverage": 1.0
+      },
+      "hoeffding": {
+        "E_width_psi": 0.3263967503435205,
+        "coverage": 1.0
+      }
+    },
+    "n1000|wmax2|dr_oracle": {
+      "c_source": "results/bounded_mean_observations/composition_thresholds_scale.json",
+      "psi_true": 0.45949999999999996,
+      "var01_mean": 0.018101625418115667,
+      "composition": {
+        "E_width_psi": 0.0694121148000001,
+        "coverage": 0.96
+      },
+      "hedged": {
+        "E_width_psi": 0.0722805410000001,
+        "coverage": 0.9725
+      },
+      "prpl_eb": {
+        "E_width_psi": 0.10030893795613118,
+        "coverage": 0.995
+      },
+      "maurer_pontil": {
+        "E_width_psi": 0.17355281390144647,
+        "coverage": 1.0
+      },
+      "hoeffding": {
+        "E_width_psi": 0.3263967503435205,
+        "coverage": 1.0
+      }
+    },
+    "n1000|wmax2|dr_null": {
+      "c_source": "results/bounded_mean_observations/composition_thresholds_scale.json",
+      "psi_true": 0.45949999999999996,
+      "var01_mean": 0.020454623238255996,
+      "composition": {
+        "E_width_psi": 0.07496850330000011,
+        "coverage": 0.945
+      },
+      "hedged": {
+        "E_width_psi": 0.07788442000000012,
+        "coverage": 0.9475
+      },
+      "prpl_eb": {
+        "E_width_psi": 0.10694275958048646,
+        "coverage": 0.995
+      },
+      "maurer_pontil": {
+        "E_width_psi": 0.1795820957586612,
+        "coverage": 1.0
+      },
+      "hoeffding": {
+        "E_width_psi": 0.3263967503435205,
+        "coverage": 1.0
+      }
+    }
+  },
+  "summary": {
+    "n100|wmax7": {
+      "best_pair": "ips+composition",
+      "best_width": 0.3901486213333334,
+      "ips_hoeffding": 0.63364548802641,
+      "dr_composition": 0.4324076678333334,
+      "shrink_vs_ips_hoeffding": 1.624113103003993,
+      "dr_adaptive_over_range": 3.5595615719576674
+    },
+    "n100|wmax2": {
+      "best_pair": "ips+composition",
+      "best_width": 0.24611276760000003,
+      "ips_hoeffding": 0.3802684244073734,
+      "dr_composition": 0.3038822114,
+      "shrink_vs_ips_hoeffding": 1.5450983226738269,
+      "dr_adaptive_over_range": 3.3965698327903855
+    },
+    "n1000|wmax7": {
+      "best_pair": "dr_crossfit+composition",
+      "best_width": 0.08869392433333326,
+      "ips_hoeffding": 0.20041905722847758,
+      "dr_composition": 0.08869392433333326,
+      "shrink_vs_ips_hoeffding": 2.2596706452547326,
+      "dr_adaptive_over_range": 5.487771567047208
+    },
+    "n1000|wmax2": {
+      "best_pair": "dr_crossfit+composition",
+      "best_width": 0.07023844950000012,
+      "ips_hoeffding": 0.12025143433708657,
+      "dr_composition": 0.07023844950000012,
+      "shrink_vs_ips_hoeffding": 1.712045684281319,
+      "dr_adaptive_over_range": 4.646981143049292
+    }
+  }
+}

@@ -1,0 +1,343 @@
+{
+ "ab-detection-time-scaling": {
+  "_in": "ab-detection-time-scaling",
+  "control_rate": {
+   "value": 0.05,
+   "at": "with control rate"
+  },
+  "level_alpha": {
+   "value": 0.05,
+   "at": "$\\alpha ="
+  },
+  "design_lifts": {
+   "at": "a lift of",
+   "lift_1": 0.0005,
+   "lift_2": 0.002,
+   "lift_3": 0.005,
+   "lift_4": 0.01,
+   "lift_5": 0.02,
+   "lift_6": 0.05
+  },
+  "wilson_interval_level": {
+   "value": 0.95,
+   "at": [
+    "$\\delta = 0$ with",
+    "of both ends of its"
+   ]
+  },
+  "null_calibrated_members_type1_range": {
+   "at": "from the null law reject between",
+   "low": 0.0015,
+   "high": 0.0199
+  },
+  "betting_approximation_type1": {
+   "value": 0.25,
+   "at": "betting approximation rejects"
+  },
+  "hoeffding_radius_type1": {
+   "value": 0.0569,
+   "at": "checked at every look, rejects"
+  },
+  "always_valid_mixture_type1": {
+   "value": 0.0123,
+   "at": "the always-valid mixture rejects"
+  },
+  "one_sided_radius_type1": {
+   "value": 0.1086,
+   "at": "rejects a true null in"
+  },
+  "fixed_tilt_detection_rate_small_lift": {
+   "value": 0.98,
+   "at": "it detects in"
+  },
+  "runs_per_lift": {
+   "value": 300.0,
+   "at": "at $\\delta = 0$ and"
+  },
+  "lift_rate_wilson_reach_upper_bound": {
+   "at": "middle panel lies within",
+   "value": 0.06,
+   "extremum": 0.056577961562122026
+  },
+  "kt_over_gaussian_prior_density_at_null": {
+   "value": 2.5886793470347027,
+   "at": "the lift the first is"
+  },
+  "kt_over_gaussian_log_evidence_nats": {
+   "value": 0.9511478410460708,
+   "at": "worth about"
+  }
+ },
+ "ab-testing-continuous-monitoring": {
+  "_in": "ab-testing-continuous-monitoring",
+  "control_rate": {
+   "value": 0.05,
+   "at": "with $p ="
+  },
+  "design_lifts": {
+   "at": [
+    "the lift takes the values",
+    "at $\\delta ="
+   ],
+   "lift_1": 0.005,
+   "lift_2": 0.01,
+   "lift_3": 0.02
+  },
+  "fiber_boundary_final_look": {
+   "value": 2.730923836312355,
+   "at": "$z_\\ast ="
+  },
+  "constant_boundary_sqrt_2_log_inv_alpha": {
+   "value": 2.4477468306808166,
+   "at": [
+    "$\\sqrt{2 \\log(1/\\alpha)} =",
+    "of bernoulli runs and the one at"
+   ]
+  },
+  "bernoulli_runs_per_alternative": {
+   "value": 25000.0,
+   "at": "bernoulli runs under the null and"
+  },
+  "gaussian_runs_per_alternative": {
+   "value": 250000.0,
+   "at": "and over $10^6$ and"
+  },
+  "bernoulli_constant_z_star_type1": {
+   "value": 0.07317,
+   "at": "the constant boundary at $z_\\ast$ rejects"
+  },
+  "bernoulli_constant_2448_type1": {
+   "value": 0.14202,
+   "at": "and the one at $2.448$ rejects"
+  },
+  "gaussian_constant_boundaries_type1": {
+   "at": "the same boundaries reject",
+   "constant_z_star": 0.072735,
+   "constant_2448": 0.143627
+  },
+  "gaussian_fiber_type1": {
+   "value": 0.020982,
+   "at": "the gaussian data the fiber rejects"
+  },
+  "gaussian_mixture_type1_gaussian_data": {
+   "value": 0.005213,
+   "at": "and the gaussian mixture"
+  },
+  "bernoulli_fixed_horizon_type1": {
+   "value": 0.04994,
+   "at": [
+    "the fixed-horizon test rejects",
+    "the fixed-horizon test holds"
+   ]
+  },
+  "five_members_type1_range": {
+   "at": "five members reject between",
+   "low": 0.00458,
+   "high": 0.02392
+  },
+  "five_members_type1_spread_upper_bound": {
+   "at": "in type-i error by up to",
+   "value": 0.02,
+   "extremum": 0.01934
+  },
+  "fiber_power_lift_0p01": {
+   "value": 0.72172,
+   "at": "it detects in"
+  },
+  "kt_power_lift_0p01": {
+   "value": 0.40604,
+   "at": "pairs, against"
+  },
+  "hedged_power_lift_0p01": {
+   "value": 0.29896,
+   "at": "for the kt mixture and"
+  },
+  "exact_null_fiber_power_lift_0p01": {
+   "value": 0.72832,
+   "at": "the exact null law detects in"
+  },
+  "fixed_horizon_power_lift_0p01": {
+   "value": 0.8696,
+   "at": "the fixed-horizon test detects in"
+  },
+  "every_member_power_lift_0p02_lower_bound": {
+   "at": "every member detects in at least",
+   "value": 0.915,
+   "extremum": 0.91528
+  },
+  "level_alpha": {
+   "value": 0.05,
+   "at": "$\\alpha ="
+  },
+  "wilson_interval_level": {
+   "value": 0.95,
+   "at": "known variance, each $"
+  }
+ },
+ "sequential-clinical-trial-monitoring": {
+  "_in": "sequential-clinical-trial-monitoring",
+  "treatment_effect": {
+   "value": 0.3,
+   "at": [
+    "treatment effect $\\theta =",
+    "per arm under $\\theta =",
+    "$H_1\\colon \\theta ="
+   ]
+  },
+  "calibrated_designs_exact_type1": {
+   "at": [
+    "an exact type-i error of",
+    "have type-i error exactly",
+    "design spends exactly",
+    "calibrated designs coincide at"
+   ],
+   "low": 0.04999999999997221,
+   "high": 0.050000000000002126
+  },
+  "nominal_level": {
+   "value": 0.05,
+   "at": "its type-i error exceeds"
+  },
+  "monte_carlo_alternative_paths": {
+   "value": 400000.0,
+   "at": "$10^6$ null and"
+  },
+  "lan_demets_power_k20": {
+   "value": 0.9467709468333638,
+   "at": "than the always-valid member,"
+  },
+  "fiber_power_k20": {
+   "value": 0.8635828748107456,
+   "at": "$179$ against"
+  },
+  "pocock_power_k5": {
+   "value": 0.9180242925899784,
+   "at": "its power falls from"
+  },
+  "pocock_power_k300": {
+   "value": 0.8452188107289198,
+   "at": "at $k = 5$ to"
+  },
+  "fiber_type1_k1": {
+   "value": 0.006315706552053683,
+   "at": "with the number of looks, from"
+  },
+  "fiber_type1_k300": {
+   "value": 0.023024083077675582,
+   "at": "at $k = 1$ to"
+  },
+  "constant_z_star_type1_k50": {
+   "value": 0.05954270657040787,
+   "at": "from $k = 50$ ("
+  },
+  "constant_z_star_type1_k300": {
+   "value": 0.09502524279532762,
+   "at": "and reaches"
+  },
+  "gaussian_mixture_power_range_bounds": {
+   "at": "the lowest power of the members,",
+   "low": 0.59,
+   "high": 0.72,
+   "low_extremum": 0.5980182466255396,
+   "high_extremum": 0.7184123811151621
+  }
+ },
+ "principal-cgf-substitution-exactness": {
+  "_in": "principal-cgf-substitution-exactness",
+  "bernoulli_rates": {
+   "at": "$p \\in \\{",
+   "p_0": 0.05,
+   "p_1": 0.3,
+   "p_2": 0.5
+  },
+  "poisson_means": {
+   "at": "$\\lambda \\in \\{",
+   "lambda_0": 0.5,
+   "lambda_1": 2.0,
+   "lambda_2": 10.0
+  },
+  "gamma_scales": {
+   "at": "$\\theta \\in \\{",
+   "theta_0": 0.5,
+   "theta_1": 1.0,
+   "theta_2": 5.0
+  },
+  "levels_alpha": {
+   "at": [
+    "levels $\\alpha \\in \\{",
+    "$\\alpha ="
+   ],
+   "alpha_0": 0.05,
+   "alpha_1": 0.1
+  },
+  "fixed_tilt_min_excess_over_nominal": {
+   "at": "configurations, by at least",
+   "value": 0.042,
+   "extremum": 0.042865606225027775
+  },
+  "tilt_mixture_min_excess_lower_bound": {
+   "at": "(one-shot) and",
+   "value": 0.047,
+   "extremum": 0.047182596641479946
+  },
+  "fixed_tilt_coverage_bernoulli_range": {
+   "at": "coverage lies between",
+   "low": 0.9846533221673694,
+   "high": 0.9968116567777027
+  },
+  "fixed_tilt_coverage_poisson_gamma_range": {
+   "at": "the bernoulli grid and between",
+   "low": 0.9857566897778919,
+   "high": 0.9944125298758756
+  },
+  "chernoff_min_excess_over_nominal": {
+   "value": 0.011268576926022567,
+   "at": "by as little as"
+  },
+  "stress_cell_n40": {
+   "at": "(n, p, \\alpha) = (40,",
+   "p": 0.056,
+   "alpha": 0.1,
+   "chernoff_coverage": 0.8772864066392344
+  },
+  "stress_cell_n5": {
+   "at": "at $(5,",
+   "p": 0.451,
+   "alpha": 0.05,
+   "chernoff_coverage": 0.9314686759949995
+  },
+  "gaussian_substitute_min_coverage": {
+   "at": [
+    "falls as low as",
+    "0.05$ and"
+   ],
+   "alpha_0.05": 0.885,
+   "alpha_0.1": 0.86
+  },
+  "fixed_tilt_rel_error_all_cells_upper_bound": {
+   "at": "half-width to within",
+   "value": 0.05,
+   "extremum": 0.04014225717420118
+  },
+  "fixed_tilt_rel_error_53_cells_upper_bound": {
+   "at": "configurations and within",
+   "value": 0.03,
+   "extremum": 0.023486992996896865
+  },
+  "fixed_tilt_mean_rel_error": {
+   "value": 0.0028712031661995755,
+   "at": "mean relative error"
+  },
+  "fixed_tilt_over_chernoff_median_by_family": {
+   "at": "by a median factor of",
+   "bernoulli": 1.1455807221609822,
+   "poisson": 1.1442500240177944,
+   "gamma": 1.1494238959153666
+  },
+  "fixed_tilt_over_chernoff_range": {
+   "at": "in each family (range",
+   "low": 1.1039607533759297,
+   "high": 1.2885117888246402
+  }
+ }
+}

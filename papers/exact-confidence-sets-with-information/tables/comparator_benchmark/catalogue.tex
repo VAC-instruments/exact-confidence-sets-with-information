@@ -1,0 +1,63 @@
+\begin{tabular}{lllrcc}
+\toprule
+Family & Guarantee class & Knowledge & Members run & Horizon-tuned & Randomized \\
+\midrule
+Blaker & fixed-$n$ & nothing & 1 &  &  \\
+Clopper--Pearson & fixed-$n$ & nothing & 2 &  &  \\
+exact lattice threshold (this paper) & fixed-$n$ & nothing & 1 &  &  \\
+Sterne (binomial-test inversion) & fixed-$n$ & nothing & 2 &  &  \\
+aGRAPA (Waudby-Smith and Ramdas) & fixed-$n$ & range & 2 &  &  \\
+Anderson (DKW band) & fixed-$n$ & range & 1 &  &  \\
+Bentkus & fixed-$n$ & range & 1 &  &  \\
+Chernoff, relative entropy (Hoeffding) & fixed-$n$ & range & 1 &  &  \\
+extremal two-point bet (this paper) & fixed-$n$ & range & 1 &  & yes \\
+fixed-horizon product bet (Waudby-Smith and Ramdas) & fixed-$n$ & range & 1 &  &  \\
+Gaussian-efficient betting (Martinez-Taboada and Ramdas) & fixed-$n$ & range & 2 &  & yes \\
+hedged capital (Waudby-Smith and Ramdas) & fixed-$n$ & range & 3 &  &  \\
+Hoeffding & fixed-$n$ & range & 1 &  &  \\
+Krichevsky--Trofimov ball, Markov threshold (this paper) & fixed-$n$ & range & 1 &  &  \\
+LBOW (Waudby-Smith and Ramdas) & fixed-$n$ & range & 2 &  &  \\
+ledger (this paper) & fixed-$n$ & range & 2 &  &  \\
+Maurer--Pontil empirical Bernstein & fixed-$n$ & range & 1 &  &  \\
+PrPl-EB (Waudby-Smith and Ramdas) & fixed-$n$ & range & 3 &  &  \\
+PrPl-Hoeffding (Waudby-Smith and Ramdas) & fixed-$n$ & range & 1 &  &  \\
+STaR-Bets (Voracek and Orabona) & fixed-$n$ & range & 2 &  & yes \\
+truncated bet (Shekhar and Ramdas) & fixed-$n$ & range & 1 &  &  \\
+universal gambling (Ryu and Bhatt) & fixed-$n$ & range & 1 &  &  \\
+universal portfolio (Orabona and Jun) & fixed-$n$ & range & 1 &  &  \\
+Chernoff, sub-Gaussian & fixed-$n$ & sub-Gaussian proxy & 1 &  &  \\
+Gaffke merger (Ramdas and Martinez-Taboada) & fixed-$n$ & sub-Gaussian proxy & 1 &  &  \\
+Markov threshold, proxy (this paper) & fixed-$n$ & sub-Gaussian proxy & 1 &  &  \\
+variance-adaptive Chernoff (Ramdas and Martinez-Taboada) & fixed-$n$ & sub-Gaussian proxy & 2 &  &  \\
+Catoni & fixed-$n$ & central moment & 1 &  &  \\
+generalized Catoni (Chen, Jin, Li and Xu) & fixed-$n$ & central moment & 1 &  &  \\
+median of means (Bubeck, Cesa-Bianchi and Lugosi) & fixed-$n$ & central moment & 2 &  &  \\
+moment Chernoff (Ramdas and Martinez-Taboada) & fixed-$n$ & central moment & 2 &  &  \\
+$p$-Catoni (Wang and Ramdas) & fixed-$n$ & central moment & 2 &  &  \\
+Bernstein, true variance & fixed-$n$ & variance & 1 &  &  \\
+calibrated threshold, known $\sigma$ (this paper) & fixed-$n$ & variance & 1 &  &  \\
+Markov threshold, known $\sigma$ (this paper) & fixed-$n$ & variance & 1 &  &  \\
+$z$, known $\sigma$ & fixed-$n$ & variance & 1 &  &  \\
+\midrule
+Agresti--Coull & asymptotic & nothing & 1 &  &  \\
+bootstrap (Efron) & asymptotic & nothing & 3 &  & yes \\
+Jeffreys & asymptotic & nothing & 1 &  &  \\
+Student $t$ & asymptotic & nothing & 1 &  &  \\
+Wald & asymptotic & nothing & 2 &  &  \\
+Wilson score & asymptotic & nothing & 3 &  &  \\
+\midrule
+conjugate-mixture empirical Bernstein (Howard et al.) & time-uniform & range & 2 & yes &  \\
+conjugate-mixture Hoeffding (Howard et al.) & time-uniform & range & 1 & yes &  \\
+hedged capital (Waudby-Smith and Ramdas) & time-uniform & range & 4 &  &  \\
+ledger (this paper) & time-uniform & range & 2 &  &  \\
+monitored ball (this paper) & time-uniform & range & 1 &  &  \\
+PrPl-EB (Waudby-Smith and Ramdas) & time-uniform & range & 2 &  &  \\
+PrPl-Hoeffding (Waudby-Smith and Ramdas) & time-uniform & range & 1 &  &  \\
+Gaussian-conjugate mixture (this paper) & time-uniform & sub-Gaussian proxy & 1 &  &  \\
+LIL sequence (Ramdas and Martinez-Taboada) & time-uniform & sub-Gaussian proxy & 1 &  &  \\
+normal mixture (Robbins) & time-uniform & sub-Gaussian proxy & 3 & yes &  \\
+polynomial stitching (Howard et al.) & time-uniform & sub-Gaussian proxy & 1 &  &  \\
+moment Chernoff (Ramdas and Martinez-Taboada) & time-uniform & central moment & 2 &  &  \\
+$p$-Catoni (Wang and Ramdas) & time-uniform & central moment & 4 &  &  \\
+\bottomrule
+\end{tabular}

@@ -1,0 +1,600 @@
+{
+ "real-bounded-mean": {
+  "_in": "real-bounded-mean",
+  "largest_sample_to_population_ratio": {
+   "value": 5.617977528089888,
+   "at": "the ratio $n/N$ reaches"
+  },
+  "level": {
+   "value": 0.05,
+   "at": "at $\\alpha ="
+  },
+  "unrefined_hull_understatement_percent": {
+   "at": "would understate the surrogate member's width by",
+   "low": 1.061667352904505,
+   "high": 3.5520596387483394
+  },
+  "lattice_member_coverage_max_abs_z": {
+   "value": 1.0193345110125511,
+   "at": "its monte carlo coverage lies within"
+  },
+  "member_width_factor_small_nv": {
+   "at": "by width factors of",
+   "low": 1.0075692397506775,
+   "high": 1.7160877908330012
+  },
+  "member_gap_large_nv_max_percent": {
+   "value": 1.3818378150552757,
+   "at": "where $n v_0 > 3$ the two agree to within"
+  },
+  "interval_level": {
+   "value": 0.95,
+   "at": [
+    "has its wilson",
+    "and $n = 100$, with"
+   ]
+  },
+  "nominal_coverage": {
+   "value": 0.95,
+   "at": [
+    "interval wholly below",
+    "nominal coverage is"
+   ]
+  },
+  "member_coverage_six_columns": {
+   "at": "average occupancy the member covers between",
+   "low": 0.946,
+   "high": 0.976
+  },
+  "member_coverage_minimum": {
+   "value": 0.862,
+   "at": "eight configurations, down to"
+  },
+  "quantile_level": {
+   "value": 0.95,
+   "at": [
+    "the member read at the column's own",
+    "over the same range the column's own",
+    "(b) each column's own"
+   ]
+  },
+  "column_quantile_coverage_heavy": {
+   "at": "of the statistic covers between",
+   "low": 0.9485,
+   "high": 0.96
+  },
+  "rare_value_percentile": {
+   "value": 99.9,
+   "at": "a value above the column's"
+  },
+  "heavy_table_coverage_standard_error": {
+   "at": "standard error of a coverage is at most",
+   "n_le_300_max": 0.006854742883580681,
+   "n_le_300_three_decimal_upper_bound": 0.007,
+   "n1000_max": 0.01542439626046997,
+   "n1000_three_decimal_upper_bound": 0.016
+  },
+  "heavy_table_split_coverage_standard_error": {
+   "at": "which rest on fewer samples, it is at most",
+   "max": 0.0674660014851561,
+   "three_decimal_upper_bound": 0.068
+  },
+  "occupancy_n1000_coverage_with_rare_value": {
+   "value": 0.7802547770700637,
+   "at": "at $n = 1000$ the member covers"
+  },
+  "occupancy_n1000_coverage_without_rare_value": {
+   "value": 1.0,
+   "at": "on those samples and"
+  },
+  "two_point_upper_atom_in_sd": {
+   "value": 4.3668127145722435,
+   "at": "places its upper atom"
+  },
+  "occupancy_surrogate_gap_n300_n1000": {
+   "at": "its quantile sits",
+   "n300": 0.23438246466777668,
+   "n1000": 0.3225849835932355
+  },
+  "population_regularized_gap": {
+   "at": "the regularized threshold then sits",
+   "n25": 0.5911876160112048,
+   "n100": 0.48480426600016435,
+   "n300": 0.20988668948169675
+  },
+  "occupancy_n1000_raw_variance_coverage": {
+   "value": 0.89,
+   "at": "below nominal in two of them, to"
+  },
+  "surrogate_gap_n100_plus": {
+   "at": "at the true variance lies within",
+   "max_abs": 0.3225849835932355,
+   "two_decimal_upper_bound": 0.33
+  },
+  "member_over_column_quantile_width": {
+   "at": "the member's width lies between",
+   "low": 0.9994246381562193,
+   "high": 1.1240221291115238
+  },
+  "member_over_column_quantile_width_undercovering": {
+   "at": "that under-cover, where it is",
+   "low": 0.825785612605289,
+   "high": 0.9144223891629072
+  },
+  "floor_premium_six_columns": {
+   "at": "the floor's intervals are",
+   "low": 1.1408379582333703,
+   "high": 1.6678137996968845
+  },
+  "floor_premium_maximum": {
+   "value": 2.585517231808637,
+   "at": "the factor reaches"
+  },
+  "floor_coverage_heavy_minimum": {
+   "value": 0.988,
+   "at": "the floor covers at least"
+  },
+  "floor_premium_median": {
+   "at": "grows with the horizon, from",
+   "n25": 1.2677332003958581,
+   "n1000": 1.5468562966920916
+  },
+  "floor_over_ge_excess_percent": {
+   "at": "by at least",
+   "minimum": 4.291457162729961,
+   "one_decimal_lower_bound": 4.2
+  },
+  "certificate_level": {
+   "value": 0.01,
+   "at": "a split of the level, with"
+  },
+  "conditioned_over_member_n1000": {
+   "at": "the conditioned interval is",
+   "low": 1.0441354667259861,
+   "high": 1.1000548067643023
+  },
+  "premium_share_recovered_median": {
+   "at": "the premium it recovers is",
+   "n100": 0.3028951736649917,
+   "n1000": 0.8404302728599999
+  },
+  "markov_over_ge": {
+   "at": "widest in every configuration, at",
+   "low": 1.2933454018964128,
+   "high": 1.946561790516565
+  },
+  "nv_range": {
+   "at": "over $n v_0$ from",
+   "low": 0.0017463382755798765,
+   "high": 153.47339467283066
+  },
+  "markov_default_regret": {
+   "at": "the markov threshold costs",
+   "worst": 1.946561790516565,
+   "median": 1.615974896465186
+  },
+  "certified_default_regret": {
+   "at": "a certified member costs at least",
+   "worst": 1.6851811584017982,
+   "median": 1.4182043080511473,
+   "worst_two_decimal_lower_bound": 1.68,
+   "median_two_decimal_lower_bound": 1.41
+  },
+  "extremal_margin_binary_percent": {
+   "at": "on the binary column, by",
+   "n25": 6.563338645367878,
+   "n100": 3.3506018817533234
+  },
+  "extremal_margin_heavy_percent": {
+   "at": "columns it is narrower by",
+   "low": 1.3007930414188462,
+   "high": 3.8616020029842657
+  },
+  "population_n100_lower_edge_percent": {
+   "at": "grid of candidate means on",
+   "extremal": 15.5,
+   "gaussian_efficient_grid": 9.0
+  },
+  "extremal_gap_other_columns_max_percent": {
+   "value": 0.2967453915061924,
+   "at": "other five columns the two agree to within"
+  },
+  "ge_worst_regret_enlarged_pool": {
+   "at": "worst-case width ratio is",
+   "ratio": 1.0702437196515102,
+   "band_level": 0.95
+  },
+  "ge_worst_regret_band": {
+   "at": "\\%$ band",
+   "low": 1.0621721071860974,
+   "high": 1.078438946379734
+  },
+  "lattice_margin_n25_percent": {
+   "value": 2.860599940597408,
+   "at": "on the binary column at $n = 25$, by"
+  },
+  "lattice_excess_max_percent": {
+   "value": 1.4187807755942083,
+   "at": "wider, the largest excess being"
+  },
+  "extremal_randomized_coverage": {
+   "at": "the randomized extremal bet covers between",
+   "low": 0.9270637129571333,
+   "high": 0.9622443909324625
+  },
+  "extremal_deterministic_coverage_n25": {
+   "at": "deterministic inversion the extremal bet covers",
+   "low": 0.99,
+   "high": 1.0
+  },
+  "certified_grid_mean_range": {
+   "at": "set for means in",
+   "low": 0.05,
+   "high": 0.95
+  },
+  "heavy_column_means": {
+   "at": "average occupancy, with means",
+   "block_population": 0.03986873915149097,
+   "average_occupancy": 0.0019139457156597528
+  },
+  "hedged_over_certified_n25": {
+   "at": "all five columns read, by factors of",
+   "low": 1.226538929369479,
+   "high": 1.6100937551007712
+  },
+  "hedged_over_certified_n100_lowest_variance": {
+   "at": "lowest variance read, by factors of",
+   "ca_medinc": 1.1991922537394395,
+   "bc_mean_area": 1.1446431179322984
+  },
+  "certified_over_hedged_n100_others": {
+   "at": "on the other four, by factors of",
+   "low": 1.0623776183833453,
+   "high": 1.2201430094481562
+  },
+  "certified_coverage": {
+   "at": "the certified intervals cover between",
+   "low": 0.98,
+   "high": 0.996
+  },
+  "floor_movement_at_mean": {
+   "at": "floor moves by at most",
+   "max": 0.034354350909632014,
+   "three_decimal_upper_bound": 0.035
+  },
+  "own_quantile_fall": {
+   "at": "of the statistic falls by",
+   "low": 1.2897031881428047,
+   "high": 2.0284712110979797
+  }
+ },
+ "heavy-tailed-real-substrate": {
+  "_in": "heavy-tailed-real-substrate",
+  "population_mean": {
+   "value": 3.0706551594363742,
+   "at": "values with mean"
+  },
+  "population_median": {
+   "value": 2.818115654360196,
+   "at": ", median"
+  },
+  "population_sd": {
+   "value": 10.386049562213618,
+   "at": [
+    ", standard deviation",
+    "to the standard deviation,"
+   ]
+  },
+  "population_skewness": {
+   "value": 97.63246492211685,
+   "at": ", skewness"
+  },
+  "population_kurtosis": {
+   "value": 10651.430333805292,
+   "at": "and kurtosis"
+  },
+  "level": {
+   "value": 0.05,
+   "at": "horizon $n = 40$, with"
+  },
+  "calibrated_coverage_n40": {
+   "value": 0.9545,
+   "at": "replications, the calibrated-threshold member covers"
+  },
+  "calibrated_radii_n40": {
+   "at": "its radii,",
+   "upper": 0.3063070512628845,
+   "lower": 0.37369364658727783
+  },
+  "markov_n40": {
+   "at": "evaluation replicates. the markov-threshold member covers",
+   "coverage": 0.996375,
+   "width_over_calibrated": 34.80724749302407
+  },
+  "markov_radius_upper_n40": {
+   "value": 23.217371887601658,
+   "at": "with an upper radius of"
+  },
+  "markov_radius_lower_n40": {
+   "value": 0.45158069789802247,
+   "at": "against a lower radius of"
+  },
+  "markov_radius_ratio_n40": {
+   "value": 51.413561287432806,
+   "at": "a ratio of"
+  },
+  "population_minimum": {
+   "value": 0.6923076923076923,
+   "at": "bounded below at"
+  },
+  "wald_n40": {
+   "at": "above. wald covers",
+   "coverage": 0.715625,
+   "width_over_calibrated": 1.4920930435701356
+  },
+  "range_based_coverage_n40": {
+   "value": 1.0,
+   "at": "true range covers at"
+  },
+  "catoni_n40": {
+   "at": "catoni's interval at the population variance covers at",
+   "coverage": 0.99975,
+   "width_over_calibrated": 14.52666228192878
+  },
+  "catoni_over_markov": {
+   "at": "calibrated width, which is",
+   "n40": 0.4173459071947632,
+   "n100": 0.5176864806802876,
+   "n400": 0.7210853158927193,
+   "n1000": 0.8614350358574946
+  },
+  "calibrated_coverage_later": {
+   "at": "and $1000$ the calibrated-threshold member covers",
+   "n100": 0.950125,
+   "n400": 0.950375,
+   "n1000": 0.95
+  },
+  "markov_coverage_later": {
+   "at": "and the markov-threshold member covers",
+   "n100": 0.990625,
+   "n400": 0.99525,
+   "n1000": 0.995625
+  },
+  "markov_over_calibrated_later": {
+   "at": "0.995$ and $0.996$ at",
+   "n100": 13.670821087174353,
+   "n400": 2.444270950291067,
+   "n1000": 1.5975422917704831
+  },
+  "wald_coverage_later": {
+   "at": "times its width. wald covers",
+   "n100": 0.556125,
+   "n400": 0.296125,
+   "n1000": 0.307375
+  },
+  "wald_over_calibrated_n400_n1000": {
+   "at": "narrower than the calibrated-threshold member, at",
+   "n400": 0.4238054579017954,
+   "n1000": 0.4473862699209821
+  },
+  "range_based_coverage_later": {
+   "value": 1.0,
+   "at": "the range-based intervals cover"
+  },
+  "range_based_over_calibrated_minimum": {
+   "at": "at no less than",
+   "value": 8.0,
+   "extremum": 8.076232054605134
+  },
+  "range_based_over_calibrated_n1000": {
+   "at": "hedged capital falls to",
+   "hedged_capital": 8.076232054605134,
+   "hoeffding": 82.02433507736683
+  },
+  "catoni_coverage_later_minimum": {
+   "value": 0.999125,
+   "at": "catoni's interval covers at"
+  },
+  "catoni_over_calibrated_later": {
+   "at": "or more at",
+   "n100": 7.077199256629154,
+   "n400": 1.7625278903180313,
+   "n1000": 1.3761789013951702
+  },
+  "cgf_first_derivative_at_zero": {
+   "value": 1.8229092013140192e-06,
+   "at": "\\lambda'(0) ="
+  },
+  "cgf_second_derivative_relative_error": {
+   "value": 9.578937205191194e-06,
+   "at": "to a relative error of"
+  },
+  "gaussian_radius_residual": {
+   "at": "a residual that falls from",
+   "smallest_population": 0.007714694561838161,
+   "largest_population": 0.00029292473324203064
+  },
+  "gaussian_ladder_population_sizes": {
+   "at": "as the population grows from",
+   "smallest": 25000.0,
+   "largest": 1600000.0
+  },
+  "tail_probabilities": {
+   "at": "the two tail probabilities gives",
+   "upper": 0.0018333333333333333,
+   "lower": 0.00362
+  },
+  "chernoff_bound_per_tail": {
+   "value": 0.025,
+   "at": "against the chernoff bound of"
+  },
+  "markov_coverage_n40_against_level": {
+   "value": 0.996375,
+   "at": "that gap is why the markov-threshold member covers"
+  },
+  "nominal_coverage": {
+   "value": 0.95,
+   "at": "where its level is"
+  }
+ },
+ "headline-real-substrate": {
+  "_in": "headline-real-substrate",
+  "population_mean": {
+   "value": 1425.4767441860465,
+   "at": "per block group, with mean"
+  },
+  "population_sd": {
+   "value": 1132.462121765341,
+   "at": [
+    ", standard deviation",
+    "to its standard deviation,"
+   ]
+  },
+  "population_skewness": {
+   "value": 4.9354995088585225,
+   "at": ", skewness"
+  },
+  "population_kurtosis": {
+   "value": 76.53500881922277,
+   "at": "and kurtosis"
+  },
+  "level": {
+   "value": 0.05,
+   "at": "horizon $n = 40$, with"
+  },
+  "calibrated_coverage_n40": {
+   "value": 0.9515,
+   "at": "replications, the calibrated-threshold member covers"
+  },
+  "nominal_coverage": {
+   "value": 0.95,
+   "at": [
+    "against a nominal",
+    "where its level is"
+   ]
+  },
+  "calibrated_radii_n40": {
+   "at": "its radii are",
+   "upper": 392.3488808139534,
+   "lower": 298.8267441860464
+  },
+  "wald_n40": {
+   "at": "construction did. wald covers",
+   "coverage": 0.912375,
+   "width_over_calibrated": 0.9435784947571363
+  },
+  "range_based_coverage_n40": {
+   "value": 1.0,
+   "at": "range covers at"
+  },
+  "hoeffding_over_calibrated_n40": {
+   "value": 22.169530385859968,
+   "at": "far wider: hoeffding at"
+  },
+  "maurer_pontil_over_calibrated_n40": {
+   "value": 16.30436653754875,
+   "at": "clipped to the population's support at"
+  },
+  "betting_literature_over_calibrated_n40": {
+   "at": "hedged-capital intervals of",
+   "predictable_plug_in": 11.771426447513548,
+   "hedged_capital": 9.775386222910944
+  },
+  "gaussian_efficient_betting_n40": {
+   "at": "betting interval of",
+   "coverage": 1.0,
+   "width_over_calibrated": 6.5518087887523375
+  },
+  "catoni_n40": {
+   "at": "the population variance covers",
+   "coverage": 0.99775,
+   "width_over_calibrated": 1.5583323220731184
+  },
+  "calibrated_coverage_by_horizon": {
+   "at": "and $1000$ the member covers",
+   "n40": 0.9515,
+   "n100": 0.9505,
+   "n400": 0.94975,
+   "n1000": 0.951625
+  },
+  "wald_coverage_n40_n1000": {
+   "at": "wald recovers slowly from",
+   "n40": 0.912375,
+   "n1000": 0.94875
+  },
+  "wald_over_calibrated_n400_n1000": {
+   "at": "where its width is $",
+   "n400": 0.9813445121094361,
+   "n1000": 0.9917050291360735
+  },
+  "hedged_over_calibrated_by_horizon": {
+   "at": "is the narrowest, at",
+   "n40": 9.775386222910944,
+   "n100": 6.57061926597883,
+   "n400": 3.5689726438036335,
+   "n1000": 2.4455124414451723
+  },
+  "hedged_coverage_minimum": {
+   "at": "times the width with coverage",
+   "value": 0.9948,
+   "extremum": 0.994875
+  },
+  "markov_radii_n40": {
+   "at": "gives radii of",
+   "upper": 786.2372644055386,
+   "lower": 382.9156682607013
+  },
+  "markov_over_calibrated_n40": {
+   "value": 1.6915424826595122,
+   "at": ", a width"
+  },
+  "markov_over_calibrated_n1000": {
+   "value": 1.4050284222916465,
+   "at": "falling to"
+  },
+  "markov_coverage_range": {
+   "at": "$n = 1000$, at coverage",
+   "low": 0.992875,
+   "high": 0.995375
+  },
+  "gaussian_markov_over_calibrated": {
+   "value": 1.385843338401268,
+   "at": "larger here than the"
+  },
+  "range_over_sd": {
+   "value": 31.5056895186761,
+   "at": "a factor of"
+  },
+  "cgf_first_derivative_at_zero": {
+   "value": 8.756517931612613e-08,
+   "at": "exactly and"
+  },
+  "cgf_second_derivative_relative_error": {
+   "value": 2.411524722921609e-07,
+   "at": "to a relative error of"
+  },
+  "gaussian_radius_residual": {
+   "at": "a residual that falls from",
+   "smallest_population": 0.007714694561838161,
+   "largest_population": 0.0002929247332413844
+  },
+  "gaussian_ladder_population_sizes": {
+   "at": "as the population grows from",
+   "smallest": 25000.0,
+   "largest": 1600000.0
+  },
+  "tail_probabilities": {
+   "at": "draws gives",
+   "upper": 0.0017433333333333333,
+   "lower": 0.00396
+  },
+  "chernoff_bound_per_tail": {
+   "value": 0.025,
+   "at": "against the chernoff bound of"
+  },
+  "markov_coverage_n40": {
+   "value": 0.992875,
+   "at": "that gap is why the markov-threshold member covers"
+  }
+ }
+}

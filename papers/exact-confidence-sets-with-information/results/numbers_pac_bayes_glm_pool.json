@@ -1,0 +1,669 @@
+{
+ "real-multiprior-pac-bayes": {
+  "_in": "real-multiprior-pac-bayes",
+  "tuned_bound_change_W1_to_W16": {
+   "at": "its mean rises by $",
+   "exchangeable": 0.0014975724305977933,
+   "regional": 0.0016226584750214657
+  },
+  "caption_tuned_bound_change_W1_to_W16": {
+   "at": "independent sample rises by",
+   "exchangeable": 0.0014975724305977933,
+   "regional": 0.0016226584750214657
+  },
+  "sets_mean_difference_bound": {
+   "at": "give mean bounds within $",
+   "value": 0.0004,
+   "extremum": 0.0003726816432627608
+  },
+  "certificate_margin_lower_bound": {
+   "at": "by at least $",
+   "value": 0.126,
+   "extremum": 0.1260238144678651
+  },
+  "target_mean_on_unit_scale": {
+   "value": 0.3955794345361766,
+   "at": "centered at its table mean, $"
+  },
+  "sampling_fraction_train": {
+   "value": 0.009689922480620155,
+   "at": "the sampling fraction $n/n$ is $"
+  },
+  "sampling_fraction_pool": {
+   "value": 0.03875968992248062,
+   "at": "for the pool it is $"
+  },
+  "repeated_row_percent": {
+   "at": "replacement repeats $",
+   "training": 0.4750000000000004,
+   "pool": 1.9562500000000003
+  },
+  "delta": {
+   "value": 0.05,
+   "at": "at $\\delta ="
+  },
+  "prior_scale_grid": {
+   "at": "$\\sigma_p \\in \\{",
+   "sigma_0": 0.001,
+   "sigma_1": 0.01,
+   "sigma_2": 0.03,
+   "sigma_3": 0.1,
+   "sigma_4": 0.3
+  },
+  "interval_level": {
+   "value": 0.95,
+   "at": "intervals are $"
+  },
+  "near_uniform_tolerance": {
+   "value": 0.02,
+   "at": [
+    "the dashed line marks $",
+    "keeps every weight within $"
+   ]
+  },
+  "vertex_weight_threshold": {
+   "value": 0.95,
+   "at": "one weight exceeds $"
+  },
+  "tuned_bound_W1": {
+   "value": 0.1558020933533312,
+   "at": "at one prior the mean tuned bound is"
+  },
+  "tuned_bound_W16_exchangeable": {
+   "value": 0.157299665783929,
+   "at": "with exchangeable priors it rises to $"
+  },
+  "change_W1_to_W16_exchangeable": {
+   "at": "w = 16$, a paired change of $",
+   "mean": 0.0014975724305977933,
+   "ci_low": 0.0011130351344978253,
+   "ci_high": 0.002112649078670115
+  },
+  "change_W1_to_W16_regional": {
+   "at": "with regional priors it rises to $",
+   "bound_W16": 0.15742475182835264,
+   "mean": 0.0016226584750214657,
+   "ci_low": 0.0011418669957251213,
+   "ci_high": 0.0026499925456548896
+  },
+  "change_intervals_cover": {
+   "at": "from $w = 1$ lies between $",
+   "low": 0.0,
+   "low_extremum": 4.47828133312933e-05,
+   "high": 0.0037,
+   "high_extremum": 0.0036188174140720044
+  },
+  "detectable_change_bound": {
+   "at": "a paired change of $",
+   "value": 0.0021,
+   "extremum": 0.0020672728388740455
+  },
+  "detection_power": {
+   "value": 0.8,
+   "at": "with probability $"
+  },
+  "detection_level": {
+   "value": 0.05,
+   "at": "at level $"
+  },
+  "training_risk_growth_W1_to_W16": {
+   "at": "training risk grows by $",
+   "exchangeable": 0.00148047861385997,
+   "regional": 0.0016442015895270965
+  },
+  "exact_risk_growth_W1_to_W16": {
+   "at": "its exact risk grows by $",
+   "exchangeable": 0.001224134119806613,
+   "regional": 0.0015945491973856662
+  },
+  "growing_reference_fall_W1_to_W16": {
+   "at": "the bound falls by $",
+   "mean": 0.004044957474830982,
+   "ci_low": 0.0029061426906594186,
+   "ci_high": 0.005550885771061971
+  },
+  "uniform_weight_change_W1_to_W16": {
+   "at": "at uniform weights the bound rises by $",
+   "exchangeable": 0.0010509184048122524,
+   "regional": 0.0049126254539988146
+  },
+  "pool_relative_entropy_mean_bound": {
+   "at": "averages below $",
+   "value": 0.09,
+   "extremum": 0.08601623809442174
+  },
+  "selected_prior_scale": {
+   "value": 0.001,
+   "at": "is least at $\\sigma_p ="
+  },
+  "pool_relative_entropy_per_configuration": {
+   "at": "relative entropy to the pool averages $",
+   "low": 0.0004097362357019704,
+   "high": 0.08601623809442174
+  },
+  "pool_relative_entropy_largest_bound": {
+   "at": "reaches at most $",
+   "value": 1.72,
+   "extremum": 1.719689755811979
+  },
+  "selected_lambda": {
+   "value": 0.5,
+   "at": "the selected $\\lambda$ is $"
+  },
+  "confidence_terms_at_selected_lambda": {
+   "value": 0.13563220387090302,
+   "at": "the training risk plus $"
+  },
+  "prior_relative_entropy_W1_dial": {
+   "at": [
+    "relative entropy to the prior grows from $",
+    "nats at $\\sigma_p ="
+   ],
+   "kl_at_0_01": 0.25566163694751365,
+   "sigma_low": 0.01,
+   "kl_at_0_3": 6.410764650532879,
+   "sigma_high": 0.3
+  },
+  "bound_W1_dial": {
+   "at": "the bound grows with it, from $",
+   "at_0_01": 0.15889490765405756,
+   "at_0_3": 0.224773998476291
+  },
+  "median_change_bound": {
+   "at": "the median change from $w = 1$ is below $",
+   "value": 0.002,
+   "extremum": 0.0016369576205535752
+  },
+  "dial_scales_with_larger_mean_change": {
+   "at": "is larger at $\\sigma_p =",
+   "sigma_1": 0.01,
+   "sigma_2": 0.03,
+   "sigma_3": 0.1
+  },
+  "dial_scale_named": {
+   "value": 0.01,
+   "at": ". at $\\sigma_p ="
+  },
+  "mean_change_W2_at_0_01": {
+   "at": "it reaches $",
+   "exchangeable": 0.015963619918930215,
+   "regional": 0.024741183474327782
+  },
+  "replicate_change_W2_at_0_01": {
+   "at": "its bound rises by $",
+   "exchangeable": 0.31255787473621177,
+   "regional": 0.49066181357690153
+  },
+  "smallest_margin": {
+   "value": 0.1260238144678651,
+   "at": "the smallest margin is $"
+  },
+  "bound_over_exact_risk": {
+   "at": [
+    ". the bound is $",
+    "risk, with median $"
+   ],
+   "low": 3.6574692949803103,
+   "high": 32.09599521078262,
+   "median": 6.127252690710501
+  },
+  "exact_risk_at_tuned_scale": {
+   "at": "at the tuned scale the exact risk is $",
+   "low": 0.02065368822272043,
+   "high": 0.03289813010546798
+  },
+  "ratio_at_tuned_scale": {
+   "at": "the ratio there is $",
+   "low": 5.091328739326958,
+   "high": 8.191263293714135
+  },
+  "held_out_agreement_bound": {
+   "at": "with the exact risk to within $",
+   "value": 0.0002,
+   "extremum": 0.00019042262316144865
+  },
+  "median_largest_deviation_exchangeable": {
+   "at": "the median largest deviation from $1/w$ is $",
+   "low": 0.33089666727707456,
+   "high": 0.43908674556053
+  },
+  "median_effective_priors_exchangeable": {
+   "at": "grows from a median of $",
+   "W2": 1.2572835936146975,
+   "W16": 4.019966283157983
+  },
+  "median_largest_deviation_regional": {
+   "at": "the median largest deviation there is $",
+   "low": 0.29015857333026795,
+   "high": 0.3756299689239974
+  },
+  "median_largest_deviation_chosen_on_S": {
+   "at": "with median largest deviation $",
+   "low": 0.3199520813809965,
+   "high": 0.4224750743853155
+  },
+  "chosen_minus_uniform_exchangeable": {
+   "at": "the bound at uniform weights by $",
+   "low": 0.00031235995672890536,
+   "high": 0.00048788404070059107
+  },
+  "chosen_minus_uniform_regional_W2": {
+   "value": 0.0006496177185298477,
+   "at": "chosen weights raise the bound by $"
+  },
+  "chosen_lowers_regional_W8": {
+   "at": "at $w = 8$ they lower the bound by $",
+   "mean": 0.001103059026686784,
+   "ci_near": 0.00022791969569298793,
+   "ci_far": 0.0023899009372676215
+  },
+  "chosen_lowers_regional_W16": {
+   "at": "they lower it by $",
+   "mean": 0.003289966978977349,
+   "ci_near": 0.002277436559575333,
+   "ci_far": 0.004593982665662419
+  },
+  "control_weight_on_permuted_prior": {
+   "value": 0.015673672277232258,
+   "at": "that prior averages $"
+  },
+  "control_chosen_below_uniform": {
+   "at": "the bound at the chosen weights is then $",
+   "mean": 0.0016499089186017848,
+   "ci_near": 0.0009412081961102589,
+   "ci_far": 0.0021373376005991178
+  },
+  "sets_paired_difference_bound": {
+   "at": "averages at most $",
+   "value": 0.0004,
+   "extremum": 0.0003726816432627608
+  },
+  "sets_intervals_cover": {
+   "at": "contains zero and lies between $",
+   "low": -0.0003,
+   "low_extremum": -0.0002306720075861067,
+   "high": 0.0015,
+   "high_extremum": 0.0014792964330079918
+  },
+  "sets_detectable_difference_bound": {
+   "at": "a difference of $",
+   "value": 0.0011,
+   "extremum": 0.0010360157960708518
+  },
+  "regional_over_exchangeable_spread": {
+   "at": "the regional prior means are $",
+   "low": 1.9242953461025152,
+   "high": 2.694698535417685
+  },
+  "effective_ranks": {
+   "at": "the two sets are close, $",
+   "regional_low": 1.0,
+   "regional_high": 2.507643962650381,
+   "exchangeable_low": 1.0,
+   "exchangeable_high": 2.3233485181590487
+  }
+ },
+ "real-glm-threshold-ladder": {
+  "_in": "real-glm-threshold-ladder",
+  "published_over_calibrated_measured": {
+   "at": [
+    "constant its threshold is $",
+    "at the measured constant the published threshold is $"
+   ],
+   "low": 3.0003168512098024,
+   "high": 6.183504075757289
+  },
+  "published_over_calibrated_tabulated": {
+   "at": "the factor is $",
+   "low": 6.832082270168761,
+   "high": 50.85547161345691
+  },
+  "lowest_factor_measured": {
+   "value": 3.0003168512098024,
+   "at": "the lowest factor, $"
+  },
+  "planted_parameter_scale": {
+   "value": 0.6,
+   "at": "$\\theta_\\star ="
+  },
+  "mean_squared_row_norm": {
+   "at": "their mean squared norm is $",
+   "breast_cancer_low": 0.058060129551792884,
+   "breast_cancer_high": 0.06896245917243998,
+   "cover_type_low": 0.014385610381132475,
+   "cover_type_high": 0.0878944560164352
+  },
+  "california_housing_mean_squared_row_norm": {
+   "at": "rows near the origin, with mean squared norm",
+   "d2": 0.0005983120883322675,
+   "d5": 0.0005126623634992453
+  },
+  "uniform_ball_mean_squared_norm": {
+   "at": "$d/(d+2)$, which is $",
+   "d2": 0.5,
+   "d10": 0.8333333333333334
+  },
+  "condition_number_breast_cancer": {
+   "at": "has condition number $",
+   "d2": 2.3336461325798608,
+   "d5": 8.055656942096874,
+   "d10": 37.87241371008966
+  },
+  "condition_number_cover_type": {
+   "at": "condition number stays between $",
+   "low": 1.4892059261460262,
+   "high": 3.943113781022296
+  },
+  "alpha": {
+   "value": 0.05,
+   "at": "on each design at $\\alpha ="
+  },
+  "sampling_fraction_breast_cancer": {
+   "at": "on breast cancer $n/n$ is $",
+   "n100": 0.1757469244288225,
+   "n1000": 1.757469244288225
+  },
+  "sampling_fraction_cover_type_bound": {
+   "at": "on cover type $n/n$ is at most $",
+   "value": 0.02,
+   "extremum": 0.02
+  },
+  "calibrated_coverage": {
+   "at": "the calibrated member covers $",
+   "low": 0.942,
+   "high": 0.9605
+  },
+  "coverage_z_threshold": {
+   "value": 3.29,
+   "at": "that is within $"
+  },
+  "nominal_coverage": {
+   "value": 0.95,
+   "at": [
+    "standard errors of $",
+    "wholly below $",
+    "covered at exactly $"
+   ]
+  },
+  "tabulated_over_measured_lipschitz_low": {
+   "value": 48.84821757654638,
+   "at": "smaller by a factor of $"
+  },
+  "nats_charged_by_tabulated_bound": {
+   "at": "accounts for $",
+   "low": 7.826215237236925,
+   "high": 64.19796231680792
+  },
+  "second_search_excess_bound": {
+   "at": "by less than $",
+   "value": 4e-05,
+   "extremum": 3.311196386368383e-05
+  },
+  "laplace_proposal_scale": {
+   "value": 1.9599999999999997,
+   "at": "proposal $n(\\hat\\theta_n,"
+  },
+  "laplace_ess_threshold": {
+   "value": 0.1,
+   "at": "effective sample size reaches $"
+  },
+  "closed_form_tolerance_nats": {
+   "value": 0.001,
+   "at": "standard errors plus $"
+  },
+  "reference_agreement_bound": {
+   "at": "agrees with a monte carlo",
+   "value": 3.5,
+   "extremum": 3.4020824919244745
+  },
+  "estimability_ess_rule": {
+   "value": 0.01,
+   "at": "mean effective sample size is at least $"
+  },
+  "defensive_ess_at_unresolved_cell": {
+   "value": 0.007583703655981449,
+   "at": "the mean effective sample size is $"
+  },
+  "refitted_sampler_ess": {
+   "value": 0.16795116403090146,
+   "at": "sampler's mean effective sample size is $"
+  },
+  "refitted_mixture_threshold": {
+   "value": 11.125929042600786,
+   "at": "the mixture threshold there is $"
+  },
+  "refitted_mixture_threshold_se": {
+   "value": 0.01907783979454783,
+   "at": "with standard error $"
+  },
+  "refitted_reference_agreement_bound": {
+   "at": "agrees with the monte carlo",
+   "value": 2.4,
+   "extremum": 2.341611443269937
+  },
+  "mixture_over_calibrated": {
+   "at": "and published thresholds, at $",
+   "low": 1.253601913788781,
+   "high": 3.849535026152696
+  },
+  "mixture_member_coverage": {
+   "at": "its member covers $",
+   "low": 0.994,
+   "high": 1.0
+  },
+  "calibrated_volume_fraction_n100": {
+   "at": "it occupies $",
+   "low": 0.2950811111111111,
+   "high": 0.9174311111111111
+  },
+  "published_over_calibrated_volume": {
+   "at": "volume at the measured constant is $",
+   "low": 2.011205233282136,
+   "high": 26.279009798865395
+  },
+  "bootstrap_over_calibrated_volume": {
+   "at": "bootstrap member's set is $",
+   "low": 0.8351364006012962,
+   "high": 1.0347306515189574
+  },
+  "bootstrap_member_coverage": {
+   "at": "on the same replicates. it covers $",
+   "low": 0.9,
+   "high": 0.98
+  },
+  "expected_intervals_wholly_below": {
+   "value": 0.7262475226948295,
+   "at": "about $"
+  },
+  "shortfall_points_range": {
+   "at": "the shortfall runs from $",
+   "low": -2.0,
+   "high": 3.8
+  },
+  "shortfall_gap_correlation": {
+   "value": 0.8741812681110703,
+   "at": "the two correlating at $"
+  },
+  "shortfall_gap_correlation_by_design": {
+   "at": "the correlation is $",
+   "breast_cancer": 0.9165074863292463,
+   "cover_type": 0.8581378975774882
+  },
+  "two_largest_shortfalls": {
+   "at": "the two largest shortfalls, $",
+   "first": 3.8,
+   "second": 3.5999999999999996
+  },
+  "two_largest_shortfalls_gap": {
+   "at": "come with thresholds $",
+   "first": 0.5900846715821695,
+   "second": 0.32232596875316677
+  },
+  "mcnemar_level": {
+   "value": 0.05,
+   "at": "the shortfall at $p <"
+  },
+  "boundary_split_threshold_gap": {
+   "at": [
+    "the bootstrap threshold is $",
+    "on boundary fits and $"
+   ],
+   "boundary": 0.22359842161635293,
+   "inside": 0.06204548801354473
+  },
+  "boundary_split_shortfall_points": {
+   "at": "the shortfall is $",
+   "boundary": 2.223675604970569,
+   "inside": 0.20475020475020475
+  },
+  "interior_pooled_shortfall_points": {
+   "value": 1.35,
+   "at": "their pooled shortfall is $"
+  },
+  "all_boundary_gap_bound": {
+   "at": "lies within $",
+   "value": 0.1,
+   "extremum": 0.0986042959825788
+  },
+  "all_boundary_overcoverage_points": {
+   "value": 0.9142857142857143,
+   "at": "the bootstrap member covers $"
+  },
+  "oracle_coverage_on_bootstrap_replicates": {
+   "at": "the oracle member covers $",
+   "low": 0.928,
+   "high": 0.962,
+   "z_threshold": 3.29
+  },
+  "control_relative_difference": {
+   "at": "by a relative $",
+   "low": 0.0011312587671916663,
+   "high": 0.010504864874541003
+  },
+  "control_ks_pvalue_bound": {
+   "at": "with $p \\ge",
+   "value": 0.016,
+   "extremum": 0.01620820355835366
+  },
+  "control_closed_form_coverage": {
+   "at": "the closed-form threshold is $",
+   "low": 0.936,
+   "high": 0.961
+  },
+  "control_bootstrap_coverage": {
+   "at": [
+    "has expected coverage $",
+    "controls, $"
+   ],
+   "expected": 0.9470099667774087,
+   "low": 0.933,
+   "high": 0.959,
+   "pooled": 0.946
+  }
+ },
+ "real-scalar-pool": {
+  "_in": "real-scalar-pool",
+  "comparable_precision_ratio": {
+   "value": 4.7,
+   "at": [
+    "is at most $",
+    "precision ratios of $",
+    "precision ratio at most $",
+    "variance ratio of $",
+    "percent at $"
+   ]
+  },
+  "subset_fraction": {
+   "at": "of it, between $",
+   "low": 0.05405405405405406,
+   "high": 0.8333333333333334
+  },
+  "precision_ratio_low": {
+   "value": 1.0194851594324679,
+   "at": "it runs from $"
+  },
+  "matched_level": {
+   "value": 0.05,
+   "at": "the matched level $\\alpha ="
+  },
+  "uniform_pool_crossing": {
+   "value": 6.240147160095478,
+   "at": [
+    "crossing of one, at $",
+    "crosses one at a variance ratio of $"
+   ]
+  },
+  "uniform_ratio_comparable": {
+   "at": "its width there is $",
+   "low": 0.7207478909791794,
+   "high": 0.9691308663464803
+  },
+  "uniform_ratio_sharp_bound": {
+   "at": "by factors up to $",
+   "value": 1.73,
+   "extremum": 1.7288156509253398
+  },
+  "read_z": {
+   "value": 3.29,
+   "at": "by more than $"
+  },
+  "rank_correlation_precision_ratio": {
+   "value": 0.3079477254982178,
+   "at": "the width ratio has rank correlation $"
+  },
+  "rank_correlation_largest_share": {
+   "value": 0.9535919506541004,
+   "at": "share of the total precision is $"
+  },
+  "largest_share_threshold": {
+   "value": 0.9,
+   "at": "where the share exceeds $"
+  },
+  "inverse_variance_least_reduction_pct": {
+   "value": 7.847307340864029,
+   "at": "variance ratios, by $"
+  },
+  "two_study_excess_equal_variances_pct": {
+   "value": 8.23299326174276,
+   "at": "the excess is $"
+  },
+  "two_study_excess_pct": {
+   "at": [
+    "it falls to $",
+    "$ and to $"
+   ],
+   "ratio_38": 1.2347766837126128,
+   "ratio_128": 0.38297594193774653
+  },
+  "ensemble_excess_low_pct": {
+   "value": 0.12484189442252269,
+   "at": "the excess runs from $"
+  },
+  "excess_rank_correlation_effective_studies": {
+   "value": 0.9670951959807648,
+   "at": "(rank correlation $"
+  },
+  "inverse_se_within_bound_pct": {
+   "at": "gives mean widths within $",
+   "value": 1.6,
+   "extremum": 1.5669049679026714
+  },
+  "largest_I2": {
+   "value": 0.9907542373964162,
+   "at": "$i^2$ up to $"
+  },
+  "emptiness_rank_correlation_Q": {
+   "at": "(rank correlations $",
+   "low": 0.4147073145626719,
+   "high": 0.6045971643179552
+  },
+  "exceptions_bonferroni_realized_over_mean": {
+   "value": 0.6105630820959207,
+   "at": "there is a median $"
+  },
+  "exceptions_pool_realized_over_mean": {
+   "value": 0.9227708637197741,
+   "at": "for the pool the median is $"
+  }
+ }
+}

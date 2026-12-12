@@ -1,0 +1,513 @@
+{
+ "coverage-level-sweep": {
+  "_in": "coverage-level-sweep",
+  "highest_level_swept": {
+   "value": 0.5,
+   "at": "levels spanning"
+  },
+  "null_size_calibrated": {
+   "value": 0.056666666666666664,
+   "at": "measured size is"
+  },
+  "null_size_deterministic": {
+   "value": 0.04833333333333333,
+   "at": "for the calibrated null and"
+  },
+  "null_size_nominal": {
+   "value": 0.05,
+   "at": "against a nominal"
+  },
+  "null_size_standard_error": {
+   "value": 0.008897565210026092,
+   "at": "with a standard error of"
+  },
+  "conformal_offset_bound": {
+   "value": 7.999936000511995e-06,
+   "at": "miscoverage within"
+  },
+  "calibrated_fiber_slope_median": {
+   "value": 1.0006326684506563,
+   "at": "weighted slope"
+  },
+  "calibrated_fiber_slope_range": {
+   "at": "median configuration (range",
+   "low": 0.9914063190896318,
+   "high": 1.013326378524307
+  },
+  "slope_tolerance": {
+   "value": 0.05,
+   "at": "1.013$, tolerance"
+  },
+  "calibrated_fiber_intercept_median": {
+   "value": 6.72558319735569e-05,
+   "at": "and intercept"
+  },
+  "calibrated_fiber_intercept_range": {
+   "at": "10^{-5}$ (range",
+   "low": -0.00030658201347171475,
+   "high": 0.00040658341042422354
+  },
+  "intercept_tolerance": {
+   "value": 0.005,
+   "at": "10^{-4}$, tolerance"
+  },
+  "markov_margin_range_nats": {
+   "at": "markov member runs from",
+   "low": 3.7145676952382147,
+   "high": 5.786437178672712
+  },
+  "envelope_standard_deviations": {
+   "value": 2.5,
+   "at": "against the pointwise"
+  },
+  "probe_fixed_point_level": {
+   "value": 0.05371665702027626,
+   "at": "quantile at level"
+  },
+  "probe_target_level": {
+   "value": 0.05,
+   "at": "nearest swept level to"
+  },
+  "pointwise_size_at_every_stretch": {
+   "value": 0.04,
+   "at": "holds its own size of"
+  },
+  "curve_power_small_stretch": {
+   "value": 0.71,
+   "at": "curve test rejects at"
+  },
+  "small_stretch": {
+   "value": 1.01,
+   "at": "for a stretch of"
+  },
+  "curve_power_large_stretch": {
+   "value": 1.0,
+   "at": "1.01$ and at"
+  },
+  "large_stretch": {
+   "value": 1.02,
+   "at": "1.000$ for"
+  },
+  "curve_rate_unit_stretch": {
+   "value": 0.045,
+   "at": "at zero perturbation, at"
+  },
+  "pointwise_rate_unit_stretch": {
+   "value": 0.04,
+   "at": "0.045$ and"
+  },
+  "smallest_detected_shift_nats": {
+   "value": 0.02,
+   "at": "threshold shift of"
+  },
+  "power_at_detected_shift": {
+   "value": 0.95,
+   "at": "nats with power"
+  },
+  "small_shift_nats": {
+   "value": 0.01,
+   "at": "$0.95$. at"
+  },
+  "power_at_small_shift": {
+   "value": 0.335,
+   "at": "already attains power"
+  },
+  "markov_on_bernstein_curve_below_level": {
+   "value": 0.00577095848286799,
+   "at": "below a level of about"
+  },
+  "intdim_on_bernstein_curve_below_level": {
+   "value": 0.10160765150695082,
+   "at": "on it below about"
+  },
+  "bernstein_excludes_nothing_share": {
+   "value": 0.9159722222222222,
+   "at": "excludes nothing in"
+  },
+  "intdim_excludes_nothing_share": {
+   "value": 0.6104166666666667,
+   "at": "intrinsic-dimension arm in"
+  },
+  "markov_fiber_excludes_nothing_share": {
+   "value": 0.17708333333333334,
+   "at": "and the Markov-threshold fiber in"
+  },
+  "wang_ramdas_eb_excludes_nothing_share": {
+   "value": 1.0,
+   "at": "sharp matrix empirical Bernstein"
+  },
+  "mtr_empirical_excludes_nothing_share": {
+   "value": 0.9986111111111111,
+   "at": "empirical intrinsic-dimension bound"
+  },
+  "strict_last_link_share": {
+   "value": 0.38958333333333334,
+   "at": "strict inequality in"
+  },
+  "strict_link_bernstein_wang_ramdas_eb_share": {
+   "value": 0.09166666666666666,
+   "at": "sharp matrix empirical Bernstein"
+  },
+  "strict_link_bernstein_mtr_empirical_share": {
+   "value": 0.09027777777777778,
+   "at": "empirical intrinsic-dimension bound"
+  },
+  "pooled_mean_z_calibrated_fiber": {
+   "value": 0.22826705403082878,
+   "at": "pooled over configurations is"
+  },
+  "pooled_mean_z_norm_ball": {
+   "value": 0.27291771361538064,
+   "at": "calibrated-threshold fiber and"
+  },
+  "pooled_mean_z_null_se": {
+   "value": 0.15320333182430235,
+   "at": "null standard error of"
+  },
+  "pooled_mean_z_calibrated_fiber_in_se": {
+   "value": 1.4899614212869177,
+   "at": "fixed in advance, at"
+  },
+  "pooled_mean_z_norm_ball_in_se": {
+   "value": 1.781408474382071,
+   "at": "1.49$ and"
+  },
+  "relative_departure_level": {
+   "value": 0.02,
+   "at": "a fraction of a percent at $\\alpha \\ge"
+  }
+ },
+ "coverage-pivotality-across-theta": {
+  "_in": "coverage-pivotality-across-theta",
+  "alpha": {
+   "value": 0.05,
+   "at": "known, $\\alpha="
+  },
+  "prior_scales_swept": {
+   "at": "with $\\tau\\in\\{",
+   "low": 0.1,
+   "mid": 0.3
+  },
+  "wald_exact_coverage": {
+   "value": 0.95,
+   "at": [
+    "their exact coverages,",
+    "their exact coverages are",
+    "0.9937 -"
+   ]
+  },
+  "bellman_exact_coverage": {
+   "value": 0.9936842934479463,
+   "at": [
+    "0.95$ and",
+    "2\\Phi(-z_*) =",
+    "computable Markov slack,"
+   ]
+  },
+  "collapsing_prior_scales": {
+   "at": [
+    "the priors with $\\tau =",
+    "0.1$ and $\\tau ="
+   ],
+   "low": 0.1,
+   "mid": 0.3
+  },
+  "conflict_prior_scale": {
+   "value": 0.3,
+   "at": "prior mean. with $\\tau ="
+  },
+  "tau03_coverage_at_prior_mean": {
+   "value": 0.956,
+   "at": "coverage falls from"
+  },
+  "tau03_coverage_at_edge": {
+   "value": 0.1015,
+   "at": "0.956$ at $\\theta = 0$ to"
+  },
+  "tight_prior_scale": {
+   "value": 0.1,
+   "at": "= 3$. with $\\tau ="
+  },
+  "data_scale": {
+   "value": 0.1,
+   "at": "\\sigma/\\sqrt{n} ="
+  },
+  "tau1_exact_coverage_at_prior_mean": {
+   "value": 0.9511317580931808,
+   "at": "coverage drifts from"
+  },
+  "tau1_exact_coverage_at_edge": {
+   "value": 0.9409028363833903,
+   "at": "0.951$ at $\\theta = 0$ to"
+  },
+  "wald_spread": {
+   "value": 0.02199999999999991,
+   "at": "$\\theta$-grid,"
+  },
+  "bellman_spread": {
+   "value": 0.007499999999999951,
+   "at": "(Wald) and"
+  },
+  "wald_mc_standard_error": {
+   "value": 0.004873397172404485,
+   "at": "standard errors are"
+  },
+  "bellman_mc_standard_error": {
+   "value": 0.0017714144634729133,
+   "at": "0.0049$ and"
+  },
+  "bellman_markov_slack": {
+   "value": 0.04368429344794633,
+   "at": "- 0.95 ="
+  }
+ },
+ "bayesian-undercoverage": {
+  "_in": "bayesian-undercoverage",
+  "alpha": {
+   "value": 0.05,
+   "at": [
+    "$n = 100$, $\\alpha =",
+    "0.994$ at $\\alpha="
+   ]
+  },
+  "bellman_min_coverage_bound": {
+   "at": "empirical coverage $\\ge",
+   "value": 0.991,
+   "extremum": 0.9916
+  },
+  "bellman_exact_coverage": {
+   "value": 0.9936842934479463,
+   "at": "2\\Phi(-z_*) \\approx"
+  },
+  "wald_min_coverage_bound": {
+   "at": "while Wald achieves $\\ge",
+   "value": 0.94,
+   "extremum": 0.9414
+  },
+  "bayes_coverage_tight_prior_edge": {
+   "value": 0.0,
+   "at": "coverage drops to"
+  },
+  "tight_prior_scale": {
+   "value": 0.1,
+   "at": "0.000$ at $\\tau ="
+  },
+  "spearman_coverage_vs_conflict": {
+   "value": -0.889365321763079,
+   "at": "(Spearman correlation"
+  },
+  "tau10_consistency_tolerance": {
+   "at": "\\text{coverage}| <",
+   "value": 0.05,
+   "largest_gap": 0.00040000000000006697
+  }
+ },
+ "coverage-landscape-proportion": {
+  "_in": "coverage-landscape-proportion",
+  "fiber_min_coverage": {
+   "value": 0.9906411131917978,
+   "at": "at $n=50$ being"
+  },
+  "chernoff_min_coverage": {
+   "value": 0.9725687726220349,
+   "at": "reaches down to"
+  },
+  "wald_min_coverage": {
+   "value": 0.22168195322512985,
+   "at": "Wald collapses to"
+  },
+  "wald_undercover_share": {
+   "value": 0.8883838383838384,
+   "at": "boundary and under-covers on"
+  },
+  "wilson_min_coverage": {
+   "value": 0.8944530537416746,
+   "at": "still dips to"
+  },
+  "hoeffding_min_coverage": {
+   "value": 0.9930187235878263,
+   "at": "throughout (minimum"
+  },
+  "fiber_width_over_clopper_pearson_median": {
+   "value": 1.2935542184095623,
+   "at": "at $n = 50$ it is"
+  },
+  "calibrated_fiber_coverage_range": {
+   "at": "fiber covers between",
+   "low": 0.9503766610475326,
+   "high": 0.9999997943863822
+  },
+  "calibrated_fiber_width_over_clopper_pearson_median": {
+   "value": 0.9880091120315384,
+   "at": "and $1.000$ at"
+  }
+ },
+ "information-budget-ledger-across-constructions": {
+  "_in": "information-budget-ledger-across-constructions",
+  "alpha": {
+   "value": 0.05,
+   "at": [
+    "binomial proportion at $\\alpha =",
+    "0.1$, $\\alpha =",
+    "0.1)$ at $\\alpha ="
+   ]
+  },
+  "budget_nats": {
+   "value": 2.995732273553991,
+   "at": [
+    "where the budget is",
+    "against the budget of"
+   ]
+  },
+  "headline_p": {
+   "value": 0.1,
+   "at": "$n = 50$, $p ="
+  },
+  "trajectory_p": {
+   "value": 0.1,
+   "at": "Bernoulli$("
+  },
+  "hoeffding_width_over_clopper_pearson": {
+   "value": 2.1282762261261667,
+   "at": [
+    "granted by its level and is",
+    "they are"
+   ]
+  },
+  "classical_q": {
+   "value": 0.02969171091191125,
+   "at": "share $q ="
+  },
+  "hoeffding_margin_share_of_budget": {
+   "value": 2.175726965241796,
+   "at": "Hoeffding at a margin of"
+  },
+  "bernstein_margin_share_of_budget": {
+   "value": 1.7247426027325994,
+   "at": "budget and Bernstein at"
+  },
+  "bernstein_width_over_clopper_pearson": {
+   "value": 1.739551613535121,
+   "at": "2.13$ and"
+  },
+  "markov_fiber_margin_share_of_budget": {
+   "value": 0.9155244486746117,
+   "at": "leaves a margin of"
+  },
+  "markov_fiber_width_over_clopper_pearson": {
+   "value": 1.3430875515793428,
+   "at": "92\\%$ and is $"
+  },
+  "calibrated_fiber_margin_nats": {
+   "value": 0.1475616719009716,
+   "at": "threshold fiber leaves a margin of"
+  },
+  "calibrated_fiber_margin_share_of_budget": {
+   "value": 0.04925729618885857,
+   "at": "0.15$ nats,"
+  },
+  "classical_margin_nats": {
+   "value": 0.5211550924484778,
+   "at": "of the budget, against the"
+  },
+  "calibrated_fiber_width_within_bound": {
+   "at": "its width is within",
+   "value": 0.01,
+   "extremum": 0.00941854143041776
+  },
+  "fiber_not_interval_probability": {
+   "value": 0.9948462247926804,
+   "at": "configuration: with probability"
+  },
+  "component_within_lebesgue_bound": {
+   "at": "point estimate is within",
+   "value": 0.015,
+   "extremum": 0.014059072626734226
+  },
+  "calibrated_fiber_margin_at_largest_n": {
+   "value": 0.22361236985372077,
+   "at": "80$ and is $"
+  },
+  "calibrated_fiber_margin_bound_from_n40": {
+   "at": [
+    "fiber's margin is below $",
+    "fiber comes within $"
+   ],
+   "value": 0.51,
+   "extremum": 0.5016614647072911
+  },
+  "hoeffding_margin_limit_nats": {
+   "value": 9.030931214362178,
+   "at": "hoeffding's margin tends to $"
+  },
+  "bernstein_margin_limit_nats": {
+   "value": 2.024417016056508,
+   "at": "nats and bernstein's to $"
+  },
+  "calibrated_fiber_lebesgue_width_range": {
+   "at": "Lebesgue width lies between",
+   "low": 0.9413220929487489,
+   "high": 1.0094185414304178
+  },
+  "calibrated_fiber_component_width_range": {
+   "at": "point estimate between",
+   "low": 0.9393470735554951,
+   "high": 0.9956110162727655
+  },
+  "calibrated_fiber_not_interval_range": {
+   "at": [
+    "not intervals with probability",
+    "is not an interval lies between"
+   ],
+   "low": 0.6513215597999997,
+   "high": 0.9999649473337506,
+   "in": [
+    "information-budget-ledger-across-constructions",
+    "confidence_with_information_submission"
+   ]
+  }
+ },
+ "real-data-width-matched-empirical": {
+  "_in": "real-data-width-matched-empirical",
+  "tuned_coverage_target": {
+   "value": 0.95,
+   "at": "tuned to realized coverage"
+  },
+  "wald_t_over_known_scale_fiber_median": {
+   "value": 1.0516465724690656,
+   "at": "where it tunes, by a median factor"
+  },
+  "wald_t_over_known_scale_fiber_max": {
+   "value": 1.0930723580496124,
+   "at": "1.052$ and by as much as"
+  },
+  "bootstrap_over_known_scale_fiber_median": {
+   "value": 1.0561584692670367,
+   "at": "percentile bootstrap by a median"
+  },
+  "known_sigma_z_over_known_scale_fiber_median": {
+   "value": 0.9904955562814498,
+   "at": "in each of them, by a median factor"
+  },
+  "wald_t_over_plugin_fiber_median": {
+   "value": 0.9543108101161222,
+   "at": "narrower in all nine, at a median"
+  },
+  "wald_t_over_plugin_fiber_min": {
+   "value": 0.8840756880577512,
+   "at": "width and as little as"
+  },
+  "bootstrap_over_plugin_fiber_median": {
+   "value": 0.9695766598597068,
+   "at": "where both tune, at a median"
+  },
+  "untuned_over_tuned_known_scale_fiber_median": {
+   "value": 1.4329752459871754,
+   "at": "Markov threshold is"
+  },
+  "heavy_tail_column_skew": {
+   "value": 97.63246492211685,
+   "at": "population skew is"
+  }
+ }
+}

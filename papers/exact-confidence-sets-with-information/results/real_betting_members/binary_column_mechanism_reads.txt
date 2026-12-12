@@ -1,0 +1,9 @@
+(a) binary column, alpha = 0.05
+  n=25: paths where the up-side rate passes the half-range clip at the full-range member's lower end: 0.996; median largest up-side rate there 1.82 against a median per-null Kelly bet 1.32; full-range over hedged endpoint width: 1.154 on those paths, 1.000 on the rest; lower-end gap (hedged lower end minus full-range lower end) mean +0.0610, upper-end gap (full-range minus hedged) mean +0.0000
+  n=50: paths where the up-side rate passes the half-range clip at the full-range member's lower end: 0.986; median largest up-side rate there 1.42 against a median per-null Kelly bet 0.90; full-range over hedged endpoint width: 1.165 on those paths, 1.000 on the rest; lower-end gap (hedged lower end minus full-range lower end) mean +0.0449, upper-end gap (full-range minus hedged) mean +0.0000
+  n=100: paths where the up-side rate passes the half-range clip at the full-range member's lower end: 0.908; median largest up-side rate there 1.03 against a median per-null Kelly bet 0.60; full-range over hedged endpoint width: 1.078 on those paths, 1.000 on the rest; lower-end gap (hedged lower end minus full-range lower end) mean +0.0142, upper-end gap (full-range minus hedged) mean +0.0000
+
+(b) aGRAPA (c = 1/2) and hedged capital on dwelling age, alpha = 0.05: share of steps at the clip
+  n=25: aGRAPA lo 0.748 hi 0.524; hedged lo 0.956 hi 0.868; aGRAPA over hedged width 0.9533
+  n=50: aGRAPA lo 0.675 hi 0.427; hedged lo 0.954 hi 0.782; aGRAPA over hedged width 1.0000
+  n=100: aGRAPA lo 0.417 hi 0.194; hedged lo 0.713 hi 0.143; aGRAPA over hedged width 1.0607

@@ -1,0 +1,467 @@
+{
+  "alphas": [
+    0.05,
+    0.01,
+    0.001
+  ],
+  "cells": {
+    "a0.001|Bernoulli(.1)|n100": {
+      "anderson": {
+        "E_width": 0.2949245420229445,
+        "coverage": 0.9999999755488771,
+        "exact": true
+      },
+      "bentkus_half_alpha": {
+        "E_width": 0.29467858030820404,
+        "coverage": 0.9999999755488771,
+        "exact": true
+      },
+      "hedged_ci": {
+        "E_width": 0.2418603496116666,
+        "coverage": 1.0,
+        "coverage_ci95": [
+          0.9975437685158015,
+          1.0
+        ],
+        "empty": 0,
+        "exact": false,
+        "mc_reps": 1500
+      },
+      "ledger_calibrated_exact": {
+        "E_width": 0.19778231140094793,
+        "coverage": 0.9993663939418169,
+        "empty_rate": 0.0,
+        "endpoint_tolerance": 1e-10,
+        "exact": true,
+        "max_components_over_counts": 2
+      },
+      "prpl_eb_ci": {
+        "E_width": 0.28732359525409806,
+        "coverage": 1.0,
+        "coverage_ci95": [
+          0.9975437685158015,
+          1.0
+        ],
+        "empty": 0,
+        "exact": false,
+        "mc_reps": 1500
+      }
+    },
+    "a0.001|Bernoulli(.5)|n100": {
+      "anderson": {
+        "E_width": 0.3898949207019661,
+        "coverage": 0.9999214986035438,
+        "exact": true
+      },
+      "bentkus_half_alpha": {
+        "E_width": 0.3894039686510667,
+        "coverage": 0.9999214986035438,
+        "exact": true
+      },
+      "hedged_ci": {
+        "E_width": 0.35683595299333337,
+        "coverage": 0.9993333333333333,
+        "coverage_ci95": [
+          0.9962912264793653,
+          0.9999831216037856
+        ],
+        "empty": 0,
+        "exact": false,
+        "mc_reps": 1500
+      },
+      "ledger_calibrated_exact": {
+        "E_width": 0.32417565322105724,
+        "coverage": 0.9991262801630874,
+        "empty_rate": 0.0,
+        "endpoint_tolerance": 1e-10,
+        "exact": true,
+        "max_components_over_counts": 2
+      },
+      "prpl_eb_ci": {
+        "E_width": 0.4922210871800215,
+        "coverage": 1.0,
+        "coverage_ci95": [
+          0.9975437685158015,
+          1.0
+        ],
+        "empty": 0,
+        "exact": false,
+        "mc_reps": 1500
+      }
+    },
+    "a0.01|Bernoulli(.1)|n100": {
+      "anderson": {
+        "E_width": 0.2624346888479349,
+        "coverage": 0.9999987760565826,
+        "exact": true
+      },
+      "bentkus_half_alpha": {
+        "E_width": 0.25725855443320644,
+        "coverage": 0.9999959001162879,
+        "exact": true
+      },
+      "hedged_ci": {
+        "E_width": 0.19236961525999996,
+        "coverage": 0.9986666666666667,
+        "coverage_ci95": [
+          0.9951919224236571,
+          0.9998384863404369
+        ],
+        "empty": 0,
+        "exact": false,
+        "mc_reps": 1500
+      },
+      "ledger_calibrated_exact": {
+        "E_width": 0.1576005336223006,
+        "coverage": 0.993474361168115,
+        "empty_rate": 0.0,
+        "endpoint_tolerance": 1e-10,
+        "exact": true,
+        "max_components_over_counts": 1
+      },
+      "prpl_eb_ci": {
+        "E_width": 0.23892376073391916,
+        "coverage": 1.0,
+        "coverage_ci95": [
+          0.9975437685158015,
+          1.0
+        ],
+        "empty": 0,
+        "exact": false,
+        "mc_reps": 1500
+      }
+    },
+    "a0.01|Bernoulli(.5)|n100": {
+      "anderson": {
+        "E_width": 0.3255247261437327,
+        "coverage": 0.9991262801630874,
+        "exact": true
+      },
+      "bentkus_half_alpha": {
+        "E_width": 0.3154670806417753,
+        "coverage": 0.9982100696085129,
+        "exact": true
+      },
+      "hedged_ci": {
+        "E_width": 0.2922960820733333,
+        "coverage": 0.994,
+        "coverage_ci95": [
+          0.9886408131377985,
+          0.9972528566938569
+        ],
+        "empty": 0,
+        "exact": false,
+        "mc_reps": 1500
+      },
+      "ledger_calibrated_exact": {
+        "E_width": 0.25746010819927917,
+        "coverage": 0.9933628794840736,
+        "empty_rate": 0.0,
+        "endpoint_tolerance": 1e-10,
+        "exact": true,
+        "max_components_over_counts": 1
+      },
+      "prpl_eb_ci": {
+        "E_width": 0.3930928522585931,
+        "coverage": 0.9993333333333333,
+        "coverage_ci95": [
+          0.9962912264793653,
+          0.9999831216037856
+        ],
+        "empty": 0,
+        "exact": false,
+        "mc_reps": 1500
+      }
+    },
+    "a0.05|Bernoulli(.1)|n100": {
+      "anderson": {
+        "E_width": 0.23378191604941184,
+        "coverage": 0.9999603625761617,
+        "exact": true
+      },
+      "bentkus_half_alpha": {
+        "E_width": 0.22435519523046088,
+        "coverage": 0.9998858436802678,
+        "exact": true
+      },
+      "hedged_ci": {
+        "E_width": 0.15120553092166664,
+        "coverage": 0.99,
+        "coverage_ci95": [
+          0.9835600798817118,
+          0.9943925791767474
+        ],
+        "empty": 0,
+        "exact": false,
+        "mc_reps": 1500
+      },
+      "ledger_calibrated_exact": {
+        "E_width": 0.1213608937057239,
+        "coverage": 0.9556901071912227,
+        "empty_rate": 0.0,
+        "endpoint_tolerance": 1e-10,
+        "exact": true,
+        "max_components_over_counts": 1
+      },
+      "prpl_eb_ci": {
+        "E_width": 0.19914070881759555,
+        "coverage": 1.0,
+        "coverage_ci95": [
+          0.9975437685158015,
+          1.0
+        ],
+        "empty": 0,
+        "exact": false,
+        "mc_reps": 1500
+      }
+    },
+    "a0.05|Bernoulli(.5)|n100": {
+      "anderson": {
+        "E_width": 0.27162030314812374,
+        "coverage": 0.9933628794840736,
+        "exact": true
+      },
+      "bentkus_half_alpha": {
+        "E_width": 0.25516461801499085,
+        "coverage": 0.9879670242746362,
+        "exact": true
+      },
+      "hedged_ci": {
+        "E_width": 0.23487869690833335,
+        "coverage": 0.962,
+        "coverage_ci95": [
+          0.9510446426405583,
+          0.9710945066533672
+        ],
+        "empty": 0,
+        "exact": false,
+        "mc_reps": 1500
+      },
+      "ledger_calibrated_exact": {
+        "E_width": 0.19893259701506083,
+        "coverage": 0.964799799782295,
+        "empty_rate": 0.0,
+        "endpoint_tolerance": 1e-10,
+        "exact": true,
+        "max_components_over_counts": 1
+      },
+      "prpl_eb_ci": {
+        "E_width": 0.3181004583444535,
+        "coverage": 0.9933333333333333,
+        "coverage_ci95": [
+          0.9877740406429689,
+          0.9967985815774018
+        ],
+        "empty": 0,
+        "exact": false,
+        "mc_reps": 1500
+      }
+    }
+  },
+  "checks": {
+    "count_only": true,
+    "count_only_max_abs_diff": 0.0,
+    "enumerated_coverage_at_least_1_minus_alpha": true,
+    "enumerated_width_grows_as_alpha_falls": true,
+    "finite": true,
+    "module_alpha": 0.05,
+    "module_alpha_unchanged": true,
+    "passed": true,
+    "sampled_arms_never_empty": true
+  },
+  "experiment": "bounded-mean-comparator-anchor",
+  "gate_passed": true,
+  "hedged_grid": 801,
+  "laws": {
+    "Bernoulli(.1)": 0.1,
+    "Bernoulli(.5)": 0.5
+  },
+  "mc_reps": 1500,
+  "mode": "full",
+  "n": 100,
+  "ratios": {
+    "argmin": [
+      "a0.001|Bernoulli(.5)|n100",
+      "hedged_ci"
+    ],
+    "at_least_a_tenth": true,
+    "competitor_over_ledger": {
+      "anderson": {
+        "argmin": "a0.001|Bernoulli(.5)|n100",
+        "by_cell": {
+          "a0.001|Bernoulli(.1)|n100": 1.4911573230887571,
+          "a0.001|Bernoulli(.5)|n100": 1.2027273387989272,
+          "a0.01|Bernoulli(.1)|n100": 1.6651890879816171,
+          "a0.01|Bernoulli(.5)|n100": 1.2643695694082835,
+          "a0.05|Bernoulli(.1)|n100": 1.9263364738915538,
+          "a0.05|Bernoulli(.5)|n100": 1.3653886151577252
+        },
+        "max": 1.9263364738915538,
+        "min": 1.2027273387989272
+      },
+      "bentkus_half_alpha": {
+        "argmin": "a0.001|Bernoulli(.5)|n100",
+        "by_cell": {
+          "a0.001|Bernoulli(.1)|n100": 1.4899137249479617,
+          "a0.001|Bernoulli(.5)|n100": 1.2012128757415657,
+          "a0.01|Bernoulli(.1)|n100": 1.6323457067077098,
+          "a0.01|Bernoulli(.5)|n100": 1.2253047000104482,
+          "a0.05|Bernoulli(.1)|n100": 1.8486613634741167,
+          "a0.05|Bernoulli(.5)|n100": 1.2826687121350595
+        },
+        "max": 1.8486613634741167,
+        "min": 1.2012128757415657
+      },
+      "hedged_ci": {
+        "argmin": "a0.001|Bernoulli(.5)|n100",
+        "by_cell": {
+          "a0.001|Bernoulli(.1)|n100": 1.2228613767252567,
+          "a0.001|Bernoulli(.5)|n100": 1.100748774461495,
+          "a0.01|Bernoulli(.1)|n100": 1.220615253251779,
+          "a0.01|Bernoulli(.5)|n100": 1.135306297032589,
+          "a0.05|Bernoulli(.1)|n100": 1.2459164258324438,
+          "a0.05|Bernoulli(.5)|n100": 1.1806948706880407
+        },
+        "max": 1.2459164258324438,
+        "min": 1.100748774461495
+      },
+      "prpl_eb_ci": {
+        "argmin": "a0.001|Bernoulli(.1)|n100",
+        "by_cell": {
+          "a0.001|Bernoulli(.1)|n100": 1.4527264507068602,
+          "a0.001|Bernoulli(.5)|n100": 1.518377713715512,
+          "a0.01|Bernoulli(.1)|n100": 1.5160085771442546,
+          "a0.01|Bernoulli(.5)|n100": 1.526810716456048,
+          "a0.05|Bernoulli(.1)|n100": 1.6408968551308816,
+          "a0.05|Bernoulli(.5)|n100": 1.5990363727085446
+        },
+        "max": 1.6408968551308816,
+        "min": 1.4527264507068602
+      }
+    },
+    "min": 1.100748774461495
+  },
+  "replay_control": {
+    "complete": true,
+    "passed": true,
+    "reference": {
+      "cells": [
+        "n100_p0.1",
+        "n100_p0.5"
+      ],
+      "equal_to": "fixed-sample benchmark results (sha256 5302ded3d48da66e0cb3f880ef7c49fded4917f1ecd4aba715723e7ec3829180)",
+      "path": "results/bounded_mean_observations/fixed_n_intervals.json",
+      "sha256": "042604c5794be360b3c73833030cb7b1b6513d6b128a82adf2cd51a5f0c447b6"
+    },
+    "rows": [
+      {
+        "abs_diff_coverage": 0.0,
+        "abs_diff_width": 0.0,
+        "arm": "hedged_ci",
+        "bit_identical": true,
+        "cell": "a0.05|Bernoulli(.1)|n100",
+        "evaluated": true,
+        "passed": true,
+        "run": {
+          "E_width": 0.15120553092166664,
+          "coverage": 0.99
+        },
+        "stored": {
+          "E_width": 0.15120553092166664,
+          "coverage": 0.99
+        }
+      },
+      {
+        "abs_diff_coverage": 0.0,
+        "abs_diff_width": 0.0,
+        "arm": "prpl_eb_ci",
+        "bit_identical": true,
+        "cell": "a0.05|Bernoulli(.1)|n100",
+        "evaluated": true,
+        "passed": true,
+        "run": {
+          "E_width": 0.19914070881759555,
+          "coverage": 1.0
+        },
+        "stored": {
+          "E_width": 0.19914070881759555,
+          "coverage": 1.0
+        }
+      },
+      {
+        "abs_diff_coverage": 0.0,
+        "abs_diff_width": 0.0,
+        "arm": "ledger_calibrated_exact",
+        "bit_identical": true,
+        "cell": "a0.05|Bernoulli(.1)|n100",
+        "evaluated": true,
+        "passed": true,
+        "run": {
+          "E_width": 0.1213608937057239,
+          "coverage": 0.9556901071912227
+        },
+        "stored": {
+          "E_width": 0.1213608937057239,
+          "coverage": 0.9556901071912227
+        }
+      },
+      {
+        "abs_diff_coverage": 0.0,
+        "abs_diff_width": 0.0,
+        "arm": "hedged_ci",
+        "bit_identical": true,
+        "cell": "a0.05|Bernoulli(.5)|n100",
+        "evaluated": true,
+        "passed": true,
+        "run": {
+          "E_width": 0.23487869690833335,
+          "coverage": 0.962
+        },
+        "stored": {
+          "E_width": 0.23487869690833335,
+          "coverage": 0.962
+        }
+      },
+      {
+        "abs_diff_coverage": 0.0,
+        "abs_diff_width": 0.0,
+        "arm": "prpl_eb_ci",
+        "bit_identical": true,
+        "cell": "a0.05|Bernoulli(.5)|n100",
+        "evaluated": true,
+        "passed": true,
+        "run": {
+          "E_width": 0.3181004583444535,
+          "coverage": 0.9933333333333333
+        },
+        "stored": {
+          "E_width": 0.3181004583444535,
+          "coverage": 0.9933333333333333
+        }
+      },
+      {
+        "abs_diff_coverage": 0.0,
+        "abs_diff_width": 0.0,
+        "arm": "ledger_calibrated_exact",
+        "bit_identical": true,
+        "cell": "a0.05|Bernoulli(.5)|n100",
+        "evaluated": true,
+        "passed": true,
+        "run": {
+          "E_width": 0.19893259701506083,
+          "coverage": 0.964799799782295
+        },
+        "stored": {
+          "E_width": 0.19893259701506083,
+          "coverage": 0.964799799782295
+        }
+      }
+    ],
+    "rule": "width within tol; a sampled coverage equal, an enumerated one within tol",
+    "tol": 1e-09
+  },
+  "seed": 90210,
+  "stream": "default_rng(90210); for n in (25, 50, 100) and p in (0.1, 0.3, 0.5), in that order, 1500 draws of (rng.random(n) < p), as the fixed-sample benchmark run draws them; the first mc_reps paths of n = 100 at p = 0.1 and p = 0.5 are kept and reused at every level",
+  "wall_s": 21.6,
+  "work_fraction": 1.0
+}

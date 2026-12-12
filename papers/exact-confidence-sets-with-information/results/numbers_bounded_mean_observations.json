@@ -1,0 +1,611 @@
+{
+ "bounded-mean-fixed-n": {
+  "_in": "bounded-mean-fixed-n",
+  "markov_threshold_coverage_range": {
+   "at": "delivers coverage between",
+   "low": 0.9979755264565715,
+   "high": 0.9997148796973311
+  },
+  "nominal_coverage": {
+   "value": 0.95,
+   "at": "against a nominal"
+  },
+  "markov_over_calibrated_range": {
+   "at": "narrows the interval by a factor of between",
+   "low": 1.426440847616853,
+   "high": 1.6975123857303729
+  },
+  "maurer_pontil_over_ledger_range": {
+   "at": "narrower in every configuration: by",
+   "low": 2.224236736802499,
+   "high": 2.95958003004357
+  },
+  "prpl_eb_over_ledger_range": {
+   "at": "and by",
+   "low": 1.5077649815671392,
+   "high": 1.9747258963402845
+  },
+  "hedged_over_ledger_range": {
+   "at": "a betting construction, it is narrower by",
+   "low": 1.1771333035326745,
+   "high": 1.3968797780134037
+  },
+  "nominal_coverage_competitors": {
+   "value": 0.95,
+   "at": "at or above the nominal"
+  },
+  "hedged_worst_coverage": {
+   "value": 0.96,
+   "at": "at worst"
+  },
+  "prpl_eb_worst_coverage": {
+   "value": 0.9893333333333333,
+   "at": "for hedged capital,"
+  },
+  "maurer_pontil_worst_coverage": {
+   "value": 1.0,
+   "at": "empirical bernstein and"
+  },
+  "ledger_worst_coverage": {
+   "value": 0.9501801708754681,
+   "at": "own worst configuration is"
+  },
+  "two_configurations_mu": {
+   "value": 0.5,
+   "at": "in two configurations,"
+  },
+  "hedged_coverage_mu_half": {
+   "at": "hedged capital covers",
+   "n50": 0.96,
+   "n100": 0.962
+  },
+  "ledger_coverage_mu_half": {
+   "at": "against the ledger's",
+   "n50": 0.9671608624357312,
+   "n100": 0.964799799782295
+  },
+  "narrower_than_clopper_pearson_pct": {
+   "at": "narrower than clopper--pearson by",
+   "low": 1.4104872073096963,
+   "high": 7.575827467447094
+  },
+  "blaker_over_ledger_range": {
+   "at": "the ratio sits between",
+   "low": 0.9811655337844961,
+   "high": 1.0159556582786355
+  },
+  "blaker_narrower_at_most_pct": {
+   "value": 1.8834466215503887,
+   "at": "configurations by at most"
+  },
+  "bet_grid_p": {
+   "at": "sequences over",
+   "p_low": 0.1,
+   "p_mid": 0.3,
+   "p_high": 0.5
+  },
+  "calibrated_threshold_lever": {
+   "at": "one narrows the interval by",
+   "low": 1.163582128789154,
+   "high": 1.4082332299205274,
+   "mean": 1.3243516744288055
+  },
+  "mixture_over_adaptive_mean": {
+   "at": "variance-adaptive predictable weight is",
+   "markov": 0.9861192752204325,
+   "ville": 1.0001202844823507,
+   "calibrated": 0.9860525885292
+  },
+  "largest_parity_deviation_pct": {
+   "at": "largest deviation from parity is",
+   "markov": 6.847416841979149,
+   "ville": 5.98973478467324,
+   "calibrated": 10.585443642583714
+  },
+  "mixture_narrower_n16_low_p_pct": {
+   "value": 9.733270315818288,
+   "at": "the jeffreys mixture is"
+  },
+  "n16_p_settings": {
+   "at": "percent narrower at",
+   "p_low": 0.1,
+   "p_high": 0.5
+  },
+  "adaptive_narrower_n16_half_pct": {
+   "value": 9.572185356326168,
+   "at": "the variance-adaptive weight is"
+  },
+  "ordering_grid_mu": {
+   "at": "and $\\mu \\in \\{",
+   "mu_low": 0.1,
+   "mu_mid": 0.3,
+   "mu_high": 0.5
+  },
+  "ledger_over_sterne_covering_range": {
+   "at": "the ledger's width runs from $",
+   "low": 0.971,
+   "high": 1.038,
+   "low_extremum": 0.9718093331902611,
+   "high_extremum": 1.0374647788320595
+  },
+  "ledger_over_blaker_covering_range": {
+   "at": "times the highest-density interval's and from $",
+   "low": 0.984,
+   "high": 1.032,
+   "low_extremum": 0.9842949268902028,
+   "high_extremum": 1.0310790825586635
+  },
+  "narrower_than_all_three_mu": {
+   "value": 0.1,
+   "at": "narrower than all three at"
+  },
+  "level_grid_alpha": {
+   "at": "across $\\alpha \\in \\{",
+   "a1": 0.05,
+   "a2": 0.01,
+   "a3": 0.001
+  },
+  "worst_ratio_vs_highest_density_by_level": {
+   "at": "highest-density interval falls from",
+   "a05": 1.0374647788320595,
+   "a01": 1.0351497105840353,
+   "a001": 1.015816151128729
+  },
+  "coincidence_level": {
+   "value": 0.001,
+   "at": "every configuration at every level, and at $n=10$, $\\alpha="
+  },
+  "default_level": {
+   "value": 0.05,
+   "at": "reported at the default $\\alpha="
+  },
+  "caption_level": {
+   "value": 0.05,
+   "at": "expected width and coverage at $\\alpha="
+  }
+ },
+ "bounded-mean-general-observations": {
+  "_in": "bounded-mean-general-observations",
+  "hedged_over_mixture_sup_block_population": {
+   "at": "largest on block population, at",
+   "low": 1.340993857446027,
+   "high": 1.4812638772558209
+  },
+  "binary_losses_mean": {
+   "value": 0.1,
+   "at": "both at a bernoulli mean of"
+  },
+  "binary_column_n50_hedged_narrower_pct": {
+   "value": 1.1342270107552288,
+   "at": "where hedged capital's sequence is"
+  },
+  "maurer_pontil_over_mixture_end": {
+   "at": "in all 32 configurations, by",
+   "low": 1.2962405124729535,
+   "high": 3.8082894967608314
+  },
+  "hedged_fixed_over_mixture_binary_n300": {
+   "value": 0.7001820673680297,
+   "at": "there the ratio falls to"
+  },
+  "mixture_end_coverage": {
+   "at": "coverage, which sits between",
+   "low": 0.99,
+   "high": 1.0
+  },
+  "binary_fixed_recovery_nats": {
+   "at": "showed to be worth between",
+   "low": 1.6518024359491617,
+   "high": 3.5093215110209504
+  },
+  "calibrated_mean_coverage_mixture": {
+   "value": 0.9497222222222222,
+   "at": "falls from near one to"
+  },
+  "calibrated_mean_coverage_plugin": {
+   "value": 0.9486111111111111,
+   "at": "for the mixture and"
+  },
+  "rate_over_threshold_lever_max": {
+   "value": 0.40685950795306486,
+   "at": "comparison by at most"
+  },
+  "rate_over_threshold_lever_median": {
+   "value": 0.08344561995038971,
+   "at": "with a median of"
+  },
+  "calibrated_margin_losing_cells": {
+   "at": "the recovered margin,",
+   "low": 1.2196497994194344,
+   "high": 1.4405300388876288
+  },
+  "binary_fixed_hedged_range": {
+   "at": "sits close to the",
+   "low": 1.1771333035326745,
+   "high": 1.3968797780134037
+  },
+  "end_over_sup_high_variance": {
+   "at": "narrows the ledger by factors of",
+   "low": 1.056352058750378,
+   "high": 1.1739950491494988
+  },
+  "hedged_narrower_than_matched_max_pct": {
+   "value": 1.1808153002267563,
+   "at": "narrower than the ledger by at most"
+  },
+  "hedged_over_matched_low_variance": {
+   "at": "the ledger is narrower by factors of",
+   "low": 1.5633448780487431,
+   "high": 1.8401590357598538
+  },
+  "matched_sup_coverage_high_variance": {
+   "at": "coverage at the running maximum is",
+   "low": 0.946,
+   "high": 1.0
+  },
+  "hedged_sup_coverage_high_variance": {
+   "at": ", against",
+   "low": 0.962,
+   "high": 1.0
+  },
+  "hedged_routine_grid_step": {
+   "value": 0.0002499995,
+   "at": "within its grid step of"
+  },
+  "real_column_levels": {
+   "at": "all three levels",
+   "a1": 0.05,
+   "a2": 0.01,
+   "a3": 0.001
+  },
+  "mixture_over_hedged_n1000_high_nv_bound": {
+   "at": "at $n = 1000$ it exceeds",
+   "value": 1.07,
+   "extremum": 1.0756263796970253
+  },
+  "occupancy_level_bound": {
+   "value": 0.01,
+   "at": "does not grow at"
+  },
+  "full_range_agreement_n1000_pct": {
+   "value": 1.070057649248679,
+   "at": "agrees with the hedged member within"
+  },
+  "hedged_over_full_range_low_variance": {
+   "at": "it is narrower by factors of",
+   "low": 1.4675675342188732,
+   "high": 1.8401590357598538
+  },
+  "hedged_over_full_range_binary_n100": {
+   "at": "hedged member's width at",
+   "low": 0.9111216648788497,
+   "high": 0.9498946431509052
+  },
+  "full_range_binary_n1000_agreement_pct": {
+   "value": 0.04950500270233249,
+   "at": "the two agree within"
+  },
+  "growth_adaptive_n25_factor_max": {
+   "value": 1.1238961504272582,
+   "at": "three of those columns, by factors up to"
+  },
+  "growth_adaptive_c34_factor_max": {
+   "value": 1.0674441380114854,
+   "at": "five more configurations"
+  },
+  "calibrated_vs_portfolio_regret": {
+   "at": "by construction, and by",
+   "low": 1.1275610049872766,
+   "high": 1.411404720565627
+  },
+  "anchor_levels": {
+   "at": "benchmark laws at $n = 100$ and",
+   "a0": 0.05,
+   "a1": 0.01,
+   "a2": 0.001
+  },
+  "anchor_competitor_over_ledger_range": {
+   "at": "tabulated competitor throughout, by factors of",
+   "low": 1.100748774461495,
+   "high": 1.9263364738915538
+  },
+  "missed_two_point_excess_max": {
+   "value": 0.5527137142872456,
+   "at": "two-point laws it missed sit up to"
+  },
+  "symmetrized_recovery_nats": {
+   "at": "the certified threshold recovers",
+   "low": 0.6431866129714039,
+   "high": 1.229973025757072
+  },
+  "grid_band_mean": {
+   "value": 0.1,
+   "at": "and a mean of"
+  },
+  "first_grid_jump_count": {
+   "value": 9.90108812958545,
+   "at": "expected jump counts of"
+  },
+  "extremal_jump_count_n1000": {
+   "value": 2.9912492459703843,
+   "at": "the extremal law sits at"
+  },
+  "jump_count_sweep_step": {
+   "value": 0.2,
+   "at": "in steps of"
+  },
+  "jump_floor_excess_over_searched_floor_max": {
+   "value": 0.20251664919679624,
+   "at": "by as much as"
+  },
+  "searched_threshold_cell_mean": {
+   "value": 0.1,
+   "at": "with a mean of"
+  },
+  "jump_floor_excess_over_threshold": {
+   "value": 0.0025166491967960614,
+   "at": "the floor plus its margin, by"
+  },
+  "symmetrized_size_max_bound": {
+   "at": "the size is then at most",
+   "value": 0.0481,
+   "extremum": 0.048022519052630344
+  },
+  "symmetrized_size_max_sweep_bound": {
+   "at": "they reject with probability at most",
+   "value": 0.0481,
+   "extremum": 0.048022519052630344
+  },
+  "mirror_simulated_size_m85": {
+   "value": 0.06846666666666666,
+   "at": "$0.85$ & $0.069$ &"
+  },
+  "mirror_simulated_size_m90": {
+   "value": 0.07987,
+   "at": "$0.90$ & $0.079$ &"
+  },
+  "mirror_level": {
+   "value": 0.05,
+   "at": "with probability above the level"
+  },
+  "covering_bracket_nats": {
+   "at": "bracket the supremum to between",
+   "low": 0.06,
+   "high": 0.42,
+   "low_extremum": 0.06983769892441538,
+   "high_extremum": 0.41262023148779425
+  },
+  "block_layer_increment_max": {
+   "value": 0.13202124074615496,
+   "at": "ensembles add at most"
+  },
+  "covering_open_cell_mean": {
+   "value": 0.1,
+   "at": "the covering does not close at"
+  },
+  "symmetrized_coverage_n100": {
+   "at": "it over-covers on every such column, at",
+   "low": 0.988,
+   "high": 0.996
+  },
+  "two_point_floor_three_nulls_covering_range": {
+   "at": "two-point floor sits between",
+   "low": 1.63,
+   "high": 1.95,
+   "low_extremum": 1.6366887090398885,
+   "high_extremum": 1.9482742458150093
+  },
+  "own_law_quantile_drop": {
+   "at": "under its own law falls instead, by",
+   "low": 1.2897031881428047,
+   "high": 2.0284712110979797
+  },
+  "floor_at_mean_movement_bound": {
+   "at": "the floor at its mean moves by at most",
+   "value": 0.035,
+   "extremum": 0.034354350909632014
+  },
+  "envelope_mean": {
+   "value": 0.1,
+   "at": "the envelope does not fall: at a mean of"
+  },
+  "three_point_law_quantile_n1000": {
+   "value": 1.9317873425772345,
+   "at": "reproduces to four decimals the"
+  },
+  "three_point_search_mean": {
+   "value": 0.1,
+   "at": "exhibits that law at a mean of"
+  },
+  "floor_table_upper_mean": {
+   "value": 0.1,
+   "at": "upper block: at $m ="
+  },
+  "composition_margins": {
+   "at": "explicit margins of",
+   "mc": 0.06,
+   "search": 0.15
+  },
+  "gauntlet_rejection_covering_range": {
+   "at": "maximizing rejection directly stays between",
+   "low": 0.035,
+   "high": 0.044,
+   "low_extremum": 0.0355,
+   "high_extremum": 0.04335
+  },
+  "gauntlet_nominal": {
+   "value": 0.05,
+   "at": "against the nominal"
+  },
+  "gauntlet_bernoulli_controls_covering_range": {
+   "at": "the binary controls themselves sit at",
+   "low": 0.038,
+   "high": 0.043,
+   "low_extremum": 0.03825,
+   "high_extremum": 0.04205
+  },
+  "composition_recovery_n100_covering_range": {
+   "at": "the certified quantile sits",
+   "low": 0.17,
+   "high": 1.14,
+   "low_extremum": 0.17494324577127918,
+   "high_extremum": 1.1308613696040979
+  },
+  "composition_gain_n100": {
+   "at": "grids' range of means, by factors of",
+   "low": 1.0417482021936402,
+   "high": 1.0866432138627946
+  },
+  "composition_gain_all": {
+   "at": "every size and level measured, by factors of",
+   "low": 1.0255640577347964,
+   "high": 1.1779396740072585
+  },
+  "composition_gain_median": {
+   "at": "the median factor falls from",
+   "n25": 1.1444233782961737,
+   "n1000": 1.0375114316010983
+  },
+  "composition_gain_stringent": {
+   "at": "at $n = 100$ it is",
+   "low": 1.0255640577347964,
+   "high": 1.091178636123682
+  },
+  "composition_recovery_n25_covering_range": {
+   "at": "the composition's certified threshold recovers",
+   "low": 0.4,
+   "high": 1.55,
+   "low_extremum": 0.40534009777995683,
+   "high_extremum": 1.5450327002994517
+  },
+  "composition_adversarial_quantile_scale": {
+   "at": "nearly flat in the null and in the size, at",
+   "low": 2.22345743755367,
+   "high": 2.6165005628532167
+  },
+  "composition_gain_scale": {
+   "at": "it leaves the hedged interval",
+   "low": 1.0358909184313125,
+   "high": 1.0478481976364682
+  },
+  "symmetrized_recovery_nats_audit": {
+   "at": "so the recovered",
+   "low": 0.6431866129714039,
+   "high": 1.229973025757072
+  },
+  "fixed_extremal_law_quantile": {
+   "at": "has quantile",
+   "n25": 0.3768200225474798,
+   "n300": 0.7035111889740975
+  },
+  "extremal_law_mean": {
+   "value": 0.1,
+   "at": "at $n=300$. at a mean of"
+  },
+  "extremal_jump_weight": {
+   "at": "whose weight falls from",
+   "n25": 0.11292813371402877,
+   "n100": 0.029513046655734954
+  },
+  "extremal_jump_count_mean": {
+   "value": 2.8872540042121075,
+   "at": "expected jump count near"
+  },
+  "symmetrized_coverage_in_domain": {
+   "at": "within the grids' range of means, at",
+   "low": 0.98,
+   "high": 0.996
+  },
+  "composition_coverage_n100": {
+   "at": "at $n = 100$ sits at",
+   "low": 0.955,
+   "high": 0.99
+  },
+  "binary_fixed_recovery_nats_audit": {
+   "at": "the difference between recovering",
+   "low": 1.6518024359491617,
+   "high": 3.5093215110209504
+  },
+  "binary_anytime_recovery_nats": {
+   "at": "at the fixed-$n$ threshold and",
+   "low": 0.3213700238947417,
+   "high": 1.3725108689850294
+  },
+  "certificate_cell": {
+   "at": "(m, v) = (",
+   "m": 0.5,
+   "v": 0.2
+  },
+  "conditional_threshold": {
+   "value": 0.2248284012563751,
+   "at": "it reaches"
+  },
+  "unconditional_threshold": {
+   "value": 2.038297375674443,
+   "at": "against the unconditional"
+  },
+  "certified_variance_share": {
+   "at": "the data certify",
+   "low": 0.3807228062203278,
+   "high": 0.5392815082576643
+  },
+  "certified_class_wider_pct": {
+   "at": "on any column: it is",
+   "low": 0.4860158602123521,
+   "high": 3.69791817279268
+  },
+  "oracle_certificate_recovery": {
+   "value": 1.813468974418068,
+   "at": "high certified variance, with"
+  },
+  "split_cost": {
+   "value": 0.2231435513142097,
+   "at": "at the oracle certificate against a"
+  },
+  "sampling_correction_eps": {
+   "value": 0.05,
+   "at": "and $\\varepsilon ="
+  },
+  "variance_floor_lowest": {
+   "value": 0.05,
+   "at": "so a floor of"
+  },
+  "low_mean": {
+   "value": 0.1,
+   "at": "constrains them at no mean. a mean of"
+  },
+  "low_mean_variance_cap": {
+   "value": 0.09000000000000001,
+   "at": "caps the variance at"
+  },
+  "next_variance_floor": {
+   "value": 0.1,
+   "at": "below the next floor measured,"
+  },
+  "binary_fixed_recovery_nats_guide": {
+   "at": "uses the actual quantile, worth",
+   "low": 1.6518024359491617,
+   "high": 3.5093215110209504
+  },
+  "median_income_margin": {
+   "at": "on median income,",
+   "n25": 1.6100937551007712,
+   "n100": 1.1991922537394395
+  },
+  "composition_gain_guide": {
+   "at": "hedged interval by construction,",
+   "low": 1.0255640577347964,
+   "high": 1.1779396740072585
+  },
+  "plugin_wider_high_nv_pct": {
+   "at": "the plug-in is",
+   "low": 3.550952236123739,
+   "high": 5.256747649007765
+  },
+  "plugin_wider_occupancy_pct": {
+   "at": "occupancy, below $0.02$, it is",
+   "low": 2.493135062575602,
+   "high": 3.668821432917846
+  }
+ }
+}

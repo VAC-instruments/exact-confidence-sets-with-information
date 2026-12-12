@@ -1,0 +1,21 @@
+\begin{tabular}{@{}p{0.20\linewidth}p{0.25\linewidth}rrrrp{0.08\linewidth}c@{}}
+\toprule
+\raggedright Construction & \raggedright Implied prior or surrogate & $q$ & used & margin~$\downarrow$ & width~$\downarrow$ & \raggedleft not an interval & valid \\
+\midrule
+\raggedright Hoeffding & \raggedright range-only least-favorable & $0.00007$ & $9.514$ & $6.518$ & $2.128$ & \raggedleft $0$ & yes \\
+\midrule
+\raggedright Bernstein & \raggedright variance-capped sub-exponential & $0.00029$ & $8.163$ & $5.167$ & $1.740$ & \raggedleft $0$ & yes \\
+\midrule
+\raggedright Bellman fiber, Markov threshold & \raggedright exact CGF, $1/\alpha$ & $0.00322$ & $5.738$ & $2.743$ & $1.343$ & \raggedleft $0.995$ & yes \\
+\midrule
+\raggedright Clopper--Pearson & \raggedright classical exact lattice inversion & $0.02969$ & $3.517$ & $0.521$ & $1.000$ & \raggedleft $0$ & yes \\
+\midrule
+\raggedright Agresti--Coull & \raggedright Beta pseudocount & $0.02969$ & $3.517$ & $0.521$ & $0.975$ & \raggedleft $0$ & yes \\
+\midrule
+\raggedright Wilson score & \raggedright quadratic rate approximation & $0.02969$ & $3.517$ & $0.521$ & $0.922$ & \raggedleft $0$ & yes \\
+\midrule
+\raggedright Bellman fiber, calibrated threshold & \raggedright exact CGF, calibrated at each candidate & $0.04314$ & $3.143$ & $0.148$ & $1.009$ & \raggedleft $0.995$ & yes \\
+\midrule
+\raggedright Wald & \raggedright Gaussian conjugate (asymptotic) & $0.12108$ & $2.111$ & $-0.884$ & $0.892$ & \raggedleft $0$ & \textbf{no} \\
+\bottomrule
+\end{tabular}

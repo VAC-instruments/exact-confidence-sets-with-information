@@ -1,0 +1,1002 @@
+{
+ "mode": "full",
+ "work_fraction": 1.0,
+ "self_test": false,
+ "delta": 0.05,
+ "reps": 200,
+ "max_pulls": 400000,
+ "seed": 17817,
+ "seeding": "replicate r of (config, method) reads SeedSequence([17817, zlib.crc32(f'{config}|{method}'), r]); SE-UP reads SE-KT's streams (common random numbers); width-diagnostic path p at mean mu reads SeedSequence([17817, crc32(f'width|Bern({mu})'), p]), shared by every member; the SE-UP lockstep check reads crc32(f'upcheck|Bern({mu})')",
+ "se_pulls_definition": "standard deviation over replicates with ddof = 0, over sqrt(replicates), as in the historical file",
+ "error_definition": "identified arm != best arm; 'undecided' counts replicates that reached max_pulls with more than one arm alive (counted as errors)",
+ "empty_set_definition": "an alive arm's set holds no point at some round: no grid point below the level (KT, hedged, UP), whose bounds() then return the running mean as a point, or a lower bound above the upper bound (EB); the elimination loop uses the returned bounds as they are",
+ "configs": {
+  "K5_flat_gap.2": {
+   "SE-KT": {
+    "n_reps": 200,
+    "mean_pulls": 1685.095,
+    "median_pulls": 1602.0,
+    "se_pulls": 36.99144333322235,
+    "error_rate": 0.0,
+    "errors": 0,
+    "undecided": 0,
+    "max_arm_pulls": 796,
+    "replicates_with_an_empty_set": 0,
+    "wall_s": 16.15
+   },
+   "SE-hedged": {
+    "n_reps": 200,
+    "mean_pulls": 2250.765,
+    "median_pulls": 2119.0,
+    "se_pulls": 69.39290056536764,
+    "error_rate": 0.0,
+    "errors": 0,
+    "undecided": 0,
+    "max_arm_pulls": 1506,
+    "replicates_with_an_empty_set": 0,
+    "wall_s": 32.68
+   },
+   "SE-EB": {
+    "n_reps": 200,
+    "mean_pulls": 2366.89,
+    "median_pulls": 2253.5,
+    "se_pulls": 53.52337937294318,
+    "error_rate": 0.0,
+    "errors": 0,
+    "undecided": 0,
+    "max_arm_pulls": 1229,
+    "replicates_with_an_empty_set": 0,
+    "wall_s": 4.98
+   },
+   "lilUCB": {
+    "n_reps": 200,
+    "mean_pulls": 1277.92,
+    "median_pulls": 1237.0,
+    "se_pulls": 28.88527251039879,
+    "error_rate": 0.0,
+    "errors": 0,
+    "undecided": 0,
+    "wall_s": 7.15
+   },
+   "SE-UP": {
+    "n_reps": 200,
+    "mean_pulls": 1685.095,
+    "median_pulls": 1602.0,
+    "se_pulls": 36.99144333322235,
+    "error_rate": 0.0,
+    "errors": 0,
+    "undecided": 0,
+    "max_arm_pulls": 796,
+    "replicates_with_an_empty_set": 0,
+    "wall_s": 212.21
+   },
+   "pull_ratio_vs_SE-KT": {
+    "SE-KT": 1.0,
+    "SE-hedged": 1.3356902726552509,
+    "SE-EB": 1.404603301297553,
+    "lilUCB": 0.7583667389672393,
+    "SE-UP": 1.0
+   },
+   "up_vs_kt_paired": {
+    "n_paired": 200,
+    "identical_pull_counts_fraction": 1.0,
+    "max_abs_delta_pulls": 0,
+    "same_identified_arm_fraction": 1.0,
+    "pull_ratio_paired": 1.0
+   },
+   "gap_retained_by_SE-UP": {
+    "SE-hedged": 1.0,
+    "SE-EB": 1.0
+   }
+  },
+  "K5_staircase": {
+   "SE-KT": {
+    "n_reps": 200,
+    "mean_pulls": 3152.15,
+    "median_pulls": 2970.5,
+    "se_pulls": 92.95449713435063,
+    "error_rate": 0.0,
+    "errors": 0,
+    "undecided": 0,
+    "max_arm_pulls": 2861,
+    "replicates_with_an_empty_set": 0,
+    "wall_s": 28.74
+   },
+   "SE-hedged": {
+    "n_reps": 200,
+    "mean_pulls": 5776.465,
+    "median_pulls": 5411.0,
+    "se_pulls": 195.21827653648364,
+    "error_rate": 0.0,
+    "errors": 0,
+    "undecided": 0,
+    "max_arm_pulls": 6491,
+    "replicates_with_an_empty_set": 1,
+    "wall_s": 83.39
+   },
+   "SE-EB": {
+    "n_reps": 200,
+    "mean_pulls": 5219.515,
+    "median_pulls": 4988.0,
+    "se_pulls": 150.014485796789,
+    "error_rate": 0.0,
+    "errors": 0,
+    "undecided": 0,
+    "max_arm_pulls": 6473,
+    "replicates_with_an_empty_set": 0,
+    "wall_s": 11.29
+   },
+   "lilUCB": {
+    "n_reps": 200,
+    "mean_pulls": 1554.5,
+    "median_pulls": 1513.0,
+    "se_pulls": 44.158916993060416,
+    "error_rate": 0.0,
+    "errors": 0,
+    "undecided": 0,
+    "wall_s": 8.66
+   },
+   "SE-UP": {
+    "n_reps": 200,
+    "mean_pulls": 3152.15,
+    "median_pulls": 2970.5,
+    "se_pulls": 92.95449713435063,
+    "error_rate": 0.0,
+    "errors": 0,
+    "undecided": 0,
+    "max_arm_pulls": 2861,
+    "replicates_with_an_empty_set": 0,
+    "wall_s": 284.19
+   },
+   "pull_ratio_vs_SE-KT": {
+    "SE-KT": 1.0,
+    "SE-hedged": 1.8325476262233713,
+    "SE-EB": 1.6558586996177214,
+    "lilUCB": 0.49315546531732307,
+    "SE-UP": 1.0
+   },
+   "up_vs_kt_paired": {
+    "n_paired": 200,
+    "identical_pull_counts_fraction": 1.0,
+    "max_abs_delta_pulls": 0,
+    "same_identified_arm_fraction": 1.0,
+    "pull_ratio_paired": 1.0
+   },
+   "gap_retained_by_SE-UP": {
+    "SE-hedged": 1.0,
+    "SE-EB": 1.0
+   }
+  },
+  "K10_gap.15": {
+   "SE-KT": {
+    "n_reps": 200,
+    "mean_pulls": 7196.445,
+    "median_pulls": 7125.0,
+    "se_pulls": 137.47568033974227,
+    "error_rate": 0.0,
+    "errors": 0,
+    "undecided": 0,
+    "max_arm_pulls": 1774,
+    "replicates_with_an_empty_set": 0,
+    "wall_s": 68.54
+   },
+   "SE-hedged": {
+    "n_reps": 200,
+    "mean_pulls": 11401.29,
+    "median_pulls": 10646.5,
+    "se_pulls": 289.78657953656165,
+    "error_rate": 0.0,
+    "errors": 0,
+    "undecided": 0,
+    "max_arm_pulls": 3808,
+    "replicates_with_an_empty_set": 0,
+    "wall_s": 160.07
+   },
+   "SE-EB": {
+    "n_reps": 200,
+    "mean_pulls": 10317.585,
+    "median_pulls": 10336.0,
+    "se_pulls": 210.52475439689985,
+    "error_rate": 0.0,
+    "errors": 0,
+    "undecided": 0,
+    "max_arm_pulls": 2659,
+    "replicates_with_an_empty_set": 0,
+    "wall_s": 24.76
+   },
+   "lilUCB": {
+    "n_reps": 200,
+    "mean_pulls": 4709.185,
+    "median_pulls": 4790.5,
+    "se_pulls": 71.07358970725342,
+    "error_rate": 0.0,
+    "errors": 0,
+    "undecided": 0,
+    "wall_s": 32.2
+   },
+   "SE-UP": {
+    "n_reps": 200,
+    "mean_pulls": 7196.445,
+    "median_pulls": 7125.0,
+    "se_pulls": 137.47568033974227,
+    "error_rate": 0.0,
+    "errors": 0,
+    "undecided": 0,
+    "max_arm_pulls": 1774,
+    "replicates_with_an_empty_set": 0,
+    "wall_s": 807.03
+   },
+   "pull_ratio_vs_SE-KT": {
+    "SE-KT": 1.0,
+    "SE-hedged": 1.584294745530606,
+    "SE-EB": 1.4337058089098158,
+    "lilUCB": 0.6543765706539827,
+    "SE-UP": 1.0
+   },
+   "up_vs_kt_paired": {
+    "n_paired": 200,
+    "identical_pull_counts_fraction": 1.0,
+    "max_abs_delta_pulls": 0,
+    "same_identified_arm_fraction": 1.0,
+    "pull_ratio_paired": 1.0
+   },
+   "gap_retained_by_SE-UP": {
+    "SE-hedged": 1.0,
+    "SE-EB": 1.0
+   }
+  },
+  "K5_lowmean_gap.15": {
+   "SE-KT": {
+    "n_reps": 200,
+    "mean_pulls": 1763.405,
+    "median_pulls": 1723.5,
+    "se_pulls": 36.48716150750836,
+    "error_rate": 0.0,
+    "errors": 0,
+    "undecided": 0,
+    "max_arm_pulls": 831,
+    "replicates_with_an_empty_set": 0,
+    "wall_s": 16.78
+   },
+   "SE-hedged": {
+    "n_reps": 200,
+    "mean_pulls": 2288.71,
+    "median_pulls": 2167.0,
+    "se_pulls": 74.52944672745129,
+    "error_rate": 0.0,
+    "errors": 0,
+    "undecided": 0,
+    "max_arm_pulls": 1688,
+    "replicates_with_an_empty_set": 0,
+    "wall_s": 32.43
+   },
+   "SE-EB": {
+    "n_reps": 200,
+    "mean_pulls": 2379.87,
+    "median_pulls": 2326.0,
+    "se_pulls": 52.375750261929426,
+    "error_rate": 0.0,
+    "errors": 0,
+    "undecided": 0,
+    "max_arm_pulls": 1347,
+    "replicates_with_an_empty_set": 0,
+    "wall_s": 4.89
+   },
+   "lilUCB": {
+    "n_reps": 200,
+    "mean_pulls": 2540.96,
+    "median_pulls": 2485.0,
+    "se_pulls": 36.93905239715821,
+    "error_rate": 0.0,
+    "errors": 0,
+    "undecided": 0,
+    "wall_s": 14.07
+   },
+   "SE-UP": {
+    "n_reps": 200,
+    "mean_pulls": 1763.405,
+    "median_pulls": 1723.5,
+    "se_pulls": 36.48716150750836,
+    "error_rate": 0.0,
+    "errors": 0,
+    "undecided": 0,
+    "max_arm_pulls": 831,
+    "replicates_with_an_empty_set": 0,
+    "wall_s": 166.74
+   },
+   "pull_ratio_vs_SE-KT": {
+    "SE-KT": 1.0,
+    "SE-hedged": 1.2978924297027625,
+    "SE-EB": 1.3495878711923806,
+    "lilUCB": 1.4409395459352787,
+    "SE-UP": 1.0
+   },
+   "up_vs_kt_paired": {
+    "n_paired": 200,
+    "identical_pull_counts_fraction": 1.0,
+    "max_abs_delta_pulls": 0,
+    "same_identified_arm_fraction": 1.0,
+    "pull_ratio_paired": 1.0
+   },
+   "gap_retained_by_SE-UP": {
+    "SE-hedged": 1.0,
+    "SE-EB": 1.0
+   }
+  }
+ },
+ "width_diagnostic": {
+  "Bern(0.5)_t100": {
+   "KT": 0.32976934046000006,
+   "hedged": 0.35332929334,
+   "EB": 0.40640584033573357,
+   "UP": 0.32976934046000006
+  },
+  "Bern(0.1)_t100": {
+   "KT": 0.20979958040000002,
+   "hedged": 0.20502958994,
+   "EB": 0.2431810170815487,
+   "UP": 0.20979958040000002
+  }
+ },
+ "width_diagnostic_detail": {
+  "Bern(0.5)_t100": {
+   "paths": 100,
+   "empty_sets": {
+    "KT": 0,
+    "hedged": 0,
+    "EB": 0,
+    "UP": 0
+   },
+   "non_finite_widths": {
+    "KT": 0,
+    "hedged": 0,
+    "EB": 0,
+    "UP": 0
+   },
+   "mean_width_nonempty_sets": {
+    "KT": 0.32976934046000006,
+    "hedged": 0.35332929334,
+    "EB": 0.40640584033573357,
+    "UP": 0.32976934046000006
+   },
+   "max_abs_width_diff_UP_vs_KT": 0.0
+  },
+  "Bern(0.1)_t100": {
+   "paths": 100,
+   "empty_sets": {
+    "KT": 0,
+    "hedged": 0,
+    "EB": 0,
+    "UP": 0
+   },
+   "non_finite_widths": {
+    "KT": 0,
+    "hedged": 0,
+    "EB": 0,
+    "UP": 0
+   },
+   "mean_width_nonempty_sets": {
+    "KT": 0.20979958040000002,
+    "hedged": 0.20502958994,
+    "EB": 0.2431810170815487,
+    "UP": 0.20979958040000002
+   },
+   "max_abs_width_diff_UP_vs_KT": 0.0
+  }
+ },
+ "up_member": {
+  "quadrature": {
+   "nodes": "b = sin^2 u, u = (j + 1/2)(pi/2)/nq, weights 1/nq",
+   "nq": 256,
+   "exact_for_t_below": 512
+  },
+  "inversion": "running maximum over time, Ville at log(K/delta) per arm, SE-KT's m-grid",
+  "reward_streams": "SE-KT's, replicate for replicate",
+  "largest_per_arm_count_reached": {
+   "SE-KT": 2861,
+   "SE-UP": 2861
+  },
+  "check_quadrature_vs_kt_closed_form": {
+   "nq": 256,
+   "t_max": 2861,
+   "t_grid_points": 42,
+   "max_abs_err_nats": 6.59383658785373e-12,
+   "at_t": 2861,
+   "exact_for_t_below": 512,
+   "tolerance_nats": 1e-10,
+   "within_tolerance": true
+  },
+  "check_lockstep_vs_kt": {
+   "t_len": 2861,
+   "level_nats": 5.298317366548036,
+   "means": [
+    0.1,
+    0.25,
+    0.3,
+    0.4,
+    0.5,
+    0.6,
+    0.65,
+    0.7
+   ],
+   "steps": 22888,
+   "point_evaluations": 2759648,
+   "max_abs_stat_diff_nats": 9.556799795973347e-12,
+   "max_abs_runmax_diff_nats": 9.371170506256021e-12,
+   "bound_mismatch_steps": 0,
+   "within_tolerance": true
+  },
+  "separates": "whether the SE rows' gap needs the reward family: on {0,1} data a member valid under every law on [0,1] with mean m (SE-UP) is compared, on the same reward streams, with the Bernoulli-model member (SE-KT)",
+  "cannot_settle": "non-binary rewards: SE-KT cannot run there (it counts successes), and no non-binary substrate is run, so whether SE-UP keeps a gap over hedged capital and empirical Bernstein off {0,1} is untested"
+ },
+ "historical_comparison": {
+  "sha256": "727d9d889d2f2adbac772c6206b6fd5dd5edd38d5bf88f5cc66002bfb5f2d940",
+  "reps_before": 200,
+  "seeding_before": "default_rng(abs(hash((config, method))) % 2**32), one stream per (config, method) across replicates: salted per interpreter, not reproducible",
+  "per_config": {
+   "K5_flat_gap.2": {
+    "methods": [
+     "SE-KT",
+     "SE-hedged",
+     "SE-EB",
+     "lilUCB"
+    ],
+    "per_method": {
+     "SE-KT": {
+      "mean_before": 1731.14,
+      "mean_after": 1685.095,
+      "shift": -46.04500000000007,
+      "shift_z": -0.84276122519566,
+      "ratio_before": 1.0,
+      "ratio_after": 1.0
+     },
+     "SE-hedged": {
+      "mean_before": 2247.49,
+      "mean_after": 2250.765,
+      "shift": 3.275000000000091,
+      "shift_z": 0.03436926307565067,
+      "ratio_before": 1.2982716591379089,
+      "ratio_after": 1.3356902726552509
+     },
+     "SE-EB": {
+      "mean_before": 2390.355,
+      "mean_after": 2366.89,
+      "shift": -23.465000000000146,
+      "shift_z": -0.31048211721734875,
+      "ratio_before": 1.380798202340654,
+      "ratio_after": 1.404603301297553
+     },
+     "lilUCB": {
+      "mean_before": 1348.68,
+      "mean_after": 1277.92,
+      "shift": -70.75999999999999,
+      "shift_z": -1.6414574288629318,
+      "ratio_before": 0.7790704391325947,
+      "ratio_after": 0.7583667389672393
+     }
+    },
+    "ordering_before": [
+     "lilUCB",
+     "SE-KT",
+     "SE-hedged",
+     "SE-EB"
+    ],
+    "ordering_after": [
+     "lilUCB",
+     "SE-KT",
+     "SE-hedged",
+     "SE-EB"
+    ],
+    "ordering_changed": false,
+    "pairs": [
+     {
+      "pair": [
+       "SE-KT",
+       "SE-hedged"
+      ],
+      "diff_before": -516.3499999999997,
+      "z_before": -6.733005418985693,
+      "diff_after": -565.6699999999998,
+      "z_after": -7.193454195504445,
+      "flipped": false,
+      "resolved_before": true,
+      "resolved_after": true
+     },
+     {
+      "pair": [
+       "SE-KT",
+       "SE-EB"
+      ],
+      "diff_before": -659.2149999999999,
+      "z_before": -9.866880951494966,
+      "diff_after": -681.7949999999998,
+      "z_after": -10.479090047260936,
+      "flipped": false,
+      "resolved_before": true,
+      "resolved_after": true
+     },
+     {
+      "pair": [
+       "SE-KT",
+       "lilUCB"
+      ],
+      "diff_before": 382.46000000000004,
+      "z_before": 7.442693239293848,
+      "diff_after": 407.17499999999995,
+      "z_after": 8.675627186565835,
+      "flipped": false,
+      "resolved_before": true,
+      "resolved_after": true
+     },
+     {
+      "pair": [
+       "SE-hedged",
+       "SE-EB"
+      ],
+      "diff_before": -142.86500000000024,
+      "z_before": -1.6941206262366637,
+      "diff_after": -116.125,
+      "z_after": -1.325078270381817,
+      "flipped": false,
+      "resolved_before": false,
+      "resolved_after": false
+     },
+     {
+      "pair": [
+       "SE-hedged",
+       "lilUCB"
+      ],
+      "diff_before": 898.8099999999997,
+      "z_before": 12.359530523912678,
+      "diff_after": 972.8449999999998,
+      "z_after": 12.94284247324296,
+      "flipped": false,
+      "resolved_before": true,
+      "resolved_after": true
+     },
+     {
+      "pair": [
+       "SE-EB",
+       "lilUCB"
+      ],
+      "diff_before": 1041.675,
+      "z_before": 16.74267597263345,
+      "diff_after": 1088.9699999999998,
+      "z_after": 17.904707374117944,
+      "flipped": false,
+      "resolved_before": true,
+      "resolved_after": true
+     }
+    ],
+    "n_pairs_flipped": 0,
+    "flipped_pairs": [],
+    "flipped_pairs_resolved_in_both_runs": [],
+    "reading": "a flipped pair that is unresolved (|z| < 1.96) in either run is within seed noise, a replicate-budget finding; a flip resolved in both runs is not seed noise and would point at a changed computation"
+   },
+   "K5_staircase": {
+    "methods": [
+     "SE-KT",
+     "SE-hedged",
+     "SE-EB",
+     "lilUCB"
+    ],
+    "per_method": {
+     "SE-KT": {
+      "mean_before": 3150.11,
+      "mean_after": 3152.15,
+      "shift": 2.0399999999999636,
+      "shift_z": 0.017421240865388977,
+      "ratio_before": 1.0,
+      "ratio_after": 1.0
+     },
+     "SE-hedged": {
+      "mean_before": 4879.75,
+      "mean_after": 5776.465,
+      "shift": 896.7150000000001,
+      "shift_z": 3.4906350359855143,
+      "ratio_before": 1.5490728895181438,
+      "ratio_after": 1.8325476262233713
+     },
+     "SE-EB": {
+      "mean_before": 4866.945,
+      "mean_after": 5219.515,
+      "shift": 352.5700000000006,
+      "shift_z": 1.755113163238818,
+      "ratio_before": 1.5450079521032598,
+      "ratio_after": 1.6558586996177214
+     },
+     "lilUCB": {
+      "mean_before": 1456.66,
+      "mean_after": 1554.5,
+      "shift": 97.83999999999992,
+      "shift_z": 1.5829773574712167,
+      "ratio_before": 0.4624155981854602,
+      "ratio_after": 0.49315546531732307
+     }
+    },
+    "ordering_before": [
+     "lilUCB",
+     "SE-KT",
+     "SE-EB",
+     "SE-hedged"
+    ],
+    "ordering_after": [
+     "lilUCB",
+     "SE-KT",
+     "SE-EB",
+     "SE-hedged"
+    ],
+    "ordering_changed": false,
+    "pairs": [
+     {
+      "pair": [
+       "SE-KT",
+       "SE-hedged"
+      ],
+      "diff_before": -1729.6399999999999,
+      "z_before": -9.527903963148017,
+      "diff_after": -2624.315,
+      "z_after": -12.137293069211346,
+      "flipped": false,
+      "resolved_before": true,
+      "resolved_after": true
+     },
+     {
+      "pair": [
+       "SE-KT",
+       "SE-EB"
+      ],
+      "diff_before": -1716.8349999999996,
+      "z_before": -11.340068259237695,
+      "diff_after": -2067.3650000000002,
+      "z_after": -11.714501094112666,
+      "flipped": false,
+      "resolved_before": true,
+      "resolved_after": true
+     },
+     {
+      "pair": [
+       "SE-KT",
+       "lilUCB"
+      ],
+      "diff_before": 1693.45,
+      "z_before": 20.325458553167394,
+      "diff_after": 1597.65,
+      "z_after": 15.524671426603133,
+      "flipped": false,
+      "resolved_before": true,
+      "resolved_after": true
+     },
+     {
+      "pair": [
+       "SE-hedged",
+       "SE-EB"
+      ],
+      "diff_before": 12.805000000000291,
+      "z_before": 0.05987815258054498,
+      "diff_after": 556.9499999999998,
+      "z_after": 2.2621836955154633,
+      "flipped": false,
+      "resolved_before": false,
+      "resolved_after": true
+     },
+     {
+      "pair": [
+       "SE-hedged",
+       "lilUCB"
+      ],
+      "diff_before": 3423.09,
+      "z_before": 19.844979640233745,
+      "diff_after": 4221.965,
+      "z_after": 21.093961596896925,
+      "flipped": false,
+      "resolved_before": true,
+      "resolved_after": true
+     },
+     {
+      "pair": [
+       "SE-EB",
+       "lilUCB"
+      ],
+      "diff_before": 3410.285,
+      "z_before": 24.285410959736613,
+      "diff_after": 3665.0150000000003,
+      "z_after": 23.436763749383793,
+      "flipped": false,
+      "resolved_before": true,
+      "resolved_after": true
+     }
+    ],
+    "n_pairs_flipped": 0,
+    "flipped_pairs": [],
+    "flipped_pairs_resolved_in_both_runs": [],
+    "reading": "a flipped pair that is unresolved (|z| < 1.96) in either run is within seed noise, a replicate-budget finding; a flip resolved in both runs is not seed noise and would point at a changed computation"
+   },
+   "K10_gap.15": {
+    "methods": [
+     "SE-KT",
+     "SE-hedged",
+     "SE-EB",
+     "lilUCB"
+    ],
+    "per_method": {
+     "SE-KT": {
+      "mean_before": 7044.95,
+      "mean_after": 7196.445,
+      "shift": 151.4949999999999,
+      "shift_z": 0.7859764626471343,
+      "ratio_before": 1.0,
+      "ratio_after": 1.0
+     },
+     "SE-hedged": {
+      "mean_before": 11471.205,
+      "mean_after": 11401.29,
+      "shift": -69.91499999999905,
+      "shift_z": -0.17289789103462536,
+      "ratio_before": 1.628287638663156,
+      "ratio_after": 1.584294745530606
+     },
+     "SE-EB": {
+      "mean_before": 10614.2,
+      "mean_after": 10317.585,
+      "shift": -296.6150000000016,
+      "shift_z": -0.9425685495684115,
+      "ratio_before": 1.5066395077324894,
+      "ratio_after": 1.4337058089098158
+     },
+     "lilUCB": {
+      "mean_before": 4808.245,
+      "mean_after": 4709.185,
+      "shift": -99.05999999999949,
+      "shift_z": -0.9587633530754306,
+      "ratio_before": 0.6825094571288653,
+      "ratio_after": 0.6543765706539827
+     }
+    },
+    "ordering_before": [
+     "lilUCB",
+     "SE-KT",
+     "SE-EB",
+     "SE-hedged"
+    ],
+    "ordering_after": [
+     "lilUCB",
+     "SE-KT",
+     "SE-EB",
+     "SE-hedged"
+    ],
+    "ordering_changed": false,
+    "pairs": [
+     {
+      "pair": [
+       "SE-KT",
+       "SE-hedged"
+      ],
+      "diff_before": -4426.255,
+      "z_before": -14.15416859869637,
+      "diff_after": -4204.845000000001,
+      "z_after": -13.109717318243941,
+      "flipped": false,
+      "resolved_before": true,
+      "resolved_after": true
+     },
+     {
+      "pair": [
+       "SE-KT",
+       "SE-EB"
+      ],
+      "diff_before": -3569.250000000001,
+      "z_before": -13.214017277129832,
+      "diff_after": -3121.1399999999994,
+      "z_after": -12.413241279768862,
+      "flipped": false,
+      "resolved_before": true,
+      "resolved_after": true
+     },
+     {
+      "pair": [
+       "SE-KT",
+       "lilUCB"
+      ],
+      "diff_before": 2236.705,
+      "z_before": 14.47539439649056,
+      "diff_after": 2487.2599999999993,
+      "z_after": 16.07160309467997,
+      "flipped": false,
+      "resolved_before": true,
+      "resolved_after": true
+     },
+     {
+      "pair": [
+       "SE-hedged",
+       "SE-EB"
+      ],
+      "diff_before": 857.0049999999992,
+      "z_before": 2.3389957969301243,
+      "diff_after": 1083.7050000000017,
+      "z_after": 3.025540274137468,
+      "flipped": false,
+      "resolved_before": true,
+      "resolved_after": true
+     },
+     {
+      "pair": [
+       "SE-hedged",
+       "lilUCB"
+      ],
+      "diff_before": 6662.96,
+      "z_before": 22.831771174935017,
+      "diff_after": 6692.1050000000005,
+      "z_after": 22.428494799343248,
+      "flipped": false,
+      "resolved_before": true,
+      "resolved_after": true
+     },
+     {
+      "pair": [
+       "SE-EB",
+       "lilUCB"
+      ],
+      "diff_before": 5805.955000000001,
+      "z_before": 23.637494074746773,
+      "diff_after": 5608.399999999999,
+      "z_after": 25.24050618987709,
+      "flipped": false,
+      "resolved_before": true,
+      "resolved_after": true
+     }
+    ],
+    "n_pairs_flipped": 0,
+    "flipped_pairs": [],
+    "flipped_pairs_resolved_in_both_runs": [],
+    "reading": "a flipped pair that is unresolved (|z| < 1.96) in either run is within seed noise, a replicate-budget finding; a flip resolved in both runs is not seed noise and would point at a changed computation"
+   },
+   "K5_lowmean_gap.15": {
+    "methods": [
+     "SE-KT",
+     "SE-hedged",
+     "SE-EB",
+     "lilUCB"
+    ],
+    "per_method": {
+     "SE-KT": {
+      "mean_before": 1742.8,
+      "mean_after": 1763.405,
+      "shift": 20.605000000000018,
+      "shift_z": 0.3556955065565507,
+      "ratio_before": 1.0,
+      "ratio_after": 1.0
+     },
+     "SE-hedged": {
+      "mean_before": 2219.695,
+      "mean_after": 2288.71,
+      "shift": 69.01499999999987,
+      "shift_z": 0.6729705216701517,
+      "ratio_before": 1.2736372504016527,
+      "ratio_after": 1.2978924297027625
+     },
+     "SE-EB": {
+      "mean_before": 2265.285,
+      "mean_after": 2379.87,
+      "shift": 114.58500000000004,
+      "shift_z": 1.5400193066124035,
+      "ratio_before": 1.2997963047968786,
+      "ratio_after": 1.3495878711923806
+     },
+     "lilUCB": {
+      "mean_before": 2499.44,
+      "mean_after": 2540.96,
+      "shift": 41.51999999999998,
+      "shift_z": 0.7932297719277968,
+      "ratio_before": 1.4341519394078495,
+      "ratio_after": 1.4409395459352787
+     }
+    },
+    "ordering_before": [
+     "SE-KT",
+     "SE-hedged",
+     "SE-EB",
+     "lilUCB"
+    ],
+    "ordering_after": [
+     "SE-KT",
+     "SE-hedged",
+     "SE-EB",
+     "lilUCB"
+    ],
+    "ordering_changed": false,
+    "pairs": [
+     {
+      "pair": [
+       "SE-KT",
+       "SE-hedged"
+      ],
+      "diff_before": -476.8950000000002,
+      "z_before": -5.70534151222206,
+      "diff_after": -525.3050000000001,
+      "z_after": -6.330376761582417,
+      "flipped": false,
+      "resolved_before": true,
+      "resolved_after": true
+     },
+     {
+      "pair": [
+       "SE-KT",
+       "SE-EB"
+      ],
+      "diff_before": -522.4849999999999,
+      "z_before": -7.527867726612071,
+      "diff_after": -616.4649999999999,
+      "z_after": -9.657607451871538,
+      "flipped": false,
+      "resolved_before": true,
+      "resolved_after": true
+     },
+     {
+      "pair": [
+       "SE-KT",
+       "lilUCB"
+      ],
+      "diff_before": -756.6400000000001,
+      "z_before": -12.976801326601107,
+      "diff_after": -777.5550000000001,
+      "z_after": -14.97568707139775,
+      "flipped": false,
+      "resolved_before": true,
+      "resolved_after": true
+     },
+     {
+      "pair": [
+       "SE-hedged",
+       "SE-EB"
+      ],
+      "diff_before": -45.58999999999969,
+      "z_before": -0.5176903960225793,
+      "diff_after": -91.15999999999985,
+      "z_after": -1.0007401554539337,
+      "flipped": false,
+      "resolved_before": false,
+      "resolved_after": false
+     },
+     {
+      "pair": [
+       "SE-hedged",
+       "lilUCB"
+      ],
+      "diff_before": -279.7449999999999,
+      "z_before": -3.513949780088553,
+      "diff_after": -252.25,
+      "z_after": -3.0325318178691227,
+      "flipped": false,
+      "resolved_before": true,
+      "resolved_after": true
+     },
+     {
+      "pair": [
+       "SE-EB",
+       "lilUCB"
+      ],
+      "diff_before": -234.1550000000002,
+      "z_before": -3.6268619365408976,
+      "diff_after": -161.09000000000015,
+      "z_after": -2.5134401337358496,
+      "flipped": false,
+      "resolved_before": true,
+      "resolved_after": true
+     }
+    ],
+    "n_pairs_flipped": 0,
+    "flipped_pairs": [],
+    "flipped_pairs_resolved_in_both_runs": [],
+    "reading": "a flipped pair that is unresolved (|z| < 1.96) in either run is within seed noise, a replicate-budget finding; a flip resolved in both runs is not seed noise and would point at a changed computation"
+   }
+  },
+  "configs_with_ordering_changed": []
+ },
+ "timing_s": {
+  "width_diagnostic": 19.79,
+  "elimination_loops": 2016.94,
+  "up_checks": 8.3
+ },
+ "wall_s": 2045.03
+}

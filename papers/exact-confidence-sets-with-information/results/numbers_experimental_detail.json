@@ -1,0 +1,209 @@
+{
+ "coverage-landscape-caption": {
+  "nominal_level": {
+   "value": 0.95,
+   "at": "stays above the nominal"
+  },
+  "fiber_min_coverage_n50": {
+   "value": 0.9906411131917978,
+   "at": "level everywhere (minimum"
+  },
+  "chernoff_min_coverage_n50": {
+   "value": 0.9725687726220349,
+   "at": "relative-entropy) interval, a supremum over tilts, reaches down to"
+  },
+  "wald_min_coverage_n50": {
+   "value": 0.22168195322512985,
+   "at": "while wald collapses near the boundary (to"
+  },
+  "wald_undercoverage_share_of_plane": {
+   "value": 0.8883838383838384,
+   "at": "red marks under-coverage, which fills"
+  },
+  "gaussian_mean_level": {
+   "value": 0.05,
+   "at": "varies in $[-3, 3]$ at $n = 100$, $\\alpha ="
+  },
+  "wald_exact_coverage": {
+   "value": 0.95,
+   "at": "is independent of $\\theta$ by construction, at"
+  },
+  "bellman_exact_coverage": {
+   "value": 0.9936842934479463,
+   "at": "by construction, at $0.95$ and"
+  },
+  "wald_spread_over_theta": {
+   "value": 0.02199999999999991,
+   "at": "$; the plotted spreads,"
+  },
+  "bellman_spread_over_theta": {
+   "value": 0.007499999999999951,
+   "at": "the plotted spreads, $0.022$ and"
+  },
+  "moderate_prior_scale": {
+   "value": 0.3,
+   "at": "a moderately informative prior ($\\tau ="
+  },
+  "moderate_prior_coverage_at_prior_mean": {
+   "value": 0.956,
+   "at": "falls away as the truth moves off the prior mean ("
+  },
+  "moderate_prior_coverage_at_edge": {
+   "value": 0.1015,
+   "at": "0.96$ at $\\theta = 0$ down to"
+  },
+  "strong_prior_scale": {
+   "value": 0.1,
+   "at": "a strongly informative prior ($\\tau ="
+  },
+  "strong_prior_collapse_abs_theta": {
+   "value": 0.6,
+   "at": "collapsing to zero once $|\\theta| \\gtrsim"
+  },
+  "weak_prior_exact_coverage_at_prior_mean": {
+   "value": 0.9511317580931808,
+   "at": "prior mean. its exact coverage falls from"
+  },
+  "weak_prior_exact_coverage_at_edge": {
+   "value": 0.9409028363833903,
+   "at": "exact coverage falls from $0.951$ at $\\theta = 0$ to"
+  }
+ },
+ "budget-structure-caption": {
+  "likelihood_ratio_region_coverage_three_clouds": {
+   "at": "over three real noise clouds the region covers",
+   "low": 0.95,
+   "high": 0.9591666666666666
+  },
+  "mahalanobis_ellipse_coverage": {
+   "value": 0.0,
+   "at": "model: the mahalanobis ellipse from the sample mean and covariance covers"
+  },
+  "bonferroni_box_coverage": {
+   "value": 0.475,
+   "at": "covers $0.00$ and the bonferroni box of wald marginals"
+  },
+  "sign_invariant_ellipse_coverage": {
+   "value": 0.99,
+   "at": "$0.475$, while the sign-invariant wald ellipse covers"
+  },
+  "sign_invariant_ellipse_area_ratio_median": {
+   "value": 4.605402167688391,
+   "at": "the sign-invariant wald ellipse covers $0.99$ at"
+  }
+ },
+ "findings-calibration-and-width": {
+  "tuned_realized_coverage": {
+   "value": 0.95,
+   "at": "each method is tuned to a realized coverage of"
+  },
+  "wald_t_over_fiber_median": {
+   "value": 1.0516465724690656,
+   "at": "it is narrower than the wald-$t$ interval (median factor"
+  },
+  "bootstrap_over_fiber_median": {
+   "value": 1.0561584692670367,
+   "at": "interval (median factor $1.052$) and the bootstrap (median"
+  }
+ },
+ "findings-glm-thresholds": {
+  "tabulated_over_measured_lipschitz": {
+   "at": "exceeds the measured constant by a factor of",
+   "low": 48.84821757654638,
+   "high": 625.8198593506028
+  },
+  "nats_charged_to_tabulated_bound": {
+   "at": "to $626$. it accounts for",
+   "low": 7.826215237236925,
+   "high": 64.19796231680792
+  }
+ },
+ "findings-dimension-and-geometry": {
+  "mnist_ellipsoid_shortfall": {
+   "at": "it falls short of its nominal coverage by",
+   "low": 0.07820000000000005,
+   "high": 0.1499999999999999
+  },
+  "mnist_levels": {
+   "at": "by $0.08$ to $0.15$ at $\\alpha =",
+   "alpha_0.1": 0.1,
+   "alpha_0.05": 0.05
+  },
+  "simplex_fixed_n_recovery_nats": {
+   "at": "realized regret. the calibrated-threshold member recovers",
+   "low": 3.145281569854657,
+   "high": 34.7959228786462
+  }
+ },
+ "findings-combination": {
+  "width_contrast_extremes": {
+   "at": "bonferroni-combined and combined intervals runs from",
+   "low": -0.5703170721150095,
+   "high": 0.23016395523141467
+  },
+  "width_contrast_i2_rank_correlation": {
+   "value": -0.7714285714285715,
+   "at": "to $0.23$ and falls with $i^2$ (rank correlation"
+  },
+  "combined_over_dersimonian_laird_by_tier": {
+   "at": "tier the combined interval is on average",
+   "low": 1.2481816665138468,
+   "moderate": 0.9632189659212761,
+   "high": 0.3378044536390842
+  },
+  "markov_threshold_factor_over_fixed_effect": {
+   "value": 1.3933540911228646,
+   "at": "its markov-threshold radius makes it"
+  }
+ },
+ "findings-operator-sets": {
+  "markov_fiber_median_competitor_ratios": {
+   "at": "competitor-to-fiber radius ratios run from",
+   "low": 1.2901384231064057,
+   "high": 8.808575138266955
+  }
+ },
+ "findings-testing-and-sequential": {
+  "wald_over_likelihood_ratio_critical_value": {
+   "value": 0.8007216922817584,
+   "at": "critical value: wald's is $z_{\\alpha/2}/\\sqrt{2\\log(1/\\alpha)} \\approx"
+  },
+  "testing_level": {
+   "value": 0.05,
+   "at": "of the likelihood ratio's at $\\alpha ="
+  },
+  "sample_size_factor_half_power": {
+   "value": 1.5596846996853566,
+   "at": "matching wald's power costs a factor"
+  },
+  "sample_size_factor_80_percent_power": {
+   "value": 1.3785333230143624,
+   "at": "in sample size at $50$ percent power and"
+  },
+  "bellman_over_ucb1_regret": {
+   "at": "hedged-capital betting index. its regret is",
+   "low": 1.3140293439361348,
+   "high": 2.140448594168225
+  }
+ },
+ "findings-sanov-saturation": {
+  "slope_mean_relative_error": {
+   "value": 0.06553050035410486,
+   "at": "at the budget line to a mean relative error of"
+  },
+  "slope_mean_relative_error_n50_n5000": {
+   "at": "configurations. the mean error falls from",
+   "n50": 0.1740314789741763,
+   "n5000": 0.013960619292989217
+  },
+  "radius_over_saturating_radius": {
+   "at": "budget-saturating radius in every configuration, by a factor of",
+   "low": 2.088130870879033,
+   "high": 4.741073352354595
+  },
+  "radius_ratio_level": {
+   "value": 0.05,
+   "at": "configuration, by a factor of $2.09$ to $4.74$ at $\\alpha ="
+  }
+ }
+}

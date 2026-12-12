@@ -1,0 +1,8 @@
+{
+  "title": "Exact confidence sets spend information budgets: reproduction code and the conf-fiber package",
+  "upload_type": "software",
+  "description": "The paper \"Exact confidence sets spend information budgets\", its PDF and its reproduction code. The repository also contains conf-fiber, a package that computes confidence intervals and confidence sequences for a mean and reports the nats spent by each one. Its benchmark runs published confidence intervals and sequences on shared replicates. The code is under the MIT license. The PDFs under papers/*/paper/ fall outside that license: each stays the author's copyright.",
+  "creators": [{"name": "Balsubramani, Akshay"}],
+  "license": "MIT",
+  "keywords": ["confidence intervals", "confidence sequences", "e-values", "anytime-valid inference", "sequential testing", "benchmark"]
+}

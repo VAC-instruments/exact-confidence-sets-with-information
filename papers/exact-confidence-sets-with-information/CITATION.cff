@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper below. The paper is a white paper with no arXiv identifier yet."
+title: "Exact confidence sets spend information budgets (reproduction code)"
+type: software
+authors:
+  - family-names: Balsubramani
+    given-names: Akshay
+license: MIT
+repository-code: "https://github.com/VAC-instruments/exact-confidence-sets-with-information/tree/main/papers/exact-confidence-sets-with-information"
+preferred-citation:
+  type: unpublished
+  title: "Exact confidence sets spend information budgets"
+  authors:
+    - family-names: Balsubramani
+      given-names: Akshay
+  year: 2026
+  notes: "White paper. It has no arXiv identifier yet."
+  url: "https://github.com/VAC-instruments/exact-confidence-sets-with-information/blob/main/papers/exact-confidence-sets-with-information/paper/exact-confidence-sets-with-information.pdf"
+  filename: paper/exact-confidence-sets-with-information.pdf

@@ -1,0 +1,2 @@
+N 20640; rows above 5 sd: 6 ([119.42  57.45  48.08  21.87   7.71   5.84])
+rows at or below 5 sd: mean -0.01262, sd 0.09638

@@ -1,0 +1,387 @@
+{
+ "alpha": 0.05,
+ "results": {
+  "nat_ledger": {
+   "n100_m0.05": {
+    "coverage_delivered_at_ville_anytime": 0.9856779056598769,
+    "coverage_delivered_at_ville_fixed_n": 0.9995367266167962,
+    "exact_anytime_threshold_nats": 2.308142743741409,
+    "exact_fixed_n_threshold_nats": -0.09573643751357164,
+    "nats_recovered_anytime": 0.6875895298125818,
+    "nats_recovered_fixed_n": 3.0914687110675625,
+    "ville_markov_threshold_nats": 2.995732273553991
+   },
+   "n100_m0.1": {
+    "coverage_delivered_at_ville_anytime": 0.9760985614025796,
+    "coverage_delivered_at_ville_fixed_n": 0.9993663939418174,
+    "exact_anytime_threshold_nats": 1.9395884772019913,
+    "exact_fixed_n_threshold_nats": -0.23191418842640443,
+    "nats_recovered_anytime": 1.0561437963519995,
+    "nats_recovered_fixed_n": 3.2276464619803953,
+    "ville_markov_threshold_nats": 2.995732273553991
+   },
+   "n100_m0.25": {
+    "coverage_delivered_at_ville_anytime": 0.9633282695759497,
+    "coverage_delivered_at_ville_fixed_n": 0.9992825167969839,
+    "exact_anytime_threshold_nats": 2.382274390809002,
+    "exact_fixed_n_threshold_nats": -0.5135892374669595,
+    "nats_recovered_anytime": 0.613457882744989,
+    "nats_recovered_fixed_n": 3.5093215110209504,
+    "ville_markov_threshold_nats": 2.995732273553991
+   },
+   "n100_m0.5": {
+    "coverage_delivered_at_ville_anytime": 0.9689294437210234,
+    "coverage_delivered_at_ville_fixed_n": 0.9991262801630876,
+    "exact_anytime_threshold_nats": 2.674362249659249,
+    "exact_fixed_n_threshold_nats": -0.09105178988541951,
+    "nats_recovered_anytime": 0.3213700238947417,
+    "nats_recovered_fixed_n": 3.0867840634394104,
+    "ville_markov_threshold_nats": 2.995732273553991
+   },
+   "n25_m0.05": {
+    "coverage_delivered_at_ville_anytime": 0.9879083352550125,
+    "coverage_delivered_at_ville_fixed_n": 0.9987870386779027,
+    "exact_anytime_threshold_nats": 2.3406331606315747,
+    "exact_fixed_n_threshold_nats": 0.21741559904220642,
+    "nats_recovered_anytime": 0.6550991129224162,
+    "nats_recovered_fixed_n": 2.7783166745117844,
+    "ville_markov_threshold_nats": 2.995732273553991
+   },
+   "n25_m0.1": {
+    "coverage_delivered_at_ville_anytime": 0.9832503434649624,
+    "coverage_delivered_at_ville_fixed_n": 0.9995424507069018,
+    "exact_anytime_threshold_nats": 1.6232214045689615,
+    "exact_fixed_n_threshold_nats": 1.3439298376048292,
+    "nats_recovered_anytime": 1.3725108689850294,
+    "nats_recovered_fixed_n": 1.6518024359491617,
+    "ville_markov_threshold_nats": 2.995732273553991
+   },
+   "n25_m0.25": {
+    "coverage_delivered_at_ville_anytime": 0.9712185343886155,
+    "coverage_delivered_at_ville_fixed_n": 0.9983316251005236,
+    "exact_anytime_threshold_nats": 2.2120412796667326,
+    "exact_fixed_n_threshold_nats": 0.5591182552928902,
+    "nats_recovered_anytime": 0.7836909938872583,
+    "nats_recovered_fixed_n": 2.4366140182611007,
+    "ville_markov_threshold_nats": 2.995732273553991
+   },
+   "n25_m0.5": {
+    "coverage_delivered_at_ville_anytime": 0.9761772155761719,
+    "coverage_delivered_at_ville_fixed_n": 0.9990894794464111,
+    "exact_anytime_threshold_nats": 2.387139841660516,
+    "exact_fixed_n_threshold_nats": 0.6580244188042621,
+    "nats_recovered_anytime": 0.608592431893475,
+    "nats_recovered_fixed_n": 2.3377078547497288,
+    "ville_markov_threshold_nats": 2.995732273553991
+   },
+   "n50_m0.05": {
+    "coverage_delivered_at_ville_anytime": 0.9867099684989857,
+    "coverage_delivered_at_ville_fixed_n": 0.9992440153087785,
+    "exact_anytime_threshold_nats": 2.3406331606315747,
+    "exact_fixed_n_threshold_nats": 0.737179519023822,
+    "nats_recovered_anytime": 0.6550991129224162,
+    "nats_recovered_fixed_n": 2.258552754530169,
+    "ville_markov_threshold_nats": 2.995732273553991
+   },
+   "n50_m0.1": {
+    "coverage_delivered_at_ville_anytime": 0.9819235234713987,
+    "coverage_delivered_at_ville_fixed_n": 0.9997148796973307,
+    "exact_anytime_threshold_nats": 1.9809657853734635,
+    "exact_fixed_n_threshold_nats": 0.33925410611583917,
+    "nats_recovered_anytime": 1.0147664881805274,
+    "nats_recovered_fixed_n": 2.6564781674381517,
+    "ville_markov_threshold_nats": 2.995732273553991
+   },
+   "n50_m0.25": {
+    "coverage_delivered_at_ville_anytime": 0.9665580175919019,
+    "coverage_delivered_at_ville_fixed_n": 0.9991355645203798,
+    "exact_anytime_threshold_nats": 2.2606071535562435,
+    "exact_fixed_n_threshold_nats": -0.13247535359542617,
+    "nats_recovered_anytime": 0.7351251199977473,
+    "nats_recovered_fixed_n": 3.128207627149417,
+    "ville_markov_threshold_nats": 2.995732273553991
+   },
+   "n50_m0.5": {
+    "coverage_delivered_at_ville_anytime": 0.9720250194629614,
+    "coverage_delivered_at_ville_fixed_n": 0.9990637770891482,
+    "exact_anytime_threshold_nats": 2.613094956068222,
+    "exact_fixed_n_threshold_nats": 0.41840258927222473,
+    "nats_recovered_anytime": 0.3826373174857687,
+    "nats_recovered_fixed_n": 2.577329684281766,
+    "ville_markov_threshold_nats": 2.995732273553991
+   }
+  },
+  "widths": {
+   "n100_p0.1": {
+    "hedged_cs": {
+     "E_width": 0.16237675857916667,
+     "coverage": 0.9816666666666667,
+     "empty_rate": 0.0,
+     "mc_reps": 1200,
+     "ratio_to_ledger_exact": 1.0407710237475898
+    },
+    "ledger_exact": {
+     "E_width": 0.15601583333333333,
+     "coverage": 0.9541666666666667,
+     "empty_rate": 0.0,
+     "mc_reps": 1200,
+     "ratio_to_ledger_exact": 1.0
+    },
+    "ledger_ville": {
+     "E_width": 0.1720266666666667,
+     "coverage": 0.98,
+     "empty_rate": 0.0,
+     "mc_reps": 1200,
+     "ratio_to_ledger_exact": 1.102623131199291
+    },
+    "prpl_eb_cs": {
+     "E_width": 0.19920546358910277,
+     "coverage": 1.0,
+     "empty_rate": 0.0,
+     "mc_reps": 1200,
+     "ratio_to_ledger_exact": 1.2768285072931878
+    }
+   },
+   "n100_p0.3": {
+    "hedged_cs": {
+     "E_width": 0.2681880052895833,
+     "coverage": 0.9658333333333333,
+     "empty_rate": 0.0,
+     "mc_reps": 1200,
+     "ratio_to_ledger_exact": 1.1280015364117821
+    },
+    "ledger_exact": {
+     "E_width": 0.23775500000000002,
+     "coverage": 0.95,
+     "empty_rate": 0.0,
+     "mc_reps": 1200,
+     "ratio_to_ledger_exact": 1.0
+    },
+    "ledger_ville": {
+     "E_width": 0.25667,
+     "coverage": 0.975,
+     "empty_rate": 0.0,
+     "mc_reps": 1200,
+     "ratio_to_ledger_exact": 1.0795566865050157
+    },
+    "prpl_eb_cs": {
+     "E_width": 0.30477748505205265,
+     "coverage": 0.9941666666666666,
+     "empty_rate": 0.0,
+     "mc_reps": 1200,
+     "ratio_to_ledger_exact": 1.2818972684151864
+    }
+   },
+   "n100_p0.5": {
+    "hedged_cs": {
+     "E_width": 0.29848481969583335,
+     "coverage": 0.9741666666666666,
+     "empty_rate": 0.0,
+     "mc_reps": 1200,
+     "ratio_to_ledger_exact": 1.1553244834643432
+    },
+    "ledger_exact": {
+     "E_width": 0.2583558333333334,
+     "coverage": 0.9625,
+     "empty_rate": 0.0016666666666666668,
+     "mc_reps": 1200,
+     "ratio_to_ledger_exact": 1.0
+    },
+    "ledger_ville": {
+     "E_width": 0.2771191666666667,
+     "coverage": 0.9708333333333333,
+     "empty_rate": 0.0,
+     "mc_reps": 1200,
+     "ratio_to_ledger_exact": 1.0726259325800656
+    },
+    "prpl_eb_cs": {
+     "E_width": 0.33129865579178197,
+     "coverage": 0.9966666666666667,
+     "empty_rate": 0.0,
+     "mc_reps": 1200,
+     "ratio_to_ledger_exact": 1.2823347222988264
+    }
+   },
+   "n25_p0.1": {
+    "hedged_cs": {
+     "E_width": 0.33810557378749995,
+     "coverage": 0.995,
+     "empty_rate": 0.0,
+     "mc_reps": 1200,
+     "ratio_to_ledger_exact": 1.1844409337842687
+    },
+    "ledger_exact": {
+     "E_width": 0.28545583333333335,
+     "coverage": 0.9608333333333333,
+     "empty_rate": 0.0,
+     "mc_reps": 1200,
+     "ratio_to_ledger_exact": 1.0
+    },
+    "ledger_ville": {
+     "E_width": 0.32200666666666666,
+     "coverage": 0.9825,
+     "empty_rate": 0.0,
+     "mc_reps": 1200,
+     "ratio_to_ledger_exact": 1.1280437429024337
+    },
+    "prpl_eb_cs": {
+     "E_width": 0.4320533298861874,
+     "coverage": 1.0,
+     "empty_rate": 0.0,
+     "mc_reps": 1200,
+     "ratio_to_ledger_exact": 1.5135557919451195
+    }
+   },
+   "n25_p0.3": {
+    "hedged_cs": {
+     "E_width": 0.4588272073437499,
+     "coverage": 0.9866666666666667,
+     "empty_rate": 0.0,
+     "mc_reps": 1200,
+     "ratio_to_ledger_exact": 1.1412926022533885
+    },
+    "ledger_exact": {
+     "E_width": 0.4020241666666666,
+     "coverage": 0.9575,
+     "empty_rate": 0.0,
+     "mc_reps": 1200,
+     "ratio_to_ledger_exact": 1.0
+    },
+    "ledger_ville": {
+     "E_width": 0.45101499999999994,
+     "coverage": 0.9775,
+     "empty_rate": 0.0,
+     "mc_reps": 1200,
+     "ratio_to_ledger_exact": 1.1218604188388344
+    },
+    "prpl_eb_cs": {
+     "E_width": 0.6604903179739201,
+     "coverage": 1.0,
+     "empty_rate": 0.0,
+     "mc_reps": 1200,
+     "ratio_to_ledger_exact": 1.6429119757906432
+    }
+   },
+   "n25_p0.5": {
+    "hedged_cs": {
+     "E_width": 0.5061125294395833,
+     "coverage": 0.9866666666666667,
+     "empty_rate": 0.0,
+     "mc_reps": 1200,
+     "ratio_to_ledger_exact": 1.153651153826793
+    },
+    "ledger_exact": {
+     "E_width": 0.438705,
+     "coverage": 0.9575,
+     "empty_rate": 0.0,
+     "mc_reps": 1200,
+     "ratio_to_ledger_exact": 1.0
+    },
+    "ledger_ville": {
+     "E_width": 0.49016750000000003,
+     "coverage": 0.9791666666666666,
+     "empty_rate": 0.0,
+     "mc_reps": 1200,
+     "ratio_to_ledger_exact": 1.1173054786245884
+    },
+    "prpl_eb_cs": {
+     "E_width": 0.7709224828383903,
+     "coverage": 0.9983333333333333,
+     "empty_rate": 0.0,
+     "mc_reps": 1200,
+     "ratio_to_ledger_exact": 1.7572685126415022
+    }
+   },
+   "n50_p0.1": {
+    "hedged_cs": {
+     "E_width": 0.22992141515624998,
+     "coverage": 0.9875,
+     "empty_rate": 0.0,
+     "mc_reps": 1200,
+     "ratio_to_ledger_exact": 1.0960948135703985
+    },
+    "ledger_exact": {
+     "E_width": 0.20976416666666664,
+     "coverage": 0.9558333333333333,
+     "empty_rate": 0.0,
+     "mc_reps": 1200,
+     "ratio_to_ledger_exact": 1.0
+    },
+    "ledger_ville": {
+     "E_width": 0.2342216666666667,
+     "coverage": 0.9808333333333333,
+     "empty_rate": 0.0,
+     "mc_reps": 1200,
+     "ratio_to_ledger_exact": 1.1165952240015575
+    },
+    "prpl_eb_cs": {
+     "E_width": 0.27697802067664334,
+     "coverage": 1.0,
+     "empty_rate": 0.0,
+     "mc_reps": 1200,
+     "ratio_to_ledger_exact": 1.3204258147521704
+    }
+   },
+   "n50_p0.3": {
+    "hedged_cs": {
+     "E_width": 0.34880346905833326,
+     "coverage": 0.9758333333333333,
+     "empty_rate": 0.0,
+     "mc_reps": 1200,
+     "ratio_to_ledger_exact": 1.1108036975202487
+    },
+    "ledger_exact": {
+     "E_width": 0.31401,
+     "coverage": 0.95,
+     "empty_rate": 0.0008333333333333334,
+     "mc_reps": 1200,
+     "ratio_to_ledger_exact": 1.0
+    },
+    "ledger_ville": {
+     "E_width": 0.3441291666666667,
+     "coverage": 0.9691666666666666,
+     "empty_rate": 0.0,
+     "mc_reps": 1200,
+     "ratio_to_ledger_exact": 1.0959178582423066
+    },
+    "prpl_eb_cs": {
+     "E_width": 0.4495087497757013,
+     "coverage": 0.9975,
+     "empty_rate": 0.0,
+     "mc_reps": 1200,
+     "ratio_to_ledger_exact": 1.4315109384277613
+    }
+   },
+   "n50_p0.5": {
+    "hedged_cs": {
+     "E_width": 0.38908984681875003,
+     "coverage": 0.9708333333333333,
+     "empty_rate": 0.0,
+     "mc_reps": 1200,
+     "ratio_to_ledger_exact": 1.1313601687016595
+    },
+    "ledger_exact": {
+     "E_width": 0.34391333333333335,
+     "coverage": 0.96,
+     "empty_rate": 0.0,
+     "mc_reps": 1200,
+     "ratio_to_ledger_exact": 1.0
+    },
+    "ledger_ville": {
+     "E_width": 0.37444666666666665,
+     "coverage": 0.9758333333333333,
+     "empty_rate": 0.0,
+     "mc_reps": 1200,
+     "ratio_to_ledger_exact": 1.0887820574951053
+    },
+    "prpl_eb_cs": {
+     "E_width": 0.48111839008031265,
+     "coverage": 0.9966666666666667,
+     "empty_rate": 0.0,
+     "mc_reps": 1200,
+     "ratio_to_ledger_exact": 1.3989524204169053
+    }
+   }
+  }
+ }
+}

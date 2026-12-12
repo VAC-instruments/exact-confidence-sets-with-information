@@ -1,0 +1,902 @@
+{
+ "seed": 42,
+ "estimand": "predictive (future scalar Y_{n+1}) -- shared across both methods",
+ "methods": {
+  "mci": "mu_hat(x) +/- sigma_hat * z_star(alpha)  [exact-CGF, parametric]",
+  "conformal": "mu_hat(x) +/- q_hat  [split-conformal, distribution-free]"
+ },
+ "alpha_grid": [
+  0.2,
+  0.1,
+  0.05
+ ],
+ "b_bootstrap": 1000,
+ "ridge_lambda": 1.0,
+ "n_cells": 36,
+ "wall_s_total": 3.356633186340332,
+ "dataset_metadata": {
+  "diabetes": {
+   "dataset": "diabetes",
+   "n_total": 442,
+   "d": 10,
+   "y_raw_mean": 152.13348416289594,
+   "y_raw_std": 77.09300453299109,
+   "source": "sklearn.datasets.diabetes"
+  },
+  "california_housing": {
+   "dataset": "california_housing",
+   "n_total": 20640,
+   "d": 8,
+   "y_raw_mean": 2.068558169089147,
+   "y_raw_std": 1.1539561587441387,
+   "source": "sklearn.datasets.california_housing"
+  }
+ },
+ "rows": [
+  {
+   "dataset": "diabetes",
+   "regime": "iid",
+   "n_train": 90,
+   "n_cal": 60,
+   "n_test": 292,
+   "alpha": 0.2,
+   "nominal_cov": 0.8,
+   "sigma_hat_cal": 0.8028657956434356,
+   "z_star": 2.1802427622241587,
+   "cov_mci": 0.9863013698630136,
+   "cov_mci_ci": [
+    0.9586673200718046,
+    0.9931506849315068
+   ],
+   "cov_conf": 0.8767123287671232,
+   "cov_conf_ci": [
+    0.8287671232876712,
+    0.9075342465753424
+   ],
+   "width_mci": 3.500884679977882,
+   "width_conf": 2.199872658183384,
+   "width_ratio_mci_over_conf": 1.5914033328042048
+  },
+  {
+   "dataset": "diabetes",
+   "regime": "iid",
+   "n_train": 90,
+   "n_cal": 60,
+   "n_test": 292,
+   "alpha": 0.1,
+   "nominal_cov": 0.9,
+   "sigma_hat_cal": 0.7417414324038613,
+   "z_star": 2.468954447881879,
+   "cov_mci": 0.9828767123287672,
+   "cov_mci_ci": [
+    0.958904109589041,
+    0.9931506849315068
+   ],
+   "cov_conf": 0.910958904109589,
+   "cov_conf_ci": [
+    0.8732876712328768,
+    0.9383561643835616
+   ],
+   "width_mci": 3.6626516174235784,
+   "width_conf": 2.4975203183454293,
+   "width_ratio_mci_over_conf": 1.4665152433474622
+  },
+  {
+   "dataset": "diabetes",
+   "regime": "iid",
+   "n_train": 90,
+   "n_cal": 60,
+   "n_test": 292,
+   "alpha": 0.05,
+   "nominal_cov": 0.95,
+   "sigma_hat_cal": 0.7572591228057549,
+   "z_star": 2.730923836312355,
+   "cov_mci": 0.9965753424657534,
+   "cov_mci_ci": [
+    0.9794524474654778,
+    1.0
+   ],
+   "cov_conf": 0.9657534246575342,
+   "cov_conf_ci": [
+    0.934931506849315,
+    0.9794520547945206
+   ],
+   "width_mci": 4.136033977470442,
+   "width_conf": 3.028818567211026,
+   "width_ratio_mci_over_conf": 1.365560163373851
+  },
+  {
+   "dataset": "diabetes",
+   "regime": "iid",
+   "n_train": 150,
+   "n_cal": 100,
+   "n_test": 192,
+   "alpha": 0.2,
+   "nominal_cov": 0.8,
+   "sigma_hat_cal": 0.628307676685529,
+   "z_star": 2.1802427622241587,
+   "cov_mci": 0.9427083333333334,
+   "cov_mci_ci": [
+    0.8958333333333334,
+    0.9635416666666666
+   ],
+   "cov_conf": 0.7604166666666666,
+   "cov_conf_ci": [
+    0.6875,
+    0.8125
+   ],
+   "width_mci": 2.7397265290870028,
+   "width_conf": 1.6735272037543687,
+   "width_ratio_mci_over_conf": 1.637097098237027
+  },
+  {
+   "dataset": "diabetes",
+   "regime": "iid",
+   "n_train": 150,
+   "n_cal": 100,
+   "n_test": 192,
+   "alpha": 0.1,
+   "nominal_cov": 0.9,
+   "sigma_hat_cal": 0.794478424338157,
+   "z_star": 2.468954447881879,
+   "cov_mci": 1.0,
+   "cov_mci_ci": [
+    1.0,
+    1.0
+   ],
+   "cov_conf": 0.9114583333333334,
+   "cov_conf_ci": [
+    0.859375,
+    0.9427083333333334
+   ],
+   "width_mci": 3.9230620790317587,
+   "width_conf": 2.4264407114145405,
+   "width_ratio_mci_over_conf": 1.61679700665125
+  },
+  {
+   "dataset": "diabetes",
+   "regime": "iid",
+   "n_train": 150,
+   "n_cal": 100,
+   "n_test": 192,
+   "alpha": 0.05,
+   "nominal_cov": 0.95,
+   "sigma_hat_cal": 0.7480604272289932,
+   "z_star": 2.730923836312355,
+   "cov_mci": 1.0,
+   "cov_mci_ci": [
+    1.0,
+    1.0
+   ],
+   "cov_conf": 0.9635416666666666,
+   "cov_conf_ci": [
+    0.9270833333333334,
+    0.9791666666666666
+   ],
+   "width_mci": 4.085792103443323,
+   "width_conf": 2.822511602827813,
+   "width_ratio_mci_over_conf": 1.4475731824626892
+  },
+  {
+   "dataset": "diabetes",
+   "regime": "covshift",
+   "n_train": 90,
+   "n_cal": 60,
+   "n_test": 221,
+   "alpha": 0.2,
+   "nominal_cov": 0.8,
+   "sigma_hat_cal": 0.7818326024454775,
+   "z_star": 2.1802427622241587,
+   "cov_mci": 0.9547511312217195,
+   "cov_mci_ci": [
+    0.9140271493212669,
+    0.9728506787330317
+   ],
+   "cov_conf": 0.7104072398190046,
+   "cov_conf_ci": [
+    0.6425339366515838,
+    0.7601809954751131
+   ],
+   "width_mci": 3.4091697455052605,
+   "width_conf": 2.0327773827462647,
+   "width_ratio_mci_over_conf": 1.6770994081503905
+  },
+  {
+   "dataset": "diabetes",
+   "regime": "covshift",
+   "n_train": 90,
+   "n_cal": 60,
+   "n_test": 221,
+   "alpha": 0.1,
+   "nominal_cov": 0.9,
+   "sigma_hat_cal": 0.6518784504870507,
+   "z_star": 2.468954447881879,
+   "cov_mci": 0.8733031674208145,
+   "cov_mci_ci": [
+    0.8190045248868778,
+    0.9095022624434389
+   ],
+   "cov_conf": 0.7239819004524887,
+   "cov_conf_ci": [
+    0.6563264637601202,
+    0.7782805429864253
+   ],
+   "width_mci": 3.218916399616702,
+   "width_conf": 2.494834395880646,
+   "width_ratio_mci_over_conf": 1.2902324919568315
+  },
+  {
+   "dataset": "diabetes",
+   "regime": "covshift",
+   "n_train": 90,
+   "n_cal": 60,
+   "n_test": 221,
+   "alpha": 0.05,
+   "nominal_cov": 0.95,
+   "sigma_hat_cal": 0.7022977931187018,
+   "z_star": 2.730923836312355,
+   "cov_mci": 0.9864253393665159,
+   "cov_mci_ci": [
+    0.9554762822865168,
+    0.995475113122172
+   ],
+   "cov_conf": 0.8868778280542986,
+   "cov_conf_ci": [
+    0.8281362189319121,
+    0.918552036199095
+   ],
+   "width_mci": 3.8358435668348516,
+   "width_conf": 2.749425843897801,
+   "width_ratio_mci_over_conf": 1.3951434898119892
+  },
+  {
+   "dataset": "diabetes",
+   "regime": "covshift",
+   "n_train": 150,
+   "n_cal": 71,
+   "n_test": 221,
+   "alpha": 0.2,
+   "nominal_cov": 0.8,
+   "sigma_hat_cal": 0.6435140439271574,
+   "z_star": 2.1802427622241587,
+   "cov_mci": 0.8868778280542986,
+   "cov_mci_ci": [
+    0.8408754945575203,
+    0.9230769230769231
+   ],
+   "cov_conf": 0.5972850678733032,
+   "cov_conf_ci": [
+    0.5339366515837104,
+    0.6561085972850679
+   ],
+   "width_mci": 2.8060336733235682,
+   "width_conf": 1.5386706358416855,
+   "width_ratio_mci_over_conf": 1.823674026110603
+  },
+  {
+   "dataset": "diabetes",
+   "regime": "covshift",
+   "n_train": 150,
+   "n_cal": 71,
+   "n_test": 221,
+   "alpha": 0.1,
+   "nominal_cov": 0.9,
+   "sigma_hat_cal": 0.725292206205646,
+   "z_star": 2.468954447881879,
+   "cov_mci": 0.9728506787330317,
+   "cov_mci_ci": [
+    0.9411764705882353,
+    0.9864253393665159
+   ],
+   "cov_conf": 0.7963800904977375,
+   "cov_conf_ci": [
+    0.7330316742081447,
+    0.8461538461538461
+   ],
+   "width_mci": 3.5814268370509814,
+   "width_conf": 2.4444431976971135,
+   "width_ratio_mci_over_conf": 1.465129907876366
+  },
+  {
+   "dataset": "diabetes",
+   "regime": "covshift",
+   "n_train": 150,
+   "n_cal": 71,
+   "n_test": 221,
+   "alpha": 0.05,
+   "nominal_cov": 0.95,
+   "sigma_hat_cal": 0.7067724545889851,
+   "z_star": 2.730923836312355,
+   "cov_mci": 0.9909502262443439,
+   "cov_mci_ci": [
+    0.9638009049773756,
+    0.995475113122172
+   ],
+   "cov_conf": 0.9366515837104072,
+   "cov_conf_ci": [
+    0.888309022074637,
+    0.9592760180995475
+   ],
+   "width_mci": 3.860283486172102,
+   "width_conf": 2.846436488952099,
+   "width_ratio_mci_over_conf": 1.3561811412814082
+  },
+  {
+   "dataset": "diabetes",
+   "regime": "heavytail",
+   "n_train": 90,
+   "n_cal": 60,
+   "n_test": 292,
+   "alpha": 0.2,
+   "nominal_cov": 0.8,
+   "sigma_hat_cal": 0.6861363557152548,
+   "z_star": 2.1802427622241587,
+   "cov_mci": 0.815068493150685,
+   "cov_mci_ci": [
+    0.7599412524719186,
+    0.8493150684931506
+   ],
+   "cov_conf": 0.5616438356164384,
+   "cov_conf_ci": [
+    0.5034246575342466,
+    0.613013698630137
+   ],
+   "width_mci": 2.99188764689409,
+   "width_conf": 1.7934483307900528,
+   "width_ratio_mci_over_conf": 1.6682318612302027
+  },
+  {
+   "dataset": "diabetes",
+   "regime": "heavytail",
+   "n_train": 90,
+   "n_cal": 60,
+   "n_test": 292,
+   "alpha": 0.1,
+   "nominal_cov": 0.9,
+   "sigma_hat_cal": 0.7352689122511616,
+   "z_star": 2.468954447881879,
+   "cov_mci": 0.863013698630137,
+   "cov_mci_ci": [
+    0.815068493150685,
+    0.8972602739726028
+   ],
+   "cov_conf": 0.7054794520547946,
+   "cov_conf_ci": [
+    0.6481792559645502,
+    0.7506723704997218
+   ],
+   "width_mci": 3.6306909025835528,
+   "width_conf": 2.4855325385516025,
+   "width_ratio_mci_over_conf": 1.4607295805909142
+  },
+  {
+   "dataset": "diabetes",
+   "regime": "heavytail",
+   "n_train": 90,
+   "n_cal": 60,
+   "n_test": 292,
+   "alpha": 0.05,
+   "nominal_cov": 0.95,
+   "sigma_hat_cal": 0.6533601551034465,
+   "z_star": 2.730923836312355,
+   "cov_mci": 0.8972602739726028,
+   "cov_mci_ci": [
+    0.8527397260273972,
+    0.9246575342465754
+   ],
+   "cov_conf": 0.8287671232876712,
+   "cov_conf_ci": [
+    0.7773972602739726,
+    0.8664383561643836
+   ],
+   "width_mci": 3.568553642537479,
+   "width_conf": 2.964156079064551,
+   "width_ratio_mci_over_conf": 1.2039020710622188
+  },
+  {
+   "dataset": "diabetes",
+   "regime": "heavytail",
+   "n_train": 150,
+   "n_cal": 100,
+   "n_test": 192,
+   "alpha": 0.2,
+   "nominal_cov": 0.8,
+   "sigma_hat_cal": 0.7078384640887279,
+   "z_star": 2.1802427622241587,
+   "cov_mci": 0.7864583333333334,
+   "cov_mci_ci": [
+    0.7239583333333334,
+    0.8333333333333334
+   ],
+   "cov_conf": 0.4739583333333333,
+   "cov_conf_ci": [
+    0.3958333333333333,
+    0.5364583333333334
+   ],
+   "width_mci": 3.086519376306628,
+   "width_conf": 1.6953242140852245,
+   "width_ratio_mci_over_conf": 1.8206071444405547
+  },
+  {
+   "dataset": "diabetes",
+   "regime": "heavytail",
+   "n_train": 150,
+   "n_cal": 100,
+   "n_test": 192,
+   "alpha": 0.1,
+   "nominal_cov": 0.9,
+   "sigma_hat_cal": 0.7881209127479061,
+   "z_star": 2.468954447881879,
+   "cov_mci": 0.8541666666666666,
+   "cov_mci_ci": [
+    0.8020833333333334,
+    0.9010416666666666
+   ],
+   "cov_conf": 0.765625,
+   "cov_conf_ci": [
+    0.6875,
+    0.8177083333333334
+   ],
+   "width_mci": 3.8916692659953376,
+   "width_conf": 2.8899517372595276,
+   "width_ratio_mci_over_conf": 1.3466208503833752
+  },
+  {
+   "dataset": "diabetes",
+   "regime": "heavytail",
+   "n_train": 150,
+   "n_cal": 100,
+   "n_test": 192,
+   "alpha": 0.05,
+   "nominal_cov": 0.95,
+   "sigma_hat_cal": 0.7618168315843743,
+   "z_star": 2.730923836312355,
+   "cov_mci": 0.9114583333333334,
+   "cov_mci_ci": [
+    0.8541666666666666,
+    0.9375
+   ],
+   "cov_conf": 0.71875,
+   "cov_conf_ci": [
+    0.6510416666666666,
+    0.7760416666666666
+   ],
+   "width_mci": 4.160927488555446,
+   "width_conf": 2.7837141775888385,
+   "width_ratio_mci_over_conf": 1.4947394822551445
+  },
+  {
+   "dataset": "california_housing",
+   "regime": "iid",
+   "n_train": 700,
+   "n_cal": 300,
+   "n_test": 19640,
+   "alpha": 0.2,
+   "nominal_cov": 0.8,
+   "sigma_hat_cal": 0.6610276300654582,
+   "z_star": 2.1802427622241587,
+   "cov_mci": 0.9644602851323829,
+   "cov_mci_ci": [
+    0.9616089613034623,
+    0.9671079429735234
+   ],
+   "cov_conf": 0.7926680244399186,
+   "cov_conf_ci": [
+    0.7868635437881873,
+    0.7979124236252546
+   ],
+   "width_mci": 2.882401412160808,
+   "width_conf": 1.2683224508156288,
+   "width_ratio_mci_over_conf": 2.2726093118569355
+  },
+  {
+   "dataset": "california_housing",
+   "regime": "iid",
+   "n_train": 700,
+   "n_cal": 300,
+   "n_test": 19640,
+   "alpha": 0.1,
+   "nominal_cov": 0.9,
+   "sigma_hat_cal": 0.6356233079108551,
+   "z_star": 2.468954447881879,
+   "cov_mci": 0.9683299389002037,
+   "cov_mci_ci": [
+    0.9659368635437882,
+    0.9706504862547921
+   ],
+   "cov_conf": 0.8635437881873728,
+   "cov_conf_ci": [
+    0.8584012219959267,
+    0.8687372708757638
+   ],
+   "width_mci": 3.1386499864877972,
+   "width_conf": 1.63429680415947,
+   "width_ratio_mci_over_conf": 1.9204895821246044
+  },
+  {
+   "dataset": "california_housing",
+   "regime": "iid",
+   "n_train": 700,
+   "n_cal": 300,
+   "n_test": 19640,
+   "alpha": 0.05,
+   "nominal_cov": 0.95,
+   "sigma_hat_cal": 13.728059367242928,
+   "z_star": 2.730923836312355,
+   "cov_mci": 0.999847250509165,
+   "cov_mci_ci": [
+    0.9995784091290296,
+    0.999949083503055
+   ],
+   "cov_conf": 0.9545315682281059,
+   "cov_conf_ci": [
+    0.9513747454175153,
+    0.9571283095723014
+   ],
+   "width_mci": 74.98056910462964,
+   "width_conf": 2.6562479785588415,
+   "width_ratio_mci_over_conf": 28.228000438916347
+  },
+  {
+   "dataset": "california_housing",
+   "regime": "iid",
+   "n_train": 3500,
+   "n_cal": 1500,
+   "n_test": 15640,
+   "alpha": 0.2,
+   "nominal_cov": 0.8,
+   "sigma_hat_cal": 0.6166115078191371,
+   "z_star": 2.1802427622241587,
+   "cov_mci": 0.9578005115089514,
+   "cov_mci_ci": [
+    0.954539641943734,
+    0.9606311424410763
+   ],
+   "cov_conf": 0.7827365728900256,
+   "cov_conf_ci": [
+    0.7764066496163683,
+    0.7891785984127405
+   ],
+   "width_mci": 2.688725554053598,
+   "width_conf": 1.3180770687981205,
+   "width_ratio_mci_over_conf": 2.0398849336672655
+  },
+  {
+   "dataset": "california_housing",
+   "regime": "iid",
+   "n_train": 3500,
+   "n_cal": 1500,
+   "n_test": 15640,
+   "alpha": 0.1,
+   "nominal_cov": 0.9,
+   "sigma_hat_cal": 0.5893303415357127,
+   "z_star": 2.468954447881879,
+   "cov_mci": 0.9668797953964194,
+   "cov_mci_ci": [
+    0.9639137583111519,
+    0.9695424029456542
+   ],
+   "cov_conf": 0.9006393861892583,
+   "cov_conf_ci": [
+    0.8959079283887468,
+    0.9049775042256563
+   ],
+   "width_mci": 2.9100595360126893,
+   "width_conf": 1.7958241901461718,
+   "width_ratio_mci_over_conf": 1.6204590360127757
+  },
+  {
+   "dataset": "california_housing",
+   "regime": "iid",
+   "n_train": 3500,
+   "n_cal": 1500,
+   "n_test": 15640,
+   "alpha": 0.05,
+   "nominal_cov": 0.95,
+   "sigma_hat_cal": 0.6214986093885537,
+   "z_star": 2.730923836312355,
+   "cov_mci": 0.9750639386189258,
+   "cov_mci_ci": [
+    0.972378516624041,
+    0.9774936061381074
+   ],
+   "cov_conf": 0.9468670076726343,
+   "cov_conf_ci": [
+    0.9434782608695652,
+    0.950172876579622
+   ],
+   "width_mci": 3.394530733228366,
+   "width_conf": 2.531572380473442,
+   "width_ratio_mci_over_conf": 1.3408784040350203
+  },
+  {
+   "dataset": "california_housing",
+   "regime": "covshift",
+   "n_train": 700,
+   "n_cal": 300,
+   "n_test": 10320,
+   "alpha": 0.2,
+   "nominal_cov": 0.8,
+   "sigma_hat_cal": 0.5420868545995516,
+   "z_star": 2.1802427622241587,
+   "cov_mci": 0.9200581395348837,
+   "cov_mci_ci": [
+    0.9146317829457364,
+    0.9254703053359016
+   ],
+   "cov_conf": 0.693217054263566,
+   "cov_conf_ci": [
+    0.6848837209302325,
+    0.7022256923972263
+   ],
+   "width_mci": 2.363761882475065,
+   "width_conf": 1.134490303271589,
+   "width_ratio_mci_over_conf": 2.0835452499316753
+  },
+  {
+   "dataset": "california_housing",
+   "regime": "covshift",
+   "n_train": 700,
+   "n_cal": 300,
+   "n_test": 10320,
+   "alpha": 0.1,
+   "nominal_cov": 0.9,
+   "sigma_hat_cal": 0.5197306513144058,
+   "z_star": 2.468954447881879,
+   "cov_mci": 0.9301356589147287,
+   "cov_mci_ci": [
+    0.9250968992248062,
+    0.9347868217054264
+   ],
+   "cov_conf": 0.7857558139534884,
+   "cov_conf_ci": [
+    0.7778100775193798,
+    0.7946258008521925
+   ],
+   "width_mci": 2.566382606526496,
+   "width_conf": 1.4813140236287772,
+   "width_ratio_mci_over_conf": 1.73250409136047
+  },
+  {
+   "dataset": "california_housing",
+   "regime": "covshift",
+   "n_train": 700,
+   "n_cal": 300,
+   "n_test": 10320,
+   "alpha": 0.05,
+   "nominal_cov": 0.95,
+   "sigma_hat_cal": 0.5100890688393916,
+   "z_star": 2.730923836312355,
+   "cov_mci": 0.9381782945736434,
+   "cov_mci_ci": [
+    0.9331025262685969,
+    0.9423449612403101
+   ],
+   "cov_conf": 0.8691860465116279,
+   "cov_conf_ci": [
+    0.8621173369928947,
+    0.8757641502515994
+   ],
+   "width_mci": 2.7860287934717367,
+   "width_conf": 1.9305842708519412,
+   "width_ratio_mci_over_conf": 1.4431013634241925
+  },
+  {
+   "dataset": "california_housing",
+   "regime": "covshift",
+   "n_train": 3500,
+   "n_cal": 1500,
+   "n_test": 10320,
+   "alpha": 0.2,
+   "nominal_cov": 0.8,
+   "sigma_hat_cal": 0.5334182688805382,
+   "z_star": 2.1802427622241587,
+   "cov_mci": 0.9044573643410853,
+   "cov_mci_ci": [
+    0.8989569057383627,
+    0.9097868217054264
+   ],
+   "cov_conf": 0.6407945736434109,
+   "cov_conf_ci": [
+    0.631201550387597,
+    0.650484496124031
+   ],
+   "width_mci": 2.3259626399298674,
+   "width_conf": 1.0618416020848924,
+   "width_ratio_mci_over_conf": 2.1904986914836577
+  },
+  {
+   "dataset": "california_housing",
+   "regime": "covshift",
+   "n_train": 3500,
+   "n_cal": 1500,
+   "n_test": 10320,
+   "alpha": 0.1,
+   "nominal_cov": 0.9,
+   "sigma_hat_cal": 0.5456071556422857,
+   "z_star": 2.468954447881879,
+   "cov_mci": 0.9282945736434108,
+   "cov_mci_ci": [
+    0.9223893967421353,
+    0.9327519379844961
+   ],
+   "cov_conf": 0.7855620155038759,
+   "cov_conf_ci": [
+    0.7774224806201551,
+    0.7932170542635659
+   ],
+   "width_mci": 2.6941584274384036,
+   "width_conf": 1.5002179835509293,
+   "width_ratio_mci_over_conf": 1.7958446418976304
+  },
+  {
+   "dataset": "california_housing",
+   "regime": "covshift",
+   "n_train": 3500,
+   "n_cal": 1500,
+   "n_test": 10320,
+   "alpha": 0.05,
+   "nominal_cov": 0.95,
+   "sigma_hat_cal": 0.5426984796923947,
+   "z_star": 2.730923836312355,
+   "cov_mci": 0.9490310077519379,
+   "cov_mci_ci": [
+    0.944822490039089,
+    0.9531976744186047
+   ],
+   "cov_conf": 0.8906007751937984,
+   "cov_conf_ci": [
+    0.8843023255813953,
+    0.8958333333333334
+   ],
+   "width_mci": 2.9641364282448746,
+   "width_conf": 2.126959030985088,
+   "width_ratio_mci_over_conf": 1.3936029726308612
+  },
+  {
+   "dataset": "california_housing",
+   "regime": "heavytail",
+   "n_train": 700,
+   "n_cal": 300,
+   "n_test": 19640,
+   "alpha": 0.2,
+   "nominal_cov": 0.8,
+   "sigma_hat_cal": 0.6566151327066575,
+   "z_star": 2.1802427622241587,
+   "cov_mci": 0.82469450101833,
+   "cov_mci_ci": [
+    0.8196028513238289,
+    0.8296843177189409
+   ],
+   "cov_conf": 0.5170570264765784,
+   "cov_conf_ci": [
+    0.5090631364562118,
+    0.5241853360488798
+   ],
+   "width_mci": 2.863160781301091,
+   "width_conf": 1.3636994720461117,
+   "width_ratio_mci_over_conf": 2.099554073307053
+  },
+  {
+   "dataset": "california_housing",
+   "regime": "heavytail",
+   "n_train": 700,
+   "n_cal": 300,
+   "n_test": 19640,
+   "alpha": 0.1,
+   "nominal_cov": 0.9,
+   "sigma_hat_cal": 0.6670241346873543,
+   "z_star": 2.468954447881879,
+   "cov_mci": 0.8690936863543788,
+   "cov_mci_ci": [
+    0.8644890159859129,
+    0.8736761710794297
+   ],
+   "cov_conf": 0.6607433808553972,
+   "cov_conf_ci": [
+    0.6544297352342159,
+    0.6668533604887984
+   ],
+   "width_mci": 3.2937044083618097,
+   "width_conf": 1.930862183934277,
+   "width_ratio_mci_over_conf": 1.7058205581770933
+  },
+  {
+   "dataset": "california_housing",
+   "regime": "heavytail",
+   "n_train": 700,
+   "n_cal": 300,
+   "n_test": 19640,
+   "alpha": 0.05,
+   "nominal_cov": 0.95,
+   "sigma_hat_cal": 0.6430575458738979,
+   "z_star": 2.730923836312355,
+   "cov_mci": 0.8869653767820774,
+   "cov_mci_ci": [
+    0.8823319755600815,
+    0.891054136854737
+   ],
+   "cov_conf": 0.8166496945010183,
+   "cov_conf_ci": [
+    0.8106007829912178,
+    0.8213171683757032
+   ],
+   "width_mci": 3.512282360295107,
+   "width_conf": 2.7779923685528387,
+   "width_ratio_mci_over_conf": 1.264323977291841
+  },
+  {
+   "dataset": "california_housing",
+   "regime": "heavytail",
+   "n_train": 3500,
+   "n_cal": 1500,
+   "n_test": 15640,
+   "alpha": 0.2,
+   "nominal_cov": 0.8,
+   "sigma_hat_cal": 0.5476545074610127,
+   "z_star": 2.1802427622241587,
+   "cov_mci": 0.7996803069053708,
+   "cov_mci_ci": [
+    0.7932769223377736,
+    0.8055564792511505
+   ],
+   "cov_conf": 0.5241687979539642,
+   "cov_conf_ci": [
+    0.5160834516719254,
+    0.5320971867007672
+   ],
+   "width_mci": 2.388039552182619,
+   "width_conf": 1.228834081039845,
+   "width_ratio_mci_over_conf": 1.943337663748591
+  },
+  {
+   "dataset": "california_housing",
+   "regime": "heavytail",
+   "n_train": 3500,
+   "n_cal": 1500,
+   "n_test": 15640,
+   "alpha": 0.1,
+   "nominal_cov": 0.9,
+   "sigma_hat_cal": 0.6364205602623638,
+   "z_star": 2.468954447881879,
+   "cov_mci": 0.8523657289002557,
+   "cov_mci_ci": [
+    0.8459811542711533,
+    0.857225063938619
+   ],
+   "cov_conf": 0.6877877237851663,
+   "cov_conf_ci": [
+    0.6801790281329924,
+    0.6945089710065795
+   ],
+   "width_mci": 3.1425867459664807,
+   "width_conf": 2.0039317254105526,
+   "width_ratio_mci_over_conf": 1.5682104864738582
+  },
+  {
+   "dataset": "california_housing",
+   "regime": "heavytail",
+   "n_train": 3500,
+   "n_cal": 1500,
+   "n_test": 15640,
+   "alpha": 0.05,
+   "nominal_cov": 0.95,
+   "sigma_hat_cal": 0.6404211370022413,
+   "z_star": 2.730923836312355,
+   "cov_mci": 0.8883631713554987,
+   "cov_mci_ci": [
+    0.8834559669440833,
+    0.8934782608695652
+   ],
+   "cov_conf": 0.8080562659846547,
+   "cov_conf_ci": [
+    0.8022844324738426,
+    0.8139901293973284
+   ],
+   "width_mci": 3.4978826966353624,
+   "width_conf": 2.712037046390669,
+   "width_ratio_mci_over_conf": 1.2897621370218895
+  }
+ ],
+ "smoke": false
+}

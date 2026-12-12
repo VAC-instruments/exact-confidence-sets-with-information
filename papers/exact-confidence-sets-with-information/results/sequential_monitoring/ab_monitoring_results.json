@@ -1,0 +1,820 @@
+{
+ "mode": "full",
+ "work_fraction": 1.0,
+ "workers": 2,
+ "alpha": 0.05,
+ "p_control": 0.05,
+ "n_per_arm": 10000,
+ "look_every": 100,
+ "n_looks": 100,
+ "lifts": [
+  0.0,
+  0.005,
+  0.01,
+  0.02
+ ],
+ "reps": {
+  "bernoulli|0.0": 100000,
+  "bernoulli|0.005": 25000,
+  "bernoulli|0.01": 25000,
+  "bernoulli|0.02": 25000,
+  "gaussian|0.0": 1000000,
+  "gaussian|0.005": 250000,
+  "gaussian|0.01": 250000,
+  "gaussian|0.02": 250000
+ },
+ "seeds": {
+  "gaussian|0.0": [
+   257,
+   3150414475
+  ],
+  "bernoulli|0.0": [
+   257,
+   3148272126
+  ],
+  "gaussian|0.005": [
+   257,
+   334362724
+  ],
+  "gaussian|0.01": [
+   257,
+   4178408093
+  ],
+  "gaussian|0.02": [
+   257,
+   1610883879
+  ],
+  "bernoulli|0.005": [
+   257,
+   3016193528
+  ],
+  "bernoulli|0.01": [
+   257,
+   3647116925
+  ],
+  "bernoulli|0.02": [
+   257,
+   1080805319
+  ]
+ },
+ "boundaries": {
+  "z_star": 2.730923836312355,
+  "constant_2448": 2.4477468306808166,
+  "z_half": 1.959963984540054,
+  "fixed_tilt_eta_per_standardized_pair": 0.024477468306808164,
+  "fixed_tilt_boundary_first_last": [
+   15.190490931164211,
+   2.730923836312355
+  ],
+  "mixture_v0": 1.0,
+  "mixture_boundary_first_last": [
+   3.273018624234933,
+   3.8991569735746605
+  ],
+  "fixed_tilt_null_eta_per_discordant_pair": 0.07941539388827241
+ },
+ "display_names": {
+  "fixed_z_end": "fixed-horizon z test (one look at N)",
+  "constant_z_star": "constant boundary z_* (not anytime-valid)",
+  "constant_2448": "constant boundary 2.448 (banked run; not anytime-valid)",
+  "fixed_tilt": "Markov-threshold fiber, tilt fixed at N (Gaussian CGF)",
+  "gaussian_mixture": "Gaussian mixture, Markov threshold",
+  "kt_null_mixture": "Markov-threshold KT mixture, exact null law",
+  "fixed_tilt_null": "Markov-threshold fiber, tilt fixed at N, exact null law",
+  "hedged_capital": "hedged capital, anytime"
+ },
+ "cells": {
+  "bernoulli": {
+   "0.0": {
+    "fixed_z_end": {
+     "reject_rate": 0.04994,
+     "reject_rate_wilson95": [
+      0.048607159588103604,
+      0.051307416822794646
+     ],
+     "n_reject": 4994,
+     "n_reps": 100000,
+     "avg_detection": 10000.0,
+     "avg_detection_note": "mean over ALL replicates of the detection look, N for no detection (the banked run's definition)",
+     "median_detect_among_detected": 10000.0
+    },
+    "constant_z_star": {
+     "reject_rate": 0.07317,
+     "reject_rate_wilson95": [
+      0.07157230223101861,
+      0.07480048950666904
+     ],
+     "n_reject": 7317,
+     "n_reps": 100000,
+     "avg_detection": 9454.901,
+     "avg_detection_note": "mean over ALL replicates of the detection look, N for no detection (the banked run's definition)",
+     "median_detect_among_detected": 1500.0
+    },
+    "constant_2448": {
+     "reject_rate": 0.14202,
+     "reject_rate_wilson95": [
+      0.13987022642349306,
+      0.1441972758285919
+     ],
+     "n_reject": 14202,
+     "n_reps": 100000,
+     "avg_detection": 8921.572,
+     "avg_detection_note": "mean over ALL replicates of the detection look, N for no detection (the banked run's definition)",
+     "median_detect_among_detected": 1300.0
+    },
+    "fixed_tilt": {
+     "reject_rate": 0.02121,
+     "reject_rate_wilson95": [
+      0.02033519547719363,
+      0.022121588151153643
+     ],
+     "n_reject": 2121,
+     "n_reps": 100000,
+     "avg_detection": 9924.897,
+     "avg_detection_note": "mean over ALL replicates of the detection look, N for no detection (the banked run's definition)",
+     "median_detect_among_detected": 6500.0
+    },
+    "gaussian_mixture": {
+     "reject_rate": 0.00458,
+     "reject_rate_wilson95": [
+      0.004180117206601241,
+      0.005017944041870539
+     ],
+     "n_reject": 458,
+     "n_reps": 100000,
+     "avg_detection": 9962.573,
+     "avg_detection_note": "mean over ALL replicates of the detection look, N for no detection (the banked run's definition)",
+     "median_detect_among_detected": 800.0
+    },
+    "kt_null_mixture": {
+     "reject_rate": 0.01635,
+     "reject_rate_wilson95": [
+      0.015582365514106071,
+      0.017154791489695505
+     ],
+     "n_reject": 1635,
+     "n_reps": 100000,
+     "avg_detection": 9856.986,
+     "avg_detection_note": "mean over ALL replicates of the detection look, N for no detection (the banked run's definition)",
+     "median_detect_among_detected": 400.0
+    },
+    "fixed_tilt_null": {
+     "reject_rate": 0.02106,
+     "reject_rate_wilson95": [
+      0.020188295615786188,
+      0.021968499536494854
+     ],
+     "n_reject": 2106,
+     "n_reps": 100000,
+     "avg_detection": 9925.654,
+     "avg_detection_note": "mean over ALL replicates of the detection look, N for no detection (the banked run's definition)",
+     "median_detect_among_detected": 6500.0
+    },
+    "hedged_capital": {
+     "reject_rate": 0.02392,
+     "reject_rate_wilson95": [
+      0.02299108266759034,
+      0.02488549276168673
+     ],
+     "n_reject": 2392,
+     "n_reps": 100000,
+     "avg_detection": 9801.109,
+     "avg_detection_note": "mean over ALL replicates of the detection look, N for no detection (the banked run's definition)",
+     "median_detect_among_detected": 700.0
+    }
+   },
+   "0.005": {
+    "fixed_z_end": {
+     "reject_rate": 0.35636,
+     "reject_rate_wilson95": [
+      0.3504457971906936,
+      0.36231833899901267
+     ],
+     "n_reject": 8909,
+     "n_reps": 25000,
+     "avg_detection": 10000.0,
+     "avg_detection_note": "mean over ALL replicates of the detection look, N for no detection (the banked run's definition)",
+     "median_detect_among_detected": 10000.0
+    },
+    "constant_z_star": {
+     "reject_rate": 0.26752,
+     "reject_rate_wilson95": [
+      0.26206878046303855,
+      0.27304265354825974
+     ],
+     "n_reject": 6688,
+     "n_reps": 25000,
+     "avg_detection": 8557.884,
+     "avg_detection_note": "mean over ALL replicates of the detection look, N for no detection (the banked run's definition)",
+     "median_detect_among_detected": 4500.0
+    },
+    "constant_2448": {
+     "reject_rate": 0.38816,
+     "reject_rate_wilson95": [
+      0.38213671152516504,
+      0.3942176534947232
+     ],
+     "n_reject": 9704,
+     "n_reps": 25000,
+     "avg_detection": 7718.556,
+     "avg_detection_note": "mean over ALL replicates of the detection look, N for no detection (the banked run's definition)",
+     "median_detect_among_detected": 3700.0
+    },
+    "fixed_tilt": {
+     "reject_rate": 0.20096,
+     "reject_rate_wilson95": [
+      0.19603884900854518,
+      0.20597303686008286
+     ],
+     "n_reject": 5024,
+     "n_reps": 25000,
+     "avg_detection": 9349.8,
+     "avg_detection_note": "mean over ALL replicates of the detection look, N for no detection (the banked run's definition)",
+     "median_detect_among_detected": 6900.0
+    },
+    "gaussian_mixture": {
+     "reject_rate": 0.03336,
+     "reject_rate_wilson95": [
+      0.031204717407155885,
+      0.0356586668281858
+     ],
+     "n_reject": 834,
+     "n_reps": 25000,
+     "avg_detection": 9841.088,
+     "avg_detection_note": "mean over ALL replicates of the detection look, N for no detection (the banked run's definition)",
+     "median_detect_among_detected": 5600.0
+    },
+    "kt_null_mixture": {
+     "reject_rate": 0.06436,
+     "reject_rate_wilson95": [
+      0.06138455792204621,
+      0.0674693009590704
+     ],
+     "n_reject": 1609,
+     "n_reps": 25000,
+     "avg_detection": 9639.004,
+     "avg_detection_note": "mean over ALL replicates of the detection look, N for no detection (the banked run's definition)",
+     "median_detect_among_detected": 4300.0
+    },
+    "fixed_tilt_null": {
+     "reject_rate": 0.2048,
+     "reject_rate_wilson95": [
+      0.1998430990343431,
+      0.20984760691943902
+     ],
+     "n_reject": 5120,
+     "n_reps": 25000,
+     "avg_detection": 9326.5,
+     "avg_detection_note": "mean over ALL replicates of the detection look, N for no detection (the banked run's definition)",
+     "median_detect_among_detected": 6800.0
+    },
+    "hedged_capital": {
+     "reject_rate": 0.07408,
+     "reject_rate_wilson95": [
+      0.0708985268187894,
+      0.07739234540287339
+     ],
+     "n_reject": 1852,
+     "n_reps": 25000,
+     "avg_detection": 9550.18,
+     "avg_detection_note": "mean over ALL replicates of the detection look, N for no detection (the banked run's definition)",
+     "median_detect_among_detected": 3300.0
+    }
+   },
+   "0.01": {
+    "fixed_z_end": {
+     "reject_rate": 0.8696,
+     "reject_rate_wilson95": [
+      0.8653689184077605,
+      0.8737175147883174
+     ],
+     "n_reject": 21740,
+     "n_reps": 25000,
+     "avg_detection": 10000.0,
+     "avg_detection_note": "mean over ALL replicates of the detection look, N for no detection (the banked run's definition)",
+     "median_detect_among_detected": 10000.0
+    },
+    "constant_z_star": {
+     "reject_rate": 0.75704,
+     "reject_rate_wilson95": [
+      0.7516845276344342,
+      0.7623164918155655
+     ],
+     "n_reject": 18926,
+     "n_reps": 25000,
+     "avg_detection": 5872.808,
+     "avg_detection_note": "mean over ALL replicates of the detection look, N for no detection (the banked run's definition)",
+     "median_detect_among_detected": 4300.0
+    },
+    "constant_2448": {
+     "reject_rate": 0.84304,
+     "reject_rate_wilson95": [
+      0.8384781648679264,
+      0.8474964294058359
+     ],
+     "n_reject": 21076,
+     "n_reps": 25000,
+     "avg_detection": 4868.464,
+     "avg_detection_note": "mean over ALL replicates of the detection look, N for no detection (the banked run's definition)",
+     "median_detect_among_detected": 3500.0
+    },
+    "fixed_tilt": {
+     "reject_rate": 0.72172,
+     "reject_rate_wilson95": [
+      0.7161310103831445,
+      0.7272408618252819
+     ],
+     "n_reject": 18043,
+     "n_reps": 25000,
+     "avg_detection": 7114.664,
+     "avg_detection_note": "mean over ALL replicates of the detection look, N for no detection (the banked run's definition)",
+     "median_detect_among_detected": 5900.0
+    },
+    "gaussian_mixture": {
+     "reject_rate": 0.30436,
+     "reject_rate_wilson95": [
+      0.29868661792342593,
+      0.3100934962798192
+     ],
+     "n_reject": 7609,
+     "n_reps": 25000,
+     "avg_detection": 8838.496,
+     "avg_detection_note": "mean over ALL replicates of the detection look, N for no detection (the banked run's definition)",
+     "median_detect_among_detected": 6600.0
+    },
+    "kt_null_mixture": {
+     "reject_rate": 0.40604,
+     "reject_rate_wilson95": [
+      0.39996735631541236,
+      0.4121415147259745
+     ],
+     "n_reject": 10151,
+     "n_reps": 25000,
+     "avg_detection": 8263.324,
+     "avg_detection_note": "mean over ALL replicates of the detection look, N for no detection (the banked run's definition)",
+     "median_detect_among_detected": 6000.0
+    },
+    "fixed_tilt_null": {
+     "reject_rate": 0.72832,
+     "reject_rate_wilson95": [
+      0.7227712179043172,
+      0.7337986263254677
+     ],
+     "n_reject": 18208,
+     "n_reps": 25000,
+     "avg_detection": 7004.476,
+     "avg_detection_note": "mean over ALL replicates of the detection look, N for no detection (the banked run's definition)",
+     "median_detect_among_detected": 5800.0
+    },
+    "hedged_capital": {
+     "reject_rate": 0.29896,
+     "reject_rate_wilson95": [
+      0.29331636716074144,
+      0.30466540629775574
+     ],
+     "n_reject": 7474,
+     "n_reps": 25000,
+     "avg_detection": 8466.524,
+     "avg_detection_note": "mean over ALL replicates of the detection look, N for no detection (the banked run's definition)",
+     "median_detect_among_detected": 4900.0
+    }
+   },
+   "0.02": {
+    "fixed_z_end": {
+     "reject_rate": 1.0,
+     "reject_rate_wilson95": [
+      0.9998463652544343,
+      1.0000000000000002
+     ],
+     "n_reject": 25000,
+     "n_reps": 25000,
+     "avg_detection": 10000.0,
+     "avg_detection_note": "mean over ALL replicates of the detection look, N for no detection (the banked run's definition)",
+     "median_detect_among_detected": 10000.0
+    },
+    "constant_z_star": {
+     "reject_rate": 0.9998,
+     "reject_rate_wilson95": [
+      0.9995318576834853,
+      0.9999145690248472
+     ],
+     "n_reject": 24995,
+     "n_reps": 25000,
+     "avg_detection": 2044.644,
+     "avg_detection_note": "mean over ALL replicates of the detection look, N for no detection (the banked run's definition)",
+     "median_detect_among_detected": 1700.0
+    },
+    "constant_2448": {
+     "reject_rate": 1.0,
+     "reject_rate_wilson95": [
+      0.9998463652544343,
+      1.0000000000000002
+     ],
+     "n_reject": 25000,
+     "n_reps": 25000,
+     "avg_detection": 1644.752,
+     "avg_detection_note": "mean over ALL replicates of the detection look, N for no detection (the banked run's definition)",
+     "median_detect_among_detected": 1300.0
+    },
+    "fixed_tilt": {
+     "reject_rate": 0.99976,
+     "reject_rate_wilson95": [
+      0.9994764376463318,
+      0.9998900013527805
+     ],
+     "n_reject": 24994,
+     "n_reps": 25000,
+     "avg_detection": 3319.208,
+     "avg_detection_note": "mean over ALL replicates of the detection look, N for no detection (the banked run's definition)",
+     "median_detect_among_detected": 3100.0
+    },
+    "gaussian_mixture": {
+     "reject_rate": 0.9888,
+     "reject_rate_wilson95": [
+      0.9874183518767066,
+      0.9900314547960284
+     ],
+     "n_reject": 24720,
+     "n_reps": 25000,
+     "avg_detection": 3841.46,
+     "avg_detection_note": "mean over ALL replicates of the detection look, N for no detection (the banked run's definition)",
+     "median_detect_among_detected": 3500.0
+    },
+    "kt_null_mixture": {
+     "reject_rate": 0.99356,
+     "reject_rate_wilson95": [
+      0.9924897949155015,
+      0.9944785491544557
+     ],
+     "n_reject": 24839,
+     "n_reps": 25000,
+     "avg_detection": 3289.66,
+     "avg_detection_note": "mean over ALL replicates of the detection look, N for no detection (the banked run's definition)",
+     "median_detect_among_detected": 3000.0
+    },
+    "fixed_tilt_null": {
+     "reject_rate": 0.9998,
+     "reject_rate_wilson95": [
+      0.9995318576834853,
+      0.9999145690248472
+     ],
+     "n_reject": 24995,
+     "n_reps": 25000,
+     "avg_detection": 3133.168,
+     "avg_detection_note": "mean over ALL replicates of the detection look, N for no detection (the banked run's definition)",
+     "median_detect_among_detected": 2900.0
+    },
+    "hedged_capital": {
+     "reject_rate": 0.91528,
+     "reject_rate_wilson95": [
+      0.911764054852074,
+      0.9186683422736489
+     ],
+     "n_reject": 22882,
+     "n_reps": 25000,
+     "avg_detection": 4181.76,
+     "avg_detection_note": "mean over ALL replicates of the detection look, N for no detection (the banked run's definition)",
+     "median_detect_among_detected": 3200.0
+    }
+   }
+  },
+  "gaussian": {
+   "0.0": {
+    "fixed_z_end": {
+     "reject_rate": 0.049823,
+     "reject_rate_wilson95": [
+      0.04939827942505008,
+      0.05025117923447867
+     ],
+     "n_reject": 49823,
+     "n_reps": 1000000,
+     "avg_detection": 10000.0,
+     "avg_detection_note": "mean over ALL replicates of the detection look, N for no detection (the banked run's definition)",
+     "median_detect_among_detected": 10000.0
+    },
+    "constant_z_star": {
+     "reject_rate": 0.072735,
+     "reject_rate_wilson95": [
+      0.0722276350001054,
+      0.07324564762909054
+     ],
+     "n_reject": 72735,
+     "n_reps": 1000000,
+     "avg_detection": 9456.1917,
+     "avg_detection_note": "mean over ALL replicates of the detection look, N for no detection (the banked run's definition)",
+     "median_detect_among_detected": 1400.0
+    },
+    "constant_2448": {
+     "reject_rate": 0.143627,
+     "reject_rate_wilson95": [
+      0.14294098779327022,
+      0.14431575018062065
+     ],
+     "n_reject": 143627,
+     "n_reps": 1000000,
+     "avg_detection": 8908.6774,
+     "avg_detection_note": "mean over ALL replicates of the detection look, N for no detection (the banked run's definition)",
+     "median_detect_among_detected": 1300.0
+    },
+    "fixed_tilt": {
+     "reject_rate": 0.020982,
+     "reject_rate_wilson95": [
+      0.020702924846349207,
+      0.021264755395356043
+     ],
+     "n_reject": 20982,
+     "n_reps": 1000000,
+     "avg_detection": 9925.1752,
+     "avg_detection_note": "mean over ALL replicates of the detection look, N for no detection (the banked run's definition)",
+     "median_detect_among_detected": 6400.0
+    },
+    "gaussian_mixture": {
+     "reject_rate": 0.005213,
+     "reject_rate_wilson95": [
+      0.0050737459308376745,
+      0.0053560554623304606
+     ],
+     "n_reject": 5213,
+     "n_reps": 1000000,
+     "avg_detection": 9955.1688,
+     "avg_detection_note": "mean over ALL replicates of the detection look, N for no detection (the banked run's definition)",
+     "median_detect_among_detected": 500.0
+    }
+   },
+   "0.005": {
+    "fixed_z_end": {
+     "reject_rate": 0.369256,
+     "reject_rate_wilson95": [
+      0.3673662520047694,
+      0.3711497659150282
+     ],
+     "n_reject": 92314,
+     "n_reps": 250000,
+     "avg_detection": 10000.0,
+     "avg_detection_note": "mean over ALL replicates of the detection look, N for no detection (the banked run's definition)",
+     "median_detect_among_detected": 10000.0
+    },
+    "constant_z_star": {
+     "reject_rate": 0.275276,
+     "reject_rate_wilson95": [
+      0.2735286145065722,
+      0.2770302915312469
+     ],
+     "n_reject": 68819,
+     "n_reps": 250000,
+     "avg_detection": 8521.9504,
+     "avg_detection_note": "mean over ALL replicates of the detection look, N for no detection (the banked run's definition)",
+     "median_detect_among_detected": 4500.0
+    },
+    "constant_2448": {
+     "reject_rate": 0.39902,
+     "reject_rate_wilson95": [
+      0.39710198922131296,
+      0.4009411140150968
+     ],
+     "n_reject": 99755,
+     "n_reps": 250000,
+     "avg_detection": 7655.7392,
+     "avg_detection_note": "mean over ALL replicates of the detection look, N for no detection (the banked run's definition)",
+     "median_detect_among_detected": 3700.0
+    },
+    "fixed_tilt": {
+     "reject_rate": 0.2098,
+     "reject_rate_wilson95": [
+      0.20820840466079038,
+      0.21140051353297218
+     ],
+     "n_reject": 52450,
+     "n_reps": 250000,
+     "avg_detection": 9310.7516,
+     "avg_detection_note": "mean over ALL replicates of the detection look, N for no detection (the banked run's definition)",
+     "median_detect_among_detected": 6800.0
+    },
+    "gaussian_mixture": {
+     "reject_rate": 0.036492,
+     "reject_rate_wilson95": [
+      0.035764064038118784,
+      0.03723418011816835
+     ],
+     "n_reject": 9123,
+     "n_reps": 250000,
+     "avg_detection": 9822.3052,
+     "avg_detection_note": "mean over ALL replicates of the detection look, N for no detection (the banked run's definition)",
+     "median_detect_among_detected": 5400.0
+    }
+   },
+   "0.01": {
+    "fixed_z_end": {
+     "reject_rate": 0.899996,
+     "reject_rate_wilson95": [
+      0.8988138474990388,
+      0.901165860144544
+     ],
+     "n_reject": 224999,
+     "n_reps": 250000,
+     "avg_detection": 10000.0,
+     "avg_detection_note": "mean over ALL replicates of the detection look, N for no detection (the banked run's definition)",
+     "median_detect_among_detected": 10000.0
+    },
+    "constant_z_star": {
+     "reject_rate": 0.80036,
+     "reject_rate_wilson95": [
+      0.7987884782158662,
+      0.8019222913613958
+     ],
+     "n_reject": 200090,
+     "n_reps": 250000,
+     "avg_detection": 5558.8872,
+     "avg_detection_note": "mean over ALL replicates of the detection look, N for no detection (the banked run's definition)",
+     "median_detect_among_detected": 4200.0
+    },
+    "constant_2448": {
+     "reject_rate": 0.877208,
+     "reject_rate_wilson95": [
+      0.8759156871016727,
+      0.8784887208444582
+     ],
+     "n_reject": 219302,
+     "n_reps": 250000,
+     "avg_detection": 4555.2124,
+     "avg_detection_note": "mean over ALL replicates of the detection look, N for no detection (the banked run's definition)",
+     "median_detect_among_detected": 3300.0
+    },
+    "fixed_tilt": {
+     "reject_rate": 0.770016,
+     "reject_rate_wilson95": [
+      0.7683622656200692,
+      0.7716614364646759
+     ],
+     "n_reject": 192504,
+     "n_reps": 250000,
+     "avg_detection": 6826.0968,
+     "avg_detection_note": "mean over ALL replicates of the detection look, N for no detection (the banked run's definition)",
+     "median_detect_among_detected": 5700.0
+    },
+    "gaussian_mixture": {
+     "reject_rate": 0.358956,
+     "reject_rate_wilson95": [
+      0.35707781344824713,
+      0.3608385210028936
+     ],
+     "n_reject": 89739,
+     "n_reps": 250000,
+     "avg_detection": 8602.8916,
+     "avg_detection_note": "mean over ALL replicates of the detection look, N for no detection (the banked run's definition)",
+     "median_detect_among_detected": 6500.0
+    }
+   },
+   "0.02": {
+    "fixed_z_end": {
+     "reject_rate": 1.0,
+     "reject_rate_wilson95": [
+      0.9999846344008224,
+      1.0
+     ],
+     "n_reject": 250000,
+     "n_reps": 250000,
+     "avg_detection": 10000.0,
+     "avg_detection_note": "mean over ALL replicates of the detection look, N for no detection (the banked run's definition)",
+     "median_detect_among_detected": 10000.0
+    },
+    "constant_z_star": {
+     "reject_rate": 0.999984,
+     "reject_rate_wilson95": [
+      0.9999588569970913,
+      0.9999937778954303
+     ],
+     "n_reject": 249996,
+     "n_reps": 250000,
+     "avg_detection": 1749.1304,
+     "avg_detection_note": "mean over ALL replicates of the detection look, N for no detection (the banked run's definition)",
+     "median_detect_among_detected": 1500.0
+    },
+    "constant_2448": {
+     "reject_rate": 1.0,
+     "reject_rate_wilson95": [
+      0.9999846344008224,
+      1.0
+     ],
+     "n_reject": 250000,
+     "n_reps": 250000,
+     "avg_detection": 1412.388,
+     "avg_detection_note": "mean over ALL replicates of the detection look, N for no detection (the banked run's definition)",
+     "median_detect_among_detected": 1200.0
+    },
+    "fixed_tilt": {
+     "reject_rate": 0.99998,
+     "reject_rate_wilson95": [
+      0.9999531778492912,
+      0.9999914571661551
+     ],
+     "n_reject": 249995,
+     "n_reps": 250000,
+     "avg_detection": 2997.9456,
+     "avg_detection_note": "mean over ALL replicates of the detection look, N for no detection (the banked run's definition)",
+     "median_detect_among_detected": 2800.0
+    },
+    "gaussian_mixture": {
+     "reject_rate": 0.997308,
+     "reject_rate_wilson95": [
+      0.9970971069173458,
+      0.9975036102118626
+     ],
+     "n_reject": 249327,
+     "n_reps": 250000,
+     "avg_detection": 3242.7264,
+     "avg_detection_note": "mean over ALL replicates of the detection look, N for no detection (the banked run's definition)",
+     "median_detect_among_detected": 3000.0
+    }
+   }
+  }
+ },
+ "task_wall_s": {
+  "gaussian|0.0": 4.52,
+  "bernoulli|0.0": 118.08,
+  "gaussian|0.005": 1.1,
+  "gaussian|0.01": 1.09,
+  "gaussian|0.02": 1.08,
+  "bernoulli|0.005": 29.0,
+  "bernoulli|0.01": 29.86,
+  "bernoulli|0.02": 29.87
+ },
+ "elapsed_seconds": 118.25966310501099,
+ "provenance": {
+  "harness_sha256": "0939d6df0a0ce7df825e4bd86942042e606b0e5c62ba64334fb53c7f4271d99a",
+  "library_sha256": "4263eed5b6a2520eeea00d8501f6eae075fbec01187b57e9240fb9ef48e4c99a",
+  "python": "3.12.1",
+  "numpy": "2.4.4",
+  "scipy": "1.17.1"
+ },
+ "legacy_reproduction": {
+  "compared": true,
+  "numeric_leaves_compared": 20,
+  "numeric_leaves_identical": 20,
+  "numeric_leaves_changed": 0,
+  "changed": [],
+  "by_lift": {
+   "delta=0.0": {
+    "reproduced_at_banked_2448": {
+     "power_fixed": 0.074,
+     "power_bellman": 0.158,
+     "power_betting": 0.118,
+     "avg_detection_bellman": 8864.2,
+     "avg_detection_betting": 9139.8
+    },
+    "same_draws_at_current_z_star": {
+     "power": 0.078,
+     "avg_detection": 9436.6,
+     "power_x1p05": 0.06,
+     "avg_detection_x1p05": 9594.2
+    }
+   },
+   "delta=0.005": {
+    "reproduced_at_banked_2448": {
+     "power_fixed": 0.354,
+     "power_bellman": 0.38,
+     "power_betting": 0.328,
+     "avg_detection_bellman": 7800.4,
+     "avg_detection_betting": 8117.4
+    },
+    "same_draws_at_current_z_star": {
+     "power": 0.258,
+     "avg_detection": 8550.4,
+     "power_x1p05": 0.21,
+     "avg_detection_x1p05": 8863.4
+    }
+   },
+   "delta=0.01": {
+    "reproduced_at_banked_2448": {
+     "power_fixed": 0.89,
+     "power_bellman": 0.842,
+     "power_betting": 0.808,
+     "avg_detection_bellman": 5084.6,
+     "avg_detection_betting": 5484.2
+    },
+    "same_draws_at_current_z_star": {
+     "power": 0.752,
+     "avg_detection": 5977.8,
+     "power_x1p05": 0.69,
+     "avg_detection_x1p05": 6411.0
+    }
+   },
+   "delta=0.02": {
+    "reproduced_at_banked_2448": {
+     "power_fixed": 1.0,
+     "power_bellman": 1.0,
+     "power_betting": 1.0,
+     "avg_detection_bellman": 1670.2,
+     "avg_detection_betting": 1866.0
+    },
+    "same_draws_at_current_z_star": {
+     "power": 1.0,
+     "avg_detection": 2126.2,
+     "power_x1p05": 1.0,
+     "avg_detection_x1p05": 2366.0
+    }
+   }
+  },
+  "note": "the banked 'Bellman CS' is the constant 2.448 on the plug-in z; its 'Betting CS' is 1.05 x 2.448. Both are re-evaluated on the banked draws."
+ }
+}

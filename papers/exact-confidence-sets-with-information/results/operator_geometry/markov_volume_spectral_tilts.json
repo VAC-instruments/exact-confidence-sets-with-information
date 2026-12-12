@@ -1,0 +1,1705 @@
+{
+ "samples_per_tilt": 200000,
+ "cells": {
+  "vol-breast_cancer-d8-n10": {
+   "tilts": [
+    {
+     "tilt_index": 0,
+     "tilt": 2.4709179183781e-06,
+     "log10_ratio": 137.37489945305688,
+     "ci95_poisson_bootstrap": [
+      137.36170809151747,
+      137.38770682563515
+     ],
+     "kish_ess_fiber": 7908.443297204236,
+     "kish_ess_ref": 2111.34420567889,
+     "resolved": true
+    },
+    {
+     "tilt_index": 1,
+     "tilt": 1.016930271270479e-05,
+     "log10_ratio": 115.24943290122272,
+     "ci95_poisson_bootstrap": [
+      115.23501153691305,
+      115.26512053679019
+     ],
+     "kish_ess_fiber": 7906.278238555013,
+     "kish_ess_ref": 2060.6936251330626,
+     "resolved": true
+    },
+    {
+     "tilt_index": 2,
+     "tilt": 4.185275313819651e-05,
+     "log10_ratio": 93.13575299596928,
+     "ci95_poisson_bootstrap": [
+      93.11993946670783,
+      93.14913902053867
+     ],
+     "kish_ess_fiber": 8217.767963967806,
+     "kish_ess_ref": 2248.180472573612,
+     "resolved": true
+    },
+    {
+     "tilt_index": 3,
+     "tilt": 0.00017224907102612167,
+     "log10_ratio": 71.02170096582705,
+     "ci95_poisson_bootstrap": [
+      71.00733577097348,
+      71.03699738304216
+     ],
+     "kish_ess_fiber": 8145.294749278475,
+     "kish_ess_ref": 2072.8901033300403,
+     "resolved": true
+    },
+    {
+     "tilt_index": 4,
+     "tilt": 0.0007089077837100298,
+     "log10_ratio": 48.905387396724194,
+     "ci95_poisson_bootstrap": [
+      48.89296950739571,
+      48.917994716593036
+     ],
+     "kish_ess_fiber": 8081.701704375123,
+     "kish_ess_ref": 2226.5978381247355,
+     "resolved": true
+    },
+    {
+     "tilt_index": 5,
+     "tilt": 0.0029175788456267163,
+     "log10_ratio": 26.798881737680308,
+     "ci95_poisson_bootstrap": [
+      26.78389457118267,
+      26.812072803205865
+     ],
+     "kish_ess_fiber": 7793.135009700782,
+     "kish_ess_ref": 1996.7566032958664,
+     "resolved": true
+    },
+    {
+     "tilt_index": 6,
+     "tilt": 0.012007579146472417,
+     "log10_ratio": 7.220523103431491,
+     "ci95_poisson_bootstrap": [
+      7.199872980207552,
+      7.2404224811798965
+     ],
+     "kish_ess_fiber": 6338.745662964521,
+     "kish_ess_ref": 2132.2317243879424,
+     "resolved": true
+    },
+    {
+     "tilt_index": 7,
+     "tilt": 0.049418358367562004,
+     "log10_ratio": 25.103409984895755,
+     "ci95_poisson_bootstrap": [
+      24.99629625149355,
+      25.20826013901751
+     ],
+     "kish_ess_fiber": 49.60546637330987,
+     "kish_ess_ref": 2222.8949040100697,
+     "resolved": true
+    }
+   ]
+  },
+  "vol-breast_cancer-d8-n50": {
+   "tilts": [
+    {
+     "tilt_index": 0,
+     "tilt": 1.1050280864631416e-06,
+     "log10_ratio": 143.28262922675674,
+     "ci95_poisson_bootstrap": [
+      143.26797211859105,
+      143.29514823598794
+     ],
+     "kish_ess_fiber": 7971.0282266657005,
+     "kish_ess_ref": 2082.4901787889135,
+     "resolved": true
+    },
+    {
+     "tilt_index": 1,
+     "tilt": 4.547850429876184e-06,
+     "log10_ratio": 121.1768950882146,
+     "ci95_poisson_bootstrap": [
+      121.16394693012712,
+      121.1894898506973
+     ],
+     "kish_ess_fiber": 7993.26339400508,
+     "kish_ess_ref": 2265.77429168566,
+     "resolved": true
+    },
+    {
+     "tilt_index": 2,
+     "tilt": 1.8717120212505004e-05,
+     "log10_ratio": 99.05175650585304,
+     "ci95_poisson_bootstrap": [
+      99.03589166864755,
+      99.06420534705295
+     ],
+     "kish_ess_fiber": 8075.982591093032,
+     "kish_ess_ref": 2124.049853031481,
+     "resolved": true
+    },
+    {
+     "tilt_index": 3,
+     "tilt": 7.703212637511949e-05,
+     "log10_ratio": 76.91644915600473,
+     "ci95_poisson_bootstrap": [
+      76.89799312079883,
+      76.93197714272776
+     ],
+     "kish_ess_fiber": 8091.877981025105,
+     "kish_ess_ref": 2038.6820109884927,
+     "resolved": true
+    },
+    {
+     "tilt_index": 4,
+     "tilt": 0.00031703319883086886,
+     "log10_ratio": 54.81003444790248,
+     "ci95_poisson_bootstrap": [
+      54.79749843527427,
+      54.82325123238233
+     ],
+     "kish_ess_fiber": 8107.879931100224,
+     "kish_ess_ref": 2274.460353201804,
+     "resolved": true
+    },
+    {
+     "tilt_index": 5,
+     "tilt": 0.0013047809257073404,
+     "log10_ratio": 32.7195544776749,
+     "ci95_poisson_bootstrap": [
+      32.705161603773405,
+      32.736458439866546
+     ],
+     "kish_ess_fiber": 8084.135373951571,
+     "kish_ess_ref": 2091.0731209082883,
+     "resolved": true
+    },
+    {
+     "tilt_index": 6,
+     "tilt": 0.005369952643344244,
+     "log10_ratio": 11.457807311211711,
+     "ci95_poisson_bootstrap": [
+      11.443224928439085,
+      11.473972470751958
+     ],
+     "kish_ess_fiber": 7711.719608242978,
+     "kish_ess_ref": 2119.811732430204,
+     "resolved": true
+    },
+    {
+     "tilt_index": 7,
+     "tilt": 0.022100561729262832,
+     "log10_ratio": 32.27667995050555,
+     "ci95_poisson_bootstrap": [
+      32.15739553781668,
+      32.407045983904574
+     ],
+     "kish_ess_fiber": 47.191222962430686,
+     "kish_ess_ref": 2002.5704778169056,
+     "resolved": true
+    }
+   ]
+  },
+  "vol-california_housing-d5-n10": {
+   "tilts": [
+    {
+     "tilt_index": 0,
+     "tilt": 1.3088218478142103e-05,
+     "log10_ratio": 58.63476239698808,
+     "ci95_poisson_bootstrap": [
+      58.63215406469487,
+      58.6376004802142
+     ],
+     "kish_ess_fiber": 41590.02748532024,
+     "kish_ess_ref": 23109.44085213085,
+     "resolved": true
+    },
+    {
+     "tilt_index": 1,
+     "tilt": 5.386583450801491e-05,
+     "log10_ratio": 49.41282944387017,
+     "ci95_poisson_bootstrap": [
+      49.41031898132502,
+      49.415566160787655
+     ],
+     "kish_ess_fiber": 41453.793698142654,
+     "kish_ess_ref": 23077.37768936393,
+     "resolved": true
+    },
+    {
+     "tilt_index": 2,
+     "tilt": 0.00022169007432833805,
+     "log10_ratio": 40.198263370644156,
+     "ci95_poisson_bootstrap": [
+      40.1954628286846,
+      40.20052582935889
+     ],
+     "kish_ess_fiber": 41290.122202311955,
+     "kish_ess_ref": 23169.803107932785,
+     "resolved": true
+    },
+    {
+     "tilt_index": 3,
+     "tilt": 0.0009123870353923766,
+     "log10_ratio": 30.98042636573911,
+     "ci95_poisson_bootstrap": [
+      30.977181861068438,
+      30.98324220015786
+     ],
+     "kish_ess_fiber": 41626.35972306475,
+     "kish_ess_ref": 23150.95135655673,
+     "resolved": true
+    },
+    {
+     "tilt_index": 4,
+     "tilt": 0.00375501747145961,
+     "log10_ratio": 21.769096712521847,
+     "ci95_poisson_bootstrap": [
+      21.76614503643672,
+      21.772107811852376
+     ],
+     "kish_ess_fiber": 41433.835908705805,
+     "kish_ess_ref": 23054.674901880728,
+     "resolved": true
+    },
+    {
+     "tilt_index": 5,
+     "tilt": 0.015454139158063639,
+     "log10_ratio": 12.577865522131757,
+     "ci95_poisson_bootstrap": [
+      12.575297717641739,
+      12.58094584533063
+     ],
+     "kish_ess_fiber": 41435.29287059423,
+     "kish_ess_ref": 23034.598564906257,
+     "resolved": true
+    },
+    {
+     "tilt_index": 6,
+     "tilt": 0.06360301088664724,
+     "log10_ratio": 11.75238036056612,
+     "ci95_poisson_bootstrap": [
+      11.738875154868696,
+      11.765496034121503
+     ],
+     "kish_ess_fiber": 4737.819501052868,
+     "kish_ess_ref": 23033.497963018184,
+     "resolved": true
+    },
+    {
+     "tilt_index": 7,
+     "tilt": 0.26176436956284205,
+     "log10_ratio": 17.408884331231498,
+     "ci95_poisson_bootstrap": [
+      17.389883738663737,
+      17.428690568057757
+     ],
+     "kish_ess_fiber": 1640.7279445887366,
+     "kish_ess_ref": 23053.445259718763,
+     "resolved": true
+    }
+   ]
+  },
+  "vol-california_housing-d5-n50": {
+   "tilts": [
+    {
+     "tilt_index": 0,
+     "tilt": 5.853229244298918e-06,
+     "log10_ratio": 57.34779735334709,
+     "ci95_poisson_bootstrap": [
+      57.344925129713715,
+      57.35108451479021
+     ],
+     "kish_ess_fiber": 41346.975537908715,
+     "kish_ess_ref": 22883.375491508617,
+     "resolved": true
+    },
+    {
+     "tilt_index": 1,
+     "tilt": 2.4089533524935056e-05,
+     "log10_ratio": 48.13078195168192,
+     "ci95_poisson_bootstrap": [
+      48.1276581082556,
+      48.133820919345055
+     ],
+     "kish_ess_fiber": 41634.033477271056,
+     "kish_ess_ref": 23311.52877667821,
+     "resolved": true
+    },
+    {
+     "tilt_index": 2,
+     "tilt": 9.914281522702898e-05,
+     "log10_ratio": 38.9127323320821,
+     "ci95_poisson_bootstrap": [
+      38.91000734004557,
+      38.91540591156414
+     ],
+     "kish_ess_fiber": 41608.26353219948,
+     "kish_ess_ref": 23221.205865760516,
+     "resolved": true
+    },
+    {
+     "tilt_index": 3,
+     "tilt": 0.0004080318865853721,
+     "log10_ratio": 29.700727731798654,
+     "ci95_poisson_bootstrap": [
+      29.697911566479945,
+      29.703633037025135
+     ],
+     "kish_ess_fiber": 41689.32652014723,
+     "kish_ess_ref": 23501.82583184646,
+     "resolved": true
+    },
+    {
+     "tilt_index": 4,
+     "tilt": 0.0016792948645766128,
+     "log10_ratio": 20.482904020135216,
+     "ci95_poisson_bootstrap": [
+      20.480115136291058,
+      20.48610660859885
+     ],
+     "kish_ess_fiber": 41298.83237270953,
+     "kish_ess_ref": 23016.57846648438,
+     "resolved": true
+    },
+    {
+     "tilt_index": 5,
+     "tilt": 0.006911301138234333,
+     "log10_ratio": 11.290458503485533,
+     "ci95_poisson_bootstrap": [
+      11.287347218948407,
+      11.293292827882537
+     ],
+     "kish_ess_fiber": 41358.680929700735,
+     "kish_ess_ref": 23177.629501304174,
+     "resolved": true
+    },
+    {
+     "tilt_index": 6,
+     "tilt": 0.02844413118324048,
+     "log10_ratio": 3.491929545913367,
+     "ci95_poisson_bootstrap": [
+      3.4868561915580383,
+      3.497406836536278
+     ],
+     "kish_ess_fiber": 33377.75840268317,
+     "kish_ess_ref": 23175.508891121925,
+     "resolved": true
+    },
+    {
+     "tilt_index": 7,
+     "tilt": 0.11706458488597835,
+     "log10_ratio": 19.167198685820892,
+     "ci95_poisson_bootstrap": [
+      19.14818481513775,
+      19.18652492107005
+     ],
+     "kish_ess_fiber": 1647.121499057706,
+     "kish_ess_ref": 22899.442620245176,
+     "resolved": true
+    }
+   ]
+  },
+  "vol-california_housing-d8-n10": {
+   "tilts": [
+    {
+     "tilt_index": 0,
+     "tilt": 1.2673740372214771e-05,
+     "log10_ratio": 138.42095515477894,
+     "ci95_poisson_bootstrap": [
+      138.40425892382964,
+      138.4359594473774
+     ],
+     "kish_ess_fiber": 7871.573171024758,
+     "kish_ess_ref": 2225.789419595795,
+     "resolved": true
+    },
+    {
+     "tilt_index": 1,
+     "tilt": 5.216000960156466e-05,
+     "log10_ratio": 116.29888362482707,
+     "ci95_poisson_bootstrap": [
+      116.28496185005214,
+      116.31333405195771
+     ],
+     "kish_ess_fiber": 7769.834094738133,
+     "kish_ess_ref": 2146.1147172107208,
+     "resolved": true
+    },
+    {
+     "tilt_index": 2,
+     "tilt": 0.00021466958622570192,
+     "log10_ratio": 94.17342541566988,
+     "ci95_poisson_bootstrap": [
+      94.15970055024094,
+      94.18815544296984
+     ],
+     "kish_ess_fiber": 8004.469066143152,
+     "kish_ess_ref": 2116.3437507109397,
+     "resolved": true
+    },
+    {
+     "tilt_index": 3,
+     "tilt": 0.000883493534650955,
+     "log10_ratio": 72.06774094385034,
+     "ci95_poisson_bootstrap": [
+      72.0521223404495,
+      72.0816888899717
+     ],
+     "kish_ess_fiber": 8087.809090744404,
+     "kish_ess_ref": 2181.585132800461,
+     "resolved": true
+    },
+    {
+     "tilt_index": 4,
+     "tilt": 0.0036361034625061505,
+     "log10_ratio": 49.946889813013215,
+     "ci95_poisson_bootstrap": [
+      49.93261513764292,
+      49.95996896738245
+     ],
+     "kish_ess_fiber": 8098.848265166493,
+     "kish_ess_ref": 2223.559290159313,
+     "resolved": true
+    },
+    {
+     "tilt_index": 5,
+     "tilt": 0.014964737003166168,
+     "log10_ratio": 27.870805570591045,
+     "ci95_poisson_bootstrap": [
+      27.856742822948842,
+      27.8847681411398
+     ],
+     "kish_ess_fiber": 7878.292111417218,
+     "kish_ess_ref": 2138.9850029423515,
+     "resolved": true
+    },
+    {
+     "tilt_index": 6,
+     "tilt": 0.0615888287787004,
+     "log10_ratio": 26.057608481929474,
+     "ci95_poisson_bootstrap": [
+      25.999971163948473,
+      26.113716647206317
+     ],
+     "kish_ess_fiber": 218.40977273532923,
+     "kish_ess_ref": 2135.95918397161,
+     "resolved": true
+    },
+    {
+     "tilt_index": 7,
+     "tilt": 0.2534748074442954,
+     "log10_ratio": 39.095599231510526,
+     "ci95_poisson_bootstrap": [
+      38.98273549374268,
+      39.19883267613376
+     ],
+     "kish_ess_fiber": 60.34391334401203,
+     "kish_ess_ref": 2128.2542168965506,
+     "resolved": true
+    }
+   ]
+  },
+  "vol-california_housing-d8-n50": {
+   "tilts": [
+    {
+     "tilt_index": 0,
+     "tilt": 5.667869000291144e-06,
+     "log10_ratio": 136.64945833804893,
+     "ci95_poisson_bootstrap": [
+      136.6349835894736,
+      136.66303165243372
+     ],
+     "kish_ess_fiber": 8130.697416719697,
+     "kish_ess_ref": 2210.5196032564145,
+     "resolved": true
+    },
+    {
+     "tilt_index": 1,
+     "tilt": 2.3326665435228062e-05,
+     "log10_ratio": 114.51867130669254,
+     "ci95_poisson_bootstrap": [
+      114.50427643726994,
+      114.53385204202223
+     ],
+     "kish_ess_fiber": 8038.862333599695,
+     "kish_ess_ref": 2189.114538283364,
+     "resolved": true
+    },
+    {
+     "tilt_index": 2,
+     "tilt": 9.600315750048441e-05,
+     "log10_ratio": 92.39745313061363,
+     "ci95_poisson_bootstrap": [
+      92.37935860612038,
+      92.41155591797673
+     ],
+     "kish_ess_fiber": 7927.103561555126,
+     "kish_ess_ref": 2087.2625966594846,
+     "resolved": true
+    },
+    {
+     "tilt_index": 3,
+     "tilt": 0.0003951103202322203,
+     "log10_ratio": 70.2926197964861,
+     "ci95_poisson_bootstrap": [
+      70.27556111965,
+      70.30632535586757
+     ],
+     "kish_ess_fiber": 8042.669664856966,
+     "kish_ess_ref": 2226.3080919600643,
+     "resolved": true
+    },
+    {
+     "tilt_index": 4,
+     "tilt": 0.0016261149030772223,
+     "log10_ratio": 48.170283718493835,
+     "ci95_poisson_bootstrap": [
+      48.157161414511464,
+      48.18479329701015
+     ],
+     "kish_ess_fiber": 8009.670916230574,
+     "kish_ess_ref": 2122.059301970613,
+     "resolved": true
+    },
+    {
+     "tilt_index": 5,
+     "tilt": 0.006692433840897208,
+     "log10_ratio": 26.094652703810407,
+     "ci95_poisson_bootstrap": [
+      26.080045287729583,
+      26.108834417018784
+     ],
+     "kish_ess_fiber": 7907.433301743532,
+     "kish_ess_ref": 2144.487262967627,
+     "resolved": true
+    },
+    {
+     "tilt_index": 6,
+     "tilt": 0.027543361560753894,
+     "log10_ratio": 6.967231564716176,
+     "ci95_poisson_bootstrap": [
+      6.944884798251553,
+      6.987150365093415
+     ],
+     "kish_ess_fiber": 5678.108503143224,
+     "kish_ess_ref": 2112.6865208986756,
+     "resolved": true
+    },
+    {
+     "tilt_index": 7,
+     "tilt": 0.11335738000582286,
+     "log10_ratio": 44.95906081114399,
+     "ci95_poisson_bootstrap": [
+      44.771078577689025,
+      45.12774742284107
+     ],
+     "kish_ess_fiber": 19.788226293195127,
+     "kish_ess_ref": 2230.5087283018465,
+     "resolved": false
+    }
+   ]
+  },
+  "vol-covtype-d8-n10": {
+   "tilts": [
+    {
+     "tilt_index": 0,
+     "tilt": 6.603385235241443e-06,
+     "log10_ratio": 138.58243398600752,
+     "ci95_poisson_bootstrap": [
+      138.56686743622552,
+      138.5966075796279
+     ],
+     "kish_ess_fiber": 8154.895917566404,
+     "kish_ess_ref": 2076.166209199421,
+     "resolved": true
+    },
+    {
+     "tilt_index": 1,
+     "tilt": 2.7176873374188697e-05,
+     "log10_ratio": 116.47414628625957,
+     "ci95_poisson_bootstrap": [
+      116.46088609186269,
+      116.4873313273523
+     ],
+     "kish_ess_fiber": 7939.448225600134,
+     "kish_ess_ref": 2253.4347243975994,
+     "resolved": true
+    },
+    {
+     "tilt_index": 2,
+     "tilt": 0.00011184906227414455,
+     "log10_ratio": 94.34211509792536,
+     "ci95_poisson_bootstrap": [
+      94.32741935512456,
+      94.35469852455876
+     ],
+     "kish_ess_fiber": 8156.291170285799,
+     "kish_ess_ref": 2063.8169222822635,
+     "resolved": true
+    },
+    {
+     "tilt_index": 3,
+     "tilt": 0.0004603256805651191,
+     "log10_ratio": 72.22837041546263,
+     "ci95_poisson_bootstrap": [
+      72.21302017617958,
+      72.24264787911649
+     ],
+     "kish_ess_fiber": 8178.395411022444,
+     "kish_ess_ref": 2082.105103796482,
+     "resolved": true
+    },
+    {
+     "tilt_index": 4,
+     "tilt": 0.001894515053406249,
+     "log10_ratio": 50.1142117405886,
+     "ci95_poisson_bootstrap": [
+      50.09698469442646,
+      50.12763397109932
+     ],
+     "kish_ess_fiber": 8052.907757075171,
+     "kish_ess_ref": 2089.8493427219178,
+     "resolved": true
+    },
+    {
+     "tilt_index": 5,
+     "tilt": 0.007797060731386124,
+     "log10_ratio": 28.049159925778493,
+     "ci95_poisson_bootstrap": [
+      28.035709148297922,
+      28.064209997773457
+     ],
+     "kish_ess_fiber": 8023.654659833529,
+     "kish_ess_ref": 2098.688684639721,
+     "resolved": true
+    },
+    {
+     "tilt_index": 6,
+     "tilt": 0.03208956082962684,
+     "log10_ratio": 7.602906059148395,
+     "ci95_poisson_bootstrap": [
+      7.586121256992199,
+      7.620804514686993
+     ],
+     "kish_ess_fiber": 7211.2075934729355,
+     "kish_ess_ref": 2113.6126411301902,
+     "resolved": true
+    },
+    {
+     "tilt_index": 7,
+     "tilt": 0.13206770470482884,
+     "log10_ratio": 26.34060139032785,
+     "ci95_poisson_bootstrap": [
+      26.22611893957593,
+      26.449914191120676
+     ],
+     "kish_ess_fiber": 49.304769446482275,
+     "kish_ess_ref": 2287.229385975365,
+     "resolved": true
+    }
+   ]
+  },
+  "vol-covtype-d8-n200": {
+   "tilts": [
+    {
+     "tilt_index": 0,
+     "tilt": 1.4765618267618305e-06,
+     "log10_ratio": 143.94391340823495,
+     "ci95_poisson_bootstrap": [
+      143.92617614309538,
+      143.9559657880495
+     ],
+     "kish_ess_fiber": 7866.719568395345,
+     "kish_ess_ref": 2114.9703785762467,
+     "resolved": true
+    },
+    {
+     "tilt_index": 1,
+     "tilt": 6.076933628059001e-06,
+     "log10_ratio": 121.83655367568757,
+     "ci95_poisson_bootstrap": [
+      121.82507682728972,
+      121.85184892394773
+     ],
+     "kish_ess_fiber": 8152.6987294527935,
+     "kish_ess_ref": 2274.3269519742184,
+     "resolved": true
+    },
+    {
+     "tilt_index": 2,
+     "tilt": 2.5010210646459446e-05,
+     "log10_ratio": 99.69061495312882,
+     "ci95_poisson_bootstrap": [
+      99.67451641447506,
+      99.70594988385456
+     ],
+     "kish_ess_fiber": 8005.603786867566,
+     "kish_ess_ref": 2070.6401441723865,
+     "resolved": true
+    },
+    {
+     "tilt_index": 3,
+     "tilt": 0.00010293195135324601,
+     "log10_ratio": 77.59708160489876,
+     "ci95_poisson_bootstrap": [
+      77.58265727100994,
+      77.61464827632621
+     ],
+     "kish_ess_fiber": 7888.5248986877505,
+     "kish_ess_ref": 2055.89099858706,
+     "resolved": true
+    },
+    {
+     "tilt_index": 4,
+     "tilt": 0.00042362644438130175,
+     "log10_ratio": 55.46866698388817,
+     "ci95_poisson_bootstrap": [
+      55.45645657424652,
+      55.48205930105807
+     ],
+     "kish_ess_fiber": 8153.579793510975,
+     "kish_ess_ref": 2197.2968042233465,
+     "resolved": true
+    },
+    {
+     "tilt_index": 5,
+     "tilt": 0.0017434757820073603,
+     "log10_ratio": 33.41491560665774,
+     "ci95_poisson_bootstrap": [
+      33.402293596541725,
+      33.42955395846161
+     ],
+     "kish_ess_fiber": 8067.235337343525,
+     "kish_ess_ref": 2235.0478088229775,
+     "resolved": true
+    },
+    {
+     "tilt_index": 6,
+     "tilt": 0.007175443938316018,
+     "log10_ratio": 12.334999421706385,
+     "ci95_poisson_bootstrap": [
+      12.321052586347,
+      12.350547702581206
+     ],
+     "kish_ess_fiber": 7480.598670751598,
+     "kish_ess_ref": 2069.1249957283353,
+     "resolved": true
+    },
+    {
+     "tilt_index": 7,
+     "tilt": 0.02953123653523661,
+     "log10_ratio": 11.565231772924282,
+     "ci95_poisson_bootstrap": [
+      11.528528449475198,
+      11.601822490582718
+     ],
+     "kish_ess_fiber": 835.4538173268528,
+     "kish_ess_ref": 2128.4436709694387,
+     "resolved": true
+    }
+   ]
+  },
+  "vol-covtype-d8-n50": {
+   "tilts": [
+    {
+     "tilt_index": 0,
+     "tilt": 2.953123653523661e-06,
+     "log10_ratio": 142.6762496023074,
+     "ci95_poisson_bootstrap": [
+      142.66344010144024,
+      142.6902651190427
+     ],
+     "kish_ess_fiber": 8070.825886314778,
+     "kish_ess_ref": 2241.936413124396,
+     "resolved": true
+    },
+    {
+     "tilt_index": 1,
+     "tilt": 1.2153867256118001e-05,
+     "log10_ratio": 120.54936190574212,
+     "ci95_poisson_bootstrap": [
+      120.53585938055258,
+      120.56360445082004
+     ],
+     "kish_ess_fiber": 8233.54951407255,
+     "kish_ess_ref": 2284.381424619875,
+     "resolved": true
+    },
+    {
+     "tilt_index": 2,
+     "tilt": 5.002042129291889e-05,
+     "log10_ratio": 98.43244811437484,
+     "ci95_poisson_bootstrap": [
+      98.41852940379822,
+      98.44529027989007
+     ],
+     "kish_ess_fiber": 8174.435697757385,
+     "kish_ess_ref": 2205.639899222013,
+     "resolved": true
+    },
+    {
+     "tilt_index": 3,
+     "tilt": 0.00020586390270649203,
+     "log10_ratio": 76.32435334375339,
+     "ci95_poisson_bootstrap": [
+      76.30968114840675,
+      76.33834950543464
+     ],
+     "kish_ess_fiber": 8012.857974977695,
+     "kish_ess_ref": 2271.406813131894,
+     "resolved": true
+    },
+    {
+     "tilt_index": 4,
+     "tilt": 0.0008472528887626035,
+     "log10_ratio": 54.19949903390062,
+     "ci95_poisson_bootstrap": [
+      54.181770299509786,
+      54.2149924137176
+     ],
+     "kish_ess_fiber": 8045.264982637239,
+     "kish_ess_ref": 2196.2880028869067,
+     "resolved": true
+    },
+    {
+     "tilt_index": 5,
+     "tilt": 0.0034869515640147206,
+     "log10_ratio": 32.134934906500916,
+     "ci95_poisson_bootstrap": [
+      32.12328980319575,
+      32.14819363610588
+     ],
+     "kish_ess_fiber": 8027.627886293093,
+     "kish_ess_ref": 2281.9485147247333,
+     "resolved": true
+    },
+    {
+     "tilt_index": 6,
+     "tilt": 0.014350887876632036,
+     "log10_ratio": 11.12762242512501,
+     "ci95_poisson_bootstrap": [
+      11.11311988981462,
+      11.141869640736367
+     ],
+     "kish_ess_fiber": 7277.38564321331,
+     "kish_ess_ref": 2186.3443407661753,
+     "resolved": true
+    },
+    {
+     "tilt_index": 7,
+     "tilt": 0.05906247307047322,
+     "log10_ratio": 28.42335518907576,
+     "ci95_poisson_bootstrap": [
+      28.313513292455482,
+      28.517046311015996
+     ],
+     "kish_ess_fiber": 68.10752790459789,
+     "kish_ess_ref": 2392.339360509664,
+     "resolved": true
+    }
+   ]
+  },
+  "vol-digits-d8-n10": {
+   "tilts": [
+    {
+     "tilt_index": 0,
+     "tilt": 2.7462051667449074e-06,
+     "log10_ratio": 139.12837499482916,
+     "ci95_poisson_bootstrap": [
+      139.1144207609553,
+      139.14505271472413
+     ],
+     "kish_ess_fiber": 8048.1220484917,
+     "kish_ess_ref": 2087.439157680132,
+     "resolved": true
+    },
+    {
+     "tilt_index": 1,
+     "tilt": 1.1302274124165991e-05,
+     "log10_ratio": 116.98566754088985,
+     "ci95_poisson_bootstrap": [
+      116.97141217403713,
+      117.00156748302511
+     ],
+     "kish_ess_fiber": 8041.569120891108,
+     "kish_ess_ref": 1905.5594057038222,
+     "resolved": true
+    },
+    {
+     "tilt_index": 2,
+     "tilt": 4.651560703645633e-05,
+     "log10_ratio": 94.87957280682774,
+     "ci95_poisson_bootstrap": [
+      94.86459527844505,
+      94.89481112539622
+     ],
+     "kish_ess_fiber": 7905.0939757469805,
+     "kish_ess_ref": 2073.382781152004,
+     "resolved": true
+    },
+    {
+     "tilt_index": 3,
+     "tilt": 0.0001914394991839476,
+     "log10_ratio": 72.75247950205527,
+     "ci95_poisson_bootstrap": [
+      72.73715874857814,
+      72.76850162694505
+     ],
+     "kish_ess_fiber": 8011.814012763541,
+     "kish_ess_ref": 2084.420396706601,
+     "resolved": true
+    },
+    {
+     "tilt_index": 4,
+     "tilt": 0.0007878878549102271,
+     "log10_ratio": 50.64267664479211,
+     "ci95_poisson_bootstrap": [
+      50.631255640305376,
+      50.65891350661673
+     ],
+     "kish_ess_fiber": 8206.552177871905,
+     "kish_ess_ref": 2170.9247931245777,
+     "resolved": true
+    },
+    {
+     "tilt_index": 5,
+     "tilt": 0.003242629000604338,
+     "log10_ratio": 28.583888898526947,
+     "ci95_poisson_bootstrap": [
+      28.566285134587645,
+      28.59682154314698
+     ],
+     "kish_ess_fiber": 7876.424657970377,
+     "kish_ess_ref": 2125.7167540449564,
+     "resolved": true
+    },
+    {
+     "tilt_index": 6,
+     "tilt": 0.01334535463395149,
+     "log10_ratio": 31.891426012917243,
+     "ci95_poisson_bootstrap": [
+      31.805776842951815,
+      31.97686873492625
+     ],
+     "kish_ess_fiber": 95.1799724638039,
+     "kish_ess_ref": 2099.8848523753977,
+     "resolved": true
+    },
+    {
+     "tilt_index": 7,
+     "tilt": 0.054924103334898146,
+     "log10_ratio": 42.98277946810674,
+     "ci95_poisson_bootstrap": [
+      42.78553726329377,
+      43.142677992126586
+     ],
+     "kish_ess_fiber": 22.303607115495954,
+     "kish_ess_ref": 2157.7092393510393,
+     "resolved": false
+    }
+   ]
+  },
+  "vol-digits-d8-n200": {
+   "tilts": [
+    {
+     "tilt_index": 0,
+     "tilt": 6.140701433002757e-07,
+     "log10_ratio": 142.1233788627192,
+     "ci95_poisson_bootstrap": [
+      142.10905224570095,
+      142.13646897367374
+     ],
+     "kish_ess_fiber": 8104.97527889459,
+     "kish_ess_ref": 2228.3411147229467,
+     "resolved": true
+    },
+    {
+     "tilt_index": 1,
+     "tilt": 2.5272653241972053e-06,
+     "log10_ratio": 119.9977527026678,
+     "ci95_poisson_bootstrap": [
+      119.98163164827301,
+      120.01235674767527
+     ],
+     "kish_ess_fiber": 7852.905974757926,
+     "kish_ess_ref": 2160.45271372539,
+     "resolved": true
+    },
+    {
+     "tilt_index": 2,
+     "tilt": 1.0401205934818388e-05,
+     "log10_ratio": 97.8959144039991,
+     "ci95_poisson_bootstrap": [
+      97.88213308210504,
+      97.9097933876646
+     ],
+     "kish_ess_fiber": 8168.833876358174,
+     "kish_ess_ref": 2384.4871588463434,
+     "resolved": true
+    },
+    {
+     "tilt_index": 3,
+     "tilt": 4.280717337538223e-05,
+     "log10_ratio": 75.75853376266477,
+     "ci95_poisson_bootstrap": [
+      75.74472980323517,
+      75.77337070999313
+     ],
+     "kish_ess_fiber": 8060.264670876748,
+     "kish_ess_ref": 2156.897576860191,
+     "resolved": true
+    },
+    {
+     "tilt_index": 4,
+     "tilt": 0.00017617708022257591,
+     "log10_ratio": 53.63986633130461,
+     "ci95_poisson_bootstrap": [
+      53.62673261388492,
+      53.655663202726785
+     ],
+     "kish_ess_fiber": 8034.420243832726,
+     "kish_ess_ref": 2170.639802733008,
+     "resolved": true
+    },
+    {
+     "tilt_index": 5,
+     "tilt": 0.0007250738871163506,
+     "log10_ratio": 31.573758459647102,
+     "ci95_poisson_bootstrap": [
+      31.556992906362247,
+      31.588992077230184
+     ],
+     "kish_ess_fiber": 8133.957129387139,
+     "kish_ess_ref": 1984.5169089149917,
+     "resolved": true
+    },
+    {
+     "tilt_index": 6,
+     "tilt": 0.0029841120145357356,
+     "log10_ratio": 10.578426069139486,
+     "ci95_poisson_bootstrap": [
+      10.564654861289133,
+      10.593097262040745
+     ],
+     "kish_ess_fiber": 7575.776151645316,
+     "kish_ess_ref": 2152.878599326445,
+     "resolved": true
+    },
+    {
+     "tilt_index": 7,
+     "tilt": 0.012281402866005514,
+     "log10_ratio": 52.817010543214714,
+     "ci95_poisson_bootstrap": [
+      52.66546704452539,
+      52.95206194026674
+     ],
+     "kish_ess_fiber": 32.380633579854845,
+     "kish_ess_ref": 2120.3725425474267,
+     "resolved": true
+    }
+   ]
+  },
+  "vol-digits-d8-n50": {
+   "tilts": [
+    {
+     "tilt_index": 0,
+     "tilt": 1.2281402866005514e-06,
+     "log10_ratio": 140.59648716251255,
+     "ci95_poisson_bootstrap": [
+      140.58174797107446,
+      140.61239844212443
+     ],
+     "kish_ess_fiber": 8097.7318044828935,
+     "kish_ess_ref": 2175.552489647911,
+     "resolved": true
+    },
+    {
+     "tilt_index": 1,
+     "tilt": 5.0545306483944106e-06,
+     "log10_ratio": 118.46685018029913,
+     "ci95_poisson_bootstrap": [
+      118.45303086562865,
+      118.4808611822783
+     ],
+     "kish_ess_fiber": 7991.123725114666,
+     "kish_ess_ref": 2183.099603531942,
+     "resolved": true
+    },
+    {
+     "tilt_index": 2,
+     "tilt": 2.0802411869636776e-05,
+     "log10_ratio": 96.35182903325686,
+     "ci95_poisson_bootstrap": [
+      96.3367904212021,
+      96.36486490413672
+     ],
+     "kish_ess_fiber": 7952.971863289028,
+     "kish_ess_ref": 2176.422492363205,
+     "resolved": true
+    },
+    {
+     "tilt_index": 3,
+     "tilt": 8.561434675076446e-05,
+     "log10_ratio": 74.24101440563796,
+     "ci95_poisson_bootstrap": [
+      74.22834306771794,
+      74.25817641697756
+     ],
+     "kish_ess_fiber": 8089.4694658814715,
+     "kish_ess_ref": 2080.7207082251366,
+     "resolved": true
+    },
+    {
+     "tilt_index": 4,
+     "tilt": 0.00035235416044515183,
+     "log10_ratio": 52.10870644824669,
+     "ci95_poisson_bootstrap": [
+      52.09397054325933,
+      52.12282810110488
+     ],
+     "kish_ess_fiber": 7914.870565767209,
+     "kish_ess_ref": 2085.1442235802,
+     "resolved": true
+    },
+    {
+     "tilt_index": 5,
+     "tilt": 0.0014501477742327011,
+     "log10_ratio": 30.033635752359288,
+     "ci95_poisson_bootstrap": [
+      30.019521957982487,
+      30.0498297131053
+     ],
+     "kish_ess_fiber": 7993.450276465685,
+     "kish_ess_ref": 1975.9949476846753,
+     "resolved": true
+    },
+    {
+     "tilt_index": 6,
+     "tilt": 0.005968224029071471,
+     "log10_ratio": 12.331299452569038,
+     "ci95_poisson_bootstrap": [
+      12.309975938557606,
+      12.351499466348143
+     ],
+     "kish_ess_fiber": 4397.056736202991,
+     "kish_ess_ref": 1986.5501175325116,
+     "resolved": true
+    },
+    {
+     "tilt_index": 7,
+     "tilt": 0.024562805732011028,
+     "log10_ratio": 52.59038995581566,
+     "ci95_poisson_bootstrap": [
+      52.37887410573596,
+      52.77921916796818
+     ],
+     "kish_ess_fiber": 18.204810234339515,
+     "kish_ess_ref": 2113.4128957115813,
+     "resolved": false
+    }
+   ]
+  },
+  "vol-olivetti_faces-d8-n10": {
+   "tilts": [
+    {
+     "tilt_index": 0,
+     "tilt": 2.356083835151161e-06,
+     "log10_ratio": 144.3726158746196,
+     "ci95_poisson_bootstrap": [
+      144.3586025788445,
+      144.3864533174437
+     ],
+     "kish_ess_fiber": 8067.890136875592,
+     "kish_ess_ref": 2019.3129007929106,
+     "resolved": true
+    },
+    {
+     "tilt_index": 1,
+     "tilt": 9.69669188844997e-06,
+     "log10_ratio": 122.24888733072972,
+     "ci95_poisson_bootstrap": [
+      122.23287868730657,
+      122.26318234094842
+     ],
+     "kish_ess_fiber": 7768.297044428429,
+     "kish_ess_ref": 2098.889875218362,
+     "resolved": true
+    },
+    {
+     "tilt_index": 2,
+     "tilt": 3.990767738258302e-05,
+     "log10_ratio": 100.12372109325024,
+     "ci95_poisson_bootstrap": [
+      100.10958414223725,
+      100.13763431693398
+     ],
+     "kish_ess_fiber": 8238.035502676847,
+     "kish_ess_ref": 2128.4322063666655,
+     "resolved": true
+    },
+    {
+     "tilt_index": 3,
+     "tilt": 0.00016424392281344445,
+     "log10_ratio": 78.00424356446673,
+     "ci95_poisson_bootstrap": [
+      77.98987501189018,
+      78.01810551131672
+     ],
+     "kish_ess_fiber": 8134.771468962656,
+     "kish_ess_ref": 2139.830711042074,
+     "resolved": true
+    },
+    {
+     "tilt_index": 4,
+     "tilt": 0.0006759618186379817,
+     "log10_ratio": 55.89353300408561,
+     "ci95_poisson_bootstrap": [
+      55.881373662992345,
+      55.909092763784415
+     ],
+     "kish_ess_fiber": 7842.811560537057,
+     "kish_ess_ref": 2142.868133425109,
+     "resolved": true
+    },
+    {
+     "tilt_index": 5,
+     "tilt": 0.002781986526072948,
+     "log10_ratio": 33.80794575220505,
+     "ci95_poisson_bootstrap": [
+      33.79274668569369,
+      33.82339209662854
+     ],
+     "kish_ess_fiber": 8079.0593241656,
+     "kish_ess_ref": 2080.962281665825,
+     "resolved": true
+    },
+    {
+     "tilt_index": 6,
+     "tilt": 0.011449535784204372,
+     "log10_ratio": 12.441581879557251,
+     "ci95_poisson_bootstrap": [
+      12.428527114823028,
+      12.456980472200398
+     ],
+     "kish_ess_fiber": 7889.966957111993,
+     "kish_ess_ref": 2235.1896878767475,
+     "resolved": true
+    },
+    {
+     "tilt_index": 7,
+     "tilt": 0.047121676703023224,
+     "log10_ratio": 9.052850553275146,
+     "ci95_poisson_bootstrap": [
+      9.016861832588985,
+      9.08896033643517
+     ],
+     "kish_ess_fiber": 641.7951080801298,
+     "kish_ess_ref": 2156.8898276633195,
+     "resolved": true
+    }
+   ]
+  },
+  "vol-olivetti_faces-d8-n200": {
+   "tilts": [
+    {
+     "tilt_index": 0,
+     "tilt": 5.268363616086406e-07,
+     "log10_ratio": 145.19862090773503,
+     "ci95_poisson_bootstrap": [
+      145.18457977025454,
+      145.21379857330317
+     ],
+     "kish_ess_fiber": 8059.553423776553,
+     "kish_ess_ref": 2077.860364898901,
+     "resolved": true
+    },
+    {
+     "tilt_index": 1,
+     "tilt": 2.168246221944494e-06,
+     "log10_ratio": 123.07142180053144,
+     "ci95_poisson_bootstrap": [
+      123.05874549060846,
+      123.08568531705427
+     ],
+     "kish_ess_fiber": 8003.08179747871,
+     "kish_ess_ref": 2131.679678824807,
+     "resolved": true
+    },
+    {
+     "tilt_index": 2,
+     "tilt": 8.92362794515865e-06,
+     "log10_ratio": 100.96250643625977,
+     "ci95_poisson_bootstrap": [
+      100.94967622873524,
+      100.97976366191368
+     ],
+     "kish_ess_fiber": 8143.251393760566,
+     "kish_ess_ref": 2126.833136739814,
+     "resolved": true
+    },
+    {
+     "tilt_index": 3,
+     "tilt": 3.672605763020903e-05,
+     "log10_ratio": 78.84018996697205,
+     "ci95_poisson_bootstrap": [
+      78.82559583903236,
+      78.85496628819136
+     ],
+     "kish_ess_fiber": 8040.269397239629,
+     "kish_ess_ref": 2130.441423095348,
+     "resolved": true
+    },
+    {
+     "tilt_index": 4,
+     "tilt": 0.00015114965766689116,
+     "log10_ratio": 56.720898403010345,
+     "ci95_poisson_bootstrap": [
+      56.70842323376046,
+      56.735592736791006
+     ],
+     "kish_ess_fiber": 7828.4674845560985,
+     "kish_ess_ref": 2134.6809478108817,
+     "resolved": true
+    },
+    {
+     "tilt_index": 5,
+     "tilt": 0.0006220710984787603,
+     "log10_ratio": 34.637032750822165,
+     "ci95_poisson_bootstrap": [
+      34.623684482877934,
+      34.65106920189401
+     ],
+     "kish_ess_fiber": 8186.463501229334,
+     "kish_ess_ref": 2195.173597204386,
+     "resolved": true
+    },
+    {
+     "tilt_index": 6,
+     "tilt": 0.002560194032429734,
+     "log10_ratio": 13.236127914534308,
+     "ci95_poisson_bootstrap": [
+      13.216827791141972,
+      13.252897675936588
+     ],
+     "kish_ess_fiber": 7867.308190114283,
+     "kish_ess_ref": 2132.387582248475,
+     "resolved": true
+    },
+    {
+     "tilt_index": 7,
+     "tilt": 0.01053672723217281,
+     "log10_ratio": 8.752495598507876,
+     "ci95_poisson_bootstrap": [
+      8.732510827872632,
+      8.776782315008337
+     ],
+     "kish_ess_fiber": 2862.7853659633943,
+     "kish_ess_ref": 2071.9506240266855,
+     "resolved": true
+    }
+   ]
+  },
+  "vol-olivetti_faces-d8-n50": {
+   "tilts": [
+    {
+     "tilt_index": 0,
+     "tilt": 1.0536727232172811e-06,
+     "log10_ratio": 145.13760002074528,
+     "ci95_poisson_bootstrap": [
+      145.1231719680853,
+      145.15312743909894
+     ],
+     "kish_ess_fiber": 8312.974905078261,
+     "kish_ess_ref": 2238.468699351182,
+     "resolved": true
+    },
+    {
+     "tilt_index": 1,
+     "tilt": 4.336492443888988e-06,
+     "log10_ratio": 123.01673463928395,
+     "ci95_poisson_bootstrap": [
+      123.00091654968425,
+      123.03159184227933
+     ],
+     "kish_ess_fiber": 7961.5628546711805,
+     "kish_ess_ref": 2073.3280452626936,
+     "resolved": true
+    },
+    {
+     "tilt_index": 2,
+     "tilt": 1.78472558903173e-05,
+     "log10_ratio": 100.898245934979,
+     "ci95_poisson_bootstrap": [
+      100.88518790582103,
+      100.91436044619707
+     ],
+     "kish_ess_fiber": 8098.256640570392,
+     "kish_ess_ref": 2137.077411575591,
+     "resolved": true
+    },
+    {
+     "tilt_index": 3,
+     "tilt": 7.345211526041806e-05,
+     "log10_ratio": 78.7784909989794,
+     "ci95_poisson_bootstrap": [
+      78.76596832483472,
+      78.79232950183776
+     ],
+     "kish_ess_fiber": 8191.5951290752355,
+     "kish_ess_ref": 2213.080572775931,
+     "resolved": true
+    },
+    {
+     "tilt_index": 4,
+     "tilt": 0.0003022993153337823,
+     "log10_ratio": 56.66093910198055,
+     "ci95_poisson_bootstrap": [
+      56.646356413237726,
+      56.67542186076657
+     ],
+     "kish_ess_fiber": 8105.045272531522,
+     "kish_ess_ref": 2015.804517800255,
+     "resolved": true
+    },
+    {
+     "tilt_index": 5,
+     "tilt": 0.0012441421969575206,
+     "log10_ratio": 34.58981449678628,
+     "ci95_poisson_bootstrap": [
+      34.57750533313584,
+      34.60430618169615
+     ],
+     "kish_ess_fiber": 7827.501639195933,
+     "kish_ess_ref": 2231.57829453117,
+     "resolved": true
+    },
+    {
+     "tilt_index": 6,
+     "tilt": 0.005120388064859468,
+     "log10_ratio": 13.188382273790172,
+     "ci95_poisson_bootstrap": [
+      13.172738508814277,
+      13.203154918988165
+     ],
+     "kish_ess_fiber": 7683.742420116124,
+     "kish_ess_ref": 2176.3606057774346,
+     "resolved": true
+    },
+    {
+     "tilt_index": 7,
+     "tilt": 0.02107345446434562,
+     "log10_ratio": 9.426287776233188,
+     "ci95_poisson_bootstrap": [
+      9.399617337978372,
+      9.451195500286289
+     ],
+     "kish_ess_fiber": 1545.1176342197211,
+     "kish_ess_ref": 2198.6200510343974,
+     "resolved": true
+    }
+   ]
+  },
+  "vol-wine-d8-n10": {
+   "tilts": [
+    {
+     "tilt_index": 0,
+     "tilt": 1.1426577594638402e-05,
+     "log10_ratio": 142.96279177600113,
+     "ci95_poisson_bootstrap": [
+      142.9512916843037,
+      142.97830449577003
+     ],
+     "kish_ess_fiber": 7877.135292134862,
+     "kish_ess_ref": 2134.688342807891,
+     "resolved": true
+    },
+    {
+     "tilt_index": 1,
+     "tilt": 4.7027190043755664e-05,
+     "log10_ratio": 120.84310211269073,
+     "ci95_poisson_bootstrap": [
+      120.82893146529219,
+      120.85794001180118
+     ],
+     "kish_ess_fiber": 8166.708446262482,
+     "kish_ess_ref": 2179.7953048795584,
+     "resolved": true
+    },
+    {
+     "tilt_index": 2,
+     "tilt": 0.00019354496874455417,
+     "log10_ratio": 98.73831013330786,
+     "ci95_poisson_bootstrap": [
+      98.72417705883825,
+      98.75286001294856
+     ],
+     "kish_ess_fiber": 8007.517780206269,
+     "kish_ess_ref": 2201.1767944035264,
+     "resolved": true
+    },
+    {
+     "tilt_index": 3,
+     "tilt": 0.0007965531194076613,
+     "log10_ratio": 76.61709696400447,
+     "ci95_poisson_bootstrap": [
+      76.60141019027729,
+      76.63101010376691
+     ],
+     "kish_ess_fiber": 8052.560034339225,
+     "kish_ess_ref": 2338.060303753185,
+     "resolved": true
+    },
+    {
+     "tilt_index": 4,
+     "tilt": 0.0032782917383685703,
+     "log10_ratio": 54.50088010234594,
+     "ci95_poisson_bootstrap": [
+      54.4874312785035,
+      54.5146167506402
+     ],
+     "kish_ess_fiber": 8060.384436916596,
+     "kish_ess_ref": 2190.291614586625,
+     "resolved": true
+    },
+    {
+     "tilt_index": 5,
+     "tilt": 0.01349212809542135,
+     "log10_ratio": 32.43319914049791,
+     "ci95_poisson_bootstrap": [
+      32.41972834640492,
+      32.448314539807846
+     ],
+     "kish_ess_fiber": 7758.851514566287,
+     "kish_ess_ref": 2198.3970851800777,
+     "resolved": true
+    },
+    {
+     "tilt_index": 6,
+     "tilt": 0.05552816377283391,
+     "log10_ratio": 11.370794221125447,
+     "ci95_poisson_bootstrap": [
+      11.356668841946997,
+      11.384005848473606
+     ],
+     "kish_ess_fiber": 7399.728316581859,
+     "kish_ess_ref": 2137.720332927392,
+     "resolved": true
+    },
+    {
+     "tilt_index": 7,
+     "tilt": 0.22853155189276803,
+     "log10_ratio": 11.490055801254153,
+     "ci95_poisson_bootstrap": [
+      11.452577428819696,
+      11.525949664464328
+     ],
+     "kish_ess_fiber": 457.8579364239106,
+     "kish_ess_ref": 2165.8398191895167,
+     "resolved": true
+    }
+   ]
+  },
+  "vol-wine-d8-n50": {
+   "tilts": [
+    {
+     "tilt_index": 0,
+     "tilt": 5.110120850357501e-06,
+     "log10_ratio": 144.829162696581,
+     "ci95_poisson_bootstrap": [
+      144.81371663762957,
+      144.84330041408867
+     ],
+     "kish_ess_fiber": 8053.690711002849,
+     "kish_ess_ref": 2243.546317486755,
+     "resolved": true
+    },
+    {
+     "tilt_index": 1,
+     "tilt": 2.1031198745727794e-05,
+     "log10_ratio": 122.70429809987358,
+     "ci95_poisson_bootstrap": [
+      122.68885396395869,
+      122.71843444827543
+     ],
+     "kish_ess_fiber": 8227.015224067429,
+     "kish_ess_ref": 2126.1489380055764,
+     "resolved": true
+    },
+    {
+     "tilt_index": 2,
+     "tilt": 8.655594136317905e-05,
+     "log10_ratio": 100.5941054983245,
+     "ci95_poisson_bootstrap": [
+      100.58408390246787,
+      100.60947325995431
+     ],
+     "kish_ess_fiber": 8097.650208060656,
+     "kish_ess_ref": 2126.0144059098875,
+     "resolved": true
+    },
+    {
+     "tilt_index": 3,
+     "tilt": 0.0003562293845370075,
+     "log10_ratio": 78.47682973117615,
+     "ci95_poisson_bootstrap": [
+      78.46076753827394,
+      78.48984855625253
+     ],
+     "kish_ess_fiber": 8106.147413334599,
+     "kish_ess_ref": 2199.205627779788,
+     "resolved": true
+    },
+    {
+     "tilt_index": 4,
+     "tilt": 0.0014660966354136159,
+     "log10_ratio": 56.3481906537258,
+     "ci95_poisson_bootstrap": [
+      56.335733069211045,
+      56.36027211794653
+     ],
+     "kish_ess_fiber": 8164.4193326620325,
+     "kish_ess_ref": 2270.421061309201,
+     "resolved": true
+    },
+    {
+     "tilt_index": 5,
+     "tilt": 0.006033863116499382,
+     "log10_ratio": 34.26394106324059,
+     "ci95_poisson_bootstrap": [
+      34.248571280567674,
+      34.27936000896371
+     ],
+     "kish_ess_fiber": 7755.507087464602,
+     "kish_ess_ref": 2008.7382036036745,
+     "resolved": true
+    },
+    {
+     "tilt_index": 6,
+     "tilt": 0.02483294977235956,
+     "log10_ratio": 13.185454326315877,
+     "ci95_poisson_bootstrap": [
+      13.170904965543894,
+      13.202505675237804
+     ],
+     "kish_ess_fiber": 7585.741648348761,
+     "kish_ess_ref": 2084.679836300721,
+     "resolved": true
+    },
+    {
+     "tilt_index": 7,
+     "tilt": 0.10220241700715,
+     "log10_ratio": 9.136599135482253,
+     "ci95_poisson_bootstrap": [
+      9.10855776909703,
+      9.162158901372832
+     ],
+     "kish_ess_fiber": 1931.8978407283262,
+     "kish_ess_ref": 2142.5615869802104,
+     "resolved": true
+    }
+   ]
+  }
+ }
+}

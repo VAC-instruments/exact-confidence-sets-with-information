@@ -1,0 +1,11 @@
+{
+ "law": "Bernoulli(1/2)",
+ "n": 25,
+ "alpha": 0.05,
+ "paths_enumerated": 33554432,
+ "mean_wealth_up": 0.990571557174,
+ "mean_wealth_down": 0.990571557174,
+ "coverage_randomized_per_path_pair": 0.950471,
+ "coverage_deterministic": 0.975465,
+ "what": "exact coverage of the Gaussian-efficient interval at the true mean, every one of the 2^25 binary samples enumerated; values as printed by the enumeration"
+}

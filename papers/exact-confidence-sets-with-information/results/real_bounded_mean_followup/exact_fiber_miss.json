@@ -1,0 +1,20 @@
+[
+ {
+  "column": "ca_aveoccup",
+  "run": "largen",
+  "n": 1000,
+  "alpha": 0.05,
+  "member": "fiber at the column standard deviation",
+  "exact_miss_probability": 0.05078445398323071,
+  "log_miss_probability": -2.980164995184737
+ },
+ {
+  "column": "ca_population",
+  "run": "levels",
+  "n": 50,
+  "alpha": 0.001,
+  "member": "fiber at the column standard deviation",
+  "exact_miss_probability": 0.0027180336490171104,
+  "log_miss_probability": -5.907846583264655
+ }
+]

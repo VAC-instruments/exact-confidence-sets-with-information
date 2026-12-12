@@ -1,0 +1,404 @@
+{
+ "real-stream-sequential": {
+  "_in": "real-stream-sequential",
+  "tie_mass": {
+   "at": "with tie masses",
+   "dwelling_age": 0.02593686621146566,
+   "diabetes_target": 0.006060481972113595
+  },
+  "occupancy_top5_variance_share_percent": {
+   "value": 98.89002381702045,
+   "at": "the five largest rows account for"
+  },
+  "variance_schedule_constants": {
+   "at": "the variance schedule",
+   "base": 0.5,
+   "amplitude": 0.5,
+   "ramp": 0.1
+  },
+  "temperature_constant": {
+   "value": 0.3,
+   "at": "the temperature is"
+  },
+  "aggressiveness": {
+   "at": [
+    "aggressiveness",
+    "the schedule with $a =",
+    "nats at $a ="
+   ],
+   "a0": 0.25,
+   "a1": 0.5,
+   "a2": 0.75
+  },
+  "mean_drift_vs_expectation_max_abs_z": {
+   "value": 2.0645998180399507,
+   "at": "the mean drift lies within"
+  },
+  "median_a1_four_columns": {
+   "at": "grows from at most",
+   "t100_largest": 3.0509118222101437,
+   "t10000_smallest": 9.817042916807008
+  },
+  "occupancy_largest_row_z": {
+   "value": 119.41910318829314,
+   "at": "the column's largest row lies"
+  },
+  "occupancy_dominance_tilt": {
+   "value": 0.08319427925974782,
+   "at": "above a tilt of"
+  },
+  "final_temperature_a050": {
+   "value": 0.15527057391985993,
+   "at": "ends at temperature"
+  },
+  "final_temperature_a075": {
+   "value": 0.08290586087978992,
+   "at": "ends at"
+  },
+  "best_predictor_loss": {
+   "at": "smallest population loss on both tables",
+   "digits": 0.12781954887218044,
+   "cover_type": 0.30995
+  },
+  "next_loss_four_experts": {
+   "at": "the next smallest loss is",
+   "digits": 0.24143692564745195,
+   "cover_type": 0.422275
+  },
+  "next_loss_ten_experts": {
+   "at": "$k \\ge 10$ it is",
+   "digits": 0.14452798663324978,
+   "cover_type": 0.32115
+  },
+  "constant_temperature": {
+   "value": 0.5,
+   "at": "a constant temperature of"
+  },
+  "adaptive_median_range": {
+   "at": "its median lies between",
+   "low": -0.014759178984287774,
+   "high": 0.4071900190102683
+  },
+  "adaptive_mean_range": {
+   "at": "in every configuration, between",
+   "low": 0.07768055234705598,
+   "high": 0.5255899553864792
+  },
+  "digits_four_sqrt_median_range": {
+   "at": "replications. it lies between",
+   "low": -0.014759178984287774,
+   "high": 0.05190332328482437
+  },
+  "interval_level": {
+   "value": 0.95,
+   "at": [
+    "each of its",
+    ". every",
+    "bars are wilson"
+   ]
+  },
+  "gibbs_weight_on_predictor_1": {
+   "at": "the gibbs weight on predictor 1 reaches",
+   "round_50": 0.653053402744848,
+   "round_1000": 0.9714731448916788
+  },
+  "compensator": {
+   "at": "the compensator stays near",
+   "t50": 0.09276192468807828,
+   "t200": 0.10027610026939474,
+   "t1000": 0.10173070334379056
+  },
+  "path_standard_deviation": {
+   "at": "single paths spread with a standard deviation of",
+   "t50": 0.6160051945477899,
+   "t1000": 1.2384381275440686
+  },
+  "mean_drift_large_sample": {
+   "at": "nats, so",
+   "t50": 0.11734802764131144,
+   "t200": 0.18398248727618655,
+   "t1000": 0.2651122604575714
+  },
+  "median_large_sample": {
+   "at": "it rises from",
+   "t50": 0.059362833216312305,
+   "t1000": 0.1558287435140981
+  },
+  "median_large_sample_lowest_interval_end": {
+   "value": 0.05603639019101598,
+   "at": "interval lies above"
+  },
+  "target_widths": {
+   "at": "the target widths are",
+   "w0": 0.05,
+   "w1": 0.1,
+   "w2": 0.2,
+   "w3": 0.4
+  },
+  "stopping_levels": {
+   "at": "and the levels",
+   "a0": 0.01,
+   "a1": 0.05,
+   "a2": 0.1
+  },
+  "alpha": {
+   "value": 0.05,
+   "at": "$\\alpha ="
+  },
+  "table_width": {
+   "value": 0.4,
+   "at": "$\\varepsilon ="
+  },
+  "censored_share_max_percent": {
+   "value": 0.043,
+   "at": "which happened on at most"
+  },
+  "stop_at_two_max_abs_z": {
+   "value": 2.17958925123206,
+   "at": "exact finite-population probability, within"
+  },
+  "gap_over_root_tau_income_returns": {
+   "at": "returns the gap",
+   "low": 1.5171085487549554,
+   "high": 2.9212639921626193
+  },
+  "gap_over_root_tau_control": {
+   "at": "on the gaussian control it is",
+   "low": 1.1557439987194982,
+   "high": 1.3332983675809833
+  },
+  "dwelling_age_tie_mass_percent": {
+   "value": 2.593686621146566,
+   "at": "on dwelling age the tie mass is"
+  },
+  "dwelling_age_gap_percent": {
+   "at": "the gap there is",
+   "low": 2.597273708920191,
+   "high": 2.902859249329765
+  },
+  "occupancy_mean_stop_over_tau_det_percent_upper_bound": {
+   "at": "there the mean stopping time is at most",
+   "value": 2.3,
+   "extremum": 2.2252631022947353
+  },
+  "fiber_stop_vs_fixed_size_max": {
+   "value": 0.0049799999999999844,
+   "at": "its coverage at the stopping time is within"
+  },
+  "naive_wald_shortfall_points": {
+   "at": "it falls short of the level by",
+   "low": 1.1700000000000044,
+   "high": 12.146999999999997
+  },
+  "fixed_size_naive_wald_max_deviation_points": {
+   "value": 0.5879999999999996,
+   "at": "it covers within"
+  },
+  "external_trigger_probability": {
+   "value": 0.01,
+   "at": "an independent bernoulli"
+  },
+  "rule_levels": {
+   "at": "shared by the levels",
+   "a0": 0.01,
+   "a1": 0.05,
+   "a2": 0.1
+  },
+  "one_shot_first_crossing": {
+   "at": "the one-shot construction covers between",
+   "low": 0.881,
+   "high": 0.922
+  },
+  "one_shot_other_rules_coverage_lower_bound": {
+   "at": "its coverage stays above",
+   "value": 0.992,
+   "extremum": 0.9927
+  },
+  "bellman_over_ucb1": {
+   "at": "bellman-ucb incurs",
+   "low": 1.3140293439361348,
+   "high": 2.140448594168225
+  },
+  "bonus_ratio_leading_order": {
+   "value": 2.433109754729016,
+   "at": "that ratio stays below"
+  },
+  "bellman_per_arm_coverage_min": {
+   "value": 1.0,
+   "at": "pulls after the second, is"
+  },
+  "time_uniform_level": {
+   "value": 0.9177532966575886,
+   "at": "the time-uniform level is"
+  },
+  "digits_continuous_arm_sd": {
+   "at": "the arms' standard deviations are",
+   "low": 0.10762455960072662,
+   "high": 0.1829440972469918
+  },
+  "digits_continuous_smallest_gap": {
+   "value": 0.05239045256277286,
+   "at": "the smallest gap there is"
+  },
+  "ucb1_minus_wsr_paired_mean": {
+   "value": 35.505308450623595,
+   "at": "four policies wsr-ucb incurs"
+  },
+  "ucb1_minus_wsr_bootstrap_interval": {
+   "at": "with bootstrap interval",
+   "low": 31.670939180802147,
+   "high": 39.130999259430574
+  },
+  "wsr_block_value": {
+   "at": "it equals that value on all",
+   "cover_type_binary": 968.5335395264965,
+   "cover_type_continuous": 454.048499195973
+  },
+  "sampler_max_deviation": {
+   "value": 0.0024970491803278927,
+   "at": "the mean drawn reward of every arm lies within"
+  },
+  "exact_over_klucb": {
+   "at": [
+    "the exact per-arm index incurs",
+    "on the binary cover-type pool it incurs",
+    "the ratio is"
+   ],
+   "other_pools_low": 1.0211551189298536,
+   "other_pools_high": 1.384190497212014,
+   "binary_cover_type_t1000": 2.768269688921611,
+   "binary_cover_type_t10000": 3.357425436235922
+  },
+  "exact_over_ucb1_range": {
+   "at": "paired seeds. its regret is",
+   "low": 0.3504532182047829,
+   "high": 0.9688253302920912
+  },
+  "binary_cover_type_arm_means": {
+   "at": [
+    "whose best arm has mean",
+    "the best arm of that pool has mean",
+    "an arm with sample mean",
+    "second-best, stays above",
+    "the same arm stays above"
+   ],
+   "best": 0.9959044368600682,
+   "second": 0.8106873111782478
+  },
+  "ucbv_over_klucb_digits_continuous": {
+   "value": 0.7927239429621405,
+   "at": "which also adapts to the variance, incurs"
+  },
+  "ellipsoid_oracle_coverage": {
+   "at": "ellipsoid covers the arm-mean vector at",
+   "low": 0.939,
+   "high": 0.962
+  },
+  "nominal_level": {
+   "value": 0.95,
+   "at": "monte carlo standard errors of"
+  },
+  "box_oracle_coverage": {
+   "at": "the bonferroni box covers",
+   "low": 0.944,
+   "high": 0.962
+  },
+  "volume_ratio": {
+   "at": "to the box falls from",
+   "k2": 0.9366623916045693,
+   "k10": 0.16860956590315265
+  },
+  "per_coordinate_radius_coverage": {
+   "at": "covers only",
+   "low": 0.182,
+   "high": 0.707
+  },
+  "ellipsoid_plugin_coverage_n20": {
+   "at": "estimated, the $\\chi^2_k$ ellipsoid covers",
+   "low": 0.882,
+   "high": 0.927
+  },
+  "ellipsoid_plugin_coverage_n100": {
+   "at": "at $n = 100$ it covers",
+   "low": 0.9365,
+   "high": 0.954
+  },
+  "sampler_variance_abs_z_upper_bound": {
+   "at": "agrees with its exact value within",
+   "value": 2.3,
+   "extremum": 2.234569280002652
+  },
+  "iid_resampling_coverage": {
+   "at": "fibers coincide and cover",
+   "low": 0.9862,
+   "high": 0.996
+  },
+  "returns_long_run_ratio": {
+   "at": "returns themselves the long-run variance is",
+   "low": 0.6863369478311326,
+   "high": 0.7483356464622138
+  },
+  "marginal_fiber_dependent": {
+   "at": "there the marginal fiber covers",
+   "returns_low": 0.9854,
+   "returns_high": 0.9984,
+   "abs_sq_low": 0.3942,
+   "abs_sq_high": 0.8942
+  },
+  "returns_value_below_reference": {
+   "at": "its one value below",
+   "reference": 0.99,
+   "coverage": 0.9854,
+   "gaussian": 0.9989865415361703
+  },
+  "abs_sq_long_run_ratio": {
+   "at": "$r^2$ the long-run variance is",
+   "low": 5.790303326006984,
+   "high": 26.709050151400152
+  },
+  "abs_sq_marginal_vs_gaussian_max": {
+   "value": 0.03276338423344116,
+   "at": "its coverage lies within"
+  },
+  "abs_sq_long_run_fiber": {
+   "at": "the long-run fiber covers",
+   "low": 0.965,
+   "high": 0.9912
+  },
+  "abs_sq_long_run_fiber_n1000": {
+   "at": "at $n = 1{,}000$ it covers",
+   "low": 0.983,
+   "high": 0.9882
+  },
+  "abs_sq_gaussian_long_run_n1000": {
+   "at": "there, against",
+   "low": 0.9938426183303577,
+   "high": 0.9946835225916155
+  },
+  "abs_long_run_gap_L100": {
+   "at": "it falls from",
+   "n200": 0.020732972061515142,
+   "n5000": 0.0026916384274277005
+  },
+  "squared_newey_west_over_long_run_median": {
+   "at": "the median newey--west estimate is",
+   "L10": 0.24972917642937698,
+   "L100": 0.11402814689520203
+  },
+  "squared_marginal_over_long_run_sd": {
+   "at": "the marginal standard deviation is",
+   "L10": 0.41557493205289603,
+   "L100": 0.23995599724647376
+  },
+  "abs_sq_block_bootstrap": {
+   "at": "the moving-block bootstrap covers",
+   "low": 0.3194,
+   "high": 0.8774
+  },
+  "abs_sq_batch_means": {
+   "at": "and batch means",
+   "low": 0.5618,
+   "high": 0.9392
+  }
+ }
+}

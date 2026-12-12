@@ -1,0 +1,20 @@
+{
+ "note": "Values computed from the full standardized clouds, which this folder does not carry; they are the printed outputs of a separate check, at the precision it printed.",
+ "california_d8_mean_of_M_in_samples_without_a_far_row": {
+  "description": "E[M | the sample contains none of the rows with |w|^2 >= n (chi^2_8(0.9) - 8) at n = 50], n |mu_rest|^2 + tr Cov_rest from the remaining rows, by sample size",
+  "by_n": {
+   "50": 6.188,
+   "100": 6.212,
+   "200": 6.261,
+   "1000": 6.649
+  }
+ },
+ "average_occupancy_sample_variance_median": {
+  "description": "median sample variance of standardized average occupancy (population variance 1) over 2 x 10^4 with-replacement samples, by sample size",
+  "by_n": {
+   "50": 0.0052,
+   "200": 0.0059,
+   "1000": 0.0083
+  }
+ }
+}

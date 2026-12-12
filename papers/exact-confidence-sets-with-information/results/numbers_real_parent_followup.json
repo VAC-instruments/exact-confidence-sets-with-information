@@ -1,0 +1,501 @@
+{
+ "real-parent-ledger-followup": {
+  "_in": "real-parent-ledger-followup",
+  "level_0_001": {
+   "value": 0.001,
+   "at": [
+    "\\alpha =",
+    "\\alpha \\in \\{",
+    "\\alpha \\ge",
+    "every $\\alpha$ from",
+    "each level up to",
+    "at every $n$, at",
+    "n \\le 1000$, at",
+    "500\\}$ and at"
+   ]
+  },
+  "level_0_01": {
+   "value": 0.01,
+   "at": [
+    "\\alpha =",
+    "\\alpha \\in \\{",
+    "\\alpha \\ge",
+    "every $\\alpha$ from",
+    "each level up to",
+    "at every $n$, at",
+    "n \\le 1000$, at",
+    "500\\}$ and at"
+   ]
+  },
+  "level_0_025": {
+   "value": 0.025,
+   "at": [
+    "\\alpha =",
+    "\\alpha \\in \\{",
+    "\\alpha \\ge",
+    "every $\\alpha$ from",
+    "each level up to",
+    "at every $n$, at",
+    "n \\le 1000$, at",
+    "500\\}$ and at"
+   ]
+  },
+  "level_0_05": {
+   "value": 0.05,
+   "at": [
+    "\\alpha =",
+    "\\alpha \\in \\{",
+    "\\alpha \\ge",
+    "every $\\alpha$ from",
+    "each level up to",
+    "at every $n$, at",
+    "n \\le 1000$, at",
+    "500\\}$ and at"
+   ]
+  },
+  "level_0_1": {
+   "value": 0.1,
+   "at": [
+    "\\alpha =",
+    "\\alpha \\in \\{",
+    "\\alpha \\ge",
+    "every $\\alpha$ from",
+    "each level up to",
+    "at every $n$, at",
+    "n \\le 1000$, at",
+    "500\\}$ and at"
+   ]
+  },
+  "level_0_2": {
+   "value": 0.2,
+   "at": [
+    "\\alpha =",
+    "\\alpha \\in \\{",
+    "\\alpha \\ge",
+    "every $\\alpha$ from",
+    "each level up to",
+    "at every $n$, at",
+    "n \\le 1000$, at",
+    "500\\}$ and at"
+   ]
+  },
+  "moment_order_1_25": {
+   "value": 1.25,
+   "at": [
+    "p \\in \\{",
+    "$p ="
+   ]
+  },
+  "moment_order_1_5": {
+   "value": 1.5,
+   "at": [
+    "p \\in \\{",
+    "$p ="
+   ]
+  },
+  "wilson_interval_level": {
+   "value": 0.95,
+   "at": "wilson $"
+  },
+  "gaussian_side_factor": {
+   "value": 1.5,
+   "at": "outside a factor of"
+  },
+  "lattice_pair_miss_difference_bound": {
+   "at": "differing by at most",
+   "value": 0.024,
+   "extremum": 0.023986433372346502
+  },
+  "largest_n_over_population_six_levels": {
+   "value": 2.808988764044944,
+   "at": "ratio $n/N$ reaches"
+  },
+  "largest_n_over_population_long_tailed": {
+   "value": 0.8787346221441125,
+   "at": "$28$ at $n = 5000$ and"
+  },
+  "control_tail_relative_error_bound": {
+   "at": "boundary to within",
+   "value": 4.4e-06,
+   "extremum": 4.3309761993404194e-06
+  },
+  "single_sample_flags_typical_exact_probability": {
+   "value": 3.0945425459993407e-06,
+   "at": "exact probability near"
+  },
+  "gauss_cgf_fiber_q_over_alpha_bound_below20": {
+   "at": "$q$ is at most",
+   "value": 0.84,
+   "extremum": 0.8325790405695687
+  },
+  "block_population_q_over_alpha_bound_0_001": {
+   "at": "\\le 100$, with $q$ up to",
+   "value": 3.3,
+   "extremum": 3.2908572472034088
+  },
+  "average_occupancy_q_n1000_alpha_0_05": {
+   "value": 0.05077976494584519,
+   "at": "1000$, where $q ="
+  },
+  "upper_tail_share_of_misses_bound": {
+   "at": "accounts for at least",
+   "value": 0.9998,
+   "extremum": 0.9998860154621667
+  },
+  "average_occupancy_q_n20_alpha_0_001": {
+   "value": 0.0038688443289503715,
+   "at": "0.001$, $q ="
+  },
+  "largest_row_drawn_probability_n1000": {
+   "value": 0.04729577557815501,
+   "at": "drawn with probability"
+  },
+  "block_population_q_n50_alpha_0_001": {
+   "value": 0.0027180336490171104,
+   "at": "0.001$, where $q ="
+  },
+  "wald_q_over_alpha_light_n500": {
+   "at": "has $q$ between",
+   "min": 0.9969277016452854,
+   "max": 1.0070785795113537
+  },
+  "proxy_ratio_threshold_six_levels": {
+   "at": "a ratio between",
+   "min": 0.587802233654584,
+   "max": 0.8429885135969878
+  },
+  "light_coverage_from_gaussian_bound": {
+   "at": "the coverage lies within",
+   "value": 0.006,
+   "extremum": 0.005454415346124425
+  },
+  "light_coverage_sixth_alpha_0_05": {
+   "at": "1/6$ and $\\alpha = 0.05$ it is between",
+   "min": 0.3479526955232378,
+   "max": 0.35276015637293046
+  },
+  "gaussian_coverage_sixth_alpha_0_05": {
+   "value": 0.3510015290119677,
+   "at": ", against"
+  },
+  "average_occupancy_excess_sixth_small_n": {
+   "at": "exceeds the gaussian value by",
+   "min": 0.4938359142592739,
+   "max": 0.7064684116245885
+  },
+  "average_occupancy_coverage_sixth_alpha_0_05_small_n": {
+   "at": "six levels. at $\\alpha = 0.05$ it is between",
+   "min": 0.973302346864355,
+   "max": 0.9910900211732941
+  },
+  "average_occupancy_coverage_sixth_n200": {
+   "value": 0.9599412001863852,
+   "at": "0.05$ the coverage is"
+  },
+  "average_occupancy_coverage_sixth_n500": {
+   "value": 0.8889369113914621,
+   "at": "at $n = 200$ and"
+  },
+  "population_sp500_excess_sixth_bound": {
+   "at": "value by at most",
+   "value": 0.027,
+   "extremum": 0.02677311313226488
+  },
+  "average_occupancy_overstated_proxy_q_over_alpha_bound": {
+   "at": "configurations, with $q$ up to",
+   "value": 9.7,
+   "extremum": 9.689868912411816
+  },
+  "exact_radius_within_leading_term_n5000_pct_bound": {
+   "at": "(3) lies within",
+   "value": 1.2,
+   "extremum": 1.1876712576184278
+  },
+  "radius_ratio_below20_n1000": {
+   "at": "w_{\\mathrm{asymp}}$ lies between",
+   "low_extremum": 0.9737636366579595,
+   "high": 1.027,
+   "high_extremum": 1.0268182685660117
+  },
+  "radius_ratio_below20_n5000": {
+   "at": "1000$ and between",
+   "low": 0.988,
+   "low_extremum": 0.9882618524740177,
+   "high": 1.012,
+   "high_extremum": 1.0118767125761843
+  },
+  "leading_term_budget_share_below20_n1000": {
+   "at": "generating function, lies between",
+   "low_extremum": 0.9497300276526452,
+   "high_extremum": 1.056187410640341
+  },
+  "leading_term_budget_share_below20_n5000": {
+   "at": "1000$ and between",
+   "low_extremum": 0.9769313465922139,
+   "high_extremum": 1.0241886097341681
+  },
+  "leading_term_q_over_alpha_bound_seven": {
+   "at": "except average occupancy, with $q$ at most",
+   "value": 0.33,
+   "extremum": 0.3213368678585514
+  },
+  "average_occupancy_leading_term_q_n1000_alpha_0_01": {
+   "value": 0.04901931336932876,
+   "at": "1000$ it misses with probability"
+  },
+  "average_occupancy_leading_term_q_n1000_alpha_0_05": {
+   "value": 0.05158826936807759,
+   "at": "0.01$ and"
+  },
+  "average_occupancy_leading_term_q_n5000_alpha_0_01": {
+   "value": 0.013137140846511366,
+   "at": "0.01$, with probability"
+  },
+  "chernoff_q_over_alpha_bound": {
+   "at": "every column, with $q$ at most",
+   "value": 0.144,
+   "extremum": 0.14398291077729783
+  },
+  "coverage_loss_over_gaussian_below20_n5000": {
+   "at": "fiber is between",
+   "min": 0.9980115864369636,
+   "max": 1.0040926819861014
+  },
+  "plugin_q_over_alpha_below20": {
+   "at": "columns, with $q$ between",
+   "low": 0.16,
+   "low_extremum": 0.16,
+   "high": 0.35,
+   "high_extremum": 0.348
+  },
+  "chernoff_over_plugin_width_below20": {
+   "at": "the chernoff interval is",
+   "min": 1.0722035134659722,
+   "max": 1.1459782981377253
+  },
+  "average_occupancy_plugin_q_n1000": {
+   "at": "at $s$ misses with probability",
+   "min": 0.6145,
+   "max": 0.6781
+  },
+  "average_occupancy_plugin_q_n5000": {
+   "at": "at $n = 1000$ and",
+   "min": 0.3774,
+   "max": 0.3888
+  },
+  "plugin_paths_large_n": {
+   "value": 10000.0,
+   "at": "a monte carlo estimate on"
+  },
+  "plugin_q_over_alpha_standard_error_bound": {
+   "at": "with standard error at most",
+   "value": 0.06,
+   "extremum": 0.05559127629403736
+  },
+  "average_occupancy_plugin_q_over_alpha_standard_error_bound": {
+   "at": "and at most",
+   "value": 0.49,
+   "extremum": 0.4867132112445685
+  },
+  "average_occupancy_coarse_lattice_ratio_n1000": {
+   "at": "ratio at $n = 1000$ is",
+   "min": 0.21489990521561528,
+   "max": 2.2111449505573866
+  },
+  "plugin_fiber_coverage_four_bound": {
+   "at": "the fiber at $s$ covers at least",
+   "value": 0.968,
+   "extremum": 0.968
+  },
+  "average_occupancy_plugin_fiber_coverage": {
+   "at": "average occupancy it covers",
+   "n50": 0.861,
+   "n100": 0.76,
+   "n500": 0.4083333333333333
+  },
+  "average_occupancy_plugin_fiber_coverage_n1000_comparison_paths": {
+   "value": 0.37,
+   "at": "the same fiber covers"
+  },
+  "near_rows_mean_below_column_mean_sd": {
+   "value": 0.01262,
+   "at": "that cut have a mean"
+  },
+  "near_rows_sd_over_column_sd": {
+   "value": 0.09638,
+   "at": "column's and a standard deviation of"
+  },
+  "three_s_fiber_coverage_bound": {
+   "at": "the fiber covers at least",
+   "value": 0.9993,
+   "extremum": 0.9993333333333333
+  },
+  "three_s_width_four_n500": {
+   "at": "its median width is",
+   "min": 2.8659369090407285,
+   "max": 2.9973043087900137
+  },
+  "p_catoni_coverage_bound": {
+   "at": "intervals cover at least",
+   "value": 0.999,
+   "extremum": 0.999
+  },
+  "p_catoni_fixed_n_width_four_n500": {
+   "at": "the fixed-$n$ interval is",
+   "min": 1.8356735220595237,
+   "max": 2.0272284483585943
+  },
+  "p_catoni_sequence_width_four_n500": {
+   "at": "the sequence is",
+   "min": 2.416072275388681,
+   "max": 2.7007710160951928
+  },
+  "average_occupancy_p_catoni_widths_n500": {
+   "at": "average occupancy they are",
+   "fixed_n": 0.6111272693276726,
+   "sequence": 0.7550446746897838
+  },
+  "generalized_catoni_median_of_means_lowest_coverage": {
+   "value": 1.0,
+   "at": "median of means cover"
+  },
+  "median_of_means_width_four_n500": {
+   "at": "median of means is",
+   "min": 16.7051937663236,
+   "max": 31.780700213611592
+  },
+  "control_plugin_miss_rate_standard_errors_bound": {
+   "at": "fiber at $s$ lies within",
+   "value": 1.3,
+   "extremum": 1.2269798301146928
+  },
+  "wilson_half_width_bound": {
+   "at": "half-width at most",
+   "value": 0.018,
+   "extremum": 0.017577828137691875
+  },
+  "average_occupancy_markov_widening_n5000": {
+   "at": "as wide at $n = 1000$ and",
+   "min": 1.5394764491888815,
+   "max": 2.7686446615389784
+  },
+  "block_population_markov_widening_small_n_bound": {
+   "at": "falls from up to",
+   "value": 11.4,
+   "extremum": 11.380755917786532
+  },
+  "block_population_markov_widening_large_n": {
+   "at": "500$ to between",
+   "min": 1.0025001654188626,
+   "max": 1.0320573701170241
+  },
+  "markov_widening_below20_large_n": {
+   "at": "below $20$ it lies between",
+   "low_extremum": 0.9996838610380635,
+   "high": 1.005,
+   "high_extremum": 1.0046071708287203
+  },
+  "calibrated_margin_fine_lattice_bound": {
+   "at": "a margin of at most",
+   "value": 0.018,
+   "extremum": 0.0179675856760309
+  },
+  "calibrated_margin_coarse_lattice_eight_bound": {
+   "at": "reports margins up to",
+   "value": 0.4,
+   "extremum": 0.3994008877869604
+  },
+  "calibrated_margin_fine_lattice_eight": {
+   "at": "lattice, it leaves",
+   "min": 0.0012138759702185458,
+   "max": 0.013005243012080994
+  },
+  "average_occupancy_iqr_fine_lattice_steps": {
+   "value": 22.479955954597205,
+   "at": "interquartile range then spans"
+  },
+  "other_rows_sd_over_column_sd": {
+   "value": 0.11760715834082848,
+   "at": "rows have a standard deviation of"
+  }
+ },
+ "real-data-two-dimensional-bellman": {
+  "_in": "real-data-two-dimensional-bellman",
+  "level_0_2": {
+   "value": 0.2,
+   "at": "\\alpha \\in \\{"
+  },
+  "level_0_1": {
+   "value": 0.1,
+   "at": "\\alpha \\in \\{"
+  },
+  "level_0_05": {
+   "value": 0.05,
+   "at": "\\alpha \\in \\{"
+  },
+  "level_0_01": {
+   "value": 0.01,
+   "at": "\\alpha \\in \\{"
+  },
+  "ellipse_departure_pct_of_mean_radius_bound": {
+   "at": [
+    "stays under",
+    "the sweep (under"
+   ],
+   "value": 1.0,
+   "extremum": 0.8843331748253719
+  },
+  "ellipse_departure_max": {
+   "value": 0.008843331748253719,
+   "at": "has a maximum of"
+  },
+  "ellipse_departure_range": {
+   "at": "range is $[",
+   "min": 0.001449403505245846,
+   "max": 0.008843331748253719
+  },
+  "ellipse_departure_criterion": {
+   "value": 0.05,
+   "at": "ellipse}} \\ge"
+  },
+  "criterion_over_max_departure_bound": {
+   "at": "configurations, at least",
+   "value": 5.6,
+   "extremum": 5.653977643649232
+  },
+  "diabetes_axis_ratio_excess_pct_max": {
+   "at": [
+    "circular to within",
+    "axis ratio stays within"
+   ],
+   "value": 0.106,
+   "extremum": 0.10515999796865128
+  },
+  "diabetes_axis_ratio_excess_pct": {
+   "at": [
+    "it runs from",
+    "diabetes pair, to between"
+   ],
+   "min": 0.008969074031028867,
+   "max": 0.10515999796865128
+  },
+  "cifar_axis_ratio_excess_pct": {
+   "at": [
+    "pair alone reaches",
+    "feature-target pair reaches",
+    "elongated ellipse, at"
+   ],
+   "min": 2.2663163229215355,
+   "max": 3.729609598673278
+  },
+  "drawn_boundary_legibility_line_pct": {
+   "value": 1.0,
+   "at": "the dashed line marks the"
+  },
+  "budget_residual_max": {
+   "at": "per configuration, at most",
+   "value": 6.49e-14,
+   "extremum": 6.483702463810914e-14
+  }
+ }
+}

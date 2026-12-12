@@ -1,0 +1,1784 @@
+{
+ "mode": "full",
+ "production": true,
+ "settings": {
+  "reps": 10000,
+  "boot": 399,
+  "boot_reps": 10000,
+  "catoni_reps": 2000,
+  "path_reps": 10000,
+  "mc_ret_reps": 20000,
+  "l_max": 2048
+ },
+ "failed_cells": {},
+ "parents": {
+  "bc_mean_area": {
+   "label": "breast-cancer Wisconsin mean nucleus area",
+   "is_control": false,
+   "N": 569,
+   "skewness": 1.641266249987695,
+   "excess_kurtosis": 3.6098600378508285,
+   "range_sigma": 6.7065624830046,
+   "b_up_sigma": 5.25201486872107,
+   "b_dn_sigma": 1.4545476142835299,
+   "lattice_spacing_sigma": 0.003413008897203359,
+   "lattice_points": 1966,
+   "pin": {
+    "recording_resolution": 0.1,
+    "pinned": true,
+    "pin_factor": 12,
+    "pin_spacing_raw": 1.2000000000000002,
+    "pin_spacing_sigma": 0.0034129231363697688,
+    "lattice_points": 1966,
+    "occupied_atoms": 398,
+    "max_rounding_sigma": 0.001706461568185272,
+    "mean_shift_sigma": 6.797855104679884e-05,
+    "sd_ratio_minus_1": -2.512763258832873e-05,
+    "raw_skewness": 1.6413905092044112,
+    "raw_excess_kurtosis": 3.609761264823108,
+    "raw_mean": 654.8891036906855,
+    "raw_sd": 351.60475406323,
+    "column_float64_sha256": "9b7f743a86b416522198e0c050a0aab750138687f10b13c3121293ea4b685761",
+    "key": "breast_cancer__mean_area"
+   },
+   "cgf_checks": {
+    "Lambda_0": 0.0,
+    "Lambda_prime_0": 1.9089557127334875e-17,
+    "Lambda_second_0": 1.0000000000000004
+   }
+  },
+  "ca_aveoccup": {
+   "label": "California housing AveOccup (residents per household)",
+   "is_control": false,
+   "N": 20640,
+   "skewness": 97.5722384996168,
+   "excess_kurtosis": 10638.511039461739,
+   "range_sigma": 119.61743249622486,
+   "b_up_sigma": 119.38836483893671,
+   "b_dn_sigma": 0.22906765728815326,
+   "lattice_spacing_sigma": 0.05843548241144351,
+   "lattice_points": 2048,
+   "pin": {
+    "recording_resolution": null,
+    "pinned": true,
+    "pin_factor": null,
+    "pin_spacing_raw": 0.6070547267420741,
+    "pin_spacing_sigma": 0.05845046563885113,
+    "lattice_points": 2048,
+    "occupied_atoms": 38,
+    "max_rounding_sigma": 0.029225209497352567,
+    "mean_shift_sigma": 0.0001264172496575323,
+    "sd_ratio_minus_1": 0.00025640632693213483,
+    "raw_skewness": 97.63246492211685,
+    "raw_excess_kurtosis": 10648.430333805292,
+    "raw_mean": 3.0706551594363742,
+    "raw_sd": 10.385797959128217,
+    "column_float64_sha256": "fa1df33ffb8d3394a7d4784e1c8359164f828bed800a52c0f84cae41a101f5c6",
+    "key": "california__AveOccup"
+   },
+   "cgf_checks": {
+    "Lambda_0": -2.220446049250313e-16,
+    "Lambda_prime_0": -2.5153490401663703e-17,
+    "Lambda_second_0": 0.9999999999999994
+   }
+  },
+  "ca_houseage": {
+   "label": "California housing HouseAge (median house age per block group, years)",
+   "is_control": false,
+   "N": 20640,
+   "skewness": 0.06032625301661103,
+   "excess_kurtosis": -0.8007255995444988,
+   "range_sigma": 4.052362007459301,
+   "b_up_sigma": 1.8561815225324745,
+   "b_dn_sigma": 2.1961804849268267,
+   "lattice_spacing_sigma": 0.07945807857763336,
+   "lattice_points": 52,
+   "pin": {
+    "recording_resolution": 1.0,
+    "pinned": false,
+    "pin_factor": 1,
+    "pin_spacing_raw": 1.0,
+    "pin_spacing_sigma": 0.07945807857763335,
+    "lattice_points": 52,
+    "occupied_atoms": 52,
+    "max_rounding_sigma": 0.0,
+    "mean_shift_sigma": 0.0,
+    "sd_ratio_minus_1": 0.0,
+    "raw_skewness": 0.060326253016611,
+    "raw_excess_kurtosis": -0.8007255995444988,
+    "raw_mean": 28.639486434108527,
+    "raw_sd": 12.585252725724606,
+    "column_float64_sha256": "3a4ad10e31453f27b3302a237a9144556277f84955c1e1408d23a50a64e7e439",
+    "key": "california__HouseAge"
+   },
+   "cgf_checks": {
+    "Lambda_0": 0.0,
+    "Lambda_prime_0": -6.957769690124496e-17,
+    "Lambda_second_0": 1.0000000000000002
+   }
+  },
+  "ca_medinc": {
+   "label": "California housing MedInc (median income per block group, $10k)",
+   "is_control": false,
+   "N": 20640,
+   "skewness": 1.6463348456230091,
+   "excess_kurtosis": 4.949452084666539,
+   "range_sigma": 7.63154562173513,
+   "b_up_sigma": 5.85725374375971,
+   "b_dn_sigma": 1.7742918779754207,
+   "lattice_spacing_sigma": 0.003737289726608781,
+   "lattice_points": 2043,
+   "pin": {
+    "recording_resolution": 0.0001,
+    "pinned": true,
+    "pin_factor": 71,
+    "pin_spacing_raw": 0.0071,
+    "pin_spacing_sigma": 0.003737283312064279,
+    "lattice_points": 2043,
+    "occupied_atoms": 1401,
+    "max_rounding_sigma": 0.001842322759469623,
+    "mean_shift_sigma": -1.0634670413390211e-05,
+    "sd_ratio_minus_1": -1.7163626506722096e-06,
+    "raw_skewness": 1.64653702990008,
+    "raw_excess_kurtosis": 4.951033760409659,
+    "raw_mean": 3.8706710029069766,
+    "raw_sd": 1.8997756945748738,
+    "column_float64_sha256": "55f8589db5c12959dd810e322a0204c97f6b12fec123cf5f11f05c7e429205aa",
+    "key": "california__MedInc"
+   },
+   "cgf_checks": {
+    "Lambda_0": 0.0,
+    "Lambda_prime_0": -1.560218941396328e-17,
+    "Lambda_second_0": 1.0
+   }
+  },
+  "ca_population": {
+   "label": "California housing Population (residents per block group)",
+   "is_control": false,
+   "N": 20640,
+   "skewness": 4.934567382233594,
+   "excess_kurtosis": 73.5050534064486,
+   "range_sigma": 31.501588167069293,
+   "b_up_sigma": 30.245055475119653,
+   "b_dn_sigma": 1.2565326919496396,
+   "lattice_spacing_sigma": 0.015893838631215587,
+   "lattice_points": 1983,
+   "pin": {
+    "recording_resolution": 1.0,
+    "pinned": true,
+    "pin_factor": 18,
+    "pin_spacing_raw": 18.0,
+    "pin_spacing_sigma": 0.015894956410813073,
+    "lattice_points": 1983,
+    "occupied_atoms": 461,
+    "max_rounding_sigma": 0.007947478205406536,
+    "mean_shift_sigma": 0.0004985142982847992,
+    "sd_ratio_minus_1": 7.0327856185326e-05,
+    "raw_skewness": 4.9354995088585225,
+    "raw_excess_kurtosis": 73.53500881922277,
+    "raw_mean": 1425.4767441860465,
+    "raw_sd": 1132.4346877576147,
+    "column_float64_sha256": "5877722846950d30fe087cf87349256ff59f10251b435592e72f0db43c40c0bb",
+    "key": "population"
+   },
+   "cgf_checks": {
+    "Lambda_0": 0.0,
+    "Lambda_prime_0": -9.894424682879963e-17,
+    "Lambda_second_0": 0.9999999999999999
+   }
+  },
+  "control_gauss": {
+   "label": "discretized standard Gaussian (spacing 0.01, truncated at 8 sigma); positive control, not data",
+   "is_control": true,
+   "N": null,
+   "skewness": 6.958073897717207e-17,
+   "excess_kurtosis": -4.746869564087319e-12,
+   "range_sigma": 16.00000000000062,
+   "b_up_sigma": 8.00000000000031,
+   "b_dn_sigma": 8.00000000000031,
+   "lattice_spacing_sigma": 0.010000000000000389,
+   "lattice_points": 1601,
+   "pin": null,
+   "cgf_checks": {
+    "Lambda_0": 0.0,
+    "Lambda_prime_0": 1.7068315510506926e-13,
+    "Lambda_second_0": 1.0000000000000429
+   }
+  },
+  "diabetes_target": {
+   "label": "diabetes progression one year after baseline (Efron et al. 2004)",
+   "is_control": false,
+   "N": 442,
+   "skewness": 0.4390663993247728,
+   "excess_kurtosis": -0.886643605568139,
+   "range_sigma": 4.168520106852785,
+   "b_up_sigma": 2.5175590944313457,
+   "b_dn_sigma": 1.6509610124214393,
+   "lattice_spacing_sigma": 0.012986043946581887,
+   "lattice_points": 322,
+   "pin": {
+    "recording_resolution": 1.0,
+    "pinned": false,
+    "pin_factor": 1,
+    "pin_spacing_raw": 1.0,
+    "pin_spacing_sigma": 0.012986043946581887,
+    "lattice_points": 322,
+    "occupied_atoms": 214,
+    "max_rounding_sigma": 0.0,
+    "mean_shift_sigma": 0.0,
+    "sd_ratio_minus_1": 0.0,
+    "raw_skewness": 0.43906639932477265,
+    "raw_excess_kurtosis": -0.8866436055681386,
+    "raw_mean": 152.13348416289594,
+    "raw_sd": 77.00574586945044,
+    "column_float64_sha256": "4911e8747aff95aa1cd523fea86dd91cfd1cd14c1a8ead274f1913b14fa853c4",
+    "key": "diabetes__target"
+   },
+   "cgf_checks": {
+    "Lambda_0": 0.0,
+    "Lambda_prime_0": -5.052839565916448e-16,
+    "Lambda_second_0": 1.0
+   }
+  },
+  "sp500_logret": {
+   "label": "S&P 500 daily log-returns, closes 2006-08-17 to 2026-08-17",
+   "is_control": false,
+   "N": 5029,
+   "skewness": -0.47789127910975915,
+   "excess_kurtosis": 12.726419081813638,
+   "range_sigma": 19.23980937252376,
+   "b_up_sigma": 8.85788539697814,
+   "b_dn_sigma": 10.381923975545618,
+   "lattice_spacing_sigma": 0.00939902753909319,
+   "lattice_points": 2048,
+   "pin": {
+    "recording_resolution": null,
+    "pinned": true,
+    "pin_factor": null,
+    "pin_spacing_raw": 0.00011588869812806835,
+    "pin_spacing_sigma": 0.009398935823613471,
+    "lattice_points": 2048,
+    "occupied_atoms": 594,
+    "max_rounding_sigma": 0.00469896493539015,
+    "mean_shift_sigma": 1.7100743418565544e-05,
+    "sd_ratio_minus_1": -9.75797542202006e-06,
+    "raw_skewness": -0.4778493999515644,
+    "raw_excess_kurtosis": 12.721753950206452,
+    "raw_mean": 0.0003552657231477309,
+    "raw_sd": 0.012329980787496676,
+    "column_float64_sha256": "cfc792814e76224cc3f7c89451f0f1dfb071cf0fa65a994a107f7ad039fd489d",
+    "key": "sp500__logret"
+   },
+   "cgf_checks": {
+    "Lambda_0": 0.0,
+    "Lambda_prime_0": 1.1709383462843448e-17,
+    "Lambda_second_0": 1.0
+   }
+  },
+  "wine_malic_acid": {
+   "label": "wine malic acid",
+   "is_control": false,
+   "N": 178,
+   "skewness": 1.0308694978039965,
+   "excess_kurtosis": 0.25734828583309444,
+   "range_sigma": 4.54217551671562,
+   "b_up_sigma": 3.109192467158903,
+   "b_dn_sigma": 1.432983049556717,
+   "lattice_spacing_sigma": 0.008976631455959724,
+   "lattice_points": 507,
+   "pin": {
+    "recording_resolution": 0.01,
+    "pinned": false,
+    "pin_factor": 1,
+    "pin_spacing_raw": 0.01,
+    "pin_spacing_sigma": 0.008976631455959725,
+    "lattice_points": 507,
+    "occupied_atoms": 133,
+    "max_rounding_sigma": 7.972850340784743e-16,
+    "mean_shift_sigma": 0.0,
+    "sd_ratio_minus_1": 2.220446049250313e-16,
+    "raw_skewness": 1.0308694978039965,
+    "raw_excess_kurtosis": 0.257348285833094,
+    "raw_mean": 2.3363483146067416,
+    "raw_sd": 1.1140036269797893,
+    "column_float64_sha256": "6b4012cf02cec1fdca82da814a7b77b2a46eac44e9f738f68dd10668b1bcf278",
+    "key": "wine__malic_acid"
+   },
+   "cgf_checks": {
+    "Lambda_0": 0.0,
+    "Lambda_prime_0": -4.4395030605322697e-16,
+    "Lambda_second_0": 0.9999999999999999
+   }
+  }
+ },
+ "construction_labels": {
+  "fiber_markov": "symmetric fiber, exact CGF, Markov threshold 1/alpha",
+  "fiber_calibrated": "symmetric fiber, exact CGF, calibrated threshold",
+  "chernoff_half": "exact-CGF Chernoff interval, convex-conjugate radius at alpha/2 per tail",
+  "lead_term": "leading-term interval xbar +/- z~ sigma/sqrt(n)",
+  "gauss_zstar": "Gaussian-form interval xbar +/- z* sigma/sqrt(n)",
+  "hoeffding": "Hoeffding at the exact range",
+  "bernstein": "Bernstein, exact solution per tail at alpha/2, population variance",
+  "chebyshev": "Chebyshev, population variance",
+  "wald_t": "Wald-t, plug-in sd",
+  "plugin_lead_term": "leading-term interval with the plug-in sd, xbar +/- z~ s/sqrt(n)",
+  "bootstrap_percentile": "percentile bootstrap",
+  "catoni": "Catoni M-estimator interval, exact variance as the bound"
+ },
+ "readings": {
+  "L1": {
+   "statement": "every guaranteed construction has margin >= 0",
+   "pass": true,
+   "checked": 840,
+   "n_failures": 0,
+   "failures": []
+  },
+  "L2": {
+   "hoeffding_above_markov": {
+    "statement": "Hoeffding's margin exceeds the Markov fiber's",
+    "pass": false,
+    "checked": 120,
+    "n_failures": 15,
+    "failures": [
+     [
+      "ledger:ca_aveoccup:500",
+      "0.1",
+      167.34205572157774,
+      198.28743779069265
+     ],
+     [
+      "ledger:ca_aveoccup:500",
+      "0.05",
+      188.27558091719808,
+      238.9889685183188
+     ],
+     [
+      "ledger:ca_aveoccup:500",
+      "0.01",
+      231.68130706261942,
+      339.99559422157506
+     ],
+     [
+      "ledger:ca_aveoccup:200",
+      "0.1",
+      114.7097627627491,
+      238.64059014756708
+     ],
+     [
+      "ledger:ca_aveoccup:200",
+      "0.05",
+      129.26615729054646,
+      286.79621772203984
+     ],
+     [
+      "ledger:ca_aveoccup:200",
+      "0.01",
+      158.47717103674574,
+      406.878184020857
+     ],
+     [
+      "ledger:ca_aveoccup:100",
+      "0.1",
+      87.03526189713084,
+      274.3178492188418
+     ],
+     [
+      "ledger:ca_aveoccup:100",
+      "0.05",
+      97.6076075952141,
+      333.3636533413174
+     ],
+     [
+      "ledger:ca_aveoccup:100",
+      "0.01",
+      117.37899774136461,
+      487.0864108420427
+     ],
+     [
+      "ledger:ca_aveoccup:50",
+      "0.1",
+      65.43656160661058,
+      334.37767684810234
+     ],
+     [
+      "ledger:ca_aveoccup:50",
+      "0.05",
+      73.24652462437568,
+      355.33628663887185
+     ],
+     [
+      "ledger:ca_aveoccup:50",
+      "0.01",
+      88.98631823833048,
+      377.3350558767645
+     ],
+     [
+      "ledger:ca_aveoccup:20",
+      "0.1",
+      46.43330205700733,
+      159.54370706620438
+     ],
+     [
+      "ledger:ca_aveoccup:20",
+      "0.05",
+      52.19802644405108,
+      165.58994512362415
+     ],
+     [
+      "ledger:ca_aveoccup:20",
+      "0.01",
+      60.297404135225484,
+      168.9724292789697
+     ]
+    ]
+   },
+   "bernstein_above_markov_n_le_100": {
+    "statement": "Bernstein's margin exceeds the Markov fiber's at n <= 100",
+    "pass": false,
+    "checked": 72,
+    "n_failures": 9,
+    "failures": [
+     [
+      "ledger:ca_aveoccup:100",
+      "0.1",
+      12.432372983868321,
+      274.3178492188418
+     ],
+     [
+      "ledger:ca_aveoccup:100",
+      "0.05",
+      14.499831752747916,
+      333.3636533413174
+     ],
+     [
+      "ledger:ca_aveoccup:100",
+      "0.01",
+      19.884557442617226,
+      487.0864108420427
+     ],
+     [
+      "ledger:ca_aveoccup:50",
+      "0.1",
+      13.820860667775515,
+      334.37767684810234
+     ],
+     [
+      "ledger:ca_aveoccup:50",
+      "0.05",
+      15.599404685690129,
+      355.33628663887185
+     ],
+     [
+      "ledger:ca_aveoccup:50",
+      "0.01",
+      22.751746187773115,
+      377.3350558767645
+     ],
+     [
+      "ledger:ca_aveoccup:20",
+      "0.1",
+      14.457775833678228,
+      159.54370706620438
+     ],
+     [
+      "ledger:ca_aveoccup:20",
+      "0.05",
+      18.383807434433546,
+      165.58994512362415
+     ],
+     [
+      "ledger:ca_aveoccup:20",
+      "0.01",
+      26.634265544919742,
+      168.9724292789697
+     ]
+    ]
+   },
+   "both_above_1_nat_at_500": {
+    "statement": "Hoeffding's and Bernstein's margins exceed 1 nat at n = 500",
+    "pass": true,
+    "checked": 48,
+    "n_failures": 0,
+    "failures": []
+   },
+   "ties_both_exact_zero": [],
+   "bernstein_minus_markov_by_n": {
+    "20": {
+     "median": 3.7203932315492922,
+     "min": -147.2061376891906,
+     "max": 14.750253401734902,
+     "pairs": 24
+    },
+    "50": {
+     "median": 2.073631762296655,
+     "min": -354.5833096889914,
+     "max": 9.138932685027495,
+     "pairs": 24
+    },
+    "100": {
+     "median": 1.3656597045091634,
+     "min": -467.2018533994255,
+     "max": 6.931558147590549,
+     "pairs": 24
+    },
+    "200": {
+     "median": 0.918169423990435,
+     "min": -389.8352147792504,
+     "max": 4.9574454421270415,
+     "pairs": 24
+    },
+    "500": {
+     "median": 0.5544645511416433,
+     "min": -326.69609040974586,
+     "max": 3.037255417441261,
+     "pairs": 24
+    }
+   },
+   "pass": false
+  },
+  "L3": {
+   "statement": "calibrated fiber margin <= 0.05 nats and the smallest guaranteed margin",
+   "pass": false,
+   "checked": 120,
+   "n_failures": 8,
+   "failures": [
+    [
+     "ledger:ca_aveoccup:200",
+     "0.05",
+     0.07435493574885665,
+     true
+    ],
+    [
+     "ledger:ca_aveoccup:100",
+     "0.05",
+     0.11323552854745911,
+     true
+    ],
+    [
+     "ledger:ca_aveoccup:100",
+     "0.01",
+     0.059832052291763915,
+     true
+    ],
+    [
+     "ledger:ca_aveoccup:50",
+     "0.1",
+     0.1854806768798163,
+     true
+    ],
+    [
+     "ledger:ca_aveoccup:50",
+     "0.05",
+     0.18959214927355728,
+     true
+    ],
+    [
+     "ledger:ca_aveoccup:20",
+     "0.1",
+     0.2852892450536775,
+     true
+    ],
+    [
+     "ledger:ca_aveoccup:20",
+     "0.05",
+     0.39940088778696037,
+     true
+    ],
+    [
+     "ledger:ca_aveoccup:20",
+     "0.01",
+     0.30545100146010107,
+     true
+    ]
+   ]
+  },
+  "L4": {
+   "statement": "Wald-t and the percentile bootstrap each over-spend on a skewed parent at n <= 50",
+   "pass": true,
+   "cells_in_scope": 8,
+   "instances": {
+    "wald_t": [
+     [
+      "ledger:ca_medinc:50",
+      "0.1",
+      0.1127,
+      [
+       0.10665021790152265,
+       0.11904722723640343
+      ]
+     ],
+     [
+      "ledger:ca_medinc:50",
+      "0.05",
+      0.062,
+      [
+       0.05743954480412971,
+       0.06689683776858298
+      ]
+     ],
+     [
+      "ledger:ca_medinc:50",
+      "0.01",
+      0.0193,
+      [
+       0.01678232864046499,
+       0.022186847393103493
+      ]
+     ],
+     [
+      "ledger:ca_aveoccup:50",
+      "0.1",
+      0.3882,
+      [
+       0.37869297039243865,
+       0.3977928916432445
+      ]
+     ],
+     [
+      "ledger:ca_aveoccup:50",
+      "0.05",
+      0.289,
+      [
+       0.2801978842313741,
+       0.29796416308105134
+      ]
+     ],
+     [
+      "ledger:ca_aveoccup:50",
+      "0.01",
+      0.1422,
+      [
+       0.1354920548900833,
+       0.14918273434397283
+      ]
+     ],
+     [
+      "ledger:ca_population:50",
+      "0.1",
+      0.1275,
+      [
+       0.12110561795829662,
+       0.13418046082785745
+      ]
+     ],
+     [
+      "ledger:ca_population:50",
+      "0.05",
+      0.0803,
+      [
+       0.07513340783573967,
+       0.08578892039660625
+      ]
+     ],
+     [
+      "ledger:ca_population:50",
+      "0.01",
+      0.0316,
+      [
+       0.02834719030231343,
+       0.0352125393713364
+      ]
+     ],
+     [
+      "ledger:bc_mean_area:50",
+      "0.1",
+      0.1116,
+      [
+       0.10557711680446394,
+       0.11792117312987764
+      ]
+     ],
+     [
+      "ledger:bc_mean_area:50",
+      "0.05",
+      0.0606,
+      [
+       0.056090204496751325,
+       0.06544725327139925
+      ]
+     ],
+     [
+      "ledger:bc_mean_area:50",
+      "0.01",
+      0.0214,
+      [
+       0.01874204184982402,
+       0.02442552139058761
+      ]
+     ],
+     [
+      "ledger:ca_medinc:20",
+      "0.1",
+      0.1162,
+      [
+       0.1100658647319099,
+       0.12262889241742145
+      ]
+     ],
+     [
+      "ledger:ca_medinc:20",
+      "0.05",
+      0.0656,
+      [
+       0.060912364012065776,
+       0.07062125377237806
+      ]
+     ],
+     [
+      "ledger:ca_medinc:20",
+      "0.01",
+      0.021,
+      [
+       0.01836818404664613,
+       0.023999686392462048
+      ]
+     ],
+     [
+      "ledger:ca_population:20",
+      "0.1",
+      0.1516,
+      [
+       0.14470478895641128,
+       0.15876278110827619
+      ]
+     ],
+     [
+      "ledger:ca_population:20",
+      "0.05",
+      0.1032,
+      [
+       0.09738896767995,
+       0.10931577342701894
+      ]
+     ],
+     [
+      "ledger:ca_population:20",
+      "0.01",
+      0.0414,
+      [
+       0.03766836746394034,
+       0.04548383584164423
+      ]
+     ],
+     [
+      "ledger:ca_aveoccup:20",
+      "0.1",
+      0.2661,
+      [
+       0.2575295971119434,
+       0.27485003732585905
+      ]
+     ],
+     [
+      "ledger:ca_aveoccup:20",
+      "0.05",
+      0.1855,
+      [
+       0.17800284108914163,
+       0.19323869388601392
+      ]
+     ],
+     [
+      "ledger:ca_aveoccup:20",
+      "0.01",
+      0.0722,
+      [
+       0.06728983400095158,
+       0.07743871500499931
+      ]
+     ],
+     [
+      "ledger:bc_mean_area:20",
+      "0.1",
+      0.1186,
+      [
+       0.11240907970664284,
+       0.12508383425050926
+      ]
+     ],
+     [
+      "ledger:bc_mean_area:20",
+      "0.05",
+      0.0687,
+      [
+       0.06390620681018508,
+       0.07382503018436054
+      ]
+     ],
+     [
+      "ledger:bc_mean_area:20",
+      "0.01",
+      0.0264,
+      [
+       0.023434958526364326,
+       0.029728764730340543
+      ]
+     ]
+    ],
+    "bootstrap_percentile": [
+     [
+      "ledger:ca_medinc:50",
+      "0.1",
+      0.1266,
+      [
+       0.12022570165644048,
+       0.13326106832678078
+      ]
+     ],
+     [
+      "ledger:ca_medinc:50",
+      "0.05",
+      0.0743,
+      [
+       0.06932168421384148,
+       0.07960525199895258
+      ]
+     ],
+     [
+      "ledger:ca_medinc:50",
+      "0.01",
+      0.027,
+      [
+       0.024000277570977537,
+       0.03036298488768252
+      ]
+     ],
+     [
+      "ledger:ca_aveoccup:50",
+      "0.1",
+      0.4106,
+      [
+       0.400994219602126,
+       0.4202744393065509
+      ]
+     ],
+     [
+      "ledger:ca_aveoccup:50",
+      "0.05",
+      0.308,
+      [
+       0.29902666670006567,
+       0.317120788674274
+      ]
+     ],
+     [
+      "ledger:ca_aveoccup:50",
+      "0.01",
+      0.1665,
+      [
+       0.15932691079864358,
+       0.17392921611459772
+      ]
+     ],
+     [
+      "ledger:ca_population:50",
+      "0.1",
+      0.1416,
+      [
+       0.1349043441377538,
+       0.14857090589434718
+      ]
+     ],
+     [
+      "ledger:ca_population:50",
+      "0.05",
+      0.0907,
+      [
+       0.08522739291402315,
+       0.0964869481522127
+      ]
+     ],
+     [
+      "ledger:ca_population:50",
+      "0.01",
+      0.0389,
+      [
+       0.03528393401149463,
+       0.042870189285943314
+      ]
+     ],
+     [
+      "ledger:bc_mean_area:50",
+      "0.1",
+      0.124,
+      [
+       0.11768433032420811,
+       0.13060443645054068
+      ]
+     ],
+     [
+      "ledger:bc_mean_area:50",
+      "0.05",
+      0.0711,
+      [
+       0.06622602477244359,
+       0.07630336902992278
+      ]
+     ],
+     [
+      "ledger:bc_mean_area:50",
+      "0.01",
+      0.0283,
+      [
+       0.025226531864319626,
+       0.03173573219857667
+      ]
+     ],
+     [
+      "ledger:ca_medinc:20",
+      "0.1",
+      0.142,
+      [
+       0.13529614669994128,
+       0.14897879613346313
+      ]
+     ],
+     [
+      "ledger:ca_medinc:20",
+      "0.05",
+      0.0909,
+      [
+       0.08542173884148006,
+       0.09669244862540752
+      ]
+     ],
+     [
+      "ledger:ca_medinc:20",
+      "0.01",
+      0.0414,
+      [
+       0.03766836746394034,
+       0.04548383584164423
+      ]
+     ],
+     [
+      "ledger:ca_population:20",
+      "0.1",
+      0.1808,
+      [
+       0.1733800564607453,
+       0.18846508809909457
+      ]
+     ],
+     [
+      "ledger:ca_population:20",
+      "0.05",
+      0.1267,
+      [
+       0.12032346482862424,
+       0.1333632283549229
+      ]
+     ],
+     [
+      "ledger:ca_population:20",
+      "0.01",
+      0.0647,
+      [
+       0.060043754915036135,
+       0.06969055406647488
+      ]
+     ],
+     [
+      "ledger:ca_aveoccup:20",
+      "0.1",
+      0.305,
+      [
+       0.29605248190835337,
+       0.3140972774562104
+      ]
+     ],
+     [
+      "ledger:ca_aveoccup:20",
+      "0.05",
+      0.2246,
+      [
+       0.21652734508281218,
+       0.23288416121975644
+      ]
+     ],
+     [
+      "ledger:ca_aveoccup:20",
+      "0.01",
+      0.1247,
+      [
+       0.11836845581012644,
+       0.1313197733669034
+      ]
+     ],
+     [
+      "ledger:bc_mean_area:20",
+      "0.1",
+      0.1441,
+      [
+       0.1373534107508981,
+       0.1511199192893495
+      ]
+     ],
+     [
+      "ledger:bc_mean_area:20",
+      "0.05",
+      0.0892,
+      [
+       0.08377006348345019,
+       0.0949454295778977
+      ]
+     ],
+     [
+      "ledger:bc_mean_area:20",
+      "0.01",
+      0.0391,
+      [
+       0.035474538349595804,
+       0.04307943134849388
+      ]
+     ]
+    ]
+   },
+   "counts": {
+    "wald_t": 24,
+    "bootstrap_percentile": 24
+   }
+  },
+  "M1": {
+   "statement": "leading-term interval keeps q <= alpha",
+   "pass": false,
+   "checked": 120,
+   "n_failures": 3,
+   "failures": [
+    [
+     "ledger:ca_aveoccup:500",
+     "0.01",
+     0.025630341300883003
+    ],
+    [
+     "ledger:ca_aveoccup:200",
+     "0.01",
+     0.028556572478038028
+    ],
+    [
+     "ledger:ca_aveoccup:100",
+     "0.01",
+     0.014443264037837838
+    ]
+   ]
+  },
+  "M2": {
+   "statement": "|m/m_G - 1| <= 0.10 at n = 500 (excess kurtosis < 20)",
+   "pass": true,
+   "checked": 18,
+   "n_failures": 0,
+   "failures": [],
+   "reported_not_predicted": [
+    [
+     "ledger:ca_population:500",
+     "0.1",
+     0.9653264311572404
+    ],
+    [
+     "ledger:ca_population:500",
+     "0.05",
+     0.9876984919541434
+    ],
+    [
+     "ledger:ca_population:500",
+     "0.01",
+     1.1702490968952228
+    ],
+    [
+     "ledger:ca_aveoccup:500",
+     "0.1",
+     1.0758845614541312
+    ],
+    [
+     "ledger:ca_aveoccup:500",
+     "0.05",
+     0.2708301175405538
+    ],
+    [
+     "ledger:ca_aveoccup:500",
+     "0.01",
+     0.23171292411992983
+    ]
+   ]
+  },
+  "M4": {
+   "statement": "one-sided leading-term radius keeps q <= alpha on both tails",
+   "pass": false,
+   "checked": 240,
+   "n_failures": 3,
+   "failures": [
+    [
+     "ledger:ca_aveoccup:500",
+     "0.01",
+     "up",
+     0.025630341300883003
+    ],
+    [
+     "ledger:ca_aveoccup:200",
+     "0.01",
+     "up",
+     0.028556572478038028
+    ],
+    [
+     "ledger:ca_aveoccup:100",
+     "0.01",
+     "up",
+     0.014443264037837838
+    ]
+   ]
+  },
+  "M5": {
+   "statement": "plug-in leading-term q exceeds the oracle one (excess kurtosis >= 10, n <= 50)",
+   "pass": false,
+   "checked": 18,
+   "n_failures": 5,
+   "failures": [
+    [
+     "ledger:sp500_logret:50",
+     "0.1",
+     0.0328,
+     0.034448510273710674
+    ],
+    [
+     "ledger:sp500_logret:50",
+     "0.05",
+     0.0145,
+     0.017122417783419382
+    ],
+    [
+     "ledger:sp500_logret:50",
+     "0.01",
+     0.0035,
+     0.003911659445206999
+    ],
+    [
+     "ledger:sp500_logret:20",
+     "0.05",
+     0.0182,
+     0.020429094152592617
+    ],
+    [
+     "ledger:sp500_logret:20",
+     "0.01",
+     0.004,
+     0.005933132320181223
+    ]
+   ]
+  },
+  "M3": {
+   "sign": {
+    "statement": "w_exact > w_asymp exactly where the cumulant expansion puts Lambda* below the quadratic",
+    "pass": true,
+    "checked": 108,
+    "n_failures": 0,
+    "failures": []
+   },
+   "shrinks": {
+    "statement": "|w_exact/w_asymp - 1| smaller at n = 500 than at n = 20",
+    "pass": true,
+    "checked": 48,
+    "n_failures": 0,
+    "failures": []
+   },
+   "pass": true
+  },
+  "R1": {
+   "statement": "Hoeffding d_relax > 0 and Delta b_true > 0 (in domain)",
+   "pass": true,
+   "checked": 203,
+   "n_failures": 0,
+   "failures": []
+  },
+  "R2": {
+   "floor": {
+    "statement": "Wald-CLT d_relax >= -z^2/2",
+    "pass": true,
+    "checked": 234,
+    "n_failures": 0,
+    "failures": []
+   },
+   "sign": {
+    "statement": "Wald-CLT sign of d_relax equals the cumulant prediction (excess kurtosis < 20, n >= 100)",
+    "pass": true,
+    "checked": 108,
+    "n_failures": 0,
+    "failures": []
+   },
+   "pass": true
+  },
+  "R3": {
+   "light_range_small": {
+    "statement": "Bernstein |d_relax| <= 3.3 on the light-range parents",
+    "pass": false,
+    "checked": 180,
+    "n_failures": 4,
+    "failures": [
+     [
+      "ledger:diabetes_target:20",
+      "0.01",
+      "dn",
+      "bernstein_simplified_form",
+      4.034100970108428
+     ],
+     [
+      "ledger:wine_malic_acid:20",
+      "0.05",
+      "dn",
+      "bernstein_simplified_form",
+      3.6299021702879433
+     ],
+     [
+      "ledger:wine_malic_acid:20",
+      "0.01",
+      "dn",
+      "bernstein_simplified_form",
+      12.82241900051575
+     ],
+     [
+      "ledger:wine_malic_acid:20",
+      "0.01",
+      "dn",
+      "bernstein_exact",
+      4.121189277546562
+     ]
+    ]
+   },
+   "heavy_upper_negative": {
+    "statement": "Bernstein d_relax < -3.3 on heavy upper tails at n <= 50",
+    "pass": false,
+    "checked": 60,
+    "n_failures": 25,
+    "failures": [
+     [
+      "ledger:ca_medinc:50",
+      "0.1",
+      "up",
+      "bernstein_simplified_form",
+      -0.8339796420970682
+     ],
+     [
+      "ledger:ca_medinc:50",
+      "0.1",
+      "up",
+      "bernstein_exact",
+      -0.7573612293631795
+     ],
+     [
+      "ledger:ca_medinc:50",
+      "0.05",
+      "up",
+      "bernstein_simplified_form",
+      -1.3396561567237741
+     ],
+     [
+      "ledger:ca_medinc:50",
+      "0.05",
+      "up",
+      "bernstein_exact",
+      -1.2222826531280608
+     ],
+     [
+      "ledger:ca_medinc:50",
+      "0.01",
+      "up",
+      "bernstein_simplified_form",
+      -2.9328633532566535
+     ],
+     [
+      "ledger:ca_medinc:50",
+      "0.01",
+      "up",
+      "bernstein_exact",
+      -2.7182092436398655
+     ],
+     [
+      "ledger:bc_mean_area:50",
+      "0.1",
+      "up",
+      "bernstein_simplified_form",
+      -0.7204495601500955
+     ],
+     [
+      "ledger:bc_mean_area:50",
+      "0.1",
+      "up",
+      "bernstein_exact",
+      -0.6636202733119227
+     ],
+     [
+      "ledger:bc_mean_area:50",
+      "0.05",
+      "up",
+      "bernstein_simplified_form",
+      -1.1431691911303519
+     ],
+     [
+      "ledger:bc_mean_area:50",
+      "0.05",
+      "up",
+      "bernstein_exact",
+      -1.0566029725718247
+     ],
+     [
+      "ledger:bc_mean_area:50",
+      "0.01",
+      "up",
+      "bernstein_simplified_form",
+      -2.453793847018302
+     ],
+     [
+      "ledger:bc_mean_area:50",
+      "0.01",
+      "up",
+      "bernstein_exact",
+      -2.296481754346477
+     ],
+     [
+      "ledger:sp500_logret:50",
+      "0.1",
+      "up",
+      "bernstein_simplified_form",
+      -1.447880060528007
+     ],
+     [
+      "ledger:sp500_logret:50",
+      "0.1",
+      "up",
+      "bernstein_exact",
+      -0.5876108139906808
+     ],
+     [
+      "ledger:sp500_logret:50",
+      "0.05",
+      "up",
+      "bernstein_simplified_form",
+      -2.8446736634954295
+     ],
+     [
+      "ledger:sp500_logret:50",
+      "0.05",
+      "up",
+      "bernstein_exact",
+      -1.1826006079806621
+     ],
+     [
+      "ledger:ca_medinc:20",
+      "0.1",
+      "up",
+      "bernstein_simplified_form",
+      -1.7684632350821765
+     ],
+     [
+      "ledger:ca_medinc:20",
+      "0.1",
+      "up",
+      "bernstein_exact",
+      -1.659995965621981
+     ],
+     [
+      "ledger:ca_medinc:20",
+      "0.05",
+      "up",
+      "bernstein_simplified_form",
+      -2.877029948282974
+     ],
+     [
+      "ledger:ca_medinc:20",
+      "0.05",
+      "up",
+      "bernstein_exact",
+      -2.7534901619076244
+     ],
+     [
+      "ledger:bc_mean_area:20",
+      "0.1",
+      "up",
+      "bernstein_simplified_form",
+      -1.4652332578433125
+     ],
+     [
+      "ledger:bc_mean_area:20",
+      "0.1",
+      "up",
+      "bernstein_exact",
+      -1.3858173187628333
+     ],
+     [
+      "ledger:bc_mean_area:20",
+      "0.05",
+      "up",
+      "bernstein_simplified_form",
+      -2.358125288315528
+     ],
+     [
+      "ledger:bc_mean_area:20",
+      "0.05",
+      "up",
+      "bernstein_exact",
+      -2.267409092876777
+     ],
+     [
+      "ledger:sp500_logret:20",
+      "0.1",
+      "up",
+      "bernstein_exact",
+      -2.430220225734473
+     ]
+    ]
+   },
+   "pass": false
+  },
+  "R4": {
+   "statement": "Cantelli d_relax < 0 on the heavier tail where in domain",
+   "pass": false,
+   "checked": 119,
+   "n_failures": 12,
+   "failures": [
+    [
+     "ledger:ca_houseage:500",
+     "0.01",
+     "up",
+     "cantelli",
+     0.22540215627888216
+    ],
+    [
+     "ledger:ca_houseage:200",
+     "0.05",
+     "up",
+     "cantelli",
+     0.002151701923322591
+    ],
+    [
+     "ledger:ca_houseage:200",
+     "0.01",
+     "up",
+     "cantelli",
+     1.023720552502894
+    ],
+    [
+     "ledger:ca_houseage:100",
+     "0.1",
+     "up",
+     "cantelli",
+     0.00023252036775645024
+    ],
+    [
+     "ledger:ca_houseage:100",
+     "0.05",
+     "up",
+     "cantelli",
+     0.03972310553535152
+    ],
+    [
+     "ledger:ca_houseage:100",
+     "0.01",
+     "up",
+     "cantelli",
+     2.689455929907993
+    ],
+    [
+     "ledger:ca_houseage:50",
+     "0.1",
+     "up",
+     "cantelli",
+     0.016753093789705353
+    ],
+    [
+     "ledger:ca_houseage:50",
+     "0.05",
+     "up",
+     "cantelli",
+     0.13295937863153462
+    ],
+    [
+     "ledger:ca_houseage:50",
+     "0.01",
+     "up",
+     "cantelli",
+     7.378195167094454
+    ],
+    [
+     "ledger:ca_houseage:20",
+     "0.1",
+     "up",
+     "cantelli",
+     0.08104077539733012
+    ],
+    [
+     "ledger:ca_houseage:20",
+     "0.05",
+     "up",
+     "cantelli",
+     0.48760710374475025
+    ],
+    [
+     "ledger:diabetes_target:20",
+     "0.01",
+     "up",
+     "cantelli",
+     14.067219851800509
+    ]
+   ],
+   "out_of_domain_rows": 90
+  },
+  "R5": {
+   "chernoff": {
+    "statement": "log(1/q) >= n Lambda*(w) on every in-domain row",
+    "pass": true,
+    "checked": 1110,
+    "n_failures": 0,
+    "failures": []
+   },
+   "valid_radii": {
+    "statement": "guaranteed one-sided radii keep q <= alpha",
+    "pass": true,
+    "checked": 895,
+    "n_failures": 0,
+    "failures": []
+   },
+   "eta_cap_rows_excluded": 0,
+   "pass": true
+  },
+  "E1": {
+   "statement": "tilted arm: corrected slope within 2% of C, naive within 5%, C < D",
+   "pass": true,
+   "checked": 24,
+   "n_failures": 0,
+   "failures": []
+  },
+  "E2": {
+   "slope_matches_I_shift": {
+    "statement": "shift arm: corrected slope within 2% of I_shift",
+    "pass": true,
+    "checked": 24,
+    "n_failures": 0,
+    "failures": []
+   },
+   "closer_to_I_shift_than_C": {
+    "statement": "where |I_shift - C| > 0.05 C the slope is closer to I_shift",
+    "pass": true,
+    "checked": 21,
+    "n_failures": 0,
+    "failures": []
+   },
+   "pass": true
+  },
+  "E3": {
+   "statement": "E[tau] > log(1/alpha)/D and the Wald residual within 3 SE",
+   "pass": true,
+   "checked": 48,
+   "n_failures": 0,
+   "failures": []
+  },
+  "E4": {
+   "statement": "control: C, I_shift, D/4 agree to 1%; slope 0.125 +/- 2% at delta = 1",
+   "pass": true,
+   "checked": 3,
+   "n_failures": 0,
+   "failures": []
+  }
+ },
+ "instrument": {
+  "exact_vs_mc_pinned": {
+   "checks": 1079,
+   "beyond_4se": 1,
+   "largest": [
+    [
+     5.787541757662731,
+     "ledger:ca_aveoccup:500",
+     "0.05",
+     "bernstein"
+    ],
+    [
+     3.6157760093318827,
+     "ledger:control_gauss:500",
+     "0.01",
+     "bernstein"
+    ],
+    [
+     3.3131517022184243,
+     "ledger:control_gauss:500",
+     "0.05",
+     "chebyshev"
+    ],
+    [
+     3.069893728271031,
+     "ledger:wine_malic_acid:500",
+     "0.05",
+     "chebyshev"
+    ],
+    [
+     2.8713024227309507,
+     "ledger:control_gauss:500",
+     "0.01",
+     "chernoff_half"
+    ],
+    [
+     2.7951925046379893,
+     "ledger:bc_mean_area:50",
+     "0.01",
+     "gauss_zstar"
+    ],
+    [
+     2.760893456700474,
+     "ledger:wine_malic_acid:500",
+     "0.05",
+     "fiber_markov"
+    ],
+    [
+     2.706480441325067,
+     "ledger:control_gauss:500",
+     "0.01",
+     "gauss_zstar"
+    ],
+    [
+     2.706480441325067,
+     "ledger:control_gauss:500",
+     "0.01",
+     "fiber_markov"
+    ],
+    [
+     2.7000247195048543,
+     "ledger:ca_houseage:50",
+     "0.01",
+     "gauss_zstar"
+    ]
+   ]
+  },
+  "exact_vs_mc_unpinned": {
+   "checks": 959,
+   "beyond_4se": 1,
+   "largest": [
+    [
+     5.787541757662731,
+     "ledger:ca_aveoccup:500",
+     "0.05",
+     "bernstein"
+    ],
+    [
+     3.069893728271031,
+     "ledger:wine_malic_acid:500",
+     "0.05",
+     "chebyshev"
+    ],
+    [
+     2.7951925046379893,
+     "ledger:bc_mean_area:50",
+     "0.01",
+     "gauss_zstar"
+    ],
+    [
+     2.760893456700474,
+     "ledger:wine_malic_acid:500",
+     "0.05",
+     "fiber_markov"
+    ],
+    [
+     2.738279151856659,
+     "ledger:ca_aveoccup:20",
+     "0.1",
+     "fiber_calibrated"
+    ],
+    [
+     2.7000247195048543,
+     "ledger:ca_houseage:50",
+     "0.01",
+     "gauss_zstar"
+    ],
+    [
+     2.6809284607491106,
+     "ledger:ca_medinc:100",
+     "0.01",
+     "gauss_zstar"
+    ],
+    [
+     2.6118226575154817,
+     "ledger:bc_mean_area:50",
+     "0.1",
+     "chebyshev"
+    ],
+    [
+     2.5772948574489742,
+     "ledger:sp500_logret:200",
+     "0.05",
+     "bernstein"
+    ],
+    [
+     2.450188345374853,
+     "ledger:wine_malic_acid:500",
+     "0.05",
+     "bernstein"
+    ]
+   ]
+  },
+  "round_trip_max_abs": 9.769962616701378e-14,
+  "control_continuity_corrected": {
+   "checks": 105,
+   "max_rel_err": [
+    [
+     2.1078357565929018e-05,
+     "ledger:control_gauss:20",
+     "0.01",
+     "chebyshev"
+    ]
+   ],
+   "beyond_1e-4": []
+  },
+  "retention_mc_smallest_n": {
+   "checks": 54,
+   "beyond_4se": 0,
+   "largest": [
+    [
+     2.4015665411273623,
+     "retention:sp500_logret:plus:0.25",
+     "shift"
+    ],
+    [
+     2.06287812903875,
+     "retention:sp500_logret:minus:0.5",
+     "shift"
+    ],
+    [
+     1.9924250198154831,
+     "retention:ca_medinc:plus:0.5",
+     "shift"
+    ],
+    [
+     1.926622210689338,
+     "retention:control_gauss:plus:0.5",
+     "tilted"
+    ],
+    [
+     1.8136783209031389,
+     "retention:ca_medinc:plus:0.25",
+     "shift"
+    ],
+    [
+     1.8135571883865678,
+     "retention:ca_medinc:minus:1",
+     "shift"
+    ],
+    [
+     1.649070510576986,
+     "retention:ca_houseage:plus:1",
+     "shift"
+    ],
+    [
+     1.5837143336447836,
+     "retention:ca_houseage:minus:1",
+     "shift"
+    ],
+    [
+     1.5460556239135061,
+     "retention:diabetes_target:minus:0.5",
+     "shift"
+    ],
+    [
+     1.535914625070988,
+     "retention:ca_houseage:minus:1",
+     "tilted"
+    ]
+   ]
+  }
+ }
+}

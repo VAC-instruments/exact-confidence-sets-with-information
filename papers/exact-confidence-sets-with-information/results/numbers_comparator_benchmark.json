@@ -1,0 +1,1373 @@
+{
+ "comparator-catalogue": {
+  "_in": "comparator-benchmark",
+  "members_fixed_sample_run": {
+   "value": 62.0,
+   "at": "the fixed-sample run carries"
+  },
+  "members_sequential_run": {
+   "value": 25.0,
+   "at": "the sequential run carries"
+  },
+  "families": {
+   "value": 55.0,
+   "at": "members fall into"
+  },
+  "members_this_paper": {
+   "value": 12.0,
+   "at": "of them are this paper's"
+  },
+  "members_this_paper_excluded": {
+   "value": 0.0,
+   "at": "excluded from every comparison:"
+  },
+  "members_this_paper_compared": {
+   "value": 12.0,
+   "at": "this paper's members compared:"
+  },
+  "members_fixed_n_nothing": {
+   "value": 6.0,
+   "at": "fixed-n members of the nothing tier"
+  },
+  "members_fixed_n_range": {
+   "value": 28.0,
+   "at": "fixed-n members of the range tier"
+  },
+  "members_fixed_n_proxy": {
+   "value": 5.0,
+   "at": "fixed-n members of the proxy tier"
+  },
+  "members_fixed_n_moment": {
+   "value": 8.0,
+   "at": "fixed-n members of the moment tier"
+  },
+  "members_fixed_n_variance": {
+   "value": 4.0,
+   "at": "fixed-n members of the variance tier"
+  },
+  "members_asymptotic_nothing": {
+   "value": 11.0,
+   "at": "asymptotic members of the nothing tier"
+  },
+  "members_time_uniform_range": {
+   "value": 13.0,
+   "at": "time-uniform members of the range tier"
+  },
+  "members_time_uniform_proxy": {
+   "value": 6.0,
+   "at": "time-uniform members of the proxy tier"
+  },
+  "members_time_uniform_moment": {
+   "value": 6.0,
+   "at": "time-uniform members of the moment tier"
+  },
+  "cells_failed_to_run": {
+   "value": 5.0,
+   "at": "cells failed to run"
+  },
+  "published_families_fixed_sample": {
+   "value": 35.0,
+   "at": [
+    "in one common harness, beside $",
+    "In the supplementary material, $"
+   ],
+   "in": [
+    "comparator-benchmark",
+    "confidence_with_information_submission"
+   ]
+  },
+  "published_families_sequences": {
+   "value": 10.0,
+   "at": "of fixed-sample intervals and $",
+   "in": [
+    "comparator-benchmark",
+    "confidence_with_information_submission"
+   ]
+  },
+  "published_members": {
+   "value": 75.0,
+   "at": "the evaluation code groups them: $"
+  }
+ },
+ "comparator-unspent-nats-n100": {
+  "_in": "comparator-benchmark",
+  "range_points": {
+   "value": 224.0,
+   "at": "$ of its $"
+  },
+  "range_points_without_a_miss": {
+   "value": 88.0,
+   "at": "nats, and $"
+  },
+  "range_median_unspent_nats": {
+   "value": 1.0216512475319806,
+   "at": "over the points with a miss is $"
+  },
+  "range_unspent_nats_range": {
+   "at": "range tier ranges from",
+   "low": -0.18232155679395534,
+   "high": 5.115995809754192
+  },
+  "range_smallest_lower_bound_nats": {
+   "value": 2.0617272088514533,
+   "at": "range tier leaves at least"
+  },
+  "proxy_points": {
+   "value": 40.0,
+   "at": "the proxy tier contributes"
+  },
+  "proxy_points_without_a_miss": {
+   "value": 29.0,
+   "at": "proxy tier, cells without a miss:"
+  },
+  "proxy_median_unspent_nats": {
+   "value": 3.816712825623831,
+   "at": "points with a miss, the median is $"
+  },
+  "proxy_unspent_nats_range": {
+   "at": "proxy tier ranges from",
+   "low": 1.8325814637483098,
+   "high": 5.521460917862358
+  },
+  "proxy_smallest_lower_bound_nats": {
+   "value": 3.261236877478351,
+   "at": "proxy tier leaves at least"
+  },
+  "moment_points": {
+   "value": 60.0,
+   "at": "the moment tier contributes"
+  },
+  "moment_points_without_a_miss": {
+   "value": 30.0,
+   "at": "moment tier, cells without a miss:"
+  },
+  "moment_median_unspent_nats": {
+   "value": 2.9390679309004955,
+   "at": "in the sub-Gaussian proxy tier, $"
+  },
+  "moment_unspent_nats_range": {
+   "at": "moment tier ranges from",
+   "low": 2.00991547903122,
+   "high": 6.214608098422303
+  },
+  "moment_smallest_lower_bound_nats": {
+   "value": 4.869139974861254,
+   "at": "moment tier leaves at least"
+  },
+  "variance_points": {
+   "value": 8.0,
+   "at": "the variance tier contributes"
+  },
+  "variance_points_without_a_miss": {
+   "value": 0.0,
+   "at": "variance tier, cells without a miss:"
+  },
+  "variance_median_unspent_nats": {
+   "value": 2.849696063177449,
+   "at": "in the central-moment tier and $"
+  },
+  "variance_unspent_nats_range": {
+   "at": "variance tier ranges from",
+   "low": 2.3227878003115623,
+   "high": 5.115995809754192
+  },
+  "randomized_median_unspent_nats": {
+   "value": -0.03278982282299037,
+   "at": "have a median unspent budget of $-"
+  },
+  "randomized_points": {
+   "value": 24.0,
+   "at": "nats over their $"
+  },
+  "this_paper_extremal_bet_median_unspent_nats": {
+   "value": -0.06405000131365801,
+   "at": "two-point bet alone the median is $-"
+  },
+  "points": {
+   "value": 332.0,
+   "at": "the figure carries"
+  },
+  "level": {
+   "value": 0.05,
+   "at": "$\\alpha ="
+  },
+  "nominal_coverage": {
+   "value": 0.95,
+   "at": "of each point contains $"
+  },
+  "wilson_interval_level": {
+   "value": 0.95,
+   "at": [
+    "throughout the benchmark, and a $",
+    "points. The $",
+    "at the lower end of its $",
+    "with an arrow. The $"
+   ]
+  },
+  "randomized_range_points_interval_containing_zero": {
+   "value": 24.0,
+   "at": "the 95% interval of the unspent budget contains zero at"
+  },
+  "other_tiers_smallest_interval_lower_end_nats": {
+   "value": 1.3504580091125613,
+   "at": "range tier and lies above $"
+  },
+  "laws_narrowest_randomized_range_tier": {
+   "value": 6.0,
+   "at": "by width and unspent budget. On"
+  },
+  "laws_narrowest_catoni": {
+   "value": 2.0,
+   "at": "On the other"
+  },
+  "ledger_rounding_bound_largest_over_mean_width": {
+   "value": 0.020659422866348656,
+   "at": "at $n = 100$ the two moves add at most about"
+  }
+ },
+ "comparator-fixed-n-by-tier": {
+  "_in": "comparator-benchmark",
+  "range_n25_median_ratio": {
+   "value": 0.9904741250593023,
+   "at": "range tier at $n = 25$, a median of"
+  },
+  "range_n25_ratio_range": {
+   "at": "range tier at $n = 25$, from",
+   "low": 0.9530198711634351,
+   "high": 1.0088323239104384
+  },
+  "range_n25_laws_this_paper_narrower": {
+   "value": 6.0,
+   "at": "narrower at $n = 25$ on"
+  },
+  "range_n25_laws": {
+   "value": 8.0,
+   "at": "at $n = 25$ over"
+  },
+  "range_n100_median_ratio": {
+   "value": 0.9904439415868149,
+   "at": "Its median ratio is $"
+  },
+  "range_n100_ratio_range": {
+   "at": "range tier at $n = 100$, from",
+   "low": 0.9685875060881406,
+   "high": 1.0022538981619469
+  },
+  "range_n100_laws_this_paper_narrower": {
+   "value": 6.0,
+   "at": "narrower at $n = 100$ on"
+  },
+  "range_n100_laws": {
+   "value": 8.0,
+   "at": "at $n = 100$ over"
+  },
+  "range_n400_median_ratio": {
+   "value": 0.9982568006416936,
+   "at": "at $n = 100$, and $"
+  },
+  "range_n400_ratio_range": {
+   "at": "range tier at $n = 400$, from",
+   "low": 0.9909467569895274,
+   "high": 1.0136280432730742
+  },
+  "range_n400_laws_this_paper_narrower": {
+   "value": 6.0,
+   "at": "narrower at $n = 400$ on"
+  },
+  "range_n400_laws": {
+   "value": 8.0,
+   "at": "at $n = 400$ over"
+  },
+  "range_n1600_median_ratio": {
+   "value": 1.000037757461472,
+   "at": "range tier at $n = 1600$, a median of"
+  },
+  "range_n1600_ratio_range": {
+   "at": "of the eight laws, at ratios $",
+   "low": 0.9949484950941266,
+   "high": 1.0051270198288176
+  },
+  "range_n1600_laws_this_paper_narrower": {
+   "value": 1.0,
+   "at": "narrower at $n = 1600$ on"
+  },
+  "range_n1600_laws": {
+   "value": 2.0,
+   "at": "at $n = 1600$ over"
+  },
+  "proxy_n25_median_ratio": {
+   "value": 1.0054196260958768,
+   "at": [
+    "median ratio grows with $n$, from $",
+    "and its median ratio grows from $",
+    "at a median ratio that grows from $"
+   ],
+   "in": [
+    "comparator-benchmark",
+    "confidence_with_information_submission"
+   ]
+  },
+  "proxy_n25_ratio_range": {
+   "at": "proxy tier at $n = 25$, from",
+   "low": 1.0054196260958765,
+   "high": 1.0054196260958768
+  },
+  "proxy_n25_laws_this_paper_narrower": {
+   "value": 0.0,
+   "at": "narrower at $n = 25$ on"
+  },
+  "proxy_n25_laws": {
+   "value": 8.0,
+   "at": "at $n = 25$ over"
+  },
+  "proxy_n100_median_ratio": {
+   "value": 1.4786272877917566,
+   "at": "proxy tier at $n = 100$, a median of"
+  },
+  "proxy_n100_ratio_range": {
+   "at": "proxy tier at $n = 100$, from",
+   "low": 1.0435256924333034,
+   "high": 1.6903217804117316
+  },
+  "proxy_n100_laws_this_paper_narrower": {
+   "value": 0.0,
+   "at": "narrower at $n = 100$ on"
+  },
+  "proxy_n100_laws": {
+   "value": 8.0,
+   "at": "at $n = 100$ over"
+  },
+  "proxy_n400_median_ratio": {
+   "value": 2.132708832097464,
+   "at": "proxy tier at $n = 400$, a median of"
+  },
+  "proxy_n400_ratio_range": {
+   "at": "proxy tier at $n = 400$, from",
+   "low": 1.2021376701506727,
+   "high": 3.0047599341063904
+  },
+  "proxy_n400_laws_this_paper_narrower": {
+   "value": 0.0,
+   "at": "narrower at $n = 400$ on"
+  },
+  "proxy_n400_laws": {
+   "value": 8.0,
+   "at": "at $n = 400$ over"
+  },
+  "proxy_n1600_median_ratio": {
+   "value": 2.683114675890344,
+   "at": [
+    "median ratio grows with $n$, from $",
+    "and its median ratio grows from $",
+    "at a median ratio that grows from $"
+   ],
+   "in": [
+    "comparator-benchmark",
+    "confidence_with_information_submission"
+   ]
+  },
+  "proxy_n1600_ratio_range": {
+   "at": "proxy tier at $n = 1600$, from",
+   "low": 1.2912863798860186,
+   "high": 5.414339454520677
+  },
+  "proxy_n1600_laws_this_paper_narrower": {
+   "value": 0.0,
+   "at": "narrower at $n = 1600$ on"
+  },
+  "proxy_n1600_laws": {
+   "value": 8.0,
+   "at": "at $n = 1600$ over"
+  },
+  "range_comparisons_at_most_400": {
+   "value": 24.0,
+   "at": "of these $"
+  },
+  "range_comparisons_at_most_400_within_two_standard_errors_of_one": {
+   "value": 20.0,
+   "at": "the eight laws. In $"
+  },
+  "range_comparisons_at_1600": {
+   "value": 2.0,
+   "at": "range-tier comparisons at $n = 1{,}600$:"
+  },
+  "level": {
+   "value": 0.05,
+   "at": "panel B at $\\alpha ="
+  },
+  "range_standard_error_bound_largest": {
+   "value": 0.02984480060414897,
+   "at": "two widths, is at most $"
+  },
+  "proxy_standard_error_bound_largest": {
+   "value": 0.0019962527294426196,
+   "at": "in the range tier and $"
+  },
+  "two_point_law_support": {
+   "at": "the two-point law on $\\{",
+   "low": 0.4,
+   "high": 0.6
+  },
+  "range_largest_deviation_from_one": {
+   "value": 0.04698012883656488,
+   "at": "In the range tier the extremal two-point bet stays within"
+  },
+  "range_at_most_400_median_largest_deviation_from_one": {
+   "value": 0.009556058413185076,
+   "at": "the range-tier medians lie within"
+  },
+  "range_n1600_laws_without_the_bet": {
+   "value": 6.0,
+   "at": "laws of panel B at $n = 1{,}600$ on which the bet did not run:"
+  },
+  "range_n1600_laws_without_the_bet_compared": {
+   "value": 6.0,
+   "at": "of them compared in the range tier without the bet:"
+  },
+  "range_n1600_without_the_bet_ratio_range": {
+   "at": "narrowest published interval, at ratios from $",
+   "low": 1.5785005505426009,
+   "high": 9.33876053954862
+  },
+  "range_n1600_without_the_bet_laws_this_paper_narrower": {
+   "value": 0.0,
+   "at": "narrower without the bet at $n = 1{,}600$ on"
+  }
+ },
+ "comparator-sequences-by-tier": {
+  "_in": "comparator-benchmark",
+  "ledger_grid_step": {
+   "value": 0.001952734375,
+   "at": "grid step $\\delta ="
+  },
+  "ledger_two_grid_steps": {
+   "value": 0.00390546875,
+   "at": "two grid steps, $2\\delta ="
+  },
+  "ledger_grid_points": {
+   "value": 513.0,
+   "at": "grid of $"
+  },
+  "ledger_sequence_paths": {
+   "value": 128.0,
+   "at": "paths of the sequential run's ledger rows:"
+  },
+  "range_rerun_paths_bernoulli_0_08": {
+   "value": 256.0,
+   "at": [
+    "to $t = 1{,}600$, on $",
+    "ledger sequences and hedged capital on $"
+   ]
+  },
+  "range_rerun_paths_beta_laws": {
+   "value": 128.0,
+   "at": "paths from Bernoulli$(0.08)$ and $"
+  },
+  "ledger_refinement_factor": {
+   "value": 32.0,
+   "at": "each end located to a grid step over"
+  },
+  "ledger_refined_step": {
+   "value": 6.102294921875e-05,
+   "at": "inside its last grid step to within $"
+  },
+  "ledger_refined_candidates_per_end": {
+   "value": 31.0,
+   "at": "from the statistic at $"
+  },
+  "ledger_refined_sets_checked": {
+   "value": 4091.0,
+   "at": "refined sets inside their rounded sets:"
+  },
+  "range_comparisons_open": {
+   "value": 0.0,
+   "at": "range-tier comparisons open:"
+  },
+  "range_comparisons_decided": {
+   "value": 9.0,
+   "at": "range-tier comparisons decided:"
+  },
+  "range_decision_standard_errors": {
+   "value": 3.0,
+   "at": [
+    "differ by more than ",
+    "upper end exceeds "
+   ]
+  },
+  "range_paired_standard_errors_decided": {
+   "at": "range-tier comparisons, the paired differences at the band's end nearer one, from",
+   "low": 3.9087817644277485,
+   "high": 50.657517706263135
+  },
+  "range_paired_standard_errors_least_with_rounding_allowed": {
+   "value": 3.6610969902543085,
+   "at": "range-tier comparisons, with hedged capital's rounding allowed for, at least"
+  },
+  "hedged_capital_paths": {
+   "value": 300.0,
+   "at": [
+    "definition and run on $",
+    "hedged capital among them, on $"
+   ]
+  },
+  "hedged_capital_grid_step": {
+   "value": 0.0002499995,
+   "at": "inverted on a grid of step $"
+  },
+  "range_cells_where_the_max_form_has_the_same_width": {
+   "value": 4.0,
+   "at": "the larger of the two capitals, implemented the same way, has the same width"
+  },
+  "ledger_sequence_empty_paths_most": {
+   "value": 2.0,
+   "at": "returned an empty set on at most"
+  },
+  "ledger_sequence_cells_with_an_empty_set": {
+   "value": 3.0,
+   "at": "empty sets in"
+  },
+  "bernoulli_law_mean": {
+   "value": 0.08,
+   "at": "Bernoulli$("
+  },
+  "range_t100_median_ratio": {
+   "at": "range tier at $t = 100$, a median of",
+   "low": 0.8618695508578839,
+   "high": 0.8630743638334021
+  },
+  "range_t100_ratio_range": {
+   "at": "range tier at $t = 100$, from",
+   "low": 0.7433886075503287,
+   "high": 1.0677869950894294
+  },
+  "range_t100_laws_this_paper_narrower": {
+   "value": 2.0,
+   "at": "narrower at $t = 100$ on"
+  },
+  "range_t100_laws": {
+   "value": 3.0,
+   "at": "at $t = 100$ over"
+  },
+  "range_t100_laws_decided_narrower": {
+   "value": 2.0,
+   "at": [
+    "the ledger is narrower on the ",
+    "sequence is narrower on "
+   ]
+  },
+  "range_t100_laws_decided_wider": {
+   "value": 1.0,
+   "at": "decided wider at $t = 100$ on"
+  },
+  "range_t100_bernoulli_0_08_ratio": {
+   "at": "Bernoulli(0.08) at $t = 100$, from",
+   "low": 1.066980763599043,
+   "high": 1.0677869950894294
+  },
+  "range_t100_bernoulli_0_08_two_grid_steps_over_ledger_width": {
+   "value": 0.02385050443051638,
+   "at": "two grid steps are a share of the ledger's width at $t = 100$ of"
+  },
+  "range_t100_bernoulli_0_08_paired_standard_errors": {
+   "value": 12.563151292725598,
+   "at": "the band's end nearer one differ by $"
+  },
+  "range_t100_beta_0_5_5_ratio": {
+   "at": "Beta(1/2, 5) at $t = 100$, from",
+   "low": 0.7433886075503287,
+   "high": 0.7446556937895867
+  },
+  "range_t100_beta_0_5_5_two_grid_steps_over_ledger_width": {
+   "value": 0.053056994818652864,
+   "at": "two grid steps are a share of the ledger's width at $t = 100$ of"
+  },
+  "range_t100_beta_0_5_5_paired_standard_errors": {
+   "value": 50.657517706263135,
+   "at": "Beta(1/2, 5) at $t = 100$, the mean widths at the band's end nearer one differ by"
+  },
+  "range_t100_beta_2_5_ratio": {
+   "at": "Beta(2, 5) at $t = 100$, from",
+   "low": 0.8618695508578839,
+   "high": 0.8630743638334021
+  },
+  "range_t100_beta_2_5_two_grid_steps_over_ledger_width": {
+   "value": 0.04376816549837579,
+   "at": "two grid steps are a share of the ledger's width at $t = 100$ of"
+  },
+  "range_t100_beta_2_5_paired_standard_errors": {
+   "value": 19.438151767724033,
+   "at": "Beta(2, 5) at $t = 100$, the mean widths at the band's end nearer one differ by"
+  },
+  "range_t400_median_ratio": {
+   "at": "range tier at $t = 400$, a median of",
+   "low": 0.9262206672975062,
+   "high": 0.9288079323262926
+  },
+  "range_t400_ratio_range": {
+   "at": "range tier at $t = 400$, from",
+   "low": 0.9093419981689894,
+   "high": 1.0317018541879546
+  },
+  "range_t400_laws_this_paper_narrower": {
+   "value": 2.0,
+   "at": "narrower at $t = 400$ on"
+  },
+  "range_t400_laws": {
+   "value": 3.0,
+   "at": "at $t = 400$ over"
+  },
+  "range_t400_laws_decided_narrower": {
+   "value": 2.0,
+   "at": "decided narrower at $t = 400$ on"
+  },
+  "range_t400_laws_decided_wider": {
+   "value": 1.0,
+   "at": "decided wider at $t = 400$ on"
+  },
+  "range_t400_bernoulli_0_08_ratio": {
+   "at": "Bernoulli(0.08) at $t = 400$, from",
+   "low": 1.0302096836653465,
+   "high": 1.0317018541879546
+  },
+  "range_t400_bernoulli_0_08_two_grid_steps_over_ledger_width": {
+   "value": 0.04526567058615508,
+   "at": "two grid steps are a share of the ledger's width at $t = 400$ of"
+  },
+  "range_t400_bernoulli_0_08_paired_standard_errors": {
+   "value": 4.589894196015095,
+   "at": "wider on Bernoulli$(0.08)$, by $"
+  },
+  "range_t400_beta_0_5_5_ratio": {
+   "at": "Beta(1/2, 5) at $t = 400$, from",
+   "low": 0.9093419981689894,
+   "high": 0.9127519640612267
+  },
+  "range_t400_beta_0_5_5_two_grid_steps_over_ledger_width": {
+   "value": 0.11307420494699646,
+   "at": "two grid steps are a share of the ledger's width at $t = 400$ of"
+  },
+  "range_t400_beta_0_5_5_paired_standard_errors": {
+   "value": 6.825712330325342,
+   "at": "Beta(1/2, 5) at $t = 400$, the mean widths at the band's end nearer one differ by"
+  },
+  "range_t400_beta_2_5_ratio": {
+   "at": "Beta(2, 5) at $t = 400$, from",
+   "low": 0.9262206672975062,
+   "high": 0.9288079323262926
+  },
+  "range_t400_beta_2_5_two_grid_steps_over_ledger_width": {
+   "value": 0.0853617872624208,
+   "at": "two grid steps are a share of the ledger's width at $t = 400$ of"
+  },
+  "range_t400_beta_2_5_paired_standard_errors": {
+   "value": 9.885285270245186,
+   "at": "Beta(2, 5) at $t = 400$, the mean widths at the band's end nearer one differ by"
+  },
+  "range_t1600_median_ratio": {
+   "at": "range tier at $t = 1600$, a median of",
+   "low": 0.9421760586722846,
+   "high": 0.9471501569753644
+  },
+  "range_t1600_ratio_range": {
+   "at": "range tier at $t = 1600$, from",
+   "low": 0.9198411243035232,
+   "high": 0.9490419204688033
+  },
+  "range_t1600_laws_this_paper_narrower": {
+   "value": 3.0,
+   "at": "narrower at $t = 1600$ on"
+  },
+  "range_t1600_laws": {
+   "value": 3.0,
+   "at": "at $t = 1600$ over"
+  },
+  "range_t1600_laws_decided_narrower": {
+   "value": 3.0,
+   "at": [
+    "it is narrower on all ",
+    "and on all "
+   ]
+  },
+  "range_t1600_laws_decided_wider": {
+   "value": 0.0,
+   "at": "decided wider at $t = 1600$ on"
+  },
+  "range_t1600_bernoulli_0_08_ratio": {
+   "at": "Bernoulli(0.08) at $t = 1600$, from",
+   "low": 0.9445726036620266,
+   "high": 0.9471501569753644
+  },
+  "range_t1600_bernoulli_0_08_two_grid_steps_over_ledger_width": {
+   "value": 0.0835236541598695,
+   "at": "two grid steps are a share of the ledger's width at $t = 1600$ of"
+  },
+  "range_t1600_bernoulli_0_08_paired_standard_errors": {
+   "value": 7.373665205627543,
+   "at": "Bernoulli(0.08) at $t = 1600$, the mean widths at the band's end nearer one differ by"
+  },
+  "range_t1600_beta_0_5_5_ratio": {
+   "at": "Beta(1/2, 5) at $t = 1600$, from",
+   "low": 0.9421760586722846,
+   "high": 0.9490419204688033
+  },
+  "range_t1600_beta_0_5_5_two_grid_steps_over_ledger_width": {
+   "value": 0.21209610604805296,
+   "at": "two grid steps are a share of the ledger's width at $t = 1600$ of"
+  },
+  "range_t1600_beta_0_5_5_paired_standard_errors": {
+   "value": 3.9087817644277485,
+   "at": "Beta(1/2, 5) at $t = 1600$, the mean widths at the band's end nearer one differ by"
+  },
+  "range_t1600_beta_2_5_ratio": {
+   "at": "Beta(2, 5) at $t = 1600$, from",
+   "low": 0.9198411243035232,
+   "high": 0.9246408497029586
+  },
+  "range_t1600_beta_2_5_two_grid_steps_over_ledger_width": {
+   "value": 0.15311004784688997,
+   "at": "two grid steps are a share of the ledger's width at $t = 1600$ of"
+  },
+  "range_t1600_beta_2_5_paired_standard_errors": {
+   "value": 7.31904088303711,
+   "at": "Beta(2, 5) at $t = 1600$, the mean widths at the band's end nearer one differ by"
+  },
+  "proxy_t100_median_ratio": {
+   "value": 1.029350494352138,
+   "at": [
+    "laws. Its median ratio grows from $",
+    "proxy-tier median ratio grows from $",
+    "median ratio to that sequence grows from $"
+   ],
+   "in": [
+    "comparator-benchmark",
+    "confidence_with_information_submission"
+   ]
+  },
+  "proxy_t100_ratio_range": {
+   "at": "proxy tier at $t = 100$, from",
+   "low": 1.0,
+   "high": 1.0568459169344424
+  },
+  "proxy_t100_laws_this_paper_narrower": {
+   "value": 0.0,
+   "at": "narrower at $t = 100$ on"
+  },
+  "proxy_t100_laws": {
+   "value": 5.0,
+   "at": "at $t = 100$ over"
+  },
+  "proxy_t400_median_ratio": {
+   "value": 1.4785939496955791,
+   "at": "proxy tier at $t = 400$, a median of"
+  },
+  "proxy_t400_ratio_range": {
+   "at": "proxy tier at $t = 400$, from",
+   "low": 1.0,
+   "high": 1.5917820143400816
+  },
+  "proxy_t400_laws_this_paper_narrower": {
+   "value": 0.0,
+   "at": "narrower at $t = 400$ on"
+  },
+  "proxy_t400_laws": {
+   "value": 5.0,
+   "at": "at $t = 400$ over"
+  },
+  "proxy_t1600_median_ratio": {
+   "value": 1.8891616828339919,
+   "at": "proxy tier at $t = 1600$, a median of"
+  },
+  "proxy_t1600_ratio_range": {
+   "at": "proxy tier at $t = 1600$, from",
+   "low": 1.048241673804816,
+   "high": 2.067836296431402
+  },
+  "proxy_t1600_laws_this_paper_narrower": {
+   "value": 0.0,
+   "at": "narrower at $t = 1600$ on"
+  },
+  "proxy_t1600_laws": {
+   "value": 5.0,
+   "at": "at $t = 1600$ over"
+  },
+  "proxy_t10000_median_ratio": {
+   "value": 2.4884573791664346,
+   "at": [
+    "laws. Its median ratio grows from $",
+    "proxy-tier median ratio grows from $",
+    "median ratio to that sequence grows from $"
+   ],
+   "in": [
+    "comparator-benchmark",
+    "confidence_with_information_submission"
+   ]
+  },
+  "proxy_t10000_ratio_range": {
+   "at": "proxy tier at $t = 10000$, from",
+   "low": 1.2846420084869794,
+   "high": 2.8721344126026565
+  },
+  "proxy_t10000_laws_this_paper_narrower": {
+   "value": 0.0,
+   "at": "narrower at $t = 10000$ on"
+  },
+  "proxy_t10000_laws": {
+   "value": 5.0,
+   "at": "at $t = 10000$ over"
+  },
+  "two_grid_steps_over_ledger_width_t25": {
+   "at": "of the ledger sequences' mean width at $t = 25$,",
+   "low": 0.01255074758845412,
+   "high": 0.019817309180987768
+  },
+  "two_refined_steps_over_ledger_width_t25": {
+   "at": "of the ledger sequences' mean refined width at $t = 25$,",
+   "low": 0.0003942643027868155,
+   "high": 0.0006251190412236706
+  },
+  "two_grid_steps_over_ledger_width_t100": {
+   "at": "of the ledger sequences' mean width at $t = 100$,",
+   "low": 0.02364890480064023,
+   "high": 0.053056994818652864
+  },
+  "two_refined_steps_over_ledger_width_t100": {
+   "at": "of the ledger sequences' mean refined width at $t = 100$,",
+   "low": 0.0007472471109276782,
+   "high": 0.001701573290616754
+  },
+  "two_grid_steps_over_ledger_width_t400": {
+   "at": "of the ledger sequences' mean width at $t = 400$,",
+   "low": 0.044908341373563726,
+   "high": 0.11307420494699646
+  },
+  "two_refined_steps_over_ledger_width_t400": {
+   "at": "of the ledger sequences' mean refined width at $t = 400$,",
+   "low": 0.0014346478668019122,
+   "high": 0.00373591734282879
+  },
+  "two_grid_steps_over_ledger_width_t1600": {
+   "at": "of the ledger sequences' mean width at $t = 1600$,",
+   "low": 0.08311688311688312,
+   "high": 0.21209610604805296
+  },
+  "two_refined_steps_over_ledger_width_t1600": {
+   "at": "of the ledger sequences' mean refined width at $t = 1600$,",
+   "low": 0.0027031450459059497,
+   "high": 0.007349352625383972
+  },
+  "proxy_laws_lil_narrower_than_this_paper_from_t100": {
+   "value": 3.0,
+   "at": "built on the law of the iterated logarithm is narrower on the"
+  },
+  "range_t100_laws_both_ledgers_narrower": {
+   "value": 2.0,
+   "at": "are narrower than hedged capital on the"
+  },
+  "range_cells_outside_comparison": {
+   "value": 21.0,
+   "at": "range-tier cells of panel C outside the comparison:"
+  },
+  "range_cells_outside_comparison_with_ledger_sequences": {
+   "value": 3.0,
+   "at": "of the range-tier cells outside the comparison, with a ledger sequence:"
+  },
+  "range_monitored_ball_ratio_range_outside_comparison": {
+   "at": "the monitored ball in the range-tier cells outside the comparison, from",
+   "low": 0.9849762930188034,
+   "high": 7.992841684867091
+  },
+  "range_cells_without_ledger_sequences": {
+   "value": 18.0,
+   "at": "Where no ledger sequence was measured, at $"
+  },
+  "range_monitored_ball_ratio_range_without_ledger_sequences": {
+   "at": "narrowest published sequence there runs from $",
+   "low": 0.9849762930188034,
+   "high": 7.992841684867091
+  },
+  "range_cells_without_ledger_sequences_monitored_ball_narrower": {
+   "value": 1.0,
+   "at": "the monitored ball is narrower in the cells without a ledger in"
+  },
+  "range_cells_without_ledger_sequences_at_table_checkpoints": {
+   "value": 11.0,
+   "at": "range-tier cells of panel C without a ledger, at the table's checkpoints:"
+  },
+  "range_monitored_ball_ratio_range_without_ledger_sequences_at_table_checkpoints": {
+   "at": "the monitored ball in the range-tier cells without a ledger, at the table's checkpoints, from",
+   "low": 1.0394380540163737,
+   "high": 7.992841684867091
+  },
+  "range_cells_without_ledger_sequences_at_table_checkpoints_monitored_ball_narrower": {
+   "value": 0.0,
+   "at": "the monitored ball is narrower in the cells without a ledger, at the table's checkpoints, in"
+  }
+ },
+ "comparator-real-columns": {
+  "_in": "comparator-benchmark",
+  "range_tier_cells": {
+   "value": 26.0,
+   "at": "$ of these $"
+  },
+  "range_tier_median_ratio": {
+   "value": 0.9952623673423937,
+   "at": "narrowest published interval is $"
+  },
+  "range_tier_ratio_range": {
+   "at": "range tier, from",
+   "low": 0.9419285231250774,
+   "high": 1.0144565077049046
+  },
+  "range_tier_cells_this_paper_narrower": {
+   "value": 22.0,
+   "at": "It is the narrower in $"
+  },
+  "range_tier_cells_within_two_standard_errors_of_one": {
+   "value": 23.0,
+   "at": "comparisons. In $"
+  },
+  "range_tier_largest_standard_error": {
+   "value": 0.03093476220940568,
+   "at": "standard error is at most"
+  },
+  "range_tier_median_ratio_n25": {
+   "value": 0.9923449504524693,
+   "at": "range tier at $n = 25$, a median of"
+  },
+  "range_tier_columns_n25": {
+   "value": 8.0,
+   "at": "range tier at $n = 25$ on"
+  },
+  "range_tier_median_ratio_n100": {
+   "value": 0.9988917320252633,
+   "at": "range tier at $n = 100$, a median of"
+  },
+  "range_tier_columns_n100": {
+   "value": 8.0,
+   "at": "range tier at $n = 100$ on"
+  },
+  "range_tier_median_ratio_n400": {
+   "value": 0.9957026593513478,
+   "at": "range tier at $n = 400$, a median of"
+  },
+  "range_tier_columns_n400": {
+   "value": 8.0,
+   "at": "range tier at $n = 400$ on"
+  },
+  "range_tier_median_ratio_n1600": {
+   "value": 0.9942629563934771,
+   "at": "range tier at $n = 1600$, a median of"
+  },
+  "range_tier_columns_n1600": {
+   "value": 2.0,
+   "at": "range tier at $n = 1600$ on"
+  },
+  "proxy_tier_cells": {
+   "value": 32.0,
+   "at": "proxy tier in"
+  },
+  "proxy_tier_median_ratio": {
+   "value": 1.6501554874015243,
+   "at": "at a median ratio of $"
+  },
+  "proxy_tier_ratio_range": {
+   "at": "and ratios from $",
+   "low": 1.0054196260958768,
+   "high": 5.433768830586739
+  },
+  "proxy_tier_cells_this_paper_narrower": {
+   "value": 0.0,
+   "at": "proxy-tier cells, narrower in"
+  },
+  "proxy_tier_cells_within_two_standard_errors_of_one": {
+   "value": 0.0,
+   "at": "within two standard errors of one in"
+  },
+  "proxy_tier_largest_standard_error": {
+   "value": 0.002161939130769522,
+   "at": "standard error is at most"
+  },
+  "proxy_tier_median_ratio_n25": {
+   "value": 1.0054196260958768,
+   "at": "the synthetic laws, the ratio is $"
+  },
+  "proxy_tier_columns_n25": {
+   "value": 8.0,
+   "at": "proxy tier at $n = 25$ on"
+  },
+  "proxy_tier_median_ratio_n100": {
+   "value": 1.5421507420240235,
+   "at": "proxy tier at $n = 100$, a median of"
+  },
+  "proxy_tier_columns_n100": {
+   "value": 8.0,
+   "at": "proxy tier at $n = 100$ on"
+  },
+  "proxy_tier_median_ratio_n400": {
+   "value": 2.3204669340722464,
+   "at": "proxy tier at $n = 400$, a median of"
+  },
+  "proxy_tier_columns_n400": {
+   "value": 8.0,
+   "at": "proxy tier at $n = 400$ on"
+  },
+  "proxy_tier_median_ratio_n1600": {
+   "value": 3.0103820591936445,
+   "at": "grows with $n$, to a median of $"
+  },
+  "proxy_tier_columns_n1600": {
+   "value": 8.0,
+   "at": "proxy tier at $n = 1600$ on"
+  },
+  "cells_with_paired_standard_error": {
+   "value": 0.0,
+   "at": "paired standard error in"
+  },
+  "columns": {
+   "value": 8.0,
+   "at": "the real columns,"
+  },
+  "range_tier_largest_deviation_from_one": {
+   "value": 0.058071476874922645,
+   "at": [
+    "with every ratio within",
+    "On the real columns the extremal two-point bet stays within"
+   ]
+  },
+  "range_tier_cells_narrowest_published_not_ge_betting": {
+   "value": 1.0,
+   "at": "Gaussian-efficient betting interval in all but"
+  },
+  "range_tier_n1600_columns_without_the_bet": {
+   "value": 6.0,
+   "at": "columns at $n = 1{,}600$ on which the bet did not run:"
+  },
+  "range_tier_n1600_columns_without_the_bet_compared": {
+   "value": 6.0,
+   "at": "of them compared in the range tier without the bet:"
+  },
+  "range_tier_n1600_without_the_bet_ratio_range": {
+   "at": "narrowest published interval, with ratios from $",
+   "low": 2.2973472261171284,
+   "high": 5.012244629634947
+  },
+  "range_tier_n1600_without_the_bet_columns_this_paper_narrower": {
+   "value": 0.0,
+   "at": "narrower on the columns without the bet at $n = 1{,}600$:"
+  }
+ },
+ "comparator-guarantee-checks": {
+  "_in": "comparator-benchmark",
+  "binom_test_inversion_a1_cells_failed": {
+   "value": 11.0,
+   "at": [
+    "falls below $1 - \\alpha$ at $",
+    "falls below the level at $"
+   ]
+  },
+  "binom_test_inversion_a1_cells": {
+   "value": 18.0,
+   "at": "$ of the $"
+  },
+  "binom_test_inversion_a1_worst_cell_nominal_coverage": {
+   "value": 0.9,
+   "at": "against a nominal"
+  },
+  "binom_test_inversion_a1_worst_cell_n": {
+   "value": 250.0,
+   "at": ", at $n = "
+  },
+  "binom_test_inversion_a1_worst_cell_alpha": {
+   "value": 0.1,
+   "at": "$n = 250$ and $\\alpha ="
+  },
+  "binom_test_inversion_a1_worst_minimum_coverage": {
+   "value": 0.8963983094084383,
+   "at": "reaches a minimum coverage of"
+  },
+  "binom_test_inversion_a1_worst_deficit": {
+   "value": 0.0036016905915616793,
+   "at": "the largest deficit is $"
+  },
+  "binom_test_inversion_a1_min_coverage_n50_alpha0.01": {
+   "value": 0.9899956453667874,
+   "at": "$n = 50$, $\\alpha = 0.01$:"
+  },
+  "binom_test_inversion_a1_min_coverage_n50_alpha0.05": {
+   "value": 0.9481404139536024,
+   "at": "$n = 50$, $\\alpha = 0.05$:"
+  },
+  "binom_test_inversion_a1_min_coverage_n50_alpha0.10": {
+   "value": 0.8997584171936082,
+   "at": "$n = 50$, $\\alpha = 0.10$:"
+  },
+  "binom_test_inversion_a1_min_coverage_n100_alpha0.01": {
+   "value": 0.9899054395821081,
+   "at": "$n = 100$, $\\alpha = 0.01$:"
+  },
+  "binom_test_inversion_a1_min_coverage_n100_alpha0.05": {
+   "value": 0.94963015401393,
+   "at": "$n = 100$, $\\alpha = 0.05$:"
+  },
+  "binom_test_inversion_a1_min_coverage_n250_alpha0.01": {
+   "value": 0.9897587039277054,
+   "at": "$n = 250$, $\\alpha = 0.01$:"
+  },
+  "binom_test_inversion_a1_min_coverage_n250_alpha0.05": {
+   "value": 0.9480623653507136,
+   "at": "$n = 250$, $\\alpha = 0.05$:"
+  },
+  "binom_test_inversion_a1_min_coverage_n250_alpha0.10": {
+   "value": 0.8963983094084383,
+   "at": "$n = 250$, $\\alpha = 0.10$:"
+  },
+  "binom_test_inversion_a1_min_coverage_n1000_alpha0.01": {
+   "value": 0.9897751708770384,
+   "at": "$n = 1000$, $\\alpha = 0.01$:"
+  },
+  "binom_test_inversion_a1_min_coverage_n1000_alpha0.05": {
+   "value": 0.9492302083036106,
+   "at": "$n = 1000$, $\\alpha = 0.05$:"
+  },
+  "binom_test_inversion_a1_min_coverage_n1000_alpha0.10": {
+   "value": 0.8996811569494512,
+   "at": "$n = 1000$, $\\alpha = 0.10$:"
+  },
+  "sterne_transcribed_cells_at_level": {
+   "value": 18.0,
+   "at": "meets the level at all $"
+  },
+  "ecs_exact_lattice_earlier_version_a1_cells_failed": {
+   "value": 2.0,
+   "at": "the binary member as the runs of record computed it falls below the level in"
+  },
+  "ecs_exact_lattice_a1_cells_at_level": {
+   "value": 18.0,
+   "at": "the hull meets the level at all $"
+  },
+  "cells_rerun": {
+   "value": 11.0,
+   "at": [
+    "Of the Monte Carlo runs, $",
+    "On its repeat, each of the $"
+   ]
+  },
+  "rerun_replicate_factor": {
+   "value": 4.0,
+   "at": "cells at"
+  },
+  "cells_rerun_first_row_failing": {
+   "value": 10.0,
+   "at": "of them because the first row fails:"
+  },
+  "cells_rerun_whatever_first_reading": {
+   "value": 1.0,
+   "at": "and whatever its first reading:"
+  },
+  "cells_failing_after_rerun": {
+   "value": 0.0,
+   "at": "after the re-run,"
+  },
+  "a1_levels": {
+   "at": "and $\\alpha \\in \\{",
+   "low": 0.01,
+   "middle": 0.05,
+   "high": 0.1
+  },
+  "published_members_failing_their_guarantee": {
+   "value": 1.0,
+   "at": "Among the published implementations,"
+  }
+ },
+ "comparator-table2-replication": {
+  "_in": "comparator-benchmark",
+  "printed_rounding_unit": {
+   "value": 0.001,
+   "at": "lies within $"
+  },
+  "max_abs_difference": {
+   "value": 0.0009659522445208957,
+   "at": "every printed ratio by at most"
+  },
+  "max_deviation_in_standard_errors": {
+   "value": 6.744624732255231,
+   "at": "printed ratios by at most"
+  },
+  "max_deviation_beyond_rounding_in_standard_errors": {
+   "value": 0.7185249045006158,
+   "at": ", within $"
+  },
+  "max_abs_difference_gaussian": {
+   "value": 0.0008060974384925812,
+   "at": "the largest difference is $"
+  },
+  "largest_paired_standard_error": {
+   "value": 0.0010349444821077117,
+   "at": "paired standard error below"
+  },
+  "max_rounded_difference_two_point": {
+   "value": 0.001,
+   "at": "two-point ratios differ from the printed ones by at most"
+  },
+  "source_stated_largest_standard_error": {
+   "value": 0.0011,
+   "at": "the source states below"
+  },
+  "paths": {
+   "value": 2000.0,
+   "at": "of its own Table~2, on $"
+  },
+  "printed_rounding_half_unit": {
+   "value": 0.0005,
+   "at": "the printed rounding of $"
+  },
+  "source_stated_two_point_max_difference": {
+   "value": 0.001,
+   "at": "the source states they match to $"
+  },
+  "gaussian_sigma0.5_alpha0.10_t100": {
+   "value": 0.9764969588167212,
+   "at": "Gaussian, $\\sigma = 0.5$, $t = 100$:"
+  },
+  "gaussian_sigma0.5_alpha0.10_t1000": {
+   "value": 0.6412183189697693,
+   "at": "Gaussian, $\\sigma = 0.5$, $t = 1000$:"
+  },
+  "gaussian_sigma0.5_alpha0.10_t10000": {
+   "value": 0.48382417646026993,
+   "at": "Gaussian, $\\sigma = 0.5$, $t = 10000$:"
+  },
+  "gaussian_sigma0.5_alpha0.05_t100": {
+   "value": 1.0163366173210062,
+   "at": "Gaussian, $\\sigma = 0.5$, $t = 100$:"
+  },
+  "gaussian_sigma0.5_alpha0.05_t1000": {
+   "value": 0.6667829723169261,
+   "at": "Gaussian, $\\sigma = 0.5$, $t = 1000$:"
+  },
+  "gaussian_sigma0.5_alpha0.05_t10000": {
+   "value": 0.49679012391813016,
+   "at": "Gaussian, $\\sigma = 0.5$, $t = 10000$:"
+  },
+  "gaussian_sigma0.5_alpha0.01_t100": {
+   "value": 1.1055452606742078,
+   "at": "Gaussian, $\\sigma = 0.5$, $t = 100$:"
+  },
+  "gaussian_sigma0.5_alpha0.01_t1000": {
+   "value": 0.7232061069258383,
+   "at": "Gaussian, $\\sigma = 0.5$, $t = 1000$:"
+  },
+  "gaussian_sigma0.5_alpha0.01_t10000": {
+   "value": 0.5262970524529489,
+   "at": "Gaussian, $\\sigma = 0.5$, $t = 10000$:"
+  },
+  "two_point_sigma0.5_alpha0.10_t100": {
+   "value": 0.9764251979682744,
+   "at": "two-point, $\\sigma = 0.5$, $t = 100$:"
+  },
+  "two_point_sigma0.5_alpha0.10_t1000": {
+   "value": 0.6411710832228786,
+   "at": "two-point, $\\sigma = 0.5$, $t = 1000$:"
+  },
+  "two_point_sigma0.5_alpha0.10_t10000": {
+   "value": 0.483750657157589,
+   "at": "two-point, $\\sigma = 0.5$, $t = 10000$:"
+  },
+  "two_point_sigma0.5_alpha0.05_t100": {
+   "value": 1.0162697102401406,
+   "at": "two-point, $\\sigma = 0.5$, $t = 100$:"
+  },
+  "two_point_sigma0.5_alpha0.05_t1000": {
+   "value": 0.6667383467304027,
+   "at": "two-point, $\\sigma = 0.5$, $t = 1000$:"
+  },
+  "two_point_sigma0.5_alpha0.05_t10000": {
+   "value": 0.4967200369272216,
+   "at": "two-point, $\\sigma = 0.5$, $t = 10000$:"
+  },
+  "two_point_sigma0.5_alpha0.01_t100": {
+   "value": 1.1054866576453461,
+   "at": "two-point, $\\sigma = 0.5$, $t = 100$:"
+  },
+  "two_point_sigma0.5_alpha0.01_t1000": {
+   "value": 0.7231661849382972,
+   "at": "two-point, $\\sigma = 0.5$, $t = 1000$:"
+  },
+  "two_point_sigma0.5_alpha0.01_t10000": {
+   "value": 0.5262333828115549,
+   "at": "two-point, $\\sigma = 0.5$, $t = 10000$:"
+  },
+  "gaussian_sigma1.0_alpha0.10_t100": {
+   "value": 1.2207878489965076,
+   "at": "Gaussian, $\\sigma = 1.0$, $t = 100$:"
+  },
+  "gaussian_sigma1.0_alpha0.10_t1000": {
+   "value": 0.9905445692395849,
+   "at": "Gaussian, $\\sigma = 1.0$, $t = 1000$:"
+  },
+  "gaussian_sigma1.0_alpha0.10_t10000": {
+   "value": 0.8487916535423159,
+   "at": "Gaussian, $\\sigma = 1.0$, $t = 10000$:"
+  },
+  "gaussian_sigma1.0_alpha0.05_t100": {
+   "value": 1.2441041353718378,
+   "at": "Gaussian, $\\sigma = 1.0$, $t = 100$:"
+  },
+  "gaussian_sigma1.0_alpha0.05_t1000": {
+   "value": 0.9968060974384926,
+   "at": "Gaussian, $\\sigma = 1.0$, $t = 1000$:"
+  },
+  "gaussian_sigma1.0_alpha0.05_t10000": {
+   "value": 0.8802724755239969,
+   "at": "Gaussian, $\\sigma = 1.0$, $t = 10000$:"
+  },
+  "gaussian_sigma1.0_alpha0.01_t100": {
+   "value": 1.3050438228807033,
+   "at": "Gaussian, $\\sigma = 1.0$, $t = 100$:"
+  },
+  "gaussian_sigma1.0_alpha0.01_t1000": {
+   "value": 1.018444334942172,
+   "at": "Gaussian, $\\sigma = 1.0$, $t = 1000$:"
+  },
+  "gaussian_sigma1.0_alpha0.01_t10000": {
+   "value": 0.9496610014490706,
+   "at": "Gaussian, $\\sigma = 1.0$, $t = 10000$:"
+  },
+  "two_point_sigma1.0_alpha0.10_t100": {
+   "value": 1.2196401319795789,
+   "at": "two-point, $\\sigma = 1.0$, $t = 100$:"
+  },
+  "two_point_sigma1.0_alpha0.10_t1000": {
+   "value": 0.9901404863083721,
+   "at": "two-point, $\\sigma = 1.0$, $t = 1000$:"
+  },
+  "two_point_sigma1.0_alpha0.10_t10000": {
+   "value": 0.848937578791222,
+   "at": "two-point, $\\sigma = 1.0$, $t = 10000$:"
+  },
+  "two_point_sigma1.0_alpha0.05_t100": {
+   "value": 1.243034047755479,
+   "at": "two-point, $\\sigma = 1.0$, $t = 100$:"
+  },
+  "two_point_sigma1.0_alpha0.05_t1000": {
+   "value": 0.9964243433857578,
+   "at": "two-point, $\\sigma = 1.0$, $t = 1000$:"
+  },
+  "two_point_sigma1.0_alpha0.05_t10000": {
+   "value": 0.8804115881273601,
+   "at": "two-point, $\\sigma = 1.0$, $t = 10000$:"
+  },
+  "two_point_sigma1.0_alpha0.01_t100": {
+   "value": 1.3041065472642088,
+   "at": "two-point, $\\sigma = 1.0$, $t = 100$:"
+  },
+  "two_point_sigma1.0_alpha0.01_t1000": {
+   "value": 1.0181028182983733,
+   "at": "two-point, $\\sigma = 1.0$, $t = 1000$:"
+  },
+  "two_point_sigma1.0_alpha0.01_t10000": {
+   "value": 0.9497874657948655,
+   "at": "two-point, $\\sigma = 1.0$, $t = 10000$:"
+  }
+ }
+}

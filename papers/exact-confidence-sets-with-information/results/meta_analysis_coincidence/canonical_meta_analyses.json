@@ -1,0 +1,687 @@
+{
+ "alpha": 0.05,
+ "meta_analyses": [
+  {
+   "meta_id": "BCG_Colditz1994",
+   "label": "BCG",
+   "dataset": "dat.bcg",
+   "citation": "Colditz, G. A., Brewer, T. F., Berkey, C. S., Wilson, M. E., Burdick, E., Fineberg, H. V., & Mosteller, F. (1994). Efficacy of BCG vaccine in the prevention of tuberculosis: Meta-analysis of the published literature. Journal of the American Medical Association, 271(9), 698\u2013702. https://doi.org/10.1001/jama.1994.03510330076038",
+   "effect_type": "log_RR",
+   "k": 13,
+   "Q": 152.2330080823734,
+   "I2_empirical": 0.9211734685456207,
+   "tau2_DL": 0.3087602628623764,
+   "tau2_REML": 0.31324325839786304,
+   "ivw_estimate_fe": -0.4302851636540906,
+   "ivw": {
+    "empty": false,
+    "lo": -0.5096612584262136,
+    "hi": -0.3509090688819676,
+    "width": 0.15875218954424597
+   },
+   "dl": {
+    "empty": false,
+    "lo": -1.064445280084051,
+    "hi": -0.3637891640624031,
+    "width": 0.7006561160216478
+   },
+   "reml": {
+    "empty": false,
+    "lo": -1.0668976389526281,
+    "hi": -0.36216704541147704,
+    "width": 0.7047305935411511
+   },
+   "mci": {
+    "empty": false,
+    "lo": -0.5408841700421843,
+    "hi": -0.3196861572659968,
+    "width": 0.22119801277618745
+   },
+   "bonferroni": {
+    "empty": true,
+    "lo": null,
+    "hi": null,
+    "width": null,
+    "max_lower": -0.16997958003199448,
+    "min_upper": -1.0326686167000934,
+    "gap_max_lower_minus_min_upper": 0.8626890366680988
+   },
+   "hmp": {
+    "threshold": 0.010454930109457868,
+    "grid_points": 2001,
+    "fine_grid_points": 200001,
+    "fine_grid_max_hmp": 1.299999801781387e-11,
+    "fine_grid_n_accepted": 0,
+    "empty": true,
+    "lo": null,
+    "hi": null,
+    "width": null,
+    "n_components": 0,
+    "empty_confirmed_on_fine_grid": true
+   },
+   "evalue_am": {
+    "threshold": 20.0,
+    "grid_points": 2001,
+    "fine_grid_points": 200001,
+    "min_ebar": 13664379186.012815,
+    "argmin_mu": -0.4307525352852371,
+    "fine_grid_min_ebar": 13664388450.673906,
+    "fine_grid_n_accepted": 0,
+    "empty": true,
+    "lo": null,
+    "hi": null,
+    "width": null,
+    "n_components": 0,
+    "empty_confirmed": true
+   },
+   "R_W": null,
+   "W_mci_over_W_dl": 0.3157012516099313,
+   "W_mci_over_W_reml": 0.3138759900640969,
+   "W_mci_over_W_ivw": 1.393354091122864,
+   "significant": {
+    "ivw": true,
+    "dl": true,
+    "reml": true,
+    "mci": true,
+    "bonferroni": null,
+    "hmp": null,
+    "evalue_am": null
+   },
+   "empty_sets": [
+    "bonferroni",
+    "hmp",
+    "evalue_am"
+   ]
+  },
+  {
+   "meta_id": "MAGNESIUM_Egger2001",
+   "label": "Magnesium",
+   "dataset": "dat.egger2001",
+   "citation": "Egger, M., Davey Smith, G., & Altman, D. G. (Eds.) (2001). Systematic reviews in health care: Meta-analysis in context (2nd ed.). London: BMJ Books.",
+   "effect_type": "log_OR",
+   "k": 16,
+   "Q": 47.059347756986426,
+   "I2_empirical": 0.6812535507831576,
+   "tau2_DL": 0.22388305624879914,
+   "tau2_REML": 0.29263783293341483,
+   "ivw_estimate_fe": 0.014754454770181996,
+   "ivw": {
+    "empty": false,
+    "lo": -0.045049736444530974,
+    "hi": 0.07455864598489496,
+    "width": 0.11960838242942594
+   },
+   "dl": {
+    "empty": false,
+    "lo": -1.1123546608032935,
+    "hi": -0.34281116661575023,
+    "width": 0.7695434941875432
+   },
+   "reml": {
+    "empty": false,
+    "lo": -1.1817124480541457,
+    "hi": -0.3514673123868006,
+    "width": 0.830245135667345
+   },
+   "mci": {
+    "empty": false,
+    "lo": -0.0685739597251324,
+    "hi": 0.09808286926549638,
+    "width": 0.16665682899062878
+   },
+   "bonferroni": {
+    "empty": false,
+    "lo": -0.035920324218816524,
+    "hi": 0.1255938565380672,
+    "width": 0.16151418075688373
+   },
+   "hmp": {
+    "threshold": 0.008494630713934517,
+    "grid_points": 2001,
+    "fine_grid_points": 200001,
+    "fine_grid_max_hmp": 0.03252533070284571,
+    "fine_grid_n_accepted": 2111,
+    "empty": false,
+    "lo": -0.043412834319051186,
+    "hi": 0.1490230157929009,
+    "n_components": 1,
+    "width": 0.19243585011195208
+   },
+   "evalue_am": {
+    "threshold": 20.0,
+    "grid_points": 2001,
+    "fine_grid_points": 200001,
+    "min_ebar": 9.168007880291285,
+    "argmin_mu": -0.008777061034745662,
+    "fine_grid_min_ebar": 9.168007892152183,
+    "fine_grid_n_accepted": 1819,
+    "empty": false,
+    "lo": -0.043412834319051186,
+    "hi": 0.12015763827610826,
+    "n_components": 1,
+    "width": 0.16357047259515944
+   },
+   "R_W": -0.01567063537300778,
+   "W_mci_over_W_dl": 0.2165658344842213,
+   "W_mci_over_W_reml": 0.20073207518002648,
+   "W_mci_over_W_ivw": 1.3933540911228646,
+   "significant": {
+    "ivw": false,
+    "dl": true,
+    "reml": true,
+    "mci": false,
+    "bonferroni": false,
+    "hmp": false,
+    "evalue_am": false
+   },
+   "empty_sets": []
+  },
+  {
+   "meta_id": "ETS_Hackshaw1998",
+   "label": "Passive smoking",
+   "dataset": "dat.hackshaw1998",
+   "citation": "Hackshaw, A. K., Law, M. R., & Wald, N. J. (1997). The accumulated evidence on lung cancer and environmental tobacco smoke. British Medical Journal, 315(7114), 980\u2013988. https://doi.org/10.1136/bmj.315.7114.980 ; Hackshaw, A. K. (1998). Lung cancer and passive smoking. Statistical Methods in Medical Research, 7(2), 119\u2013136. https://doi.org/10.1177/096228029800700203",
+   "effect_type": "log_OR_from_ci",
+   "k": 37,
+   "Q": 47.49794576379636,
+   "I2_empirical": 0.2420724850075572,
+   "tau2_DL": 0.017036444317852867,
+   "tau2_REML": 0.0223945313932904,
+   "ivw_estimate_fe": 0.18576020364678647,
+   "ivw": {
+    "empty": false,
+    "lo": 0.1126470775455656,
+    "hi": 0.25887332974800736,
+    "width": 0.14622625220244176
+   },
+   "dl": {
+    "empty": false,
+    "lo": 0.12153025952995765,
+    "hi": 0.30624761183788657,
+    "width": 0.1847173523079289
+   },
+   "reml": {
+    "empty": false,
+    "lo": 0.12207576396787762,
+    "hi": 0.31570269996007294,
+    "width": 0.19362693599219533
+   },
+   "mci": {
+    "empty": false,
+    "lo": 0.08388773027886852,
+    "hi": 0.28763267701470446,
+    "width": 0.20374494673583593
+   },
+   "bonferroni": {
+    "empty": false,
+    "lo": -0.07643065659585513,
+    "hi": 0.1712992016187063,
+    "width": 0.24772985821456142
+   },
+   "hmp": {
+    "threshold": 0.003673353822241953,
+    "grid_points": 2001,
+    "fine_grid_points": 200001,
+    "fine_grid_max_hmp": 0.10886041794041862,
+    "fine_grid_n_accepted": 9328,
+    "empty": false,
+    "lo": -0.1419103804135906,
+    "hi": 0.2573851314128781,
+    "n_components": 1,
+    "width": 0.3992955118264687
+   },
+   "evalue_am": {
+    "threshold": 20.0,
+    "grid_points": 2001,
+    "fine_grid_points": 200001,
+    "min_ebar": 3.372165526513761,
+    "argmin_mu": 0.08998930382910389,
+    "fine_grid_min_ebar": 3.372165542726326,
+    "fine_grid_n_accepted": 7385,
+    "empty": false,
+    "lo": -0.094681879014761,
+    "hi": 0.2187436302683814,
+    "n_components": 1,
+    "width": 0.3134255092831424
+   },
+   "R_W": 0.09742495261404016,
+   "W_mci_over_W_dl": 1.1030092419048292,
+   "W_mci_over_W_reml": 1.0522551818102852,
+   "W_mci_over_W_ivw": 1.3933540911228641,
+   "significant": {
+    "ivw": true,
+    "dl": true,
+    "reml": true,
+    "mci": true,
+    "bonferroni": false,
+    "hmp": false,
+    "evalue_am": false
+   },
+   "empty_sets": []
+  },
+  {
+   "meta_id": "STROKE_Normand1999",
+   "label": "Stroke units",
+   "dataset": "dat.normand1999",
+   "citation": "Normand, S. T. (1999). Meta-analysis: Formulating, evaluating, combining, and reporting. Statistics in Medicine, 18(3), 321\u2013359. https://doi.org/10.1002/(sici)1097-0258(19990215)18:3<321::aid-sim28>3.0.co;2-p",
+   "effect_type": "MD",
+   "k": 9,
+   "Q": 238.91581086200952,
+   "I2_empirical": 0.9665154015084395,
+   "tau2_DL": 205.4093754679108,
+   "tau2_REML": 684.646151930366,
+   "ivw_estimate_fe": -3.4636126277767247,
+   "ivw": {
+    "empty": false,
+    "lo": -4.962647023637421,
+    "hi": -1.9645782319160259,
+    "width": 2.9980687917213955
+   },
+   "dl": {
+    "empty": false,
+    "lo": -24.029865921538644,
+    "hi": -3.93357771254923,
+    "width": 20.096288208989414
+   },
+   "reml": {
+    "empty": false,
+    "lo": -32.64094882519178,
+    "hi": 2.4288938782338363,
+    "width": 35.069842703425614
+   },
+   "mci": {
+    "empty": false,
+    "lo": -5.552298335983119,
+    "hi": -1.374926919570329,
+    "width": 4.1773714164127895
+   },
+   "bonferroni": {
+    "empty": true,
+    "lo": null,
+    "hi": null,
+    "width": null,
+    "max_lower": -1.995963325093555,
+    "min_upper": -44.01334997932083,
+    "gap_max_lower_minus_min_upper": 42.01738665422727
+   },
+   "hmp": {
+    "threshold": 0.015101565713661363,
+    "grid_points": 2001,
+    "fine_grid_points": 200001,
+    "fine_grid_max_hmp": 8.999821283621631e-12,
+    "fine_grid_n_accepted": 0,
+    "empty": true,
+    "lo": null,
+    "hi": null,
+    "width": null,
+    "n_components": 0,
+    "empty_confirmed_on_fine_grid": true
+   },
+   "evalue_am": {
+    "threshold": 20.0,
+    "grid_points": 2001,
+    "fine_grid_points": 200001,
+    "min_ebar": 1.1298387393842219e+26,
+    "argmin_mu": -10.899930878957393,
+    "fine_grid_min_ebar": 5.7607839206523044e+20,
+    "fine_grid_n_accepted": 0,
+    "empty": true,
+    "lo": null,
+    "hi": null,
+    "width": null,
+    "n_components": 0,
+    "empty_confirmed": true
+   },
+   "R_W": null,
+   "W_mci_over_W_dl": 0.2078678098647182,
+   "W_mci_over_W_reml": 0.11911577282337639,
+   "W_mci_over_W_ivw": 1.3933540911228646,
+   "significant": {
+    "ivw": true,
+    "dl": true,
+    "reml": false,
+    "mci": true,
+    "bonferroni": null,
+    "hmp": null,
+    "evalue_am": null
+   },
+   "empty_sets": [
+    "bonferroni",
+    "hmp",
+    "evalue_am"
+   ]
+  },
+  {
+   "meta_id": "LIDOCAINE_Hine1989",
+   "label": "Lidocaine",
+   "dataset": "dat.hine1989",
+   "citation": "Hine, L. K., Laird, N., Hewitt, P., & Chalmers, T. C. (1989). Meta-analytic evidence against prophylactic use of lidocaine in acute myocardial infarction. Archives of Internal Medicine, 149(12), 2694\u20132698. https://doi.org/10.1001/archinte.1989.00390120056011",
+   "effect_type": "log_OR",
+   "k": 6,
+   "Q": 1.5127978194444682,
+   "I2_empirical": 0.0,
+   "tau2_DL": 0.0,
+   "tau2_REML": 0.0,
+   "ivw_estimate_fe": 0.5676831999914752,
+   "ivw": {
+    "empty": false,
+    "lo": 0.009748226945618388,
+    "hi": 1.125618173037332,
+    "width": 1.1158699460917136
+   },
+   "dl": {
+    "empty": false,
+    "lo": 0.009748226945618388,
+    "hi": 1.125618173037332,
+    "width": 1.1158699460917136
+   },
+   "reml": {
+    "empty": false,
+    "lo": 0.009748226945618388,
+    "hi": 1.125618173037332,
+    "width": 1.1158699460917136
+   },
+   "mci": {
+    "empty": false,
+    "lo": -0.2097177772824944,
+    "hi": 1.345084177265445,
+    "width": 1.5548019545479392
+   },
+   "bonferroni": {
+    "empty": false,
+    "lo": -0.5672166403477161,
+    "hi": 1.9172881253172613,
+    "width": 2.4845047656649775
+   },
+   "hmp": {
+    "threshold": 0.022652348570492045,
+    "grid_points": 2001,
+    "fine_grid_points": 200001,
+    "fine_grid_max_hmp": 0.6212880048142391,
+    "fine_grid_n_accepted": 38296,
+    "empty": false,
+    "lo": -0.6685405977859951,
+    "hi": 1.9019072534038788,
+    "n_components": 1,
+    "width": 2.570447851189874
+   },
+   "evalue_am": {
+    "threshold": 20.0,
+    "grid_points": 2001,
+    "fine_grid_points": 200001,
+    "min_ebar": 1.1417116447480677,
+    "argmin_mu": 0.568684818333794,
+    "fine_grid_min_ebar": 1.1417116454514087,
+    "fine_grid_n_accepted": 41688,
+    "empty": false,
+    "lo": -0.7829322560850205,
+    "hi": 2.016298911702906,
+    "n_components": 1,
+    "width": 2.7992311677879265
+   },
+   "R_W": 0.23016395523141467,
+   "W_mci_over_W_dl": 1.3933540911228643,
+   "W_mci_over_W_reml": 1.3933540911228643,
+   "W_mci_over_W_ivw": 1.3933540911228643,
+   "significant": {
+    "ivw": true,
+    "dl": true,
+    "reml": true,
+    "mci": false,
+    "bonferroni": false,
+    "hmp": false,
+    "evalue_am": false
+   },
+   "empty_sets": []
+  },
+  {
+   "meta_id": "DIURETICS_Collins1985",
+   "label": "Diuretics",
+   "dataset": "dat.collins1985b",
+   "citation": "Collins, R., Yusuf, S., & Peto, R. (1985). Overview of randomised trials of diuretics in pregnancy. British Medical Journal, 290(6461), 17\u201323. https://doi.org/10.1136/bmj.290.6461.17",
+   "effect_type": "log_OR",
+   "k": 9,
+   "Q": 27.26490160747921,
+   "I2_empirical": 0.7065824731307496,
+   "tau2_DL": 0.22969908627689106,
+   "tau2_REML": 0.30079419508081934,
+   "ivw_estimate_fe": -0.39799883224846355,
+   "ivw": {
+    "empty": false,
+    "lo": -0.5731054333941008,
+    "hi": -0.22289223110282627,
+    "width": 0.3502132022912745
+   },
+   "dl": {
+    "empty": false,
+    "lo": -0.9160296074854765,
+    "hi": -0.11749477149667309,
+    "width": 0.7985348359888034
+   },
+   "reml": {
+    "empty": false,
+    "lo": -0.9564214345933594,
+    "hi": -0.07978497733567724,
+    "width": 0.8766364572576821
+   },
+   "mci": {
+    "empty": false,
+    "lo": -0.6419843313373569,
+    "hi": -0.1540133331595701,
+    "width": 0.4879709981777868
+   },
+   "bonferroni": {
+    "empty": false,
+    "lo": -0.5871312653981214,
+    "hi": -0.45360867244968506,
+    "width": 0.13352259294843638
+   },
+   "hmp": {
+    "threshold": 0.015101565713661363,
+    "grid_points": 2001,
+    "fine_grid_points": 200001,
+    "fine_grid_max_hmp": 0.0362833415315798,
+    "fine_grid_n_accepted": 5334,
+    "empty": false,
+    "lo": -0.6315690940016827,
+    "hi": -0.3495517669017749,
+    "n_components": 1,
+    "width": 0.2820173270999078
+   },
+   "evalue_am": {
+    "threshold": 20.0,
+    "grid_points": 2001,
+    "fine_grid_points": 200001,
+    "min_ebar": 8.434205211594419,
+    "argmin_mu": -0.503548905796291,
+    "fine_grid_min_ebar": 8.434205433446484,
+    "fine_grid_n_accepted": 5912,
+    "empty": false,
+    "lo": -0.6424159142747561,
+    "hi": -0.32785812635562817,
+    "n_components": 1,
+    "width": 0.3145577879191279
+   },
+   "R_W": -0.5703170721150095,
+   "W_mci_over_W_dl": 0.611082918597466,
+   "W_mci_over_W_reml": 0.5566400919535914,
+   "W_mci_over_W_ivw": 1.3933540911228648,
+   "significant": {
+    "ivw": true,
+    "dl": true,
+    "reml": true,
+    "mci": true,
+    "bonferroni": true,
+    "hmp": true,
+    "evalue_am": true
+   },
+   "empty_sets": []
+  },
+  {
+   "meta_id": "H2ANTAGONISTS_Collins1985",
+   "label": "H2 antagonists",
+   "dataset": "dat.collins1985a",
+   "citation": "Collins, R., & Langman, M. (1985). Treatment with histamine H2 antagonists in acute upper gastrointestinal hemorrhage. New England Journal of Medicine, 313(11), 660\u2013666. https://doi.org/10.1056/NEJM198509123131104",
+   "effect_type": "log_OR",
+   "k": 24,
+   "Q": 34.792807159679,
+   "I2_empirical": 0.3389438255314321,
+   "tau2_DL": 0.13694852238777655,
+   "tau2_REML": 0.07764036864028924,
+   "ivw_estimate_fe": -0.10501600440374746,
+   "ivw": {
+    "empty": false,
+    "lo": -0.3062305613568438,
+    "hi": 0.09619855254934881,
+    "width": 0.4024291139061926
+   },
+   "dl": {
+    "empty": false,
+    "lo": -0.4379004623889198,
+    "hi": 0.11132597867494234,
+    "width": 0.5492264410638621
+   },
+   "reml": {
+    "empty": false,
+    "lo": -0.39695875067492603,
+    "hi": 0.10136609465961954,
+    "width": 0.4983248453345456
+   },
+   "mci": {
+    "empty": false,
+    "lo": -0.38537913052781886,
+    "hi": 0.1753471217203239,
+    "width": 0.5607262522481428
+   },
+   "bonferroni": {
+    "empty": false,
+    "lo": -0.5265701944914243,
+    "hi": 0.16237972230557718,
+    "width": 0.6889499167970015
+   },
+   "hmp": {
+    "threshold": 0.005663087142623011,
+    "grid_points": 2001,
+    "fine_grid_points": 200001,
+    "fine_grid_max_hmp": 0.11622723788635193,
+    "fine_grid_n_accepted": 12824,
+    "empty": false,
+    "lo": -0.6731872479430105,
+    "hi": 0.5338683416594918,
+    "n_components": 1,
+    "width": 1.2070555896025024
+   },
+   "evalue_am": {
+    "threshold": 20.0,
+    "grid_points": 2001,
+    "fine_grid_points": 200001,
+    "min_ebar": 3.2186774386370613,
+    "argmin_mu": -0.23601360476612634,
+    "fine_grid_min_ebar": 3.2186774579419812,
+    "fine_grid_n_accepted": 10766,
+    "empty": false,
+    "lo": -0.6161609996153334,
+    "hi": 0.40080709556157856,
+    "n_components": 1,
+    "width": 1.016968095176912
+   },
+   "R_W": 0.10260551311211462,
+   "W_mci_over_W_dl": 1.020938196569716,
+   "W_mci_over_W_reml": 1.1252223474262146,
+   "W_mci_over_W_ivw": 1.3933540911228646,
+   "significant": {
+    "ivw": false,
+    "dl": false,
+    "reml": false,
+    "mci": false,
+    "bonferroni": false,
+    "hmp": false,
+    "evalue_am": false
+   },
+   "empty_sets": []
+  },
+  {
+   "meta_id": "ANTICOAGULANTS_Anand1999",
+   "label": "Anticoagulants",
+   "dataset": "dat.anand1999",
+   "citation": "Anand, S. S., & Yusuf, S. (1999). Oral anticoagulant therapy in patients with coronary artery disease: A meta-analysis. Journal of the American Medical Association, 282(21), 2058\u20132067. https://doi.org/10.1001/jama.282.21.2058",
+   "effect_type": "log_OR",
+   "k": 17,
+   "Q": 27.535847909657893,
+   "I2_empirical": 0.41893926591640646,
+   "tau2_DL": 0.04378881254995894,
+   "tau2_REML": 0.014113368578508149,
+   "ivw_estimate_fe": -0.26336603595392144,
+   "ivw": {
+    "empty": false,
+    "lo": -0.37531613086138715,
+    "hi": -0.15141594104645573,
+    "width": 0.22390018981493143
+   },
+   "dl": {
+    "empty": false,
+    "lo": -0.44455736629274634,
+    "hi": -0.10002690059601119,
+    "width": 0.3445304656967352
+   },
+   "reml": {
+    "empty": false,
+    "lo": -0.40737337588962874,
+    "hi": -0.13170903505423223,
+    "width": 0.2756643408353965
+   },
+   "mci": {
+    "empty": false,
+    "lo": -0.4193521586948318,
+    "hi": -0.1073799132130111,
+    "width": 0.3119722454818207
+   },
+   "bonferroni": {
+    "empty": false,
+    "lo": -0.4481113637780424,
+    "hi": -0.029697318909385373,
+    "width": 0.418414044868657
+   },
+   "hmp": {
+    "threshold": 0.00799494655429131,
+    "grid_points": 2001,
+    "fine_grid_points": 200001,
+    "fine_grid_max_hmp": 0.12157737871840864,
+    "fine_grid_n_accepted": 5240,
+    "empty": false,
+    "lo": -0.49475651129642984,
+    "hi": 0.01711719068178752,
+    "n_components": 1,
+    "width": 0.5118737019782174
+   },
+   "evalue_am": {
+    "threshold": 20.0,
+    "grid_points": 2001,
+    "fine_grid_points": 200001,
+    "min_ebar": 3.184021563134545,
+    "argmin_mu": -0.270297723756116,
+    "fine_grid_min_ebar": 3.184021653563472,
+    "fine_grid_n_accepted": 4876,
+    "empty": false,
+    "lo": -0.4847197720419558,
+    "hi": -0.002956287827162285,
+    "n_components": 1,
+    "width": 0.48176348421479354
+   },
+   "R_W": 0.14573356700843876,
+   "W_mci_over_W_dl": 0.9054997352728362,
+   "W_mci_over_W_reml": 1.1317105597930934,
+   "W_mci_over_W_ivw": 1.3933540911228648,
+   "significant": {
+    "ivw": true,
+    "dl": true,
+    "reml": true,
+    "mci": true,
+    "bonferroni": true,
+    "hmp": false,
+    "evalue_am": true
+   },
+   "empty_sets": []
+  }
+ ]
+}

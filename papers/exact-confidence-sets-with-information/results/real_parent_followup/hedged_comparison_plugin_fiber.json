@@ -1,0 +1,16 @@
+{
+ "description": "the fiber at the sample standard deviation, scored by Monte Carlo on the comparison paths of the real-column comparison with hedged capital",
+ "column": "ca_aveoccup",
+ "n": 1000,
+ "paths": 500,
+ "alpha": 0.05,
+ "coverage": {
+  "mean": 0.37,
+  "paths": 500,
+  "se": 0.021591665058535898,
+  "wilson95": [
+   0.328821530528825,
+   0.4131608702892099
+  ]
+ }
+}

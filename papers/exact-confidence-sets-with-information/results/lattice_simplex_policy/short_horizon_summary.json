@@ -1,0 +1,183 @@
+{
+  "experiment": "short-horizon re-run of the exponential martingale along real-data SGD: 8,000 replicates to T = 60 at three tilts",
+  "reruns": "the 8,000-replicate short-horizon martingale run of 2026-09-15",
+  "mode": "full",
+  "R": 8000,
+  "T": 60,
+  "seed": 7,
+  "etas": [
+    4.0,
+    10.0,
+    25.0
+  ],
+  "gamma": 0.02,
+  "substrate": "sklearn load_diabetes, columns and target standardized; w = corpus least-squares solution",
+  "statistic": "E_T = exp(sum_t [s inc_t - Lambda_t(s)]), s = eta * gamma; mean over replicates, sd with ddof = 1, se = sd / sqrt(R)",
+  "summary": {
+    "4.0": {
+      "mean_E_T": 0.998551185409801,
+      "sd_E_T": 0.30717974065894726,
+      "se_E_T": 0.0034343739071208104,
+      "two_se_E_T": 0.006868747814241621,
+      "bootstrap_ci95_harness": [
+        0.9914385801481366,
+        1.00494708080135
+      ],
+      "covers_one_within_1se": true,
+      "covers_one_within_2se": true,
+      "recorded_receipt": {
+        "mean": 0.9986,
+        "spread": 0.0069
+      },
+      "matches_recorded_4dp_as_se": false,
+      "matches_recorded_4dp_as_2se": true,
+      "max_log_E_T": 0.9009334715586468,
+      "median_log_E_T": -0.021908677970172638
+    },
+    "10.0": {
+      "mean_E_T": 1.000199101656414,
+      "sd_E_T": 0.7983603936535679,
+      "se_E_T": 0.008925940553764347,
+      "two_se_E_T": 0.017851881107528694,
+      "bootstrap_ci95_harness": [
+        0.9828178129536327,
+        1.0184799115562386
+      ],
+      "covers_one_within_1se": true,
+      "covers_one_within_2se": true,
+      "recorded_receipt": {
+        "mean": 1.0002,
+        "spread": 0.0179
+      },
+      "matches_recorded_4dp_as_se": false,
+      "matches_recorded_4dp_as_2se": true,
+      "max_log_E_T": 2.1425094395745674,
+      "median_log_E_T": -0.23850642900292773
+    },
+    "25.0": {
+      "mean_E_T": 1.010817390164831,
+      "sd_E_T": 3.070977718550622,
+      "se_E_T": 0.03433457468033204,
+      "two_se_E_T": 0.06866914936066408,
+      "bootstrap_ci95_harness": [
+        0.950064790968243,
+        1.0790438568667928
+      ],
+      "covers_one_within_1se": true,
+      "covers_one_within_2se": true,
+      "recorded_receipt": {
+        "mean": 1.0108,
+        "spread": 0.0687
+      },
+      "matches_recorded_4dp_as_se": false,
+      "matches_recorded_4dp_as_2se": true,
+      "max_log_E_T": 4.656858867876087,
+      "median_log_E_T": -1.7474333327489484
+    }
+  },
+  "controls": {
+    "C1_substrate_sha256": {
+      "sha256": "3108d770fbdb92eb6386b2f489879a126bc8c379a2d9f8bbd931ca876b9e2320",
+      "expected": "3108d770fbdb92eb6386b2f489879a126bc8c379a2d9f8bbd931ca876b9e2320",
+      "ok": true
+    },
+    "C2_stored_sgd_calibration_real_checkpoint": {
+      "R": 4000,
+      "T": 200,
+      "seed": 50603,
+      "tilts": {
+        "4.0": {
+          "rerun": {
+            "point": 1.003494465655637,
+            "ci95": [
+              0.9922444985296427,
+              1.0159731594137986
+            ]
+          },
+          "stored": {
+            "point": 1.0034944656556346,
+            "ci95": [
+              0.9922444985296401,
+              1.0159731594137964
+            ]
+          },
+          "max_abs_diff": 2.55351295663786e-15
+        },
+        "10.0": {
+          "rerun": {
+            "point": 1.0084186433412912,
+            "ci95": [
+              0.9757662027881824,
+              1.0438210627791458
+            ]
+          },
+          "stored": {
+            "point": 1.008418643341287,
+            "ci95": [
+              0.9757662027881782,
+              1.0438210627791413
+            ]
+          },
+          "max_abs_diff": 4.440892098500626e-15
+        },
+        "25.0": {
+          "rerun": {
+            "point": 0.9536611947650467,
+            "ci95": [
+              0.8076684152531245,
+              1.123531363219362
+            ]
+          },
+          "stored": {
+            "point": 0.9536611947650453,
+            "ci95": [
+              0.8076684152531237,
+              1.1235313632193602
+            ]
+          },
+          "max_abs_diff": 1.7763568394002505e-15
+        }
+      },
+      "max_abs_diff": 4.440892098500626e-15,
+      "ok": true,
+      "wall_s": 34.26
+    },
+    "C3_replica_equals_harness": {
+      "tilts": {
+        "4.0": {
+          "replica_mean": 0.998551185409801,
+          "harness_mean": 0.998551185409801,
+          "equal": true
+        },
+        "10.0": {
+          "replica_mean": 1.000199101656414,
+          "harness_mean": 1.000199101656414,
+          "equal": true
+        },
+        "25.0": {
+          "replica_mean": 1.010817390164831,
+          "harness_mean": 1.010817390164831,
+          "equal": true
+        }
+      },
+      "wall_s": 17.2,
+      "ok": true
+    }
+  },
+  "harness_pin": {
+    "file": "the script of the real-data SGD calibration run (results/lattice_simplex_policy/sgd_calibration_real.json), whose step body this run reuses",
+    "sha256": "e14802baaab7c3ba3c0deb41ef2fb327febbb3057054b75e01e9d95baef872dd"
+  },
+  "versions": {
+    "python": "3.12.1",
+    "numpy": "2.4.4",
+    "scipy": "1.17.1",
+    "sklearn": "1.8.0",
+    "platform": "Linux-4.19.0-gvisor-x86_64-with-glibc2.31"
+  },
+  "wall_s": {
+    "main": 16.42,
+    "total": 69.83
+  },
+  "per_replicate_file": "short_horizon_log_e_per_replicate.json.gz"
+}

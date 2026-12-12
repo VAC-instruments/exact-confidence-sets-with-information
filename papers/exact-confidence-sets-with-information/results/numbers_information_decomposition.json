@@ -1,0 +1,51 @@
+{
+ "information_decomposition_caption": {
+  "horizon_steps": {
+   "value": 2000.0,
+   "at": "a sum of $t="
+  },
+  "rademacher_captures": {
+   "at": "already tight, at rademacher keeping $",
+   "bernstein": 1.9706236766725966,
+   "azuma": 2.0
+  },
+  "proxy_floor": {
+   "value": 1.0,
+   "at": "gives the column the lower bound $"
+  },
+  "gaussian_capture": {
+   "value": 2.0,
+   "at": "and its two bars coincide at $"
+  },
+  "sp500_kurtosis_and_range": {
+   "at": "own observed range, with excess kurtosis $",
+   "excess_kurtosis": 12.735605433565208,
+   "range_over_sd": 19.239621630936774
+  },
+  "sp500_range_proxy_over_variance": {
+   "value": 92.54076012540256,
+   "at": "which inflates the range proxy to $"
+  },
+  "sp500_variance_aware_proxy_over_variance": {
+   "value": 1.286807345521,
+   "at": "the variance-aware proxy stays at $"
+  },
+  "sp500_bernstein_share_percent": {
+   "value": 40.95793609829753,
+   "at": "of the available information and bernstein $"
+  }
+ },
+ "gaussian_prefactor_residual": {
+  "capture_and_residual_at_z2": {
+   "at": "at $z=2$ the two are $",
+   "capture": 2.0,
+   "residual": 1.7831843336820317
+  },
+  "captured_fraction": {
+   "at": "the captured fraction rises from $",
+   "z1": 0.27158833322542725,
+   "z2": 0.5286551813491664,
+   "z10": 0.939297254586735
+  }
+ }
+}

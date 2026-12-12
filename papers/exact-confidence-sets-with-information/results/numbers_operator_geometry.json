@@ -1,0 +1,905 @@
+{
+ "operator-arms-real-geometry": {
+  "_in": "operator-arms-real-geometry",
+  "variance_retained_smallest": {
+   "at": "leading directions retain from",
+   "value": 0.1367608534277012
+  },
+  "eigenvalue_range_over_symmetric_range": {
+   "at": "that range is",
+   "low": 0.5042833767484626,
+   "high": 0.6255135961054518
+  },
+  "interval_level_panel_a": {
+   "value": 0.95,
+   "at": "its own volume (open), with"
+  },
+  "interval_level_volume_ratio": {
+   "value": 0.95,
+   "at": "in the other $68$ the"
+  },
+  "coverage_distance_from_nominal_bound": {
+   "at": "they sit within",
+   "value": 0.0064,
+   "extremum": 0.006399999999999961
+  },
+  "nominal_coverage": {
+   "value": 0.95,
+   "at": "within $0.0064$ of"
+  },
+  "coverage_gap_between_bodies_bound": {
+   "at": "of $0.95$ and within",
+   "value": 0.0037,
+   "extremum": 0.0037000000000000366
+  },
+  "per_direction_ratio_median_d2": {
+   "value": 0.9202284347318176,
+   "at": "its median falls from"
+  },
+  "per_direction_ratio_median_d8": {
+   "value": 0.6173950415746046,
+   "at": "at $d = 2$ to"
+  },
+  "log10_volume_ratio_range": {
+   "at": "the volume ratio runs from",
+   "largest": -0.02283671319367097,
+   "smallest": -8.530215046753426
+  },
+  "worst_direction_ratio_range": {
+   "at": "by factors of",
+   "low": 1.012242901803235,
+   "high": 1.3060894135750234
+  },
+  "share_past_ball_mean_d2": {
+   "value": 0.3450972222222223,
+   "at": "reaches past the ball along"
+  },
+  "share_past_ball_mean_d8_bound": {
+   "at": "along fewer than",
+   "value": 0.001,
+   "extremum": 0.0007321428571428571
+  },
+  "share_past_ball_d2_range": {
+   "at": "the share runs from",
+   "low": 0.11575,
+   "high": 0.62675
+  },
+  "share_past_ball_d8_max_bound": {
+   "at": "at $d = 2$ and is at most",
+   "value": 0.006,
+   "extremum": 0.0055
+  },
+  "markov_log10_excess_range": {
+   "at": "configurations, by",
+   "low": 0.6845944235841814,
+   "high": 28.583888898526947
+  },
+  "spectral_vs_radial_agreement_bound": {
+   "at": "the two agree within",
+   "value": 0.05,
+   "extremum": 0.04778981088196055
+  },
+  "nominal_coverage_caption_estimated": {
+   "value": 0.95,
+   "at": "the dashed line is the nominal"
+  },
+  "threshold_bracket_common": {
+   "at": "between the grid points",
+   "low": 0.39685026299204984,
+   "high": 0.49999999999999994
+  },
+  "threshold_bracket_others_low": {
+   "at": "configurations and between",
+   "low": 0.31498026247371824
+  },
+  "grid_factor": {
+   "value": 1.2599210498948734,
+   "at": "the grid resolves a factor of"
+  },
+  "coverage_resolution_median_cp_width": {
+   "value": 0.0018545320679749788,
+   "at": "resolves differences of about"
+  },
+  "fixed_rho_grid_points": {
+   "at": "at each of",
+   "a": 0.39685026299204984,
+   "b": 0.49999999999999994,
+   "c": 0.6299605249474366
+  },
+  "variance_proxy_understatement": {
+   "value": 0.3700394750525634,
+   "at": "a variance proxy"
+  },
+  "surrogate_rho1_coverage_bound": {
+   "at": "the surrogate covers",
+   "value": 0.963,
+   "extremum": 0.963245
+  },
+  "surrogate_rho1_width_ratio": {
+   "at": "or more, although it is",
+   "low": 0.5159270716103272,
+   "high": 0.9945645436793075
+  },
+  "exact_operator_coverage_bound": {
+   "at": "that fiber covers",
+   "value": 0.995,
+   "extremum": 0.995385
+  },
+  "tolerance_median_n100": {
+   "at": "the median runs from",
+   "low": 12.428356565158015,
+   "high": 524.0265491508902
+  },
+  "tolerance_median_n100000": {
+   "at": "at $n = 100$ and from",
+   "low": 1.3788928072016757,
+   "high": 4.464571976392133
+  },
+  "eb_width_over_exact_fiber": {
+   "at": "on these geometries the empirical-bernstein set is",
+   "low": 1.1666740618278884,
+   "high": 12.319257143347835
+  },
+  "R_over_sigma_range": {
+   "at": "almost-sure bound $r$ is",
+   "low": 3.6558205174809717,
+   "high": 30.400940991992393
+  },
+  "two_point_coverage_range": {
+   "at": "d \\in \\{2, 8\\}$, at $",
+   "low": 0.554,
+   "high": 0.896
+  },
+  "two_point_coverage_olivetti_d8": {
+   "value": 0.942,
+   "at": "and wine at $d = 8$, at"
+  },
+  "two_point_coverage_wine_d8": {
+   "value": 0.984,
+   "at": "at $0.94$ and"
+  },
+  "two_point_bound_shortfall_range": {
+   "at": "short of the true one by",
+   "low": 0.6940064926117395,
+   "high": 0.9856363342700897
+  },
+  "large_split_miss_coverage_range": {
+   "at": "at coverage",
+   "low": 0.842,
+   "high": 0.922
+  },
+  "spearman_coverage_vs_R_over_sigma": {
+   "at": "spearman correlations from",
+   "high": -0.6153846153846154,
+   "low": -0.7697822283848319
+  },
+  "spearman_bound_error_vs_R_over_sigma_25_points": {
+   "value": 0.8671328671328673,
+   "at": "at correlation"
+  },
+  "true_operator_coverage_bound": {
+   "at": "on the same inference split covers",
+   "value": 0.996,
+   "extremum": 0.996
+  },
+  "plugin_narrower_than_every_competitor_count": {
+   "value": 41.0,
+   "at": "not resolved below nominal, in"
+  },
+  "plugin_matrix_bernstein_width": {
+   "at": "with plug-in inputs is",
+   "low": 1.1437576139646095,
+   "high": 1.5749372776896877
+  },
+  "plugin_eb_width_all_n": {
+   "at": "as wide. the empirical-bernstein set is",
+   "low": 2.3354555475345853,
+   "high": 36.57194442637108
+  },
+  "plugin_eb_width_inference_split": {
+   "at": "observations and",
+   "low": 3.597967782230054,
+   "high": 70.24422990562218
+  },
+  "repeated_atoms_range": {
+   "at": "samples repeat",
+   "low": 0.3785144013374975,
+   "high": 3.8877176657441055
+  },
+  "lowest_pooled_coverage": {
+   "value": 0.9628,
+   "at": "with the lowest pooled coverage at"
+  },
+  "ks_at_tie_lambda_max": {
+   "at": "at the tie it is",
+   "low": 0.2276806503534317,
+   "high": 0.3915116488933563
+  },
+  "ks_at_tie_gap": {
+   "at": "$0.39$ for",
+   "low": 0.3826834559440613,
+   "high": 0.48947949409484864
+  },
+  "ks_minus_smooth_reference_at_g16_bound": {
+   "at": "x u$ to within",
+   "value": 0.0065,
+   "extremum": 0.006440394768428781
+  },
+  "smooth_reference_ks_range": {
+   "at": "that reference distance is",
+   "low": 0.0452405,
+   "high": 0.21787019999999999
+  },
+  "ks_agreement_level": {
+   "value": 0.02747070603388271,
+   "at": "above the"
+  },
+  "percentile_gap_coverage_at_tie": {
+   "value": 0.0,
+   "at": "for the gap covers"
+  },
+  "basic_gap_coverage_at_tie": {
+   "at": "and the basic interval",
+   "low": 0.9073,
+   "high": 0.9743
+  },
+  "centered_norm_tie_ratio_bound": {
+   "at": "at a tie is at most",
+   "value": 1.034,
+   "extremum": 1.0332468677678366
+  },
+  "level_grid_ends": {
+   "at": "tightest level on the grid",
+   "low": 0.001,
+   "high": 0.2
+  },
+  "fixed_level": {
+   "value": 0.050000000000000044,
+   "at": "at the fixed level"
+  },
+  "fiber_inflation_range": {
+   "at": "it ranges from",
+   "low": 0.09999999999999999,
+   "high": 6.777777777777778
+  },
+  "fiber_inflation_median": {
+   "value": 3.948717948717949,
+   "at": "with median"
+  },
+  "competitor_inflation_where_smaller": {
+   "at": "their inflation then reads",
+   "low": 0.0,
+   "high": 0.14285714285714288
+  },
+  "guaranteed_miscoverage_after_rule_bound": {
+   "at": "realized miscoverage at most",
+   "value": 0.0091,
+   "extremum": 0.00904
+  },
+  "calibrated_ball_miss_fixed_level": {
+   "at": "no guarantee, misses",
+   "low": 0.04867,
+   "high": 0.05196
+  },
+  "calibrated_ball_miss_after_rule_largest": {
+   "value": 0.11215,
+   "at": "its largest miss rate is"
+  },
+  "largest_mean_evalue": {
+   "value": 1.3136973597809116,
+   "at": "the largest being"
+  },
+  "matched_ratio_k2": {
+   "at": "at both dimensions, from",
+   "d2": 0.5635438371461126,
+   "d8": 0.5676259398992247
+  },
+  "matched_ratio_k20": {
+   "at": "at $k = 2$ to",
+   "d2": 0.1030811563740519,
+   "d8": 0.10464705015879786
+  },
+  "threshold_gap_error_bound": {
+   "at": "above the shared one, to",
+   "value": 7e-16,
+   "extremum": 6.661338147750939e-16
+  },
+  "low_spread_ratio_range": {
+   "at": "stays below one, at",
+   "low": 0.20446358720146549,
+   "high": 0.7031328817286794
+  },
+  "high_spread_loss_count": {
+   "value": 8.0,
+   "at": "sharing loses in"
+  },
+  "high_spread_loss_factor_bound": {
+   "at": "radius factors up to",
+   "value": 3.5,
+   "extremum": 3.4622933582029347
+  },
+  "naive_pooling_miscoverage_bound": {
+   "at": "with miscoverage at most",
+   "value": 0.0035,
+   "extremum": 0.0035
+  },
+  "deficit_share_median": {
+   "value": 0.0015590682465962658,
+   "at": "its median share is"
+  },
+  "deficit_share_largest": {
+   "value": 0.15561879701109305,
+   "at": "and its largest"
+  },
+  "surrogate_largest_fraction": {
+   "value": 0.9507806297962423,
+   "at": "the surrogate is the largest at"
+  },
+  "nat_scale_deficit_smallest_fraction": {
+   "value": 0.9650701243715268,
+   "at": "with the deficit the smallest at"
+  },
+  "large_tilt_relative_deviation_bound": {
+   "at": "to within",
+   "value": 5.3e-09,
+   "extremum": 5.2940979888246385e-09
+  },
+  "flip_family_intrinsic_dimension": {
+   "value": 1.991189639565983,
+   "at": "with intrinsic dimension"
+  },
+  "flip_family_lead_tilts": {
+   "at": "leads over tilts",
+   "low": 1.455960123208268,
+   "high": 2.149973316673747
+  },
+  "flip_family_lead_bound": {
+   "at": "by up to",
+   "value": 0.044,
+   "extremum": 0.04390866650807018
+  },
+  "flip_family_limiting_share_difference": {
+   "value": 0.004424671693218363,
+   "at": "the limiting shares differ by"
+  },
+  "small_tilt_surrogate_share_bound": {
+   "at": "the surrogate takes at least",
+   "value": 0.97,
+   "extremum": 0.9719022744637158
+  }
+ },
+ "real-operator-slack-ledger": {
+  "_in": "real-operator-slack-ledger",
+  "median_deficit_scale_2": {
+   "value": 0.017788715977833602,
+   "at": "operator scale $2$ its median is"
+  },
+  "registered_small_max_intro": {
+   "value": 0.5,
+   "at": "of the $1{,}020$ pairs exceed"
+  },
+  "largest_deficit_at_operating_tilt_intro": {
+   "value": 0.07412791075870295,
+   "at": "own tilt the largest deficit is"
+  },
+  "variance_retained_smallest": {
+   "value": 0.1367608534277012,
+   "at": "the projections retain from"
+  },
+  "exponent_range": {
+   "at": "drawn uniformly from",
+   "low": 0.2,
+   "high": 1.5
+  },
+  "operator_scales": {
+   "at": "read at the operator scales",
+   "smallest": 0.5
+  },
+  "smallest_real_deficit_bound": {
+   "at": "on every real pair it is at least",
+   "value": 1.5e-09,
+   "extremum": 1.5404161279874984e-09
+  },
+  "scale_low_disjoint": {
+   "value": 0.5,
+   "at": "bca intervals over pairs at $s ="
+  },
+  "scale_low_ratio": {
+   "value": 0.5,
+   "at": "the deficits at $s = 3$ and at $s ="
+  },
+  "median_deficit_scale_2_again": {
+   "value": 0.017788715977833602,
+   "at": "$s = 2$ the median is"
+  },
+  "median_deficit_scale_2_interval": {
+   "at": "$0.018$ nats, with interval",
+   "low": 0.014570831436816829,
+   "high": 0.020108097165656032
+  },
+  "registered_small_median": {
+   "value": 0.05,
+   "at": "a median of at most"
+  },
+  "registered_small_max": {
+   "value": 0.5,
+   "at": "a maximum of at most"
+  },
+  "registered_small_max_exceeded": {
+   "value": 0.5,
+   "at": "does not. five pairs exceed"
+  },
+  "largest_deficit_scale_2": {
+   "value": 0.7432355953174401,
+   "at": "the largest is"
+  },
+  "top_five_index_range": {
+   "at": "commutator indices from",
+   "low": 0.6663370988658109,
+   "high": 1.3784658254272852
+  },
+  "median_index_real_pairs": {
+   "value": 0.4455274057330305,
+   "at": "against a median of"
+  },
+  "largest_deficit_scale_3": {
+   "value": 2.130545744746584,
+   "at": "$s = 3$ the largest deficit is"
+  },
+  "exponent_range_caption": {
+   "at": "exponents drawn from",
+   "low": 0.2,
+   "high": 1.5
+  },
+  "index_range": {
+   "at": "over the real pairs it ranges from",
+   "low": 0.0009830389488985154,
+   "high": 1.3817976729569124
+  },
+  "index_median": {
+   "value": 0.4455274057330305,
+   "at": "with median"
+  },
+  "spearman_index_deficit": {
+   "at": "rank correlation lies between",
+   "low": 0.5602021310495021,
+   "high": 0.5944153682283979
+  },
+  "spearman_bca_lower_end_bound": {
+   "at": "bca interval above",
+   "value": 0.51,
+   "extremum": 0.5132186298403518
+  },
+  "largest_fifth_median": {
+   "value": 0.05766833031698093,
+   "at": "the largest index has a median deficit of"
+  },
+  "largest_fifth_interval": {
+   "at": "$0.058$ nats, with interval",
+   "low": 0.040807258062268925,
+   "high": 0.07668552690646825
+  },
+  "smallest_fifth_median": {
+   "value": 0.0016693053007281744,
+   "at": "the smallest index has"
+  },
+  "smallest_fifth_interval": {
+   "at": "$0.0017$ nats, with interval",
+   "low": 0.0010916982779784067,
+   "high": 0.002146111500148873
+  },
+  "median_interval_level": {
+   "value": 0.95,
+   "at": "each median's $"
+  },
+  "median_interval_factor_all_six": {
+   "at": "of its pairs, lies within a factor of $",
+   "value": 1.3,
+   "extremum": 1.2604823642989513
+  },
+  "median_interval_factor_each_dataset": {
+   "at": "together and within a factor of $",
+   "value": 2.8,
+   "extremum": 2.742114356271066
+  },
+  "path_median_index_middle": {
+   "value": 0.6303365230175588,
+   "at": "the middle of the path, at"
+  },
+  "path_median_index_real": {
+   "value": 0.4455274057330305,
+   "at": "at the real pair it is"
+  },
+  "path_median_deficit_middle": {
+   "value": 0.029410897082851217,
+   "at": "peaks at the same position, at"
+  },
+  "path_median_deficit_real": {
+   "value": 0.017788715977833602,
+   "at": "nats, against"
+  },
+  "path_same_order_fraction_scale_2": {
+   "value": 0.5656862745098039,
+   "at": "alike on"
+  },
+  "path_positive_correlation_fraction_scale_2": {
+   "value": 0.9931372549019608,
+   "at": "is positive on"
+  },
+  "path_positive_correlation_fraction_all_scales_bound": {
+   "at": "positive on at least",
+   "value": 0.95,
+   "extremum": 0.9509803921568627
+  },
+  "tilt_multiples": {
+   "at": "the median deficit increases with",
+   "a": 0.25,
+   "b": 0.5
+  },
+  "operating_tilt_median_atom_pairs": {
+   "value": 2.7049646045274045e-07,
+   "at": "$c = 1$ its median is"
+  },
+  "operating_tilt_median_sum_pairs": {
+   "value": 0.00012823655082083718,
+   "at": "nats on atom pairs and"
+  },
+  "operating_tilt_largest": {
+   "at": "the largest values are",
+   "atom": 0.007842649123190437,
+   "sum": 0.07412791075870295
+  },
+  "sum_norm_range": {
+   "at": "median operator norms",
+   "low": 0.6604923946040366,
+   "high": 3.327989693432582
+  },
+  "atom_norm_range": {
+   "at": "of an atom pair sits at",
+   "low": 0.03836880170522802,
+   "high": 0.5477438005172854
+  },
+  "largest_deficit_at_operating_tilt_caption": {
+   "value": 0.07412791075870295,
+   "at": "the largest deficit on real pairs is"
+  },
+  "alpha": {
+   "value": 0.05,
+   "at": "a dataset and a sample size"
+  },
+  "real_law_plain_ratio_range": {
+   "at": "configurations, with ratios from",
+   "low": 0.43380021872981217,
+   "high": 0.8893157952377888
+  },
+  "real_law_entropic_excess_range": {
+   "at": "the entropic functional is the larger, by",
+   "low": 0.11468973115188641,
+   "high": 0.47826091459320774
+  },
+  "covtype_n200_grid_accounting": {
+   "value": 1.1122886496368976,
+   "at": "the entropic functional exceeds"
+  },
+  "covtype_n200_refined_over_grid_tilt": {
+   "value": 1.1798076377549052,
+   "at": "at the refined tilt,"
+  },
+  "covtype_n200_refined_accounting": {
+   "value": -0.012003873521220676,
+   "at": "the difference is"
+  },
+  "real_law_shifted_ratio_bound": {
+   "at": "shifted fiber's radius is below",
+   "value": 0.84,
+   "extremum": 0.839304069991092
+  },
+  "real_law_shifted_over_plain_range": {
+   "at": "the plain radius in all $18$, at",
+   "low": 0.4321753400910483,
+   "high": 0.9699022001918259
+  },
+  "real_law_normalizer_asymmetry_range": {
+   "at": "their two normalizers differ by",
+   "low": 0.48071538199385344,
+   "high": 1.3691042645629525
+  },
+  "california_n50_shifted_radius_from_limit_bound": {
+   "at": "there it is within",
+   "value": 0.0003,
+   "extremum": 0.000251516011461117
+  },
+  "sign_noise_plain_ratio_range": {
+   "at": "configurations, with ratios from",
+   "low": 0.8279667238463769,
+   "high": 0.9841351754861543
+  },
+  "sign_noise_shifted_ratio_bound": {
+   "at": "the shifted radius is below",
+   "value": 0.97,
+   "extremum": 0.9686435776983362
+  },
+  "sign_noise_shifted_over_plain_range": {
+   "at": "$0.97$. it is",
+   "low": 0.9747111983624227,
+   "high": 0.9954053958558743
+  },
+  "sign_noise_tilt_grid_factor": {
+   "value": 2.0805675382171716,
+   "at": "stepping by a factor of"
+  },
+  "sign_noise_grid_excess_largest": {
+   "value": 0.028253494151236236,
+   "at": "configurations, the largest excess being"
+  },
+  "sign_noise_grid_overstatement_largest": {
+   "value": 0.1301471137348369,
+   "at": "its value at the refined tilt by up to"
+  }
+ },
+ "real-spectra-location-model-boundary": {
+  "_in": "real-spectra-location-model-boundary",
+  "stable_rank_range": {
+   "at": "stable ranks from",
+   "low": 2.258762697837792,
+   "high": 11.798823489259243
+  },
+  "stable_rank_ratio_d64": {
+   "value": 2.2727699141732156,
+   "at": "differ by a factor of"
+  },
+  "fiber_factor_sharp_eb": {
+   "value": 15.786955083714187,
+   "at": "by a median factor of"
+  },
+  "fiber_factor_empirical_intdim": {
+   "value": 15.4875126258274,
+   "at": "intrinsic-dimension set by"
+  },
+  "fiber_factor_matrix_bernstein": {
+   "value": 3.1997486470473073,
+   "at": "than matrix bernstein by"
+  },
+  "fiber_factor_oracle_intdim": {
+   "value": 2.244744995532966,
+   "at": "oracle intrinsic-dimension set by"
+  },
+  "fiber_factor_markov_sibling": {
+   "value": 1.7280103087953642,
+   "at": "markov-threshold sibling by"
+  },
+  "fiber_factor_largest": {
+   "value": 196.57882735119165,
+   "at": "with the largest factors reaching"
+  },
+  "ball_margin_median": {
+   "value": 0.10828951692176558,
+   "at": "by a median of"
+  },
+  "ball_margin_largest": {
+   "value": 0.5297839734144134,
+   "at": "by as much as"
+  },
+  "markov_fiber_factors": {
+   "at": "by median factors of",
+   "sharp_eb": 8.57992532775958,
+   "empirical_intdim": 8.808575138266955,
+   "matrix_bernstein": 1.752090043720098,
+   "oracle_intdim": 1.2901384231064057
+  },
+  "matrix_bernstein_margin_bound": {
+   "at": "leaves a margin of at least",
+   "value": 8.33,
+   "extremum": 8.334871634622283
+  },
+  "fiber_coverage_range": {
+   "at": "fiber ranges over",
+   "low": 0.9478,
+   "high": 0.951304
+  },
+  "fiber_coverage_mean": {
+   "value": 0.9499188888888889,
+   "at": "with a mean of"
+  },
+  "nominal_coverage": {
+   "value": 0.95,
+   "at": "against the nominal"
+  },
+  "coverage_shortfall_in_standard_errors": {
+   "value": 0.557819750637873,
+   "at": "which sits"
+  },
+  "coverage_shortfall_resolution_two_se": {
+   "value": 0.00029081476953204304,
+   "at": "a systematic shortfall of"
+  },
+  "normalizer_separation_bound": {
+   "at": "differ by up to",
+   "value": 2.44,
+   "extremum": 2.439738411876063
+  },
+  "skipped_reference_ess_range": {
+   "at": "at effective sizes between",
+   "low": 1.0000001920189063,
+   "high": 1.3734094802203445
+  },
+  "volume_log10_ratio": {
+   "value": -9.252165591867703,
+   "at": "the fiber's volume is"
+  },
+  "volume_log10_ratio_interval": {
+   "at": "with interval",
+   "low": -9.325104431207816,
+   "high": -9.172000087461624
+  },
+  "volume_tilt_scan_range": {
+   "at": "reads between",
+   "low": -9.157917514045021,
+   "high": -9.043787286834991
+  },
+  "volume_tilt_span_decades": {
+   "value": 3.440823996531185,
+   "at": "a tilt span of"
+  },
+  "validation_coverage_fiber": {
+   "value": 0.9512,
+   "at": "giving"
+  },
+  "validation_coverage_ball": {
+   "value": 0.9508,
+   "at": "for the fiber and"
+  },
+  "validation_coverage_gap": {
+   "value": 0.00040000000000006697,
+   "at": "a gap of"
+  },
+  "validation_coverage_gap_se": {
+   "value": 0.0030528334379720094,
+   "at": "a gap standard error of"
+  },
+  "calibration_sample_coverage": {
+   "value": 0.95,
+   "at": "calibration-sample coverage of"
+  },
+  "volume_log10_ratio_again": {
+   "value": -9.252165591867703,
+   "at": "so a volume ratio of"
+  },
+  "typical_per_direction_ratio": {
+   "value": 0.5533442485103185,
+   "at": "per-direction radius ratio of"
+  },
+  "typical_per_direction_factor": {
+   "value": 1.807193266564426,
+   "at": "a factor of"
+  },
+  "largest_per_direction_ratio": {
+   "value": 0.8794153168394861,
+   "at": "largest per-direction ratio of"
+  },
+  "entropic_dimension_faces": {
+   "value": 1.3014593266544872,
+   "at": "the face dataset returns"
+  },
+  "entropic_dimension_digits": {
+   "value": 3.7868792753175304,
+   "at": "and the digit dataset"
+  },
+  "stable_rank_over_entropic": {
+   "at": "the entropic value sits",
+   "faces": 2.8093571174669143,
+   "digits": 2.1943786068430073
+  },
+  "stable_ranks_d64": {
+   "at": "stable ranks of",
+   "faces": 3.656264022430481,
+   "digits": 8.30984686845394
+  },
+  "operating_tilts": {
+   "at": "over the tilt grid places at",
+   "faces": 0.006888098738124084,
+   "digits": 0.0016790822075048166
+  },
+  "gamma_dim_over_entropy_median": {
+   "value": 0.3308447807996404,
+   "at": "sits at a median"
+  },
+  "gamma_dim_over_entropy_range": {
+   "at": "entropy bound",
+   "low": 0.12200078848420745,
+   "high": 0.6486961596864744
+  },
+  "coin_flip_probability": {
+   "value": 0.34375,
+   "at": "from independent coin flips"
+  },
+  "fitted_exponent_above_crossover": {
+   "at": "whose fitted exponents sit",
+   "digits": 1.8636190304879587,
+   "breast_cancer": 1.531969634135946
+  },
+  "tilt_limit_relative_gap": {
+   "value": 0.0005756244854248748,
+   "at": "with a relative gap of"
+  },
+  "tilt_grid_resolution": {
+   "value": 0.002305815195619676,
+   "at": "a grid resolution of"
+  },
+  "loewner_upper_factor_largest_n_eq_d": {
+   "value": 4141388.907773909,
+   "at": "upper factors as large as"
+  },
+  "relative_half_width_median_n_2d": {
+   "value": 2.178174441613961,
+   "at": "relative half-width has median"
+  },
+  "relative_half_width_median_n_10d": {
+   "value": 0.8206972830465463,
+   "at": "where the median half-width is"
+  }
+ },
+ "experiments-operator-panel": {
+  "_in": "sec:experiments",
+  "fiber_narrower_than_competitors_count": {
+   "at": "given their constants exactly, in all $",
+   "count": 36.0,
+   "configurations": 36.0
+  },
+  "ball_narrower_than_calibrated_fiber_count": {
+   "at": "than the calibrated-threshold fiber in $",
+   "count": 35.0,
+   "configurations": 36.0
+  },
+  "radii_not_resolved_apart_count": {
+   "at": "in the other",
+   "count": 1.0
+  }
+ },
+ "operator-coverage-at-radius-tilt": {
+  "_in": "app:dev-operators",
+  "markov_threshold_coverage_bound": {
+   "at": "the Markov-threshold set's coverage is at least $",
+   "value": 0.997,
+   "extremum": 0.997772
+  },
+  "alpha": {
+   "value": 0.05,
+   "at": "at $\\alpha ="
+  },
+  "master_bound_share_above_deficit_bound": {
+   "at": "accounted for by the master-bound slack is at most $",
+   "value": 0.005,
+   "extremum": 0.004855900725105278
+  }
+ },
+ "operator-master-bound-deficit": {
+  "_in": "app:op-ledger-detail",
+  "deficit_median": {
+   "value": 0.3129386493473004,
+   "at": "has median $"
+  },
+  "resolved_configurations": {
+   "value": 29.0,
+   "at": "The median is taken over the $"
+  },
+  "resolved_standard_error_bound": {
+   "at": "configurations whose Monte Carlo standard error is at most $",
+   "value": 0.0165,
+   "extremum": 0.01641329165019415
+  },
+  "deficit_cover_type_california_bound": {
+   "at": "The master-bound deficit stays below $",
+   "value": 0.08,
+   "extremum": 0.07934138683852165
+  },
+  "deficit_olivetti_faces_largest_n": {
+   "value": 0.8919172181334596,
+   "at": "California housing and reaches $"
+  },
+  "largest_sample_size": {
+   "value": 1000.0,
+   "at": "on the Olivetti faces at $n ="
+  }
+ }
+}

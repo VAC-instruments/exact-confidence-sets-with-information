@@ -1,0 +1,466 @@
+{
+ "real-betting-members": {
+  "_in": "real-betting-members",
+  "levels": {
+   "at": "alpha",
+   "alpha_0": 0.05,
+   "alpha_1": 0.01,
+   "alpha_2": 0.001
+  },
+  "largest_sample_over_population": {
+   "value": 5.617977528089888,
+   "at": "$n/N$ reaches"
+  },
+  "v0_highest_variance_columns": {
+   "at": "each with $v_0$ above",
+   "smallest": 0.048469905830591235,
+   "bound": 0.04
+  },
+  "v0_middle_columns": {
+   "at": "mean nucleus area have $v_0$ near",
+   "ca_medinc": 0.017165508342746424,
+   "bc_mean_area": 0.02224365109522565
+  },
+  "v0_lowest_columns": {
+   "at": "lowest variance, have $v_0$ of",
+   "ca_population": 0.0010073977590834328,
+   "ca_aveoccup": 6.985353102319506e-05
+  },
+  "threshold_tables_range_of_means": {
+   "at": "recorded for candidate means in",
+   "lowest": 0.05,
+   "highest": 0.95
+  },
+  "published_routine_grid_step": {
+   "value": 0.0002499995,
+   "at": "grid step of"
+  },
+  "full_range_clip": {
+   "at": [
+    "and clips at",
+    "of the full range,"
+   ],
+   "clip": 0.99,
+   "lower_coefficient": -0.99
+  },
+  "ledger_excess_over_hedged_pct_continuous": {
+   "at": "narrower than hedged capital or within",
+   "max": 1.1949251593344368,
+   "bound": 1.2
+  },
+  "ledger_excess_factor_binary_small_n": {
+   "value": 1.1517925234418922,
+   "at": "by factors up to"
+  },
+  "hedged_over_ledger_lower_variance_small_n": {
+   "at": "lower variance hedged capital's width is",
+   "low": 1.1093077218652152,
+   "high": 1.8401590357598538
+  },
+  "hedged_over_ledger_continuous_high_n25": {
+   "at": "the diabetes target and malic acid it is",
+   "low": 1.1008008300020196,
+   "high": 1.2033196860603266
+  },
+  "hedged_over_ledger_running_maxima_continuous_high_n100": {
+   "at": "grows. at $n = 100$ it is",
+   "low": 1.007433312212242,
+   "high": 1.0412693730651215
+  },
+  "hedged_over_ledger_final_sample_continuous_high_n100": {
+   "at": "at the running maxima and",
+   "low": 0.9898582577432407,
+   "high": 0.9986351057245338
+  },
+  "hedged_over_ledger_final_sample_binary_small_n": {
+   "at": "there its width is",
+   "low": 0.8682119215461723,
+   "high": 0.9381296296445915
+  },
+  "hedged_over_ledger_running_maxima_binary_small_n": {
+   "at": "matched ledger's at the final sample and",
+   "low": 0.9345762940610474,
+   "high": 0.9709100509675991
+  },
+  "binary_lower_end_median_peak_rate": {
+   "at": "its median peak,",
+   "n100": 1.03,
+   "n25": 1.82
+  },
+  "binary_lower_end_median_log_optimal_bet": {
+   "at": "against that null, a median",
+   "n100": 0.6,
+   "n25": 1.32
+  },
+  "ledger_final_over_running_max_highest": {
+   "at": "narrower than the final sample by factors of",
+   "low": 1.0791215706281914,
+   "high": 1.1739950491494988
+  },
+  "ledger_final_over_running_max_lowest": {
+   "at": "highest variance and by at most",
+   "max": 1.0063285293295252,
+   "bound": 1.007
+  },
+  "ledger_final_sample_coverage": {
+   "at": "the matched ledger covers between",
+   "low": 0.986,
+   "high": 1.0
+  },
+  "ledger_running_max_coverage": {
+   "at": "at the final sample and between",
+   "low": 0.946,
+   "high": 1.0
+  },
+  "hedged_coverage_small_n": {
+   "at": "at its running maximum. hedged capital covers between",
+   "low": 0.962,
+   "high": 1.0
+  },
+  "full_range_n1000_deviation_pct_six_columns": {
+   "at": "running maxima agree within",
+   "max": 1.070057649248679,
+   "bound": 1.1
+  },
+  "v0_six_columns": {
+   "at": "the six columns with $v_0$ above",
+   "smallest": 0.017165508342746424,
+   "bound": 0.01,
+   "in": [
+    "real-betting-members",
+    "bounded-mean-general-observations"
+   ]
+  },
+  "hedged_over_full_range_lowest_columns": {
+   "at": "two columns of lowest variance hedged capital's width is",
+   "low": 1.4675675342188732,
+   "high": 1.8401590357598538
+  },
+  "average_occupancy_n100_ratio_by_level": {
+   "at": [
+    "the ratio falls, from",
+    "0.05$ to"
+   ],
+   "alpha_0.05": 1.8401590357598538,
+   "alpha_0.001": 1.815275773166113
+  },
+  "average_occupancy_n100_fall": {
+   "value": 0.02488326259374074,
+   "at": "that fall of"
+  },
+  "average_occupancy_n100_fall_paired_se": {
+   "value": 0.0026,
+   "at": "paired standard error of"
+  },
+  "zero_sample_upper_end_ratio": {
+   "at": "ratio of upper ends falls from",
+   "alpha_0.05": 1.8925,
+   "alpha_0.001": 1.8415
+  },
+  "hedged_over_full_range_binary_n100": {
+   "at": "100$ hedged capital's width is",
+   "low": 0.9111216648788497,
+   "high": 0.9498946431509052
+  },
+  "full_range_binary_n1000_deviation_pct": {
+   "at": "the two agree within",
+   "max": 0.04950500270233249,
+   "bound": 0.05
+  },
+  "hedged_over_kelly_cap_highest": {
+   "at": "24 configurations, with hedged capital's width at",
+   "low": 0.848696632536693,
+   "high": 0.9983002505853775
+  },
+  "hedged_over_kelly_cap_middle_n100": {
+   "at": "hedged capital at $n = 100$, by factors of",
+   "low": 1.0578898909312782,
+   "high": 1.2325129788135476
+  },
+  "hedged_over_kelly_cap_middle_n1000": {
+   "at": "it is wider there, with hedged capital's width at",
+   "low": 0.872526999253539,
+   "high": 0.9423432558119055
+  },
+  "hedged_over_kelly_cap_lowest": {
+   "at": "narrower at both sizes, by factors of",
+   "low": 1.2942145478258422,
+   "high": 1.678784119193228
+  },
+  "wealth_lower_bound_and_near_optimality_over_hedged_highest": {
+   "at": "configurations each, by factors of",
+   "low": 1.0402725946837637,
+   "high": 1.1647576026281559
+  },
+  "growth_adaptive_half_over_hedged_n25": {
+   "at": "malic acid. its width there is",
+   "low": 0.9532877914502612,
+   "high": 0.9731845167867851
+  },
+  "growth_adaptive_three_quarters_over_hedged_n25": {
+   "at": "hedged capital's at $c = 1/2$ and",
+   "low": 0.8897619229497689,
+   "high": 0.9088423720253529
+  },
+  "growth_adaptive_three_quarters_more_configurations_lowest": {
+   "value": 0.9368171732741675,
+   "at": "down to"
+  },
+  "growth_adaptive_three_quarters_over_hedged_lower_variance": {
+   "at": "configurations at $c = 3/4$, at",
+   "low": 0.7050118912529979,
+   "high": 0.8840375207500172
+  },
+  "hedged_over_composition_median": {
+   "at": "hedged capital over the composition, falls from",
+   "n25": 1.1444233782961737,
+   "n1000": 1.0375114316010983
+  },
+  "hedged_over_composition_n100": {
+   "at": "at $n = 100$ the ratio is",
+   "low": 1.0417482021936402,
+   "high": 1.0866432138627946
+  },
+  "hedged_over_composition_tighter_levels": {
+   "at": "}$ it is",
+   "low": 1.0255640577347964,
+   "high": 1.091178636123682
+  },
+  "hedged_over_composition_from_n300": {
+   "at": "from $n = 300$ it lies between",
+   "low": 1.0358909184313125,
+   "high": 1.0478481976364682
+  },
+  "composition_coverage_read": {
+   "at": "the composition covers between",
+   "low": 0.954,
+   "high": 0.998
+  },
+  "hedged_coverage_n100_read": {
+   "at": "100$ hedged capital covers between",
+   "low": 0.971,
+   "high": 0.992
+  },
+  "composition_coverage_n100_read": {
+   "at": "on the same columns, against",
+   "low": 0.955,
+   "high": 0.99
+  },
+  "composition_coverage_alpha_0.01_lowest": {
+   "value": 0.988,
+   "at": "the composition covers at least"
+  },
+  "hedged_over_composition_binary_from_n100": {
+   "at": "narrower from $n = 100$, by factors of",
+   "low": 1.0400914342252376,
+   "high": 1.091178636123682
+  },
+  "ge_randomized_over_composition": {
+   "at": "including those outside the range, at",
+   "low": 0.4231764130332506,
+   "high": 0.9125529592451154
+  },
+  "ge_deterministic_over_composition_n25_highest": {
+   "at": "highest variance, by factors of",
+   "low": 1.012510385293413,
+   "high": 1.032755493200328
+  },
+  "ge_deterministic_over_composition_binary_n100": {
+   "value": 1.003758861358628,
+   "at": "the two tie, at a ratio of"
+  },
+  "ge_deterministic_over_composition_binary_n100_band": {
+   "at": "band of",
+   "low": 0.9927781267085813,
+   "high": 1.0147395960086745
+  },
+  "band_level": {
+   "at": [
+    "with a",
+    "with its"
+   ],
+   "level": 0.9500042097035591
+  },
+  "ge_deterministic_over_composition_from_n300": {
+   "at": "narrower on every column, at",
+   "low": 0.5815192425908077,
+   "high": 0.9329551314535255
+  },
+  "ge_deterministic_coverage": {
+   "at": "the deterministic calibration covers between",
+   "low": 0.952,
+   "high": 1.0
+  },
+  "ge_randomized_coverage_exact": {
+   "at": "the randomized calibration covers between",
+   "low": 0.9340960091526372,
+   "high": 0.9736225292051254
+  },
+  "extremal_bet_over_composition_read": {
+   "at": "under the randomized inversion is",
+   "low": 0.6944528687043596,
+   "high": 0.8811691698362879
+  },
+  "extremal_bet_over_composition_outside_lowest": {
+   "value": 0.5541582699526257,
+   "at": "outside the range it falls to"
+  },
+  "ge_deterministic_over_certified_n100": {
+   "at": "the deterministic gaussian-efficient interval is",
+   "low": 1.026974911726511,
+   "high": 1.0712200609210722
+  },
+  "ge_deterministic_over_certified_median": {
+   "at": "the median ratio falls from",
+   "n100": 1.0378768360809942,
+   "n300": 1.0154586456626615,
+   "n1000": 1.007920488974503
+  },
+  "ge_randomized_over_certified": {
+   "at": "on every column read at every size, at",
+   "low": 0.8941635495166292,
+   "high": 0.9809409628509878
+  },
+  "certified_ge_coverage_read": {
+   "at": "the certified member covers between",
+   "low": 0.95,
+   "high": 0.984
+  },
+  "star_deterministic_over_certified_n100": {
+   "at": "recalculation at $n = 100$ the deterministic calibration is",
+   "low": 1.0412522592696767,
+   "high": 1.2531482605945772
+  },
+  "star_randomized_vs_certified_n100_deviation_pct": {
+   "at": "the randomized calibration comes within",
+   "max": 1.7160702477001744,
+   "bound": 1.8
+  },
+  "certified_star_coverage_read": {
+   "at": "the certified recalculating member covers between",
+   "low": 0.944,
+   "high": 0.994
+  },
+  "star_deterministic_over_composition_n25": {
+   "at": "column read at $n = 25$, by factors of",
+   "low": 1.3972941032227433,
+   "high": 1.4605083187312267
+  },
+  "star_deterministic_coverage": {
+   "at": "deterministic target recalculation covers between",
+   "low": 0.95,
+   "high": 1.0
+  },
+  "star_randomized_coverage_exact": {
+   "at": "the randomized calibration covers between",
+   "low": 0.9312785852591731,
+   "high": 0.9773342834856822
+  },
+  "first_target_weight_on_label": {
+   "value": 0.7,
+   "at": "the target policy puts"
+  },
+  "second_target_weights": {
+   "at": [
+    "a second target,",
+    "times the behavior policy plus"
+   ],
+   "behavior": 0.7,
+   "first_target": 0.3
+  },
+  "second_target_attained_w_max": {
+   "at": "the first target, has",
+   "covtype": 1.4000000000000001,
+   "digits": 1.4000000000000001
+  },
+  "classifier_accuracy_pct": {
+   "at": [
+    "the classifier labels",
+    "of the cover-type population and"
+   ],
+   "covtype": 80.66250000000001,
+   "digits": 95.08333333333333
+  },
+  "covtype_sample_over_population_max": {
+   "value": 0.025,
+   "at": "$n/N$ is at most"
+  },
+  "digits_sample_over_population_max": {
+   "value": 0.8333333333333334,
+   "at": "cover-type table and reaches"
+  },
+  "plug_in_eb_over_hedged_32": {
+   "at": "empirical-bernstein interval is",
+   "low": 1.1106631848263189,
+   "high": 2.073197782004292
+  },
+  "composition_over_hedged_32": {
+   "at": "interval on every replicate, at",
+   "low": 0.9386731324507247,
+   "high": 0.9655014464487883
+  },
+  "ope_coverage_160": {
+   "at": "coverage runs from",
+   "low": 0.9575,
+   "high": 1.0
+  },
+  "ope_nominal_coverage": {
+   "value": 0.95,
+   "at": "no coverage lies below"
+  },
+  "cross_fit_dr_over_ips_composition_n100": {
+   "at": "with the cross-fit model is",
+   "covtype": 1.5040902057083556,
+   "digits": 1.3401087016190407
+  },
+  "cross_fit_dr_over_ips_composition_n1000": {
+   "at": "digits tables. at $n = 1000$ it is",
+   "covtype": 0.878788110813107,
+   "digits": 0.880702302962822
+  },
+  "classifier_dr_over_ips_composition": {
+   "at": "outcome model the two ratios move from",
+   "covtype_n100": 1.4302110758425373,
+   "digits_n100": 1.190049843010704,
+   "covtype_n1000": 0.6851334488015596,
+   "digits_n1000": 0.45135325839885476
+  },
+  "cross_fit_dr_over_ips_eb_and_mp_n1000": {
+   "at": "ratios stay above one at",
+   "low": 1.0549759164457966,
+   "high": 1.3536876982544888
+  },
+  "hoeffding_ips_over_composition_cross_fit_dr_n1000": {
+   "at": "the inverse-propensity interval under hoeffding is",
+   "covtype": 2.75248697487155,
+   "digits": 2.2293210827259826
+  },
+  "hoeffding_over_composition_cross_fit_dr": {
+   "at": [
+    "hoeffding's width grows from",
+    "composition's at $n = 100$ to"
+   ],
+   "covtype_n100": 3.689859592001728,
+   "digits_n100": 3.551980649034874,
+   "covtype_n1000": 6.684611224688052,
+   "digits_n1000": 5.414065486620243
+  },
+  "composition_dr_width_n1000_no_model_and_cross_fit": {
+   "at": "1000$ its width is",
+   "covtype_dr_null": 0.08279734320485092,
+   "digits_dr_null": 0.10168567049801404,
+   "covtype_dr_mean": 0.07281380767944613,
+   "digits_dr_mean": 0.08990138692063504
+  },
+  "composition_dr_width_n1000_classifier": {
+   "at": "the held-out classifier narrows it to",
+   "covtype": 0.05676814986679079,
+   "digits": 0.046073779737712046
+  },
+  "ope_widths_table_se_max": {
+   "at": "each mean width is at most",
+   "max": 0.0010468731021356255,
+   "bound": 0.0011
+  }
+ }
+}

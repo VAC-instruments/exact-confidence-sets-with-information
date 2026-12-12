@@ -1,0 +1,55 @@
+{
+ "n": 100,
+ "alpha_total": 0.05,
+ "alpha_cert": 0.01,
+ "alpha_test": 0.04,
+ "eps_lln": 0.05,
+ "p_lln": 0.00033546262790251126,
+ "v_grid": [
+  0.05,
+  0.1,
+  0.15,
+  0.2
+ ],
+ "margin": 0.2,
+ "kill_criterion": {
+  "Bernoulli(.5)": {
+   "m_cell": 0.5,
+   "v_oracle": 0.2,
+   "c_uncond_atest_recorded": 2.038297375674443,
+   "c_v_recorded": 0.2248284012563751,
+   "recovery_nats": 1.813468974418068,
+   "split_cost_nats": 0.2231435513142097,
+   "net_nats": 1.5903254231038584,
+   "verdict": "ALIVE"
+  },
+  "Bernoulli(.1)": {
+   "m_cell": 0.1,
+   "v_oracle": 0.05,
+   "c_uncond_atest_recorded": 1.8075584023908002,
+   "c_v_recorded": 1.8075584023908002,
+   "recovery_nats": 0.0,
+   "split_cost_nats": 0.2231435513142097,
+   "net_nats": -0.2231435513142097,
+   "verdict": "DEAD-here"
+  },
+  "Beta(1,1)": {
+   "m_cell": 0.5,
+   "v_oracle": 0.05,
+   "c_uncond_atest_recorded": 2.038297375674443,
+   "c_v_recorded": 2.030828109008524,
+   "recovery_nats": 0.007469266665919072,
+   "split_cost_nats": 0.2231435513142097,
+   "net_nats": -0.21567428464829064,
+   "verdict": "DEAD-here"
+  },
+  "Beta(10,30)": {
+   "m_cell": 0.25,
+   "v_oracle": 0.0,
+   "recovery_nats": 0.0,
+   "split_cost_nats": 0.2231435513142097,
+   "net_nats": -0.2231435513142097,
+   "verdict": "DEAD-vacuous (certificate cannot fire at this variance)"
+  }
+ }
+}

@@ -1,0 +1,295 @@
+{
+ "alpha": 0.05,
+ "results": {
+  "cells": {
+   "n10_m0.05": {
+    "bernoulli_tail_at_threshold": 0.011503557379296885,
+    "exact_bernoulli_threshold_nats": 1.8324452615557187,
+    "valid": true,
+    "violation_factor_vs_alpha": 0.895727164435495,
+    "worst_alternative_tail": 0.04478635822177476,
+    "worst_law": {
+     "atoms": [
+      0.0,
+      0.063,
+      0.06999999999999999
+     ],
+     "family": "3-atom",
+     "probs": [
+      0.2607142857142856,
+      0.25,
+      0.4892857142857144
+     ]
+    }
+   },
+   "n10_m0.1": {
+    "bernoulli_tail_at_threshold": 0.01279519840000002,
+    "exact_bernoulli_threshold_nats": 1.7096596376978086,
+    "valid": false,
+    "violation_factor_vs_alpha": 1.0988458901724647,
+    "worst_alternative_tail": 0.054942294508623236,
+    "worst_law": {
+     "atoms": [
+      0.0,
+      0.12150000000000001,
+      0.135
+     ],
+     "family": "3-atom",
+     "probs": [
+      0.2492592592592593,
+      0.1,
+      0.6507407407407407
+     ]
+    }
+   },
+   "n10_m0.25": {
+    "bernoulli_tail_at_threshold": 0.019727706909179722,
+    "exact_bernoulli_threshold_nats": 1.3356506283011358,
+    "valid": false,
+    "violation_factor_vs_alpha": 1.6940658945086007,
+    "worst_alternative_tail": 0.08470329472543003,
+    "worst_law": {
+     "atoms": [
+      0.0,
+      0.32
+     ],
+     "family": "{0,a}",
+     "p_hi": 0.78125
+    }
+   },
+   "n10_m0.5": {
+    "bernoulli_tail_at_threshold": 0.02148437500000002,
+    "exact_bernoulli_threshold_nats": 2.2508805298365604,
+    "valid": true,
+    "violation_factor_vs_alpha": 0.49984918623530583,
+    "worst_alternative_tail": 0.024992459311765292,
+    "worst_law": {
+     "atoms": [
+      0.27,
+      1.0
+     ],
+     "family": "{a,1}",
+     "p_hi": 0.3150684931506849
+    }
+   },
+   "n20_m0.05": {
+    "bernoulli_tail_at_threshold": 0.015901526019763544,
+    "exact_bernoulli_threshold_nats": 1.054766543697144,
+    "valid": false,
+    "violation_factor_vs_alpha": 2.972872560482879,
+    "worst_alternative_tail": 0.14864362802414396,
+    "worst_law": {
+     "atoms": [
+      0.0,
+      0.055
+     ],
+     "family": "{0,a}",
+     "p_hi": 0.9090909090909092
+    }
+   },
+   "n20_m0.1": {
+    "bernoulli_tail_at_threshold": 0.04317449528446348,
+    "exact_bernoulli_threshold_nats": 0.10771531196906681,
+    "valid": false,
+    "violation_factor_vs_alpha": 11.220128088138065,
+    "worst_alternative_tail": 0.5610064044069033,
+    "worst_law": {
+     "atoms": [
+      0.0,
+      0.09449999999999999,
+      0.105
+     ],
+     "family": "3-atom",
+     "probs": [
+      0.022619047619047428,
+      0.25,
+      0.7273809523809526
+     ]
+    }
+   },
+   "n20_m0.25": {
+    "bernoulli_tail_at_threshold": 0.03817704180892178,
+    "exact_bernoulli_threshold_nats": 1.1122116624266947,
+    "valid": false,
+    "violation_factor_vs_alpha": 2.073337813100507,
+    "worst_alternative_tail": 0.10366689065502535,
+    "worst_law": {
+     "atoms": [
+      0.0,
+      0.28
+     ],
+     "family": "{0,a}",
+     "p_hi": 0.8928571428571428
+    }
+   },
+   "n20_m0.5": {
+    "bernoulli_tail_at_threshold": 0.0413894653320313,
+    "exact_bernoulli_threshold_nats": 0.8773257233303506,
+    "valid": false,
+    "violation_factor_vs_alpha": 2.696302693981463,
+    "worst_alternative_tail": 0.13481513469907316,
+    "worst_law": {
+     "atoms": [
+      0.445,
+      1.0
+     ],
+     "family": "{a,1}",
+     "p_hi": 0.0990990990990991
+    }
+   },
+   "n40_m0.05": {
+    "bernoulli_tail_at_threshold": 0.013876949213303787,
+    "exact_bernoulli_threshold_nats": 0.7295290515320838,
+    "valid": false,
+    "violation_factor_vs_alpha": 3.0042297947060064,
+    "worst_alternative_tail": 0.15021148973530032,
+    "worst_law": {
+     "atoms": [
+      0.0,
+      0.049499999999999995,
+      0.055
+     ],
+     "family": "3-atom",
+     "probs": [
+      0.04090909090909084,
+      0.5,
+      0.45909090909090916
+     ]
+    }
+   },
+   "n40_m0.1": {
+    "bernoulli_tail_at_threshold": 0.03027618835587925,
+    "exact_bernoulli_threshold_nats": 0.584603510312272,
+    "valid": false,
+    "violation_factor_vs_alpha": 4.230159028251313,
+    "worst_alternative_tail": 0.21150795141256568,
+    "worst_law": {
+     "atoms": [
+      0.0,
+      0.09449999999999999,
+      0.105
+     ],
+     "family": "3-atom",
+     "probs": [
+      0.03761904761904755,
+      0.1,
+      0.8623809523809525
+     ]
+    }
+   },
+   "n40_m0.25": {
+    "bernoulli_tail_at_threshold": 0.04228712390251299,
+    "exact_bernoulli_threshold_nats": 0.08795895736427539,
+    "valid": false,
+    "violation_factor_vs_alpha": 10.704279191784703,
+    "worst_alternative_tail": 0.5352139595892352,
+    "worst_law": {
+     "atoms": [
+      0.0,
+      0.2295,
+      0.255
+     ],
+     "family": "3-atom",
+     "probs": [
+      0.009607843137254934,
+      0.1,
+      0.8903921568627451
+     ]
+    }
+   },
+   "n40_m0.5": {
+    "bernoulli_tail_at_threshold": 0.0384773082842009,
+    "exact_bernoulli_threshold_nats": 0.4255846069122211,
+    "valid": false,
+    "violation_factor_vs_alpha": 4.5271300090360285,
+    "worst_alternative_tail": 0.22635650045180145,
+    "worst_law": {
+     "atoms": [
+      0.48000000000000004,
+      1.0
+     ],
+     "family": "{a,1}",
+     "p_hi": 0.03846153846153839
+    }
+   },
+   "n80_m0.05": {
+    "bernoulli_tail_at_threshold": 0.03491846889089986,
+    "exact_bernoulli_threshold_nats": 0.04351656822466721,
+    "valid": false,
+    "violation_factor_vs_alpha": 4.331470561561305,
+    "worst_alternative_tail": 0.2165735280780653,
+    "worst_law": {
+     "atoms": [
+      0.0,
+      0.0385,
+      0.055
+     ],
+     "family": "3-atom",
+     "probs": [
+      0.015909090909090873,
+      0.25,
+      0.7340909090909091
+     ]
+    }
+   },
+   "n80_m0.1": {
+    "bernoulli_tail_at_threshold": 0.0476521388302186,
+    "exact_bernoulli_threshold_nats": -0.20495068884040535,
+    "valid": false,
+    "violation_factor_vs_alpha": 8.365609599855901,
+    "worst_alternative_tail": 0.4182804799927951,
+    "worst_law": {
+     "atoms": [
+      0.0,
+      0.063,
+      0.105
+     ],
+     "family": "3-atom",
+     "probs": [
+      0.007619047619047525,
+      0.1,
+      0.8923809523809525
+     ]
+    }
+   },
+   "n80_m0.25": {
+    "bernoulli_tail_at_threshold": 0.03873593406957906,
+    "exact_bernoulli_threshold_nats": -0.04074365163552196,
+    "valid": false,
+    "violation_factor_vs_alpha": 5.555024328026393,
+    "worst_alternative_tail": 0.27775121640131967,
+    "worst_law": {
+     "atoms": [
+      0.23500000000000001,
+      1.0
+     ],
+     "family": "{a,1}",
+     "p_hi": 0.019607843137254884
+    }
+   },
+   "n80_m0.5": {
+    "bernoulli_tail_at_threshold": 0.03299261842647742,
+    "exact_bernoulli_threshold_nats": 0.10664694814255382,
+    "valid": false,
+    "violation_factor_vs_alpha": 9.931047602835104,
+    "worst_alternative_tail": 0.49655238014175523,
+    "worst_law": {
+     "atoms": [
+      0.495,
+      1.0
+     ],
+     "family": "{a,1}",
+     "p_hi": 0.00990099009900991
+    }
+   }
+  },
+  "summary": {
+   "alpha": 0.05,
+   "cells": 16,
+   "cells_violating": 14,
+   "max_tail": 0.5610064044069033,
+   "max_violation_factor": 11.220128088138065
+  }
+ },
+ "smoke": false
+}

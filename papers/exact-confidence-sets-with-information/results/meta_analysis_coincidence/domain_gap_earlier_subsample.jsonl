@@ -1,0 +1,13 @@
+{"corruption": "__clean__", "severity": 0, "dbar_w": 0.0, "mmd": 0.0}
+{"corruption": "contrast", "severity": 1, "dbar_w": 3.9984633147408233, "mmd": 0.0008651034138966729}
+{"corruption": "contrast", "severity": 3, "dbar_w": 98.64566074664637, "mmd": 0.021256274585270463}
+{"corruption": "contrast", "severity": 5, "dbar_w": 82.88763349155616, "mmd": 0.22561973674659197}
+{"corruption": "elastic_transform", "severity": 1, "dbar_w": 12.278515259796103, "mmd": 0.005918618945879084}
+{"corruption": "elastic_transform", "severity": 3, "dbar_w": 39.49771753375533, "mmd": 0.016033630503293872}
+{"corruption": "elastic_transform", "severity": 5, "dbar_w": 128.6779720519233, "mmd": 0.029879725794837886}
+{"corruption": "fog", "severity": 1, "dbar_w": 1.2736569423999076, "mmd": -0.00012486583949578023}
+{"corruption": "fog", "severity": 3, "dbar_w": 22.545523089334992, "mmd": 0.0042814516340902165}
+{"corruption": "fog", "severity": 5, "dbar_w": 163.41645383506273, "mmd": 0.060955982728778335}
+{"corruption": "gaussian_noise", "severity": 1, "dbar_w": 21.31986085602118, "mmd": 0.042745370270361294}
+{"corruption": "gaussian_noise", "severity": 3, "dbar_w": 118.81921570991386, "mmd": 0.2070619543875567}
+{"corruption": "gaussian_noise", "severity": 5, "dbar_w": 161.6528626309199, "mmd": 0.311164487876732}

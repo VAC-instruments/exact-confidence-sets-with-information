@@ -1,0 +1,632 @@
+{
+ "columns": {
+  "bc_mean_area": {
+   "N": 569,
+   "distinct_values": 539,
+   "label": "breast-cancer Wisconsin mean nucleus area",
+   "m0": 0.2169200864011391,
+   "q_rare_0.999": 0.9995181336161187,
+   "raw_range": [
+    143.5,
+    2501.0
+   ],
+   "sd": 0.14914305580624815,
+   "skewness": 1.6413905092044114,
+   "v0": 0.02224365109522565
+  },
+  "ca_aveoccup": {
+   "N": 20640,
+   "distinct_values": 18841,
+   "label": "California housing AveOccup (residents per household)",
+   "m0": 0.0019139457156597528,
+   "q_rare_0.999": 0.010411804799063503,
+   "raw_range": [
+    0.6923076923076923,
+    1243.3333333333333
+   ],
+   "sd": 0.00835784248614408,
+   "skewness": 97.63246492211681,
+   "v0": 6.985353102319506e-05
+  },
+  "ca_houseage": {
+   "N": 20640,
+   "distinct_values": 52,
+   "label": "California housing HouseAge (median house age per block group, years)",
+   "m0": 0.5419507143942848,
+   "q_rare_0.999": 1.0,
+   "raw_range": [
+    1.0,
+    52.0
+   ],
+   "sd": 0.24676966128871775,
+   "skewness": 0.06032625301661177,
+   "v0": 0.06089526573254848
+  },
+  "ca_medinc": {
+   "N": 20640,
+   "distinct_values": 12928,
+   "label": "California housing MedInc (median income per block group, $10k)",
+   "m0": 0.23246375932104224,
+   "q_rare_0.999": 1.0,
+   "raw_range": [
+    0.4999,
+    15.0001
+   ],
+   "sd": 0.13101720628507701,
+   "skewness": 1.6465370299000803,
+   "v0": 0.017165508342746424
+  },
+  "ca_population": {
+   "N": 20640,
+   "distinct_values": 3888,
+   "label": "California housing Population (residents per block group)",
+   "m0": 0.03986873915149097,
+   "q_rare_0.999": 0.2906382185599399,
+   "raw_range": [
+    3.0,
+    35682.0
+   ],
+   "sd": 0.031739529912767024,
+   "skewness": 4.935499508858523,
+   "v0": 0.0010073977590834328
+  },
+  "covtype_pool1": {
+   "N": 211840,
+   "distinct_values": 2,
+   "label": "covtype: elevation above the corpus median (2996 m), cover type 1 (Spruce/Fir)",
+   "m0": 0.8106873111782478,
+   "q_rare_0.999": 1.0,
+   "raw_range": [
+    0.0,
+    1.0
+   ],
+   "sd": 0.3917568055220364,
+   "skewness": -1.5861233642858648,
+   "v0": 0.15347339467283067
+  },
+  "diabetes_target": {
+   "N": 442,
+   "distinct_values": 214,
+   "label": "diabetes progression one year after baseline (Efron et al. 2004)",
+   "m0": 0.39605446779718356,
+   "q_rare_0.999": 0.9931308411214957,
+   "raw_range": [
+    25.0,
+    346.0
+   ],
+   "sd": 0.2398932893129297,
+   "skewness": 0.4390663993247732,
+   "v0": 0.05754879025737699
+  },
+  "wine_malic_acid": {
+   "N": 178,
+   "distinct_values": 133,
+   "label": "wine malic acid",
+   "m0": 0.3154838566416486,
+   "q_rare_0.999": 0.9947529644268777,
+   "raw_range": [
+    0.74,
+    5.8
+   ],
+   "sd": 0.2201588195612232,
+   "skewness": 1.0308694978039965,
+   "v0": 0.048469905830591235
+  }
+ },
+ "ladder_reproduces_first_section_pass": true,
+ "paired_with_first_section": {
+  "bc_mean_area:100": {
+   "fiber_coverage": 0.996,
+   "fiber_over_ge_det": {
+    "ratio": 1.0487236347554163,
+    "se": 0.003451113372749104
+   },
+   "fiber_over_ge_rand": {
+    "ratio": 1.2484524396403158,
+    "se": 0.005133805489991887
+   },
+   "fiber_over_reference_hedged": {
+    "ratio": 0.8596390705410555,
+    "se": 0.0012018540933188269
+   },
+   "fiber_width": 0.08145966522434937,
+   "ge_det_coverage": 0.9895,
+   "ge_rand_coverage": 0.9535
+  },
+  "bc_mean_area:1000": {
+   "fiber_coverage": 0.998,
+   "fiber_over_ge_det": {
+    "ratio": 1.3081951698967182,
+    "se": 0.003416808804044056
+   },
+   "fiber_over_ge_rand": {
+    "ratio": 1.369821082941913,
+    "se": 0.0039002884143207756
+   },
+   "fiber_width": 0.025759807954375505,
+   "ge_det_coverage": 0.97,
+   "ge_rand_coverage": 0.962
+  },
+  "bc_mean_area:25": {
+   "fiber_coverage": 0.9925,
+   "fiber_over_ge_det": {
+    "ratio": 0.7232212405455211,
+    "se": 0.002426945188415977
+   },
+   "fiber_over_ge_rand": {
+    "ratio": 0.9953791084086991,
+    "se": 0.0055201272367101555
+   },
+   "fiber_over_reference_hedged": {
+    "ratio": 0.5978609738674217,
+    "se": 0.0005687345778203574
+   },
+   "fiber_width": 0.16291933044869875,
+   "ge_det_coverage": 0.999,
+   "ge_rand_coverage": 0.9525
+  },
+  "bc_mean_area:300": {
+   "fiber_coverage": 0.993,
+   "fiber_over_ge_det": {
+    "ratio": 1.2091224751416974,
+    "se": 0.0028417136021587092
+   },
+   "fiber_over_ge_rand": {
+    "ratio": 1.3216656053882432,
+    "se": 0.0033523614664449893
+   },
+   "fiber_width": 0.047030759645374905,
+   "ge_det_coverage": 0.974,
+   "ge_rand_coverage": 0.9545
+  },
+  "ca_aveoccup:100": {
+   "fiber_coverage": 0.9845,
+   "fiber_over_ge_det": {
+    "ratio": 0.11591373377074235,
+    "se": 0.00014590672934580685
+   },
+   "fiber_over_ge_rand": {
+    "ratio": 0.15552181879074337,
+    "se": 0.0011360445220183052
+   },
+   "fiber_over_reference_hedged": {
+    "ratio": 0.06384369148695142,
+    "se": 2.0046541924750857e-05
+   },
+   "fiber_width": 0.004564926253110997,
+   "ge_det_coverage": 1.0,
+   "ge_rand_coverage": 0.951
+  },
+  "ca_aveoccup:1000": {
+   "fiber_coverage": 0.948,
+   "fiber_over_ge_det": {
+    "ratio": 0.2243063928935115,
+    "se": 0.001000148987626111
+   },
+   "fiber_over_ge_rand": {
+    "ratio": 0.35771608815287537,
+    "se": 0.005315180824046499
+   },
+   "fiber_width": 0.001443556431052905,
+   "ge_det_coverage": 1.0,
+   "ge_rand_coverage": 0.966
+  },
+  "ca_aveoccup:25": {
+   "fiber_coverage": 0.995,
+   "fiber_over_ge_det": {
+    "ratio": 0.06468481447768472,
+    "se": 2.916094424932748e-05
+   },
+   "fiber_over_ge_rand": {
+    "ratio": 0.08676628135461367,
+    "se": 0.0006154530123601751
+   },
+   "fiber_over_reference_hedged": {
+    "ratio": 0.037637388785562886,
+    "se": 5.854902994626871e-06
+   },
+   "fiber_width": 0.009129852506221994,
+   "ge_det_coverage": 1.0,
+   "ge_rand_coverage": 0.956
+  },
+  "ca_aveoccup:300": {
+   "fiber_coverage": 0.975,
+   "fiber_over_ge_det": {
+    "ratio": 0.1745560796540771,
+    "se": 0.0002951136759926099
+   },
+   "fiber_over_ge_rand": {
+    "ratio": 0.23808784029048158,
+    "se": 0.0016682526986134562
+   },
+   "fiber_width": 0.0026355614010644237,
+   "ge_det_coverage": 1.0,
+   "ge_rand_coverage": 0.957
+  },
+  "ca_houseage:100": {
+   "fiber_coverage": 0.9915,
+   "fiber_over_ge_det": {
+    "ratio": 1.2106027525732967,
+    "se": 0.001999951723338269
+   },
+   "fiber_over_ge_rand": {
+    "ratio": 1.353283909422571,
+    "se": 0.002393364701491126
+   },
+   "fiber_over_reference_hedged": {
+    "ratio": 1.1281362110984359,
+    "se": 0.0023977832849811673
+   },
+   "fiber_width": 0.1347818300184171,
+   "ge_det_coverage": 0.9695,
+   "ge_rand_coverage": 0.9445
+  },
+  "ca_houseage:1000": {
+   "fiber_coverage": 0.994,
+   "fiber_over_ge_det": {
+    "ratio": 1.339232549739387,
+    "se": 0.0014980449645841235
+   },
+   "fiber_over_ge_rand": {
+    "ratio": 1.3864610609860428,
+    "se": 0.0015583718642369268
+   },
+   "fiber_width": 0.04262175700638523,
+   "ge_det_coverage": 0.964,
+   "ge_rand_coverage": 0.96
+  },
+  "ca_houseage:25": {
+   "fiber_coverage": 0.9945,
+   "fiber_over_ge_det": {
+    "ratio": 1.027630726263416,
+    "se": 0.002720685081586192
+   },
+   "fiber_over_ge_rand": {
+    "ratio": 1.2792566194001793,
+    "se": 0.004463818025437828
+   },
+   "fiber_over_reference_hedged": {
+    "ratio": 0.931319694500502,
+    "se": 0.0010686406482282905
+   },
+   "fiber_width": 0.2695636600368342,
+   "ge_det_coverage": 0.9895,
+   "ge_rand_coverage": 0.949
+  },
+  "ca_houseage:300": {
+   "fiber_coverage": 0.995,
+   "fiber_over_ge_det": {
+    "ratio": 1.291231002586805,
+    "se": 0.0013190374527055615
+   },
+   "fiber_over_ge_rand": {
+    "ratio": 1.374566038240849,
+    "se": 0.0014141363229445635
+   },
+   "fiber_width": 0.07781632584300349,
+   "ge_det_coverage": 0.969,
+   "ge_rand_coverage": 0.9535
+  },
+  "ca_medinc:100": {
+   "fiber_coverage": 0.991,
+   "fiber_over_ge_det": {
+    "ratio": 0.9936802372664533,
+    "se": 0.0034539687184735315
+   },
+   "fiber_over_ge_rand": {
+    "ratio": 1.1961255074162356,
+    "se": 0.0051437469595160485
+   },
+   "fiber_over_reference_hedged": {
+    "ratio": 0.8042002128697763,
+    "se": 0.001104428670362261
+   },
+   "fiber_width": 0.07155960232219395,
+   "ge_det_coverage": 0.9865,
+   "ge_rand_coverage": 0.9515
+  },
+  "ca_medinc:1000": {
+   "fiber_coverage": 0.996,
+   "fiber_over_ge_det": {
+    "ratio": 1.2928739556400903,
+    "se": 0.003485524269004544
+   },
+   "fiber_over_ge_rand": {
+    "ratio": 1.367725858915516,
+    "se": 0.004052807940598088
+   },
+   "fiber_width": 0.022629133179400723,
+   "ge_det_coverage": 0.982,
+   "ge_rand_coverage": 0.972
+  },
+  "ca_medinc:25": {
+   "fiber_coverage": 0.9915,
+   "fiber_over_ge_det": {
+    "ratio": 0.6715299761444372,
+    "se": 0.0020660735655400808
+   },
+   "fiber_over_ge_rand": {
+    "ratio": 0.9282702948729246,
+    "se": 0.0053200114749233736
+   },
+   "fiber_over_reference_hedged": {
+    "ratio": 0.5422594700462134,
+    "se": 0.0004578549277814515
+   },
+   "fiber_width": 0.1431192046443879,
+   "ge_det_coverage": 0.9985,
+   "ge_rand_coverage": 0.949
+  },
+  "ca_medinc:300": {
+   "fiber_coverage": 0.994,
+   "fiber_over_ge_det": {
+    "ratio": 1.1796874584074477,
+    "se": 0.002887310363728902
+   },
+   "fiber_over_ge_rand": {
+    "ratio": 1.3066962962732018,
+    "se": 0.0036549232128051585
+   },
+   "fiber_width": 0.04131495566382124,
+   "ge_det_coverage": 0.973,
+   "ge_rand_coverage": 0.948
+  },
+  "ca_population:100": {
+   "fiber_coverage": 0.993,
+   "fiber_over_ge_det": {
+    "ratio": 0.2821943569021035,
+    "se": 0.0006511505884620814
+   },
+   "fiber_over_ge_rand": {
+    "ratio": 0.44589004916062713,
+    "se": 0.0027783888966841815
+   },
+   "fiber_over_reference_hedged": {
+    "ratio": 0.21280045209618614,
+    "se": 8.481652760658303e-05
+   },
+   "fiber_width": 0.017335647758424895,
+   "ge_det_coverage": 0.999,
+   "ge_rand_coverage": 0.9515
+  },
+  "ca_population:1000": {
+   "fiber_coverage": 0.988,
+   "fiber_over_ge_det": {
+    "ratio": 0.8020250468852475,
+    "se": 0.0053365638474670695
+   },
+   "fiber_over_ge_rand": {
+    "ratio": 1.0092440573929522,
+    "se": 0.01057086564702521
+   },
+   "fiber_width": 0.005482013163101508,
+   "ge_det_coverage": 0.99,
+   "ge_rand_coverage": 0.952
+  },
+  "ca_population:25": {
+   "fiber_coverage": 0.9895,
+   "fiber_over_ge_det": {
+    "ratio": 0.1988108404636242,
+    "se": 0.00014796994109037812
+   },
+   "fiber_over_ge_rand": {
+    "ratio": 0.2594432109457539,
+    "se": 0.0015830935772009821
+   },
+   "fiber_over_reference_hedged": {
+    "ratio": 0.12771981894330287,
+    "se": 5.1115750017072775e-05
+   },
+   "fiber_width": 0.03467129551684979,
+   "ge_det_coverage": 1.0,
+   "ge_rand_coverage": 0.9495
+  },
+  "ca_population:300": {
+   "fiber_coverage": 0.994,
+   "fiber_over_ge_det": {
+    "ratio": 0.4806961850787448,
+    "se": 0.0015844152791930296
+   },
+   "fiber_over_ge_rand": {
+    "ratio": 0.7087821604265688,
+    "se": 0.004682326518955342
+   },
+   "fiber_width": 0.010008740899903144,
+   "ge_det_coverage": 0.998,
+   "ge_rand_coverage": 0.943
+  },
+  "covtype_pool1:100": {
+   "fiber_coverage": 0.9915,
+   "fiber_over_ge_det": {
+    "ratio": 1.2355148516472547,
+    "se": 0.003182416466609122
+   },
+   "fiber_over_ge_rand": {
+    "ratio": 1.3556813193334396,
+    "se": 0.0038556098397980122
+   },
+   "fiber_over_reference_hedged": {
+    "ratio": 1.1297644877133812,
+    "se": 0.0031053872699886376
+   },
+   "fiber_width": 0.21397159964754256,
+   "ge_det_coverage": 0.963,
+   "ge_rand_coverage": 0.9485
+  },
+  "covtype_pool1:1000": {
+   "fiber_coverage": 0.998,
+   "fiber_over_ge_det": {
+    "ratio": 1.3473661864398943,
+    "se": 0.002199668420234202
+   },
+   "fiber_over_ge_rand": {
+    "ratio": 1.3869201676682195,
+    "se": 0.0025708326724394647
+   },
+   "fiber_width": 0.0676637609475916,
+   "ge_det_coverage": 0.964,
+   "ge_rand_coverage": 0.956
+  },
+  "covtype_pool1:25": {
+   "fiber_coverage": 0.9955,
+   "fiber_over_ge_det": {
+    "ratio": 1.1758633979563708,
+    "se": 0.005553437143171845
+   },
+   "fiber_over_ge_rand": {
+    "ratio": 1.347274377520373,
+    "se": 0.006324921627998934
+   },
+   "fiber_over_reference_hedged": {
+    "ratio": 1.0857982997504507,
+    "se": 0.0029332344545108338
+   },
+   "fiber_width": 0.4279431992950851,
+   "ge_det_coverage": 0.977,
+   "ge_rand_coverage": 0.9575
+  },
+  "covtype_pool1:300": {
+   "fiber_coverage": 0.992,
+   "fiber_over_ge_det": {
+    "ratio": 1.3058997640392997,
+    "se": 0.0019405070394334838
+   },
+   "fiber_over_ge_rand": {
+    "ratio": 1.3732370223633066,
+    "se": 0.0023541602832531684
+   },
+   "fiber_width": 0.12353656065544351,
+   "ge_det_coverage": 0.956,
+   "ge_rand_coverage": 0.9455
+  },
+  "diabetes_target:100": {
+   "fiber_coverage": 0.992,
+   "fiber_over_ge_det": {
+    "ratio": 1.2100656729118817,
+    "se": 0.0020733091343864392
+   },
+   "fiber_over_ge_rand": {
+    "ratio": 1.3514042897262069,
+    "se": 0.002580459909893416
+   },
+   "fiber_over_reference_hedged": {
+    "ratio": 1.11647641336994,
+    "se": 0.00211029942695185
+   },
+   "fiber_width": 0.13102606039121115,
+   "ge_det_coverage": 0.9725,
+   "ge_rand_coverage": 0.9515
+  },
+  "diabetes_target:1000": {
+   "fiber_coverage": 1.0,
+   "fiber_over_ge_det": {
+    "ratio": 1.3410460976816414,
+    "se": 0.0013332350404959424
+   },
+   "fiber_over_ge_rand": {
+    "ratio": 1.3845153430533743,
+    "se": 0.0015186736886413227
+   },
+   "fiber_width": 0.041434078367499995,
+   "ge_det_coverage": 0.962,
+   "ge_rand_coverage": 0.96
+  },
+  "diabetes_target:25": {
+   "fiber_coverage": 0.997,
+   "fiber_over_ge_det": {
+    "ratio": 1.0085949778918937,
+    "se": 0.0026997283151387625
+   },
+   "fiber_over_ge_rand": {
+    "ratio": 1.273541004225956,
+    "se": 0.004777085432860087
+   },
+   "fiber_over_reference_hedged": {
+    "ratio": 0.9104329416283472,
+    "se": 0.0009252156792231364
+   },
+   "fiber_width": 0.2620521207824223,
+   "ge_det_coverage": 0.992,
+   "ge_rand_coverage": 0.9465
+  },
+  "diabetes_target:300": {
+   "fiber_coverage": 0.997,
+   "fiber_over_ge_det": {
+    "ratio": 1.2934603021707034,
+    "se": 0.0012345729631543492
+   },
+   "fiber_over_ge_rand": {
+    "ratio": 1.3740305412063636,
+    "se": 0.0014894738363786233
+   },
+   "fiber_width": 0.07564793123772191,
+   "ge_det_coverage": 0.9685,
+   "ge_rand_coverage": 0.9525
+  },
+  "wine_malic_acid:100": {
+   "fiber_coverage": 0.994,
+   "fiber_over_ge_det": {
+    "ratio": 1.1833380198094867,
+    "se": 0.002780206334936731
+   },
+   "fiber_over_ge_rand": {
+    "ratio": 1.3268926068659173,
+    "se": 0.003500620463982443
+   },
+   "fiber_over_reference_hedged": {
+    "ratio": 1.065505596722301,
+    "se": 0.0018334791326641221
+   },
+   "fiber_width": 0.12024739362282706,
+   "ge_det_coverage": 0.9745,
+   "ge_rand_coverage": 0.954
+  },
+  "wine_malic_acid:1000": {
+   "fiber_coverage": 0.998,
+   "fiber_over_ge_det": {
+    "ratio": 1.3340954853893352,
+    "se": 0.0020265832258344963
+   },
+   "fiber_over_ge_rand": {
+    "ratio": 1.3816810114389613,
+    "se": 0.0022819824153090247
+   },
+   "fiber_width": 0.038025564654693964,
+   "ge_det_coverage": 0.97,
+   "ge_rand_coverage": 0.964
+  },
+  "wine_malic_acid:25": {
+   "fiber_coverage": 0.992,
+   "fiber_over_ge_det": {
+    "ratio": 0.9425623598576124,
+    "se": 0.0032621560158818
+   },
+   "fiber_over_ge_rand": {
+    "ratio": 1.2017607466618931,
+    "se": 0.005441237734056695
+   },
+   "fiber_over_reference_hedged": {
+    "ratio": 0.8416694719467992,
+    "se": 0.0009562844224561909
+   },
+   "fiber_width": 0.24049478724565412,
+   "ge_det_coverage": 0.994,
+   "ge_rand_coverage": 0.956
+  },
+  "wine_malic_acid:300": {
+   "fiber_coverage": 0.9905,
+   "fiber_over_ge_det": {
+    "ratio": 1.2805497686026457,
+    "se": 0.0018156926439864423
+   },
+   "fiber_over_ge_rand": {
+    "ratio": 1.366909564941158,
+    "se": 0.0021362984531202076
+   },
+   "fiber_width": 0.06942486507749009,
+   "ge_det_coverage": 0.959,
+   "ge_rand_coverage": 0.9455
+  }
+ },
+ "paths_identical_pass": true
+}

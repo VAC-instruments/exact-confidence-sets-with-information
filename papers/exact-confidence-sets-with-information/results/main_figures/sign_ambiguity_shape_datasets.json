@@ -1,0 +1,2749 @@
+{
+ "description": "Sign-ambiguity location model Y_i = s_i mu* + eps_i with mu* = (1.5, 0), n = 60, s_i = +/-1 equiprobable and eps_i drawn with replacement from the whitened (Population, HouseAge) rows of the California-housing data.  shape_datasets: the areas, ratios and refined maximum of each of the 100 shape datasets; coverage: each region's coverage over 1,200 datasets at mu* and -mu*.",
+ "seed_entropy": [
+  60823,
+  54921106338502010
+ ],
+ "n_datasets": 100,
+ "shape_datasets": [
+  {
+   "dataset": 0,
+   "mu_hat": [
+    1.6024768701993333,
+    0.05342969557735893
+   ],
+   "areas": {
+    "enclosing_box": 2.8445506628276047,
+    "enclosing_ellipse": 3.303225750663963,
+    "likelihood_ratio_region": 0.6746097227818014,
+    "mahalanobis_ybar_S": 0.5234395004881371,
+    "sign_invariant_wald_ellipse": 3.35180920956217,
+    "wald_box": 0.3583254864887191,
+    "wald_ellipse_one_mode": 0.3356261512293477
+   },
+   "ratios": {
+    "enclosing_box": 4.216587112171904,
+    "enclosing_ellipse": 4.896498877962913,
+    "mahalanobis_ybar_S": 0.7759145514975636,
+    "sign_invariant_wald_ellipse": 4.9685160121036285,
+    "wald_box": 0.5311596829810551,
+    "wald_ellipse_one_mode": 0.4975115832089838
+   },
+   "n_components": 2,
+   "touches_grid_edge": false,
+   "newton_converged": true
+  },
+  {
+   "dataset": 1,
+   "mu_hat": [
+    1.463272037793542,
+    -0.03296330237242625
+   ],
+   "areas": {
+    "enclosing_box": 2.4935604013325348,
+    "enclosing_ellipse": 3.0946458036498243,
+    "likelihood_ratio_region": 0.7043955935967497,
+    "mahalanobis_ybar_S": 0.5130271005419678,
+    "sign_invariant_wald_ellipse": 3.1422102349007326,
+    "wald_box": 0.3745730053491818,
+    "wald_ellipse_one_mode": 0.35083155499218655
+   },
+   "ratios": {
+    "enclosing_box": 3.5400000000000578,
+    "enclosing_ellipse": 4.393334983610698,
+    "mahalanobis_ybar_S": 0.7283224159912391,
+    "sign_invariant_wald_ellipse": 4.460860152256397,
+    "wald_box": 0.5317651171503726,
+    "wald_ellipse_one_mode": 0.4980604055184217
+   },
+   "n_components": 2,
+   "touches_grid_edge": false,
+   "newton_converged": true
+  },
+  {
+   "dataset": 2,
+   "mu_hat": [
+    1.3198198082938741,
+    -0.1396574190054549
+   ],
+   "areas": {
+    "enclosing_box": 3.121478759053075,
+    "enclosing_ellipse": 2.9587473287537285,
+    "likelihood_ratio_region": 0.762357288155568,
+    "mahalanobis_ybar_S": 0.4385010982356615,
+    "sign_invariant_wald_ellipse": 3.0101188597230735,
+    "wald_box": 0.40155108448501603,
+    "wald_ellipse_one_mode": 0.37611637723788643
+   },
+   "ratios": {
+    "enclosing_box": 4.094508975712842,
+    "enclosing_ellipse": 3.8810507549708912,
+    "mahalanobis_ybar_S": 0.575191062049872,
+    "sign_invariant_wald_ellipse": 3.9484358666074995,
+    "wald_box": 0.5267229561830787,
+    "wald_ellipse_one_mode": 0.49335971870598216
+   },
+   "n_components": 2,
+   "touches_grid_edge": false,
+   "newton_converged": true
+  },
+  {
+   "dataset": 3,
+   "mu_hat": [
+    1.4993545206235335,
+    -0.005543684668609444
+   ],
+   "areas": {
+    "enclosing_box": 2.4042027888876882,
+    "enclosing_ellipse": 3.1768150266743045,
+    "likelihood_ratio_region": 0.7027855465256714,
+    "mahalanobis_ybar_S": 0.43925897520607166,
+    "sign_invariant_wald_ellipse": 3.219343737566311,
+    "wald_box": 0.3725912979721139,
+    "wald_ellipse_one_mode": 0.34898462782708195
+   },
+   "ratios": {
+    "enclosing_box": 3.4209621993127706,
+    "enclosing_ellipse": 4.520319238748405,
+    "mahalanobis_ybar_S": 0.6250256246412808,
+    "sign_invariant_wald_ellipse": 4.580833731543901,
+    "wald_box": 0.5301635752386719,
+    "wald_ellipse_one_mode": 0.4965734277723001
+   },
+   "n_components": 2,
+   "touches_grid_edge": false,
+   "newton_converged": true
+  },
+  {
+   "dataset": 4,
+   "mu_hat": [
+    1.4882448899712992,
+    -0.19588013747532554
+   ],
+   "areas": {
+    "enclosing_box": 3.861295388213559,
+    "enclosing_ellipse": 3.2583525927633588,
+    "likelihood_ratio_region": 0.7221061113786108,
+    "mahalanobis_ybar_S": 0.5293935892815851,
+    "sign_invariant_wald_ellipse": 3.292705935069804,
+    "wald_box": 0.3815267831930537,
+    "wald_ellipse_one_mode": 0.3572571199706417
+   },
+   "ratios": {
+    "enclosing_box": 5.347268673355716,
+    "enclosing_ellipse": 4.512290564253314,
+    "mahalanobis_ybar_S": 0.7331243718058166,
+    "sign_invariant_wald_ellipse": 4.559864378911744,
+    "wald_box": 0.5283527963288676,
+    "wald_ellipse_one_mode": 0.4947432438822368
+   },
+   "n_components": 2,
+   "touches_grid_edge": false,
+   "newton_converged": true
+  },
+  {
+   "dataset": 5,
+   "mu_hat": [
+    1.767914812401864,
+    -0.044690581681453644
+   ],
+   "areas": {
+    "enclosing_box": 3.0828376293471957,
+    "enclosing_ellipse": 3.6673067830911297,
+    "likelihood_ratio_region": 0.6705846051041057,
+    "mahalanobis_ybar_S": 0.6715476136799166,
+    "sign_invariant_wald_ellipse": 3.6925413569002488,
+    "wald_box": 0.35552538889627217,
+    "wald_ellipse_one_mode": 0.3329863962083112
+   },
+   "ratios": {
+    "enclosing_box": 4.597238895558298,
+    "enclosing_ellipse": 5.46882042202832,
+    "mahalanobis_ybar_S": 1.0014360731941667,
+    "sign_invariant_wald_ellipse": 5.506451130543022,
+    "wald_box": 0.5301723096388087,
+    "wald_ellipse_one_mode": 0.49656134911808236
+   },
+   "n_components": 2,
+   "touches_grid_edge": false,
+   "newton_converged": true
+  },
+  {
+   "dataset": 6,
+   "mu_hat": [
+    1.3626055264380457,
+    -0.05637388801583247
+   ],
+   "areas": {
+    "enclosing_box": 2.789004038875405,
+    "enclosing_ellipse": 3.2084227190014207,
+    "likelihood_ratio_region": 0.8042185120036034,
+    "mahalanobis_ybar_S": 0.5412636351347898,
+    "sign_invariant_wald_ellipse": 3.264075169704772,
+    "wald_box": 0.42270912416166495,
+    "wald_ellipse_one_mode": 0.3958593146967305
+   },
+   "ratios": {
+    "enclosing_box": 3.4679679679680246,
+    "enclosing_ellipse": 3.989491252828864,
+    "mahalanobis_ybar_S": 0.6730305595506668,
+    "sign_invariant_wald_ellipse": 4.058691911446758,
+    "wald_box": 0.525614764958023,
+    "wald_ellipse_one_mode": 0.4922285532951731
+   },
+   "n_components": 2,
+   "touches_grid_edge": false,
+   "newton_converged": true
+  },
+  {
+   "dataset": 7,
+   "mu_hat": [
+    1.5373500149613182,
+    -0.046423975915874084
+   ],
+   "areas": {
+    "enclosing_box": 2.7551930503827586,
+    "enclosing_ellipse": 3.28806209538641,
+    "likelihood_ratio_region": 0.7068106642033671,
+    "mahalanobis_ybar_S": 0.4947298730420824,
+    "sign_invariant_wald_ellipse": 3.3701556191075386,
+    "wald_box": 0.37643720162253785,
+    "wald_ellipse_one_mode": 0.3525443462310851
+   },
+   "ratios": {
+    "enclosing_box": 3.898063781321246,
+    "enclosing_ellipse": 4.651970127095241,
+    "mahalanobis_ybar_S": 0.6999468147522689,
+    "sign_invariant_wald_ellipse": 4.768116540666484,
+    "wald_box": 0.5325856282131978,
+    "wald_ellipse_one_mode": 0.49878187198608714
+   },
+   "n_components": 2,
+   "touches_grid_edge": false,
+   "newton_converged": true
+  },
+  {
+   "dataset": 8,
+   "mu_hat": [
+    1.4704530583599387,
+    0.17815863210884314
+   ],
+   "areas": {
+    "enclosing_box": 3.6745299279684756,
+    "enclosing_ellipse": 3.1832760630620087,
+    "likelihood_ratio_region": 0.7156659230942977,
+    "mahalanobis_ybar_S": 0.5323062786615572,
+    "sign_invariant_wald_ellipse": 3.2430611261852107,
+    "wald_box": 0.37926121319368794,
+    "wald_ellipse_one_mode": 0.35520051771549993
+   },
+   "ratios": {
+    "enclosing_box": 5.1344206974129065,
+    "enclosing_ellipse": 4.447991668093681,
+    "mahalanobis_ybar_S": 0.7437915673839055,
+    "sign_invariant_wald_ellipse": 4.531529337268582,
+    "wald_box": 0.5299416961951892,
+    "wald_ellipse_one_mode": 0.4963216862132165
+   },
+   "n_components": 2,
+   "touches_grid_edge": false,
+   "newton_converged": true
+  },
+  {
+   "dataset": 9,
+   "mu_hat": [
+    1.3808322685105756,
+    0.2042319521498744
+   ],
+   "areas": {
+    "enclosing_box": 3.7413468814182274,
+    "enclosing_ellipse": 3.1344671702777673,
+    "likelihood_ratio_region": 0.7559170998712549,
+    "mahalanobis_ybar_S": 0.4994401144200358,
+    "sign_invariant_wald_ellipse": 3.1719625795060953,
+    "wald_box": 0.39993705541280067,
+    "wald_ellipse_one_mode": 0.37455068085307874
+   },
+   "ratios": {
+    "enclosing_box": 4.949414270500615,
+    "enclosing_ellipse": 4.146575293523084,
+    "mahalanobis_ybar_S": 0.660707522696733,
+    "sign_invariant_wald_ellipse": 4.196177834905882,
+    "wald_box": 0.5290752854789454,
+    "wald_ellipse_one_mode": 0.49549174230464016
+   },
+   "n_components": 2,
+   "touches_grid_edge": false,
+   "newton_converged": true
+  },
+  {
+   "dataset": 10,
+   "mu_hat": [
+    1.4592187665864513,
+    -0.07684203744261221
+   ],
+   "areas": {
+    "enclosing_box": 2.9210278987038265,
+    "enclosing_ellipse": 3.2172667310355005,
+    "likelihood_ratio_region": 0.7317663938050806,
+    "mahalanobis_ybar_S": 0.5319559392440308,
+    "sign_invariant_wald_ellipse": 3.2754304263925125,
+    "wald_box": 0.38994910850554854,
+    "wald_ellipse_one_mode": 0.365022551251044
+   },
+   "ratios": {
+    "enclosing_box": 3.991749174917557,
+    "enclosing_ellipse": 4.396576227429868,
+    "mahalanobis_ybar_S": 0.7269477578465117,
+    "sign_invariant_wald_ellipse": 4.4760601936920645,
+    "wald_box": 0.532887423919359,
+    "wald_ellipse_one_mode": 0.4988238792341623
+   },
+   "n_components": 2,
+   "touches_grid_edge": false,
+   "newton_converged": true
+  },
+  {
+   "dataset": 11,
+   "mu_hat": [
+    1.6390506934588591,
+    -0.02653926561403563
+   ],
+   "areas": {
+    "enclosing_box": 2.747142815027369,
+    "enclosing_ellipse": 3.440390286497647,
+    "likelihood_ratio_region": 0.689100146421506,
+    "mahalanobis_ybar_S": 0.6739848586611986,
+    "sign_invariant_wald_ellipse": 3.479530871467344,
+    "wald_box": 0.36342308423073033,
+    "wald_ellipse_one_mode": 0.3402937374626819
+   },
+   "ratios": {
+    "enclosing_box": 3.9865654205608134,
+    "enclosing_ellipse": 4.992583885467996,
+    "mahalanobis_ybar_S": 0.9780651798743608,
+    "sign_invariant_wald_ellipse": 5.049383445260507,
+    "wald_box": 0.527387907429689,
+    "wald_ellipse_one_mode": 0.4938233422671955
+   },
+   "n_components": 2,
+   "touches_grid_edge": false,
+   "newton_converged": true
+  },
+  {
+   "dataset": 12,
+   "mu_hat": [
+    1.3138507294935349,
+    -0.006891203585430338
+   ],
+   "areas": {
+    "enclosing_box": 2.2963296351254416,
+    "enclosing_ellipse": 2.9454789646307344,
+    "likelihood_ratio_region": 0.7679924529043419,
+    "mahalanobis_ybar_S": 0.47081701530856707,
+    "sign_invariant_wald_ellipse": 2.998748053259534,
+    "wald_box": 0.4065452318630361,
+    "wald_ellipse_one_mode": 0.3805676344736853
+   },
+   "ratios": {
+    "enclosing_box": 2.990041928721223,
+    "enclosing_ellipse": 3.8352967577893784,
+    "mahalanobis_ybar_S": 0.613049013083479,
+    "sign_invariant_wald_ellipse": 3.904658231886357,
+    "wald_box": 0.5293609726574666,
+    "wald_ellipse_one_mode": 0.4955356436570182
+   },
+   "n_components": 2,
+   "touches_grid_edge": false,
+   "newton_converged": true
+  },
+  {
+   "dataset": 13,
+   "mu_hat": [
+    1.4911446272549422,
+    -0.0069826285387429125
+   ],
+   "areas": {
+    "enclosing_box": 2.4042027888876882,
+    "enclosing_ellipse": 3.1363630909330866,
+    "likelihood_ratio_region": 0.7035905700612106,
+    "mahalanobis_ybar_S": 0.48794384215868686,
+    "sign_invariant_wald_ellipse": 3.182524974788736,
+    "wald_box": 0.3711069870173397,
+    "wald_ellipse_one_mode": 0.34759839566357803
+   },
+   "ratios": {
+    "enclosing_box": 3.4170480549199636,
+    "enclosing_ellipse": 4.457653675859002,
+    "mahalanobis_ybar_S": 0.693505375031159,
+    "sign_invariant_wald_ellipse": 4.5232626902771935,
+    "wald_box": 0.5274473576089206,
+    "wald_ellipse_one_mode": 0.4940350403407735
+   },
+   "n_components": 2,
+   "touches_grid_edge": false,
+   "newton_converged": true
+  },
+  {
+   "dataset": 14,
+   "mu_hat": [
+    1.6934783895278955,
+    -0.0021365957256469638
+   ],
+   "areas": {
+    "enclosing_box": 2.508050824972239,
+    "enclosing_ellipse": 3.4877945203523573,
+    "likelihood_ratio_region": 0.6729996757107232,
+    "mahalanobis_ybar_S": 0.6126319473974164,
+    "sign_invariant_wald_ellipse": 3.5483236800959004,
+    "wald_box": 0.3574777800257095,
+    "wald_ellipse_one_mode": 0.33478013007286295
+   },
+   "ratios": {
+    "enclosing_box": 3.726674641148385,
+    "enclosing_ellipse": 5.18246092268776,
+    "mahalanobis_ybar_S": 0.9103005090610851,
+    "sign_invariant_wald_ellipse": 5.272400282137853,
+    "wald_box": 0.5311708057633076,
+    "wald_ellipse_one_mode": 0.4974447123162689
+   },
+   "n_components": 2,
+   "touches_grid_edge": false,
+   "newton_converged": true
+  },
+  {
+   "dataset": 15,
+   "mu_hat": [
+    1.5305397583834033,
+    -0.055875957470576915
+   ],
+   "areas": {
+    "enclosing_box": 2.7551930503827586,
+    "enclosing_ellipse": 3.1862969389794378,
+    "likelihood_ratio_region": 0.6907101934925843,
+    "mahalanobis_ybar_S": 0.5152045889438566,
+    "sign_invariant_wald_ellipse": 3.2379135714228107,
+    "wald_box": 0.3665400373478514,
+    "wald_ellipse_one_mode": 0.3433223779309515
+   },
+   "ratios": {
+    "enclosing_box": 3.9889277389278015,
+    "enclosing_ellipse": 4.613073571229475,
+    "mahalanobis_ybar_S": 0.7459055821063222,
+    "sign_invariant_wald_ellipse": 4.687803368081571,
+    "wald_box": 0.5306712435999205,
+    "wald_ellipse_one_mode": 0.49705705977052084
+   },
+   "n_components": 2,
+   "touches_grid_edge": false,
+   "newton_converged": true
+  },
+  {
+   "dataset": 16,
+   "mu_hat": [
+    1.5812206918871239,
+    -0.24695037968396547
+   ],
+   "areas": {
+    "enclosing_box": 4.336259274181662,
+    "enclosing_ellipse": 3.3348283473863294,
+    "likelihood_ratio_region": 0.6826599581371928,
+    "mahalanobis_ybar_S": 0.4716901164763977,
+    "sign_invariant_wald_ellipse": 3.380202016653469,
+    "wald_box": 0.3624125578145068,
+    "wald_ellipse_one_mode": 0.33942868816392846
+   },
+   "ratios": {
+    "enclosing_box": 6.352004716981237,
+    "enclosing_ellipse": 4.885050467126029,
+    "mahalanobis_ybar_S": 0.690959109076093,
+    "sign_invariant_wald_ellipse": 4.951516456124348,
+    "wald_box": 0.5308829871953227,
+    "wald_ellipse_one_mode": 0.49721487853212293
+   },
+   "n_components": 2,
+   "touches_grid_edge": false,
+   "newton_converged": true
+  },
+  {
+   "dataset": 17,
+   "mu_hat": [
+    1.665299991018421,
+    -0.03605666148842669
+   ],
+   "areas": {
+    "enclosing_box": 3.092497911773667,
+    "enclosing_ellipse": 3.832277245712304,
+    "likelihood_ratio_region": 0.7462568174447851,
+    "mahalanobis_ybar_S": 0.590156347388348,
+    "sign_invariant_wald_ellipse": 3.909861449797219,
+    "wald_box": 0.4006211650865459,
+    "wald_ellipse_one_mode": 0.37515837766228655
+   },
+   "ratios": {
+    "enclosing_box": 4.144012944983888,
+    "enclosing_ellipse": 5.135332979381259,
+    "mahalanobis_ybar_S": 0.7908220515948763,
+    "sign_invariant_wald_ellipse": 5.239297462212472,
+    "wald_box": 0.5368408779946422,
+    "wald_ellipse_one_mode": 0.5027202015344324
+   },
+   "n_components": 2,
+   "touches_grid_edge": false,
+   "newton_converged": true
+  },
+  {
+   "dataset": 18,
+   "mu_hat": [
+    1.5206991128021727,
+    -0.023147535093632515
+   ],
+   "areas": {
+    "enclosing_box": 2.5780878725641463,
+    "enclosing_ellipse": 3.274788335196495,
+    "likelihood_ratio_region": 0.711640805416602,
+    "mahalanobis_ybar_S": 0.5798371728067087,
+    "sign_invariant_wald_ellipse": 3.2975428782446143,
+    "wald_box": 0.3746814997644096,
+    "wald_ellipse_one_mode": 0.3509081315804589
+   },
+   "ratios": {
+    "enclosing_box": 3.6227375565611455,
+    "enclosing_ellipse": 4.601743337749442,
+    "mahalanobis_ybar_S": 0.8147891020207391,
+    "sign_invariant_wald_ellipse": 4.633718096468903,
+    "wald_box": 0.5265036756079032,
+    "wald_ellipse_one_mode": 0.49309726045716784
+   },
+   "n_components": 2,
+   "touches_grid_edge": false,
+   "newton_converged": true
+  },
+  {
+   "dataset": 19,
+   "mu_hat": [
+    1.6138831229831578,
+    -0.052835429828406846
+   ],
+   "areas": {
+    "enclosing_box": 2.874336533642554,
+    "enclosing_ellipse": 3.4353322093993763,
+    "likelihood_ratio_region": 0.7076156877389063,
+    "mahalanobis_ybar_S": 0.6580401687477636,
+    "sign_invariant_wald_ellipse": 3.5102349783913853,
+    "wald_box": 0.375069206819913,
+    "wald_ellipse_one_mode": 0.3513062039459203
+   },
+   "ratios": {
+    "enclosing_box": 4.062002275312921,
+    "enclosing_ellipse": 4.854799390296918,
+    "mahalanobis_ybar_S": 0.9299400510048685,
+    "sign_invariant_wald_ellipse": 4.960651719873374,
+    "wald_box": 0.5300464833084718,
+    "wald_ellipse_one_mode": 0.4964646912626733
+   },
+   "n_components": 2,
+   "touches_grid_edge": false,
+   "newton_converged": true
+  },
+  {
+   "dataset": 20,
+   "mu_hat": [
+    1.6921509685637848,
+    -0.21530701711022693
+   ],
+   "areas": {
+    "enclosing_box": 4.2879578620493115,
+    "enclosing_ellipse": 3.535196515794511,
+    "likelihood_ratio_region": 0.6786348404594972,
+    "mahalanobis_ybar_S": 0.6223696721145602,
+    "sign_invariant_wald_ellipse": 3.6232835797829495,
+    "wald_box": 0.36303768466576947,
+    "wald_ellipse_one_mode": 0.34001270411321904
+   },
+   "ratios": {
+    "enclosing_box": 6.318505338078393,
+    "enclosing_ellipse": 5.209276484244256,
+    "mahalanobis_ybar_S": 0.9170906576107404,
+    "sign_invariant_wald_ellipse": 5.3390768698666555,
+    "wald_box": 0.5349529128506872,
+    "wald_ellipse_one_mode": 0.5010245331392059
+   },
+   "n_components": 2,
+   "touches_grid_edge": false,
+   "newton_converged": true
+  },
+  {
+   "dataset": 21,
+   "mu_hat": [
+    1.2062142475111726,
+    -0.07401428408522708
+   ],
+   "areas": {
+    "enclosing_box": 2.6481249201560506,
+    "enclosing_ellipse": 2.73211482043942,
+    "likelihood_ratio_region": 0.8001933943259076,
+    "mahalanobis_ybar_S": 0.4071022271696375,
+    "sign_invariant_wald_ellipse": 2.7856343209112002,
+    "wald_box": 0.4220734596195197,
+    "wald_ellipse_one_mode": 0.3944762301577796
+   },
+   "ratios": {
+    "enclosing_box": 3.3093561368209774,
+    "enclosing_ellipse": 3.4143181383557732,
+    "mahalanobis_ybar_S": 0.5087547960984922,
+    "sign_invariant_wald_ellipse": 3.481201345404571,
+    "wald_box": 0.5274643137676478,
+    "wald_ellipse_one_mode": 0.4929761142181023
+   },
+   "n_components": 2,
+   "touches_grid_edge": false,
+   "newton_converged": true
+  },
+  {
+   "dataset": 22,
+   "mu_hat": [
+    1.379615227991176,
+    0.01601955117717174
+   ],
+   "areas": {
+    "enclosing_box": 2.380857106357053,
+    "enclosing_ellipse": 3.029356595894577,
+    "likelihood_ratio_region": 0.7518919821935591,
+    "mahalanobis_ybar_S": 0.5029603659957332,
+    "sign_invariant_wald_ellipse": 3.087735041308766,
+    "wald_box": 0.3963961226097608,
+    "wald_ellipse_one_mode": 0.37076530470326224
+   },
+   "ratios": {
+    "enclosing_box": 3.166488222698125,
+    "enclosing_ellipse": 4.028978453868832,
+    "mahalanobis_ybar_S": 0.6689263589809852,
+    "sign_invariant_wald_ellipse": 4.106620517884299,
+    "wald_box": 0.5271982305933365,
+    "wald_ellipse_one_mode": 0.4931097996571219
+   },
+   "n_components": 2,
+   "touches_grid_edge": false,
+   "newton_converged": true
+  },
+  {
+   "dataset": 23,
+   "mu_hat": [
+    1.8879467931809926,
+    0.02308627860855333
+   ],
+   "areas": {
+    "enclosing_box": 2.9089525456707386,
+    "enclosing_ellipse": 3.860085954889219,
+    "likelihood_ratio_region": 0.6617293462131751,
+    "mahalanobis_ybar_S": 0.7847934579085681,
+    "sign_invariant_wald_ellipse": 3.9432398798769563,
+    "wald_box": 0.3536983249173214,
+    "wald_ellipse_one_mode": 0.33129589800636633
+   },
+   "ratios": {
+    "enclosing_box": 4.395985401459925,
+    "enclosing_ellipse": 5.833330465059499,
+    "mahalanobis_ybar_S": 1.185973483569441,
+    "sign_invariant_wald_ellipse": 5.958991999436953,
+    "wald_box": 0.5345060286979898,
+    "wald_ellipse_one_mode": 0.5006516635573841
+   },
+   "n_components": 2,
+   "touches_grid_edge": false,
+   "newton_converged": true
+  },
+  {
+   "dataset": 24,
+   "mu_hat": [
+    1.7069883604477227,
+    0.14304283688315056
+   ],
+   "areas": {
+    "enclosing_box": 3.6407189394758324,
+    "enclosing_ellipse": 3.478945834117392,
+    "likelihood_ratio_region": 0.6633393932842534,
+    "mahalanobis_ybar_S": 0.7057268428435811,
+    "sign_invariant_wald_ellipse": 3.5457813370765723,
+    "wald_box": 0.3542492682899685,
+    "wald_ellipse_one_mode": 0.3318094962381574
+   },
+   "ratios": {
+    "enclosing_box": 5.488470873786499,
+    "enclosing_ellipse": 5.244594048444517,
+    "mahalanobis_ybar_S": 1.06390009396165,
+    "sign_invariant_wald_ellipse": 5.345350167613426,
+    "wald_box": 0.5340392442789328,
+    "wald_ellipse_one_mode": 0.5002107512345054
+   },
+   "n_components": 2,
+   "touches_grid_edge": false,
+   "newton_converged": true
+  },
+  {
+   "dataset": 25,
+   "mu_hat": [
+    1.2934348015440627,
+    0.10004015902347294
+   ],
+   "areas": {
+    "enclosing_box": 2.9161977574905915,
+    "enclosing_ellipse": 2.9006035707756386,
+    "likelihood_ratio_region": 0.7768477117952726,
+    "mahalanobis_ybar_S": 0.5091387338174669,
+    "sign_invariant_wald_ellipse": 2.935708660191455,
+    "wald_box": 0.4066564370947654,
+    "wald_ellipse_one_mode": 0.38087723616545255
+   },
+   "ratios": {
+    "enclosing_box": 3.7538860103627556,
+    "enclosing_ellipse": 3.7338123376490713,
+    "mahalanobis_ybar_S": 0.6553906590531907,
+    "sign_invariant_wald_ellipse": 3.7790014897606086,
+    "wald_box": 0.5234699554626918,
+    "wald_ellipse_one_mode": 0.49028558671461653
+   },
+   "n_components": 2,
+   "touches_grid_edge": false,
+   "newton_converged": true
+  },
+  {
+   "dataset": 26,
+   "mu_hat": [
+    1.4981754128369222,
+    0.018687692281360368
+   ],
+   "areas": {
+    "enclosing_box": 2.549912048820276,
+    "enclosing_ellipse": 3.2134785537727235,
+    "likelihood_ratio_region": 0.7156659230942977,
+    "mahalanobis_ybar_S": 0.5898691696527869,
+    "sign_invariant_wald_ellipse": 3.2456310118557137,
+    "wald_box": 0.37762880641678137,
+    "wald_ellipse_one_mode": 0.3536880055351349
+   },
+   "ratios": {
+    "enclosing_box": 3.5629921259843105,
+    "enclosing_ellipse": 4.49019360860264,
+    "mahalanobis_ybar_S": 0.8242241954212266,
+    "sign_invariant_wald_ellipse": 4.535120238536302,
+    "wald_box": 0.5276607341929066,
+    "wald_ellipse_one_mode": 0.4942082529316297
+   },
+   "n_components": 2,
+   "touches_grid_edge": false,
+   "newton_converged": true
+  },
+  {
+   "dataset": 27,
+   "mu_hat": [
+    1.6303376694945158,
+    -0.13367226557010067
+   ],
+   "areas": {
+    "enclosing_box": 3.495814703078784,
+    "enclosing_ellipse": 3.4182680802064698,
+    "likelihood_ratio_region": 0.6810499110661146,
+    "mahalanobis_ybar_S": 0.6118268061591612,
+    "sign_invariant_wald_ellipse": 3.4606766349880496,
+    "wald_box": 0.36310141120463213,
+    "wald_ellipse_one_mode": 0.34009394136702176
+   },
+   "ratios": {
+    "enclosing_box": 5.13297872340434,
+    "enclosing_ellipse": 5.019115375634537,
+    "mahalanobis_ybar_S": 0.8983582498401745,
+    "sign_invariant_wald_ellipse": 5.081384754269641,
+    "wald_box": 0.5331494877317196,
+    "wald_ellipse_one_mode": 0.4993671327768609
+   },
+   "n_components": 2,
+   "touches_grid_edge": false,
+   "newton_converged": true
+  },
+  {
+   "dataset": 28,
+   "mu_hat": [
+    1.5212133296775896,
+    0.01684070971155305
+   ],
+   "areas": {
+    "enclosing_box": 2.7254071795678105,
+    "enclosing_ellipse": 3.502339935942321,
+    "likelihood_ratio_region": 0.762357288155568,
+    "mahalanobis_ybar_S": 0.5987264668678607,
+    "sign_invariant_wald_ellipse": 3.561695450227111,
+    "wald_box": 0.4045905626966072,
+    "wald_ellipse_one_mode": 0.37876133791630345
+   },
+   "ratios": {
+    "enclosing_box": 3.57497360084483,
+    "enclosing_ellipse": 4.594092547361634,
+    "mahalanobis_ybar_S": 0.7853620292873537,
+    "sign_invariant_wald_ellipse": 4.671950416902559,
+    "wald_box": 0.5307099033255989,
+    "wald_ellipse_one_mode": 0.49682916894868423
+   },
+   "n_components": 2,
+   "touches_grid_edge": false,
+   "newton_converged": true
+  },
+  {
+   "dataset": 29,
+   "mu_hat": [
+    1.5575751878139772,
+    0.10355824698872416
+   ],
+   "areas": {
+    "enclosing_box": 3.236597124635174,
+    "enclosing_ellipse": 3.2570908078890524,
+    "likelihood_ratio_region": 0.6858800522793495,
+    "mahalanobis_ybar_S": 0.5438188214303833,
+    "sign_invariant_wald_ellipse": 3.304777227356265,
+    "wald_box": 0.3641134582965486,
+    "wald_ellipse_one_mode": 0.34096641710675096
+   },
+   "ratios": {
+    "enclosing_box": 4.7188967136150985,
+    "enclosing_ellipse": 4.748776111894394,
+    "mahalanobis_ybar_S": 0.7928774420879257,
+    "sign_invariant_wald_ellipse": 4.818301999560522,
+    "wald_box": 0.5308704591808864,
+    "wald_ellipse_one_mode": 0.4971225157717228
+   },
+   "n_components": 2,
+   "touches_grid_edge": false,
+   "newton_converged": true
+  },
+  {
+   "dataset": 30,
+   "mu_hat": [
+    1.4652646650691943,
+    -0.13687454140538413
+   ],
+   "areas": {
+    "enclosing_box": 3.3863315022454574,
+    "enclosing_ellipse": 3.1553288351726527,
+    "likelihood_ratio_region": 0.7164709466298369,
+    "mahalanobis_ybar_S": 0.5686944599447307,
+    "sign_invariant_wald_ellipse": 3.1882996706011606,
+    "wald_box": 0.37870506199544207,
+    "wald_ellipse_one_mode": 0.35471312740307104
+   },
+   "ratios": {
+    "enclosing_box": 4.726404494382098,
+    "enclosing_ellipse": 4.403987140043581,
+    "mahalanobis_ybar_S": 0.7937439230715176,
+    "sign_invariant_wald_ellipse": 4.450005524436692,
+    "wald_box": 0.5285700191707832,
+    "wald_ellipse_one_mode": 0.4950837561126296
+   },
+   "n_components": 2,
+   "touches_grid_edge": false,
+   "newton_converged": true
+  },
+  {
+   "dataset": 31,
+   "mu_hat": [
+    1.6554300394511916,
+    0.019041464796958955
+   ],
+   "areas": {
+    "enclosing_box": 2.6167290022700245,
+    "enclosing_ellipse": 3.4106810438672404,
+    "likelihood_ratio_region": 0.6762197698528797,
+    "mahalanobis_ybar_S": 0.5725831013160277,
+    "sign_invariant_wald_ellipse": 3.491927722203477,
+    "wald_box": 0.3604328426824501,
+    "wald_ellipse_one_mode": 0.3375659564285858
+   },
+   "ratios": {
+    "enclosing_box": 3.869642857142919,
+    "enclosing_ellipse": 5.0437464207964195,
+    "mahalanobis_ybar_S": 0.8467411436974115,
+    "sign_invariant_wald_ellipse": 5.163894754161344,
+    "wald_box": 0.5330113947435564,
+    "wald_ellipse_one_mode": 0.4991956335468092
+   },
+   "n_components": 2,
+   "touches_grid_edge": false,
+   "newton_converged": true
+  },
+  {
+   "dataset": 32,
+   "mu_hat": [
+    1.458652024127203,
+    0.2535595282422825
+   ],
+   "areas": {
+    "enclosing_box": 4.060941225027271,
+    "enclosing_ellipse": 3.066829080620119,
+    "likelihood_ratio_region": 0.6923202405636626,
+    "mahalanobis_ybar_S": 0.4300342564013658,
+    "sign_invariant_wald_ellipse": 3.1057584917027747,
+    "wald_box": 0.36548894099908547,
+    "wald_ellipse_one_mode": 0.3423333236849976
+   },
+   "ratios": {
+    "enclosing_box": 5.865697674418701,
+    "enclosing_ellipse": 4.429783936582896,
+    "mahalanobis_ybar_S": 0.6211493340874262,
+    "sign_invariant_wald_ellipse": 4.486014288957053,
+    "wald_box": 0.5279189016653872,
+    "wald_ellipse_one_mode": 0.4944725051029592
+   },
+   "n_components": 2,
+   "touches_grid_edge": false,
+   "newton_converged": true
+  },
+  {
+   "dataset": 33,
+   "mu_hat": [
+    1.4005040004093567,
+    -0.1347452735445863
+   ],
+   "areas": {
+    "enclosing_box": 3.234987077564096,
+    "enclosing_ellipse": 3.0308565396399585,
+    "likelihood_ratio_region": 0.7221061113786108,
+    "mahalanobis_ybar_S": 0.47380442658747646,
+    "sign_invariant_wald_ellipse": 3.0748946003731064,
+    "wald_box": 0.383746328122747,
+    "wald_ellipse_one_mode": 0.3594105037067035
+   },
+   "ratios": {
+    "enclosing_box": 4.4799331103679645,
+    "enclosing_ellipse": 4.1972453797040865,
+    "mahalanobis_ybar_S": 0.6561423856154762,
+    "sign_invariant_wald_ellipse": 4.258230960686184,
+    "wald_box": 0.5314265065422541,
+    "wald_ellipse_one_mode": 0.49772533155900595
+   },
+   "n_components": 2,
+   "touches_grid_edge": false,
+   "newton_converged": true
+  },
+  {
+   "dataset": 34,
+   "mu_hat": [
+    1.4865912182948648,
+    -0.07964092163342464
+   ],
+   "areas": {
+    "enclosing_box": 2.987039828618037,
+    "enclosing_ellipse": 3.279213358013639,
+    "likelihood_ratio_region": 0.7349864879472371,
+    "mahalanobis_ybar_S": 0.5824536562405641,
+    "sign_invariant_wald_ellipse": 3.333773657084058,
+    "wald_box": 0.3884376244661442,
+    "wald_ellipse_one_mode": 0.3638338352579278
+   },
+   "ratios": {
+    "enclosing_box": 4.064074479737197,
+    "enclosing_ellipse": 4.46159679366656,
+    "mahalanobis_ybar_S": 0.7924685226082375,
+    "sign_invariant_wald_ellipse": 4.5358298577638365,
+    "wald_box": 0.5284962796404894,
+    "wald_ellipse_one_mode": 0.49502112110127194
+   },
+   "n_components": 2,
+   "touches_grid_edge": false,
+   "newton_converged": true
+  },
+  {
+   "dataset": 35,
+   "mu_hat": [
+    1.5359053401688927,
+    0.19289582498748753
+   ],
+   "areas": {
+    "enclosing_box": 4.095557237055455,
+    "enclosing_ellipse": 3.6217933898220482,
+    "likelihood_ratio_region": 0.7784577588663508,
+    "mahalanobis_ybar_S": 0.7049836132932086,
+    "sign_invariant_wald_ellipse": 3.731279721722046,
+    "wald_box": 0.4165421138679162,
+    "wald_ellipse_one_mode": 0.389743613820489
+   },
+   "ratios": {
+    "enclosing_box": 5.26111685625655,
+    "enclosing_ellipse": 4.652523979074187,
+    "mahalanobis_ybar_S": 0.905615757905553,
+    "sign_invariant_wald_ellipse": 4.79316915943624,
+    "wald_box": 0.5350863410681607,
+    "wald_ellipse_one_mode": 0.5006612232731332
+   },
+   "n_components": 2,
+   "touches_grid_edge": false,
+   "newton_converged": true
+  },
+  {
+   "dataset": 36,
+   "mu_hat": [
+    1.4228228456877796,
+    -0.16728497908686474
+   ],
+   "areas": {
+    "enclosing_box": 3.551361327030985,
+    "enclosing_ellipse": 3.2665647277004974,
+    "likelihood_ratio_region": 0.7720175705820377,
+    "mahalanobis_ybar_S": 0.5477567257855097,
+    "sign_invariant_wald_ellipse": 3.3544146692777153,
+    "wald_box": 0.4097860221102526,
+    "wald_ellipse_one_mode": 0.3835846516866845
+   },
+   "ratios": {
+    "enclosing_box": 4.6001042752868315,
+    "enclosing_ellipse": 4.231205159278663,
+    "mahalanobis_ybar_S": 0.7095132891503314,
+    "sign_invariant_wald_ellipse": 4.344997830488188,
+    "wald_box": 0.5307988285827584,
+    "wald_ellipse_one_mode": 0.49686000203012637
+   },
+   "n_components": 2,
+   "touches_grid_edge": false,
+   "newton_converged": true
+  },
+  {
+   "dataset": 37,
+   "mu_hat": [
+    1.2521711032239704,
+    0.28918242667460065
+   ],
+   "areas": {
+    "enclosing_box": 4.107632590088541,
+    "enclosing_ellipse": 3.063921489955344,
+    "likelihood_ratio_region": 0.8396395475673256,
+    "mahalanobis_ybar_S": 0.49994504008148594,
+    "sign_invariant_wald_ellipse": 3.195940688731762,
+    "wald_box": 0.44551437573635044,
+    "wald_ellipse_one_mode": 0.4163825674826935
+   },
+   "ratios": {
+    "enclosing_box": 4.8921380632790825,
+    "enclosing_ellipse": 3.6490914450521004,
+    "mahalanobis_ybar_S": 0.5954281709692794,
+    "sign_invariant_wald_ellipse": 3.806324628218514,
+    "wald_box": 0.5306019434495817,
+    "wald_ellipse_one_mode": 0.4959063311025214
+   },
+   "n_components": 2,
+   "touches_grid_edge": false,
+   "newton_converged": true
+  },
+  {
+   "dataset": 38,
+   "mu_hat": [
+    1.3541750335859013,
+    -0.30378136328356836
+   ],
+   "areas": {
+    "enclosing_box": 4.369265239138765,
+    "enclosing_ellipse": 3.1085461893221704,
+    "likelihood_ratio_region": 0.7575271469423331,
+    "mahalanobis_ybar_S": 0.458558616113483,
+    "sign_invariant_wald_ellipse": 3.1933183815100885,
+    "wald_box": 0.4024833770431863,
+    "wald_ellipse_one_mode": 0.3765023738953766
+   },
+   "ratios": {
+    "enclosing_box": 5.767800212539942,
+    "enclosing_ellipse": 4.103544278075633,
+    "mahalanobis_ybar_S": 0.605336215295253,
+    "sign_invariant_wald_ellipse": 4.215450752358556,
+    "wald_box": 0.531312149891607,
+    "wald_ellipse_one_mode": 0.49701502502594525
+   },
+   "n_components": 2,
+   "touches_grid_edge": false,
+   "newton_converged": true
+  },
+  {
+   "dataset": 39,
+   "mu_hat": [
+    1.4869532346734835,
+    -0.2621957101340176
+   ],
+   "areas": {
+    "enclosing_box": 4.29842316801132,
+    "enclosing_ellipse": 3.2033578896086135,
+    "likelihood_ratio_region": 0.7100307583455238,
+    "mahalanobis_ybar_S": 0.5070013598730024,
+    "sign_invariant_wald_ellipse": 3.2564284614683774,
+    "wald_box": 0.3746650937926519,
+    "wald_ellipse_one_mode": 0.3508854959888924
+   },
+   "ratios": {
+    "enclosing_box": 6.053854875283543,
+    "enclosing_ellipse": 4.511576226743908,
+    "mahalanobis_ybar_S": 0.7140554883205205,
+    "sign_invariant_wald_ellipse": 4.586320273020757,
+    "wald_box": 0.527674455492149,
+    "wald_ellipse_one_mode": 0.4941835151008208
+   },
+   "n_components": 2,
+   "touches_grid_edge": false,
+   "newton_converged": true
+  },
+  {
+   "dataset": 40,
+   "mu_hat": [
+    1.532750872394906,
+    -0.05318477851406818
+   ],
+   "areas": {
+    "enclosing_box": 2.9041224044575045,
+    "enclosing_ellipse": 3.350169905460738,
+    "likelihood_ratio_region": 0.7269362525918457,
+    "mahalanobis_ybar_S": 0.5977995653455876,
+    "sign_invariant_wald_ellipse": 3.4045655337490595,
+    "wald_box": 0.3840426280232475,
+    "wald_ellipse_one_mode": 0.3597022170351201
+   },
+   "ratios": {
+    "enclosing_box": 3.995016611295747,
+    "enclosing_ellipse": 4.608615808492034,
+    "mahalanobis_ybar_S": 0.822354867038438,
+    "sign_invariant_wald_ellipse": 4.683444417045228,
+    "wald_box": 0.5283030343499414,
+    "wald_ellipse_one_mode": 0.4948194779839696
+   },
+   "n_components": 2,
+   "touches_grid_edge": false,
+   "newton_converged": true
+  },
+  {
+   "dataset": 41,
+   "mu_hat": [
+    1.5609986319171851,
+    0.02120059203329064
+   ],
+   "areas": {
+    "enclosing_box": 2.634439520051887,
+    "enclosing_ellipse": 3.3582220399325875,
+    "likelihood_ratio_region": 0.7076156877389063,
+    "mahalanobis_ybar_S": 0.590668633924179,
+    "sign_invariant_wald_ellipse": 3.3936583389430357,
+    "wald_box": 0.3744653706684728,
+    "wald_ellipse_one_mode": 0.35073552142900416
+   },
+   "ratios": {
+    "enclosing_box": 3.722980659840789,
+    "enclosing_ellipse": 4.745827570136762,
+    "mahalanobis_ybar_S": 0.8347308350548073,
+    "sign_invariant_wald_ellipse": 4.795906023207356,
+    "wald_box": 0.5291931441839964,
+    "wald_ellipse_one_mode": 0.49565820473784833
+   },
+   "n_components": 2,
+   "touches_grid_edge": false,
+   "newton_converged": true
+  },
+  {
+   "dataset": 42,
+   "mu_hat": [
+    1.511610044304019,
+    -0.11076415364795113
+   ],
+   "areas": {
+    "enclosing_box": 3.167365100578807,
+    "enclosing_ellipse": 3.2027300097436737,
+    "likelihood_ratio_region": 0.7052006171322889,
+    "mahalanobis_ybar_S": 0.5581310662298993,
+    "sign_invariant_wald_ellipse": 3.254142013831639,
+    "wald_box": 0.3730115507434512,
+    "wald_ellipse_one_mode": 0.34927557033300627
+   },
+   "ratios": {
+    "enclosing_box": 4.491438356164455,
+    "enclosing_ellipse": 4.541587077401653,
+    "mahalanobis_ybar_S": 0.791450053602547,
+    "sign_invariant_wald_ellipse": 4.614491160068274,
+    "wald_box": 0.5289438801972544,
+    "wald_ellipse_one_mode": 0.4952854008457079
+   },
+   "n_components": 2,
+   "touches_grid_edge": false,
+   "newton_converged": true
+  },
+  {
+   "dataset": 43,
+   "mu_hat": [
+    1.7660268063693043,
+    -0.051284314231133575
+   ],
+   "areas": {
+    "enclosing_box": 3.0828376293471957,
+    "enclosing_ellipse": 3.6375994910429634,
+    "likelihood_ratio_region": 0.6625343697487143,
+    "mahalanobis_ybar_S": 0.5079787059110399,
+    "sign_invariant_wald_ellipse": 3.664063422795388,
+    "wald_box": 0.3519255840378587,
+    "wald_ellipse_one_mode": 0.32961315316710366
+   },
+   "ratios": {
+    "enclosing_box": 4.6530984204131975,
+    "enclosing_ellipse": 5.490431375541514,
+    "mahalanobis_ybar_S": 0.7667205342172752,
+    "sign_invariant_wald_ellipse": 5.530374860680952,
+    "wald_box": 0.5311808716751356,
+    "wald_ellipse_one_mode": 0.4975034778831462
+   },
+   "n_components": 2,
+   "touches_grid_edge": false,
+   "newton_converged": true
+  },
+  {
+   "dataset": 44,
+   "mu_hat": [
+    1.5421505237255206,
+    -0.09076552873742263
+   ],
+   "areas": {
+    "enclosing_box": 3.2019811126069895,
+    "enclosing_ellipse": 3.398036270951736,
+    "likelihood_ratio_region": 0.7365965350183155,
+    "mahalanobis_ybar_S": 0.5949860979625367,
+    "sign_invariant_wald_ellipse": 3.4610433727193084,
+    "wald_box": 0.3882016899220279,
+    "wald_ellipse_one_mode": 0.3633274699322025
+   },
+   "ratios": {
+    "enclosing_box": 4.346994535519193,
+    "enclosing_ellipse": 4.6131580986424865,
+    "mahalanobis_ybar_S": 0.807750335056548,
+    "sign_invariant_wald_ellipse": 4.69869624438737,
+    "wald_box": 0.5270207928854502,
+    "wald_ellipse_one_mode": 0.49325166853136004
+   },
+   "n_components": 2,
+   "touches_grid_edge": false,
+   "newton_converged": true
+  },
+  {
+   "dataset": 45,
+   "mu_hat": [
+    1.4860980988559158,
+    -0.2264849699688803
+   ],
+   "areas": {
+    "enclosing_box": 3.962728353691494,
+    "enclosing_ellipse": 3.158484192296526,
+    "likelihood_ratio_region": 0.69473531117028,
+    "mahalanobis_ybar_S": 0.49952758367325945,
+    "sign_invariant_wald_ellipse": 3.2016888318806918,
+    "wald_box": 0.36803126493442045,
+    "wald_ellipse_one_mode": 0.34461335259842596
+   },
+   "ratios": {
+    "enclosing_box": 5.703939745075412,
+    "enclosing_ellipse": 4.546313022402829,
+    "mahalanobis_ybar_S": 0.7190185609420175,
+    "sign_invariant_wald_ellipse": 4.608501655814003,
+    "wald_box": 0.529743139605892,
+    "wald_ellipse_one_mode": 0.4960354642373447
+   },
+   "n_components": 2,
+   "touches_grid_edge": false,
+   "newton_converged": true
+  },
+  {
+   "dataset": 46,
+   "mu_hat": [
+    1.330728628977961,
+    0.13702479774885695
+   ],
+   "areas": {
+    "enclosing_box": 3.254307642417036,
+    "enclosing_ellipse": 3.056085231471454,
+    "likelihood_ratio_region": 0.7808728294729682,
+    "mahalanobis_ybar_S": 0.4438330038705471,
+    "sign_invariant_wald_ellipse": 3.1118984420684788,
+    "wald_box": 0.4116783752572661,
+    "wald_ellipse_one_mode": 0.3855400064670735
+   },
+   "ratios": {
+    "enclosing_box": 4.167525773195943,
+    "enclosing_ellipse": 3.9136785352540526,
+    "mahalanobis_ybar_S": 0.5683806467822702,
+    "sign_invariant_wald_ellipse": 3.9851539515964225,
+    "wald_box": 0.5272028424079228,
+    "wald_ellipse_one_mode": 0.49372957018786867
+   },
+   "n_components": 2,
+   "touches_grid_edge": false,
+   "newton_converged": true
+  },
+  {
+   "dataset": 47,
+   "mu_hat": [
+    1.5580518595634862,
+    -0.23100317189034844
+   ],
+   "areas": {
+    "enclosing_box": 4.139833531510109,
+    "enclosing_ellipse": 3.2982643550996817,
+    "likelihood_ratio_region": 0.6971503817768975,
+    "mahalanobis_ybar_S": 0.5675761859125795,
+    "sign_invariant_wald_ellipse": 3.3934920566157665,
+    "wald_box": 0.37073557527230944,
+    "wald_ellipse_one_mode": 0.34723172747297565
+   },
+   "ratios": {
+    "enclosing_box": 5.938221709007027,
+    "enclosing_ellipse": 4.731065837894348,
+    "mahalanobis_ybar_S": 0.8141373808989976,
+    "sign_invariant_wald_ellipse": 4.867661476375343,
+    "wald_box": 0.5317870935211687,
+    "wald_ellipse_one_mode": 0.4980729216384435
+   },
+   "n_components": 2,
+   "touches_grid_edge": false,
+   "newton_converged": true
+  },
+  {
+   "dataset": 48,
+   "mu_hat": [
+    1.5034903316530612,
+    0.327682731488646
+   ],
+   "areas": {
+    "enclosing_box": 4.735550947809082,
+    "enclosing_ellipse": 3.267749574372981,
+    "likelihood_ratio_region": 0.7164709466298369,
+    "mahalanobis_ybar_S": 0.6150283393174056,
+    "sign_invariant_wald_ellipse": 3.3755233349080087,
+    "wald_box": 0.37945954491918066,
+    "wald_ellipse_one_mode": 0.3552319580317286
+   },
+   "ratios": {
+    "enclosing_box": 6.6095505617978585,
+    "enclosing_ellipse": 4.560896139255814,
+    "mahalanobis_ybar_S": 0.8584135088943929,
+    "sign_invariant_wald_ellipse": 4.711319210898813,
+    "wald_box": 0.5296230736278935,
+    "wald_ellipse_one_mode": 0.4958079035900647
+   },
+   "n_components": 2,
+   "touches_grid_edge": false,
+   "newton_converged": true
+  },
+  {
+   "dataset": 49,
+   "mu_hat": [
+    1.537711364592986,
+    -0.15153255489736517
+   ],
+   "areas": {
+    "enclosing_box": 3.499839820756478,
+    "enclosing_ellipse": 3.2160050546082517,
+    "likelihood_ratio_region": 0.6826599581371928,
+    "mahalanobis_ybar_S": 0.523732241740105,
+    "sign_invariant_wald_ellipse": 3.2500816556437555,
+    "wald_box": 0.3609476114394918,
+    "wald_ellipse_one_mode": 0.3380455497751431
+   },
+   "ratios": {
+    "enclosing_box": 5.126768867924611,
+    "enclosing_ellipse": 4.710991198874356,
+    "mahalanobis_ybar_S": 0.7671934401561188,
+    "sign_invariant_wald_ellipse": 4.760908585457993,
+    "wald_box": 0.5287370485657705,
+    "wald_ellipse_one_mode": 0.49518877699753233
+   },
+   "n_components": 2,
+   "touches_grid_edge": false,
+   "newton_converged": true
+  },
+  {
+   "dataset": 50,
+   "mu_hat": [
+    1.5089753329277127,
+    -0.08730977338378247
+   ],
+   "areas": {
+    "enclosing_box": 3.314684407582474,
+    "enclosing_ellipse": 3.4542989587652606,
+    "likelihood_ratio_region": 0.7559170998712549,
+    "mahalanobis_ybar_S": 0.5998995572981689,
+    "sign_invariant_wald_ellipse": 3.5043571216827254,
+    "wald_box": 0.4001219349818898,
+    "wald_ellipse_one_mode": 0.3739261925197335
+   },
+   "ratios": {
+    "enclosing_box": 4.384984025559178,
+    "enclosing_ellipse": 4.569679610837729,
+    "mahalanobis_ybar_S": 0.7936049566815484,
+    "sign_invariant_wald_ellipse": 4.635901373681817,
+    "wald_box": 0.5293198619928523,
+    "wald_ellipse_one_mode": 0.4946656089449747
+   },
+   "n_components": 2,
+   "touches_grid_edge": false,
+   "newton_converged": true
+  },
+  {
+   "dataset": 51,
+   "mu_hat": [
+    1.5437972315126094,
+    -0.012036670219182517
+   ],
+   "areas": {
+    "enclosing_box": 2.6062636963080164,
+    "enclosing_ellipse": 3.321562784820934,
+    "likelihood_ratio_region": 0.7108357818810629,
+    "mahalanobis_ybar_S": 0.6025799409175704,
+    "sign_invariant_wald_ellipse": 3.35529493330567,
+    "wald_box": 0.3760671345464897,
+    "wald_ellipse_one_mode": 0.35219787230580235
+   },
+   "ratios": {
+    "enclosing_box": 3.6664779161948498,
+    "enclosing_ellipse": 4.672756872242959,
+    "mahalanobis_ybar_S": 0.8477062582907428,
+    "sign_invariant_wald_ellipse": 4.7202110794516505,
+    "wald_box": 0.5290492461582544,
+    "wald_ellipse_one_mode": 0.49547009489841937
+   },
+   "n_components": 2,
+   "touches_grid_edge": false,
+   "newton_converged": true
+  },
+  {
+   "dataset": 52,
+   "mu_hat": [
+    1.4792340522944816,
+    -0.13387394632003322
+   ],
+   "areas": {
+    "enclosing_box": 3.3863315022454574,
+    "enclosing_ellipse": 3.226751055650973,
+    "likelihood_ratio_region": 0.7156659230942977,
+    "mahalanobis_ybar_S": 0.49962305339961843,
+    "sign_invariant_wald_ellipse": 3.258531076138476,
+    "wald_box": 0.37932025299129174,
+    "wald_ellipse_one_mode": 0.3551666247262691
+   },
+   "ratios": {
+    "enclosing_box": 4.731721034870717,
+    "enclosing_ellipse": 4.508739275582092,
+    "mahalanobis_ybar_S": 0.6981232964669005,
+    "sign_invariant_wald_ellipse": 4.553145498460634,
+    "wald_box": 0.530024192504848,
+    "wald_ellipse_one_mode": 0.49627432753909617
+   },
+   "n_components": 2,
+   "touches_grid_edge": false,
+   "newton_converged": true
+  },
+  {
+   "dataset": 53,
+   "mu_hat": [
+    1.3676451987571112,
+    0.19107861509173465
+   ],
+   "areas": {
+    "enclosing_box": 3.605297903912108,
+    "enclosing_ellipse": 3.033331845377913,
+    "likelihood_ratio_region": 0.7526970057290983,
+    "mahalanobis_ybar_S": 0.4831850804424456,
+    "sign_invariant_wald_ellipse": 3.0913384521412004,
+    "wald_box": 0.39561592220669556,
+    "wald_ellipse_one_mode": 0.3705411883116357
+   },
+   "ratios": {
+    "enclosing_box": 4.789839572192591,
+    "enclosing_ellipse": 4.029950726905952,
+    "mahalanobis_ybar_S": 0.6419383586818038,
+    "sign_invariant_wald_ellipse": 4.1070157428709075,
+    "wald_box": 0.5255978424193186,
+    "wald_ellipse_one_mode": 0.49228465835693314
+   },
+   "n_components": 2,
+   "touches_grid_edge": false,
+   "newton_converged": true
+  },
+  {
+   "dataset": 54,
+   "mu_hat": [
+    1.70860991177109,
+    -0.1940217510044104
+   ],
+   "areas": {
+    "enclosing_box": 4.126148131405943,
+    "enclosing_ellipse": 3.5257187823841125,
+    "likelihood_ratio_region": 0.66655948742641,
+    "mahalanobis_ybar_S": 0.5878404506811419,
+    "sign_invariant_wald_ellipse": 3.5746804662792018,
+    "wald_box": 0.3549468810450419,
+    "wald_ellipse_one_mode": 0.33239047395885285
+   },
+   "ratios": {
+    "enclosing_box": 6.190217391304449,
+    "enclosing_ellipse": 5.289428548976075,
+    "mahalanobis_ybar_S": 0.8819024584749325,
+    "sign_invariant_wald_ellipse": 5.36288288398844,
+    "wald_box": 0.532505931939389,
+    "wald_ellipse_one_mode": 0.4986658808836618
+   },
+   "n_components": 2,
+   "touches_grid_edge": false,
+   "newton_converged": true
+  },
+  {
+   "dataset": 55,
+   "mu_hat": [
+    1.3612259719734687,
+    0.07688592603263833
+   ],
+   "areas": {
+    "enclosing_box": 2.789004038875405,
+    "enclosing_ellipse": 2.966968315715794,
+    "likelihood_ratio_region": 0.7446467703737069,
+    "mahalanobis_ybar_S": 0.5412535741285627,
+    "sign_invariant_wald_ellipse": 3.0274671536559734,
+    "wald_box": 0.3919773592994331,
+    "wald_ellipse_one_mode": 0.3670917713391403
+   },
+   "ratios": {
+    "enclosing_box": 3.7454054054054664,
+    "enclosing_ellipse": 3.984396943300778,
+    "mahalanobis_ybar_S": 0.7268594932023009,
+    "sign_invariant_wald_ellipse": 4.065641958181884,
+    "wald_box": 0.5263936874428612,
+    "wald_ellipse_one_mode": 0.4929743684444
+   },
+   "n_components": 2,
+   "touches_grid_edge": false,
+   "newton_converged": true
+  },
+  {
+   "dataset": 56,
+   "mu_hat": [
+    1.4543466518541657,
+    -0.09521235073270469
+   ],
+   "areas": {
+    "enclosing_box": 3.0635170644942558,
+    "enclosing_ellipse": 3.1622797438545955,
+    "likelihood_ratio_region": 0.7221061113786108,
+    "mahalanobis_ybar_S": 0.5286300219771097,
+    "sign_invariant_wald_ellipse": 3.191085944743283,
+    "wald_box": 0.3819694430198785,
+    "wald_ellipse_one_mode": 0.3577225776978185
+   },
+   "ratios": {
+    "enclosing_box": 4.242474916388028,
+    "enclosing_ellipse": 4.379245230063654,
+    "mahalanobis_ybar_S": 0.7320669547691188,
+    "sign_invariant_wald_ellipse": 4.41913715236534,
+    "wald_box": 0.5289658084885067,
+    "wald_ellipse_one_mode": 0.49538782744113813
+   },
+   "n_components": 2,
+   "touches_grid_edge": false,
+   "newton_converged": true
+  },
+  {
+   "dataset": 57,
+   "mu_hat": [
+    1.481537953303602,
+    0.09057615998992123
+   ],
+   "areas": {
+    "enclosing_box": 3.098133076522439,
+    "enclosing_ellipse": 3.2728891798192974,
+    "likelihood_ratio_region": 0.7293513231984631,
+    "mahalanobis_ybar_S": 0.5666012990947247,
+    "sign_invariant_wald_ellipse": 3.3254295605712665,
+    "wald_box": 0.3878517041220525,
+    "wald_ellipse_one_mode": 0.36307611288386765
+   },
+   "ratios": {
+    "enclosing_box": 4.2477924944813035,
+    "enclosing_ellipse": 4.4873973292685925,
+    "mahalanobis_ybar_S": 0.7768564765331171,
+    "sign_invariant_wald_ellipse": 4.559434465667497,
+    "wald_box": 0.5317762397704111,
+    "wald_ellipse_one_mode": 0.4978068885810074
+   },
+   "n_components": 2,
+   "touches_grid_edge": false,
+   "newton_converged": true
+  },
+  {
+   "dataset": 58,
+   "mu_hat": [
+    1.5210474548792403,
+    0.09853196414470075
+   ],
+   "areas": {
+    "enclosing_box": 3.167365100578807,
+    "enclosing_ellipse": 3.245715505877902,
+    "likelihood_ratio_region": 0.6979554053124366,
+    "mahalanobis_ybar_S": 0.4998257005099317,
+    "sign_invariant_wald_ellipse": 3.2820169517392985,
+    "wald_box": 0.3706317156738145,
+    "wald_ellipse_one_mode": 0.3470827123385841
+   },
+   "ratios": {
+    "enclosing_box": 4.538062283737096,
+    "enclosing_ellipse": 4.65031932007887,
+    "mahalanobis_ybar_S": 0.7161284183853938,
+    "sign_invariant_wald_ellipse": 4.702330445123666,
+    "wald_box": 0.5310249234446474,
+    "wald_ellipse_one_mode": 0.4972849406950493
+   },
+   "n_components": 2,
+   "touches_grid_edge": false,
+   "newton_converged": true
+  },
+  {
+   "dataset": 59,
+   "mu_hat": [
+    1.8389171860342277,
+    -0.010868931987856477
+   ],
+   "areas": {
+    "enclosing_box": 2.855820992325155,
+    "enclosing_ellipse": 3.7210350391095104,
+    "likelihood_ratio_region": 0.6480439461090097,
+    "mahalanobis_ybar_S": 0.679034306500449,
+    "sign_invariant_wald_ellipse": 3.771902474104932,
+    "wald_box": 0.3481564148701369,
+    "wald_ellipse_one_mode": 0.32610273698070735
+   },
+   "ratios": {
+    "enclosing_box": 4.4068322981367185,
+    "enclosing_ellipse": 5.741948615447111,
+    "mahalanobis_ybar_S": 1.047821387079552,
+    "sign_invariant_wald_ellipse": 5.820442420228161,
+    "wald_box": 0.5372419832953308,
+    "wald_ellipse_one_mode": 0.5032108376888571
+   },
+   "n_components": 2,
+   "touches_grid_edge": false,
+   "newton_converged": true
+  },
+  {
+   "dataset": 60,
+   "mu_hat": [
+    1.3859331717585648,
+    0.04386364418491061
+   ],
+   "areas": {
+    "enclosing_box": 2.5466919546781175,
+    "enclosing_ellipse": 2.979965107376696,
+    "likelihood_ratio_region": 0.7269362525918457,
+    "mahalanobis_ybar_S": 0.5102299727622829,
+    "sign_invariant_wald_ellipse": 3.0232342793490363,
+    "wald_box": 0.3835985116406849,
+    "wald_ellipse_one_mode": 0.3593012614669775
+   },
+   "ratios": {
+    "enclosing_box": 3.503322259136268,
+    "enclosing_ellipse": 4.09934859728321,
+    "mahalanobis_ybar_S": 0.7018909442789376,
+    "sign_invariant_wald_ellipse": 4.158871247058987,
+    "wald_box": 0.5276920916696457,
+    "wald_ellipse_one_mode": 0.4942679088928518
+   },
+   "n_components": 2,
+   "touches_grid_edge": false,
+   "newton_converged": true
+  },
+  {
+   "dataset": 61,
+   "mu_hat": [
+    1.6889806737277662,
+    -0.21765145479721104
+   ],
+   "areas": {
+    "enclosing_box": 4.40549129823803,
+    "enclosing_ellipse": 3.6432859913171267,
+    "likelihood_ratio_region": 0.7019805229901322,
+    "mahalanobis_ybar_S": 0.6354801278474048,
+    "sign_invariant_wald_ellipse": 3.729169179856828,
+    "wald_box": 0.3741270236855714,
+    "wald_ellipse_one_mode": 0.34995138721361113
+   },
+   "ratios": {
+    "enclosing_box": 6.275802752293682,
+    "enclosing_ellipse": 5.190010081473928,
+    "mahalanobis_ybar_S": 0.9052674640323857,
+    "sign_invariant_wald_ellipse": 5.312354200330497,
+    "wald_box": 0.5329592651544699,
+    "wald_ellipse_one_mode": 0.4985200810457962
+   },
+   "n_components": 2,
+   "touches_grid_edge": false,
+   "newton_converged": true
+  },
+  {
+   "dataset": 62,
+   "mu_hat": [
+    1.4497952895657369,
+    -0.05954545306861479
+   ],
+   "areas": {
+    "enclosing_box": 2.778538732913397,
+    "enclosing_ellipse": 3.149636854798211,
+    "likelihood_ratio_region": 0.728546299662924,
+    "mahalanobis_ybar_S": 0.4867938124101074,
+    "sign_invariant_wald_ellipse": 3.1998134040096624,
+    "wald_box": 0.3853129836771424,
+    "wald_ellipse_one_mode": 0.360890604020287
+   },
+   "ratios": {
+    "enclosing_box": 3.8138121546961963,
+    "enclosing_ellipse": 4.323180086503015,
+    "mahalanobis_ybar_S": 0.6681714156469286,
+    "sign_invariant_wald_ellipse": 4.39205223537628,
+    "wald_box": 0.5288791993802109,
+    "wald_ellipse_one_mode": 0.49535712992744596
+   },
+   "n_components": 2,
+   "touches_grid_edge": false,
+   "newton_converged": true
+  },
+  {
+   "dataset": 63,
+   "mu_hat": [
+    1.390592652164592,
+    0.020234312842237676
+   ],
+   "areas": {
+    "enclosing_box": 2.271373905523727,
+    "enclosing_ellipse": 2.898700910235953,
+    "likelihood_ratio_region": 0.7068106642033671,
+    "mahalanobis_ybar_S": 0.511367284735968,
+    "sign_invariant_wald_ellipse": 2.95791270795188,
+    "wald_box": 0.37553904920899606,
+    "wald_ellipse_one_mode": 0.3517526526544392
+   },
+   "ratios": {
+    "enclosing_box": 3.21355353075176,
+    "enclosing_ellipse": 4.10109956886831,
+    "mahalanobis_ybar_S": 0.7234855253808605,
+    "sign_invariant_wald_ellipse": 4.184872778179836,
+    "wald_box": 0.5313149167496772,
+    "wald_ellipse_one_mode": 0.4976617791284926
+   },
+   "n_components": 2,
+   "touches_grid_edge": false,
+   "newton_converged": true
+  },
+  {
+   "dataset": 64,
+   "mu_hat": [
+    1.3547231768192538,
+    0.04549244780668899
+   ],
+   "areas": {
+    "enclosing_box": 2.6215591434832612,
+    "enclosing_ellipse": 3.114241845217737,
+    "likelihood_ratio_region": 0.7865079942217422,
+    "mahalanobis_ybar_S": 0.5707746848650318,
+    "sign_invariant_wald_ellipse": 3.167368068427759,
+    "wald_box": 0.41484723124267786,
+    "wald_ellipse_one_mode": 0.38856678861099025
+   },
+   "ratios": {
+    "enclosing_box": 3.3331627430911506,
+    "enclosing_ellipse": 3.959580663003065,
+    "mahalanobis_ybar_S": 0.7257074169091177,
+    "sign_invariant_wald_ellipse": 4.027127621966389,
+    "wald_box": 0.5274545640863746,
+    "wald_ellipse_one_mode": 0.4940404820620814
+   },
+   "n_components": 2,
+   "touches_grid_edge": false,
+   "newton_converged": true
+  },
+  {
+   "dataset": 65,
+   "mu_hat": [
+    1.3867769655968827,
+    0.06664454143351328
+   ],
+   "areas": {
+    "enclosing_box": 2.684350979255315,
+    "enclosing_ellipse": 2.95748272401506,
+    "likelihood_ratio_region": 0.7269362525918457,
+    "mahalanobis_ybar_S": 0.46972504880606203,
+    "sign_invariant_wald_ellipse": 3.0282022362212864,
+    "wald_box": 0.3858195457369432,
+    "wald_ellipse_one_mode": 0.3613817030577373
+   },
+   "ratios": {
+    "enclosing_box": 3.6926910299003928,
+    "enclosing_ellipse": 4.068421011430288,
+    "mahalanobis_ybar_S": 0.6461708948085706,
+    "sign_invariant_wald_ellipse": 4.165705349574218,
+    "wald_box": 0.5307474271111501,
+    "wald_ellipse_one_mode": 0.49712984016033523
+   },
+   "n_components": 2,
+   "touches_grid_edge": false,
+   "newton_converged": true
+  },
+  {
+   "dataset": 66,
+   "mu_hat": [
+    1.4148840048953462,
+    -0.26238438941807407
+   ],
+   "areas": {
+    "enclosing_box": 4.247706685272355,
+    "enclosing_ellipse": 3.2558182225295806,
+    "likelihood_ratio_region": 0.7647723587621854,
+    "mahalanobis_ybar_S": 0.568895191978747,
+    "sign_invariant_wald_ellipse": 3.3249399468181613,
+    "wald_box": 0.40292970126539457,
+    "wald_ellipse_one_mode": 0.3769547140967496
+   },
+   "ratios": {
+    "enclosing_box": 5.554210526315881,
+    "enclosing_ellipse": 4.257238360182437,
+    "mahalanobis_ybar_S": 0.7438752008499976,
+    "sign_invariant_wald_ellipse": 4.34762045035167,
+    "wald_box": 0.5268622703853371,
+    "wald_ellipse_one_mode": 0.49289793201582993
+   },
+   "n_components": 2,
+   "touches_grid_edge": false,
+   "newton_converged": true
+  },
+  {
+   "dataset": 67,
+   "mu_hat": [
+    1.6412352058403386,
+    0.15743451182830248
+   ],
+   "areas": {
+    "enclosing_box": 3.68902035160818,
+    "enclosing_ellipse": 3.389818395699555,
+    "likelihood_ratio_region": 0.6810499110661146,
+    "mahalanobis_ybar_S": 0.6381647544079615,
+    "sign_invariant_wald_ellipse": 3.4810184443564465,
+    "wald_box": 0.36278831532072936,
+    "wald_ellipse_one_mode": 0.3398035609963743
+   },
+   "ratios": {
+    "enclosing_box": 5.416666666666754,
+    "enclosing_ellipse": 4.977342101686994,
+    "mahalanobis_ybar_S": 0.9370308167414327,
+    "sign_invariant_wald_ellipse": 5.111253063534309,
+    "wald_box": 0.5326897624181773,
+    "wald_ellipse_one_mode": 0.49894076113224406
+   },
+   "n_components": 2,
+   "touches_grid_edge": false,
+   "newton_converged": true
+  },
+  {
+   "dataset": 68,
+   "mu_hat": [
+    1.5235484548904674,
+    0.07880691975460742
+   ],
+   "areas": {
+    "enclosing_box": 3.020045793575142,
+    "enclosing_ellipse": 3.2589877808757173,
+    "likelihood_ratio_region": 0.7035905700612106,
+    "mahalanobis_ybar_S": 0.5239927714821694,
+    "sign_invariant_wald_ellipse": 3.3050295144177904,
+    "wald_box": 0.37312312667557584,
+    "wald_ellipse_one_mode": 0.34932232263428564
+   },
+   "ratios": {
+    "enclosing_box": 4.292334096109909,
+    "enclosing_ellipse": 4.631937833663963,
+    "mahalanobis_ybar_S": 0.7447410380110457,
+    "sign_invariant_wald_ellipse": 4.6973760807087865,
+    "wald_box": 0.5303128588592583,
+    "wald_ellipse_one_mode": 0.4964852252125771
+   },
+   "n_components": 2,
+   "touches_grid_edge": false,
+   "newton_converged": true
+  },
+  {
+   "dataset": 69,
+   "mu_hat": [
+    1.4217693184816784,
+    0.052709032826761155
+   ],
+   "areas": {
+    "enclosing_box": 2.7157468971413423,
+    "enclosing_ellipse": 3.081371799077819,
+    "likelihood_ratio_region": 0.728546299662924,
+    "mahalanobis_ybar_S": 0.5594980647319032,
+    "sign_invariant_wald_ellipse": 3.124965698133117,
+    "wald_box": 0.3856160466090545,
+    "wald_ellipse_one_mode": 0.3611851676294897
+   },
+   "ratios": {
+    "enclosing_box": 3.7276243093923274,
+    "enclosing_ellipse": 4.229479719413131,
+    "mahalanobis_ybar_S": 0.7679650078392627,
+    "sign_invariant_wald_ellipse": 4.289316546633952,
+    "wald_box": 0.5292951824578167,
+    "wald_ellipse_one_mode": 0.49576144686562684
+   },
+   "n_components": 2,
+   "touches_grid_edge": false,
+   "newton_converged": true
+  },
+  {
+   "dataset": 70,
+   "mu_hat": [
+    1.425626841821952,
+    -0.13229289324242413
+   ],
+   "areas": {
+    "enclosing_box": 3.3106592899047773,
+    "enclosing_ellipse": 3.1591204702191193,
+    "likelihood_ratio_region": 0.7518919821935591,
+    "mahalanobis_ybar_S": 0.5196122035058421,
+    "sign_invariant_wald_ellipse": 3.2234881972514793,
+    "wald_box": 0.39535203356079585,
+    "wald_ellipse_one_mode": 0.3700644817187128
+   },
+   "ratios": {
+    "enclosing_box": 4.403104925053604,
+    "enclosing_ellipse": 4.201561587347621,
+    "mahalanobis_ybar_S": 0.6910729410758348,
+    "sign_invariant_wald_ellipse": 4.28716926578645,
+    "wald_box": 0.5258096148430808,
+    "wald_ellipse_one_mode": 0.4921777203144152
+   },
+   "n_components": 2,
+   "touches_grid_edge": false,
+   "newton_converged": true
+  },
+  {
+   "dataset": 71,
+   "mu_hat": [
+    1.4771125878189675,
+    -0.18554327551141153
+   ],
+   "areas": {
+    "enclosing_box": 3.8186291408299833,
+    "enclosing_ellipse": 3.3171305699245908,
+    "likelihood_ratio_region": 0.7462568174447851,
+    "mahalanobis_ybar_S": 0.5984462540382645,
+    "sign_invariant_wald_ellipse": 3.359383817090031,
+    "wald_box": 0.39282714895534687,
+    "wald_ellipse_one_mode": 0.3674798084377305
+   },
+   "ratios": {
+    "enclosing_box": 5.1170442286947955,
+    "enclosing_ellipse": 4.445025482356846,
+    "mahalanobis_ybar_S": 0.8019307027403377,
+    "sign_invariant_wald_ellipse": 4.501645731817503,
+    "wald_box": 0.5263967306863656,
+    "wald_ellipse_one_mode": 0.4924307555353355
+   },
+   "n_components": 2,
+   "touches_grid_edge": false,
+   "newton_converged": true
+  },
+  {
+   "dataset": 72,
+   "mu_hat": [
+    1.4770193879111315,
+    -0.02489252485540747
+   ],
+   "areas": {
+    "enclosing_box": 2.521736225076405,
+    "enclosing_ellipse": 3.21094755428768,
+    "likelihood_ratio_region": 0.7261312290563066,
+    "mahalanobis_ybar_S": 0.5200069027010342,
+    "sign_invariant_wald_ellipse": 3.2678713455932242,
+    "wald_box": 0.3849848906271091,
+    "wald_ellipse_one_mode": 0.36044968096745544
+   },
+   "ratios": {
+    "enclosing_box": 3.47283813747234,
+    "enclosing_ellipse": 4.421993471428968,
+    "mahalanobis_ybar_S": 0.7161335057532847,
+    "sign_invariant_wald_ellipse": 4.500386727396657,
+    "wald_box": 0.5301863839783375,
+    "wald_ellipse_one_mode": 0.4963974369149533
+   },
+   "n_components": 2,
+   "touches_grid_edge": false,
+   "newton_converged": true
+  },
+  {
+   "dataset": 73,
+   "mu_hat": [
+    1.632610658149785,
+    -0.15663348782500386
+   ],
+   "areas": {
+    "enclosing_box": 3.845999941038316,
+    "enclosing_ellipse": 3.5655400019996346,
+    "likelihood_ratio_region": 0.706005640667828,
+    "mahalanobis_ybar_S": 0.6711402427211358,
+    "sign_invariant_wald_ellipse": 3.5902045278021606,
+    "wald_box": 0.37391277421498914,
+    "wald_ellipse_one_mode": 0.3502293336992671
+   },
+   "ratios": {
+    "enclosing_box": 5.447548460661435,
+    "enclosing_ellipse": 5.0502995962283,
+    "mahalanobis_ybar_S": 0.9506159782042078,
+    "sign_invariant_wald_ellipse": 5.085234906064063,
+    "wald_box": 0.5296172617846168,
+    "wald_ellipse_one_mode": 0.4960715800626984
+   },
+   "n_components": 2,
+   "touches_grid_edge": false,
+   "newton_converged": true
+  },
+  {
+   "dataset": 74,
+   "mu_hat": [
+    1.7273984329980163,
+    0.06792276875626592
+   ],
+   "areas": {
+    "enclosing_box": 3.186685665431748,
+    "enclosing_ellipse": 3.6047301837837984,
+    "likelihood_ratio_region": 0.6754147463173406,
+    "mahalanobis_ybar_S": 0.6596648235915249,
+    "sign_invariant_wald_ellipse": 3.6520765933252983,
+    "wald_box": 0.3592566856497545,
+    "wald_ellipse_one_mode": 0.3364816620353317
+   },
+   "ratios": {
+    "enclosing_box": 4.718116805721174,
+    "enclosing_ellipse": 5.337061714210978,
+    "mahalanobis_ybar_S": 0.9766811091826301,
+    "sign_invariant_wald_ellipse": 5.407161471137598,
+    "wald_box": 0.5319053035317641,
+    "wald_ellipse_one_mode": 0.4981852467242954
+   },
+   "n_components": 2,
+   "touches_grid_edge": false,
+   "newton_converged": true
+  },
+  {
+   "dataset": 75,
+   "mu_hat": [
+    1.7878288829896225,
+    -0.1028865785511416
+   ],
+   "areas": {
+    "enclosing_box": 3.4491233380175115,
+    "enclosing_ellipse": 3.6382283060172744,
+    "likelihood_ratio_region": 0.6625343697487143,
+    "mahalanobis_ybar_S": 0.5733607492545169,
+    "sign_invariant_wald_ellipse": 3.7087697904673265,
+    "wald_box": 0.351810335936322,
+    "wald_ellipse_one_mode": 0.3295017341234783
+   },
+   "ratios": {
+    "enclosing_box": 5.205953827460594,
+    "enclosing_ellipse": 5.4913804809812055,
+    "mahalanobis_ybar_S": 0.8654052913088582,
+    "sign_invariant_wald_ellipse": 5.597852669702233,
+    "wald_box": 0.5310069213009379,
+    "wald_ellipse_one_mode": 0.49733530691917394
+   },
+   "n_components": 2,
+   "touches_grid_edge": false,
+   "newton_converged": true
+  },
+  {
+   "dataset": 76,
+   "mu_hat": [
+    1.5336445493798105,
+    0.08508196562528438
+   ],
+   "areas": {
+    "enclosing_box": 3.053051758532247,
+    "enclosing_ellipse": 3.30639097211885,
+    "likelihood_ratio_region": 0.7180809937009152,
+    "mahalanobis_ybar_S": 0.6610199709164924,
+    "sign_invariant_wald_ellipse": 3.3877885645080754,
+    "wald_box": 0.379857380139655,
+    "wald_ellipse_one_mode": 0.35579487254821945
+   },
+   "ratios": {
+    "enclosing_box": 4.251681614349844,
+    "enclosing_ellipse": 4.604481947193801,
+    "mahalanobis_ybar_S": 0.9205367872357461,
+    "sign_invariant_wald_ellipse": 4.717836280623114,
+    "wald_box": 0.5289896035012838,
+    "wald_ellipse_one_mode": 0.49548014175182314
+   },
+   "n_components": 2,
+   "touches_grid_edge": false,
+   "newton_converged": true
+  },
+  {
+   "dataset": 77,
+   "mu_hat": [
+    1.3570240115618024,
+    0.3684581184742282
+   ],
+   "areas": {
+    "enclosing_box": 4.772582030443884,
+    "enclosing_ellipse": 3.1907238279434513,
+    "likelihood_ratio_region": 0.7679924529043419,
+    "mahalanobis_ybar_S": 0.5306098357650716,
+    "sign_invariant_wald_ellipse": 3.261210363286027,
+    "wald_box": 0.4045301656901027,
+    "wald_ellipse_one_mode": 0.37860533605420577
+   },
+   "ratios": {
+    "enclosing_box": 6.214360587002197,
+    "enclosing_ellipse": 4.154629144957073,
+    "mahalanobis_ybar_S": 0.6909050131397089,
+    "sign_invariant_wald_ellipse": 4.2464093897706965,
+    "wald_box": 0.5267371627940846,
+    "wald_ellipse_one_mode": 0.4929805424811425
+   },
+   "n_components": 2,
+   "touches_grid_edge": false,
+   "newton_converged": true
+  },
+  {
+   "dataset": 78,
+   "mu_hat": [
+    1.5026416166979502,
+    0.0042934404673098765
+   ],
+   "areas": {
+    "enclosing_box": 2.4042027888876882,
+    "enclosing_ellipse": 3.1964086867407477,
+    "likelihood_ratio_region": 0.7052006171322889,
+    "mahalanobis_ybar_S": 0.557090282719568,
+    "sign_invariant_wald_ellipse": 3.2455466898572594,
+    "wald_box": 0.37596971566292575,
+    "wald_ellipse_one_mode": 0.35214483970213784
+   },
+   "ratios": {
+    "enclosing_box": 3.409246575342521,
+    "enclosing_ellipse": 4.532623212581693,
+    "mahalanobis_ybar_S": 0.789974184913487,
+    "sign_invariant_wald_ellipse": 4.60230267956278,
+    "wald_box": 0.5331386651245619,
+    "wald_ellipse_one_mode": 0.49935412866503326
+   },
+   "n_components": 2,
+   "touches_grid_edge": false,
+   "newton_converged": true
+  },
+  {
+   "dataset": 79,
+   "mu_hat": [
+    1.6375282727164477,
+    0.26155663734326356
+   ],
+   "areas": {
+    "enclosing_box": 4.630897888188992,
+    "enclosing_ellipse": 3.5269807360853025,
+    "likelihood_ratio_region": 0.6915152170281235,
+    "mahalanobis_ybar_S": 0.5542456964886212,
+    "sign_invariant_wald_ellipse": 3.579949607872238,
+    "wald_box": 0.36746474088444653,
+    "wald_ellipse_one_mode": 0.3441533104012264
+   },
+   "ratios": {
+    "enclosing_box": 6.696740395809187,
+    "enclosing_ellipse": 5.100366050139808,
+    "mahalanobis_ybar_S": 0.8014945771845255,
+    "sign_invariant_wald_ellipse": 5.176964323731785,
+    "wald_box": 0.5313906792444482,
+    "wald_ellipse_one_mode": 0.49768002485942386
+   },
+   "n_components": 2,
+   "touches_grid_edge": false,
+   "newton_converged": true
+  },
+  {
+   "dataset": 80,
+   "mu_hat": [
+    1.5696295333378676,
+    -0.1502065314374583
+   ],
+   "areas": {
+    "enclosing_box": 3.5755120330971595,
+    "enclosing_ellipse": 3.245712968551442,
+    "likelihood_ratio_region": 0.6754147463173406,
+    "mahalanobis_ybar_S": 0.4701206042390352,
+    "sign_invariant_wald_ellipse": 3.2844074009388584,
+    "wald_box": 0.3592819678479959,
+    "wald_ellipse_one_mode": 0.3365048273192855
+   },
+   "ratios": {
+    "enclosing_box": 5.29380214541129,
+    "enclosing_ellipse": 4.805510963816681,
+    "mahalanobis_ybar_S": 0.6960472906496938,
+    "sign_invariant_wald_ellipse": 4.862800847696764,
+    "wald_box": 0.5319427356405229,
+    "wald_ellipse_one_mode": 0.4982195445895406
+   },
+   "n_components": 2,
+   "touches_grid_edge": false,
+   "newton_converged": true
+  },
+  {
+   "dataset": 81,
+   "mu_hat": [
+    1.4316244713763138,
+    -0.1371456726756187
+   ],
+   "areas": {
+    "enclosing_box": 3.3106592899047773,
+    "enclosing_ellipse": 3.0839063171194234,
+    "likelihood_ratio_region": 0.717275970165376,
+    "mahalanobis_ybar_S": 0.44858395497719195,
+    "sign_invariant_wald_ellipse": 3.126130757104169,
+    "wald_box": 0.3787970193754046,
+    "wald_ellipse_one_mode": 0.3546568554127526
+   },
+   "ratios": {
+    "enclosing_box": 4.615600448933857,
+    "enclosing_ellipse": 4.299469723499024,
+    "mahalanobis_ybar_S": 0.6253993910792326,
+    "sign_invariant_wald_ellipse": 4.358337497885792,
+    "wald_box": 0.5281049904516789,
+    "wald_ellipse_one_mode": 0.49444965419792675
+   },
+   "n_components": 2,
+   "touches_grid_edge": false,
+   "newton_converged": true
+  },
+  {
+   "dataset": 82,
+   "mu_hat": [
+    1.550191431724003,
+    0.15344346344700047
+   ],
+   "areas": {
+    "enclosing_box": 3.6882153280726415,
+    "enclosing_ellipse": 3.4290136096987127,
+    "likelihood_ratio_region": 0.7301563467340023,
+    "mahalanobis_ybar_S": 0.589070307859372,
+    "sign_invariant_wald_ellipse": 3.5036908727034044,
+    "wald_box": 0.3875421241820696,
+    "wald_ellipse_one_mode": 0.3629954845342922
+   },
+   "ratios": {
+    "enclosing_box": 5.051267916207359,
+    "enclosing_ellipse": 4.69627309964055,
+    "mahalanobis_ybar_S": 0.8067728377549414,
+    "sign_invariant_wald_ellipse": 4.7985488154358364,
+    "wald_box": 0.5307659461094189,
+    "wald_ellipse_one_mode": 0.49714761250515066
+   },
+   "n_components": 2,
+   "touches_grid_edge": false,
+   "newton_converged": true
+  },
+  {
+   "dataset": 83,
+   "mu_hat": [
+    1.7030820881617275,
+    -0.10344429573185134
+   ],
+   "areas": {
+    "enclosing_box": 3.47890920883246,
+    "enclosing_ellipse": 3.567437975246142,
+    "likelihood_ratio_region": 0.6705846051041057,
+    "mahalanobis_ybar_S": 0.5877948155076492,
+    "sign_invariant_wald_ellipse": 3.590959958625043,
+    "wald_box": 0.3582646277009937,
+    "wald_ellipse_one_mode": 0.33550352130797073
+   },
+   "ratios": {
+    "enclosing_box": 5.1878751500601075,
+    "enclosing_ellipse": 5.319892446222071,
+    "mahalanobis_ybar_S": 0.876540873491118,
+    "sign_invariant_wald_ellipse": 5.354969277989256,
+    "wald_box": 0.5342571615484291,
+    "wald_ellipse_one_mode": 0.500314977042882
+   },
+   "n_components": 2,
+   "touches_grid_edge": false,
+   "newton_converged": true
+  },
+  {
+   "dataset": 84,
+   "mu_hat": [
+    1.4440842848926614,
+    -0.009789237292725588
+   ],
+   "areas": {
+    "enclosing_box": 2.351071235542104,
+    "enclosing_ellipse": 3.0750506472871693,
+    "likelihood_ratio_region": 0.7164709466298369,
+    "mahalanobis_ybar_S": 0.4809332273959728,
+    "sign_invariant_wald_ellipse": 3.1218130512301268,
+    "wald_box": 0.3787483360226157,
+    "wald_ellipse_one_mode": 0.35462722550824877
+   },
+   "ratios": {
+    "enclosing_box": 3.2814606741573566,
+    "enclosing_ellipse": 4.291940464231954,
+    "mahalanobis_ybar_S": 0.6712529372728994,
+    "sign_invariant_wald_ellipse": 4.3572081546566945,
+    "wald_box": 0.5286304180290722,
+    "wald_ellipse_one_mode": 0.49496386026029066
+   },
+   "n_components": 2,
+   "touches_grid_edge": false,
+   "newton_converged": true
+  },
+  {
+   "dataset": 85,
+   "mu_hat": [
+    1.4642648334244566,
+    -0.08646251871783255
+   ],
+   "areas": {
+    "enclosing_box": 2.954033863660931,
+    "enclosing_ellipse": 3.10602289941365,
+    "likelihood_ratio_region": 0.7068106642033671,
+    "mahalanobis_ybar_S": 0.5223948097599529,
+    "sign_invariant_wald_ellipse": 3.1325227465123064,
+    "wald_box": 0.37460511747924025,
+    "wald_ellipse_one_mode": 0.35087848252349807
+   },
+   "ratios": {
+    "enclosing_box": 4.1793849658315025,
+    "enclosing_ellipse": 4.394419972305299,
+    "mahalanobis_ybar_S": 0.7390873344401703,
+    "sign_invariant_wald_ellipse": 4.431912116157604,
+    "wald_box": 0.5299935844933106,
+    "wald_ellipse_one_mode": 0.4964249979433552
+   },
+   "n_components": 2,
+   "touches_grid_edge": false,
+   "newton_converged": true
+  },
+  {
+   "dataset": 86,
+   "mu_hat": [
+    1.5470807780674751,
+    0.17085117502312047
+   ],
+   "areas": {
+    "enclosing_box": 3.648769174831222,
+    "enclosing_ellipse": 3.2469768098377854,
+    "likelihood_ratio_region": 0.683464981672732,
+    "mahalanobis_ybar_S": 0.5470778400207222,
+    "sign_invariant_wald_ellipse": 3.2891724522341597,
+    "wald_box": 0.3637744400217921,
+    "wald_ellipse_one_mode": 0.34073264271350145
+   },
+   "ratios": {
+    "enclosing_box": 5.33863368669031,
+    "enclosing_ellipse": 4.750758117688839,
+    "mahalanobis_ybar_S": 0.800447506003582,
+    "sign_invariant_wald_ellipse": 4.812495944099643,
+    "wald_box": 0.5322502977862597,
+    "wald_ellipse_one_mode": 0.49853708946372427
+   },
+   "n_components": 2,
+   "touches_grid_edge": false,
+   "newton_converged": true
+  },
+  {
+   "dataset": 87,
+   "mu_hat": [
+    1.276094578884792,
+    -0.23770733433170774
+   ],
+   "areas": {
+    "enclosing_box": 3.953068071265024,
+    "enclosing_ellipse": 3.1211945936857552,
+    "likelihood_ratio_region": 0.8460797358516388,
+    "mahalanobis_ybar_S": 0.5025079081570677,
+    "sign_invariant_wald_ellipse": 3.216404063456296,
+    "wald_box": 0.4449631719932723,
+    "wald_ellipse_one_mode": 0.4152477403249537
+   },
+   "ratios": {
+    "enclosing_box": 4.672216936251266,
+    "enclosing_ellipse": 3.6890076211836624,
+    "mahalanobis_ybar_S": 0.5939250012308334,
+    "sign_invariant_wald_ellipse": 3.801537759580968,
+    "wald_box": 0.5259116288199309,
+    "wald_ellipse_one_mode": 0.49079031529691186
+   },
+   "n_components": 2,
+   "touches_grid_edge": false,
+   "newton_converged": true
+  },
+  {
+   "dataset": 88,
+   "mu_hat": [
+    1.472929697475689,
+    0.1209334064092967
+   ],
+   "areas": {
+    "enclosing_box": 3.2422322893839497,
+    "enclosing_ellipse": 3.1780815893967183,
+    "likelihood_ratio_region": 0.7124458289521411,
+    "mahalanobis_ybar_S": 0.5158757275646682,
+    "sign_invariant_wald_ellipse": 3.2239763877996044,
+    "wald_box": 0.3790979731838476,
+    "wald_ellipse_one_mode": 0.3550810455225478
+   },
+   "ratios": {
+    "enclosing_box": 4.550847457627193,
+    "enclosing_ellipse": 4.460804541548109,
+    "mahalanobis_ybar_S": 0.7240911611812135,
+    "sign_invariant_wald_ellipse": 4.5252231914128815,
+    "wald_box": 0.532107786695055,
+    "wald_ellipse_one_mode": 0.49839725505137394
+   },
+   "n_components": 2,
+   "touches_grid_edge": false,
+   "newton_converged": true
+  },
+  {
+   "dataset": 89,
+   "mu_hat": [
+    1.368743814654769,
+    0.018126795379764585
+   ],
+   "areas": {
+    "enclosing_box": 2.380857106357053,
+    "enclosing_ellipse": 3.02448075943251,
+    "likelihood_ratio_region": 0.75108695865802,
+    "mahalanobis_ybar_S": 0.5333074835641302,
+    "sign_invariant_wald_ellipse": 3.09281616010771,
+    "wald_box": 0.3975135700159253,
+    "wald_ellipse_one_mode": 0.37233011438966146
+   },
+   "ratios": {
+    "enclosing_box": 3.16988210075032,
+    "enclosing_ellipse": 4.026805051756459,
+    "mahalanobis_ybar_S": 0.7100475882539617,
+    "sign_invariant_wald_ellipse": 4.117787061079716,
+    "wald_box": 0.5292510613234047,
+    "wald_ellipse_one_mode": 0.49572171384111113
+   },
+   "n_components": 2,
+   "touches_grid_edge": false,
+   "newton_converged": true
+  },
+  {
+   "dataset": 90,
+   "mu_hat": [
+    1.513273053274686,
+    0.24928896363028683
+   ],
+   "areas": {
+    "enclosing_box": 4.198600249604467,
+    "enclosing_ellipse": 3.211574719407516,
+    "likelihood_ratio_region": 0.6987604288479757,
+    "mahalanobis_ybar_S": 0.5705790289933435,
+    "sign_invariant_wald_ellipse": 3.279022940451292,
+    "wald_box": 0.37023163083266414,
+    "wald_ellipse_one_mode": 0.34667518604557307
+   },
+   "ratios": {
+    "enclosing_box": 6.00864055299549,
+    "enclosing_ellipse": 4.596102736816877,
+    "mahalanobis_ybar_S": 0.8165588740250204,
+    "sign_invariant_wald_ellipse": 4.6926282672550785,
+    "wald_box": 0.5298405799009731,
+    "wald_ellipse_one_mode": 0.4961288185954169
+   },
+   "n_components": 2,
+   "touches_grid_edge": false,
+   "newton_converged": true
+  },
+  {
+   "dataset": 91,
+   "mu_hat": [
+    1.5762645987975785,
+    0.08235522585028594
+   ],
+   "areas": {
+    "enclosing_box": 3.119063688446458,
+    "enclosing_ellipse": 3.3494443181348816,
+    "likelihood_ratio_region": 0.7052006171322889,
+    "mahalanobis_ybar_S": 0.6214359635774549,
+    "sign_invariant_wald_ellipse": 3.4008881664404025,
+    "wald_box": 0.3722011537261432,
+    "wald_ellipse_one_mode": 0.3486268017123927
+   },
+   "ratios": {
+    "enclosing_box": 4.4229452054795235,
+    "enclosing_ellipse": 4.749633277060162,
+    "mahalanobis_ybar_S": 0.881218689377408,
+    "sign_invariant_wald_ellipse": 4.822582515979887,
+    "wald_box": 0.527794707894196,
+    "wald_ellipse_one_mode": 0.49436542345934115
+   },
+   "n_components": 2,
+   "touches_grid_edge": false,
+   "newton_converged": true
+  },
+  {
+   "dataset": 92,
+   "mu_hat": [
+    1.3829070940936312,
+    0.0821294748420263
+   ],
+   "areas": {
+    "enclosing_box": 2.8220100038325096,
+    "enclosing_ellipse": 3.0244859301387987,
+    "likelihood_ratio_region": 0.7406216526960111,
+    "mahalanobis_ybar_S": 0.4790256557144188,
+    "sign_invariant_wald_ellipse": 3.075679932360623,
+    "wald_box": 0.39241704629481794,
+    "wald_ellipse_one_mode": 0.3675587982934696
+   },
+   "ratios": {
+    "enclosing_box": 3.810326086956583,
+    "enclosing_ellipse": 4.083712539498493,
+    "mahalanobis_ybar_S": 0.6467886186836012,
+    "sign_invariant_wald_ellipse": 4.152835555326437,
+    "wald_box": 0.5298481955885861,
+    "wald_ellipse_one_mode": 0.49628416473577563
+   },
+   "n_components": 2,
+   "touches_grid_edge": false,
+   "newton_converged": true
+  },
+  {
+   "dataset": 93,
+   "mu_hat": [
+    1.7817994702553557,
+    -0.11325226553801103
+   ],
+   "areas": {
+    "enclosing_box": 3.6173732569451933,
+    "enclosing_ellipse": 3.6470806499033572,
+    "likelihood_ratio_region": 0.6625343697487143,
+    "mahalanobis_ybar_S": 0.6425245155370688,
+    "sign_invariant_wald_ellipse": 3.709093389049998,
+    "wald_box": 0.35260495570606815,
+    "wald_ellipse_one_mode": 0.33023913463439075
+   },
+   "ratios": {
+    "enclosing_box": 5.459902794653791,
+    "enclosing_ellipse": 5.504741816317575,
+    "mahalanobis_ybar_S": 0.9697980133178075,
+    "sign_invariant_wald_ellipse": 5.598341095054105,
+    "wald_box": 0.532206285146843,
+    "wald_ellipse_one_mode": 0.49844830655297734
+   },
+   "n_components": 2,
+   "touches_grid_edge": false,
+   "newton_converged": true
+  },
+  {
+   "dataset": 94,
+   "mu_hat": [
+    1.4135988078546646,
+    0.22331642741148672
+   ],
+   "areas": {
+    "enclosing_box": 3.9691685419758063,
+    "enclosing_ellipse": 3.224219228889636,
+    "likelihood_ratio_region": 0.7575271469423331,
+    "mahalanobis_ybar_S": 0.5870041529351593,
+    "sign_invariant_wald_ellipse": 3.2654070667442907,
+    "wald_box": 0.3983384980866318,
+    "wald_ellipse_one_mode": 0.3728221024189281
+   },
+   "ratios": {
+    "enclosing_box": 5.239638682253007,
+    "enclosing_ellipse": 4.256242488343563,
+    "mahalanobis_ybar_S": 0.7748952038280486,
+    "sign_invariant_wald_ellipse": 4.310613923111155,
+    "wald_box": 0.5258405585786292,
+    "wald_ellipse_one_mode": 0.49215675494109945
+   },
+   "n_components": 2,
+   "touches_grid_edge": false,
+   "newton_converged": true
+  },
+  {
+   "dataset": 95,
+   "mu_hat": [
+    1.5710273341095315,
+    -0.27056388612369403
+   ],
+   "areas": {
+    "enclosing_box": 4.6405581706154635,
+    "enclosing_ellipse": 3.4707256833386206,
+    "likelihood_ratio_region": 0.7132508524876803,
+    "mahalanobis_ybar_S": 0.6149390415478546,
+    "sign_invariant_wald_ellipse": 3.5262190558150417,
+    "wald_box": 0.38155978499064586,
+    "wald_ellipse_one_mode": 0.3570148034251572
+   },
+   "ratios": {
+    "enclosing_box": 6.506207674943674,
+    "enclosing_ellipse": 4.866065944728148,
+    "mahalanobis_ybar_S": 0.8621637666510552,
+    "sign_invariant_wald_ellipse": 4.943869388331294,
+    "wald_box": 0.5349587507113935,
+    "wald_ellipse_one_mode": 0.5005459189848269
+   },
+   "n_components": 2,
+   "touches_grid_edge": false,
+   "newton_converged": true
+  },
+  {
+   "dataset": 96,
+   "mu_hat": [
+    1.5034815604312917,
+    0.19312435964540142
+   ],
+   "areas": {
+    "enclosing_box": 3.7155861282809735,
+    "enclosing_ellipse": 3.143314451163432,
+    "likelihood_ratio_region": 0.6939302876347408,
+    "mahalanobis_ybar_S": 0.4905685154077269,
+    "sign_invariant_wald_ellipse": 3.2340915998308857,
+    "wald_box": 0.36934864341174156,
+    "wald_ellipse_one_mode": 0.34580892866938157
+   },
+   "ratios": {
+    "enclosing_box": 5.354408352668302,
+    "enclosing_ellipse": 4.529726554921546,
+    "mahalanobis_ybar_S": 0.7069420720629274,
+    "sign_invariant_wald_ellipse": 4.660542503274034,
+    "wald_box": 0.5322561213903276,
+    "wald_ellipse_one_mode": 0.4983338165683331
+   },
+   "n_components": 2,
+   "touches_grid_edge": false,
+   "newton_converged": true
+  },
+  {
+   "dataset": 97,
+   "mu_hat": [
+    1.4691265469161086,
+    0.024884388375013132
+   ],
+   "areas": {
+    "enclosing_box": 2.521736225076405,
+    "enclosing_ellipse": 3.0984385172374367,
+    "likelihood_ratio_region": 0.7011754994545931,
+    "mahalanobis_ybar_S": 0.542444663742517,
+    "sign_invariant_wald_ellipse": 3.12573192789643,
+    "wald_box": 0.3700086959815752,
+    "wald_ellipse_one_mode": 0.3465725739834534
+   },
+   "ratios": {
+    "enclosing_box": 3.596440872560334,
+    "enclosing_ellipse": 4.418920112935415,
+    "mahalanobis_ybar_S": 0.7736218167412519,
+    "sign_invariant_wald_ellipse": 4.457845333055375,
+    "wald_box": 0.5276976966100286,
+    "wald_ellipse_one_mode": 0.49427365082355795
+   },
+   "n_components": 2,
+   "touches_grid_edge": false,
+   "newton_converged": true
+  },
+  {
+   "dataset": 98,
+   "mu_hat": [
+    1.4460584262066511,
+    -0.25355053109522896
+   ],
+   "areas": {
+    "enclosing_box": 4.2034303908177,
+    "enclosing_ellipse": 3.2570835056368086,
+    "likelihood_ratio_region": 0.7446467703737069,
+    "mahalanobis_ybar_S": 0.4875831969968371,
+    "sign_invariant_wald_ellipse": 3.340348061035766,
+    "wald_box": 0.3956248326664009,
+    "wald_ellipse_one_mode": 0.3699294239188239
+   },
+   "ratios": {
+    "enclosing_box": 5.644864864864955,
+    "enclosing_ellipse": 4.373998028625325,
+    "mahalanobis_ybar_S": 0.6547845453652336,
+    "sign_invariant_wald_ellipse": 4.485815548974161,
+    "wald_box": 0.5312919472783767,
+    "wald_ellipse_one_mode": 0.4967851048802265
+   },
+   "n_components": 2,
+   "touches_grid_edge": false,
+   "newton_converged": true
+  },
+  {
+   "dataset": 99,
+   "mu_hat": [
+    1.6320011242840002,
+    0.1647718877369113
+   ],
+   "areas": {
+    "enclosing_box": 3.806553787796897,
+    "enclosing_ellipse": 3.480208127173541,
+    "likelihood_ratio_region": 0.6915152170281235,
+    "mahalanobis_ybar_S": 0.6684752192274039,
+    "sign_invariant_wald_ellipse": 3.520602318210341,
+    "wald_box": 0.36664421188753926,
+    "wald_ellipse_one_mode": 0.34337811789667283
+   },
+   "ratios": {
+    "enclosing_box": 5.504656577415688,
+    "enclosing_ellipse": 5.032728190899671,
+    "mahalanobis_ybar_S": 0.9666818643561642,
+    "sign_invariant_wald_ellipse": 5.091142221483697,
+    "wald_box": 0.530204112446347,
+    "wald_ellipse_one_mode": 0.49655901915273093
+   },
+   "n_components": 2,
+   "touches_grid_edge": false,
+   "newton_converged": true
+  }
+ ],
+ "coverage": {
+  "wilks_grid_max": {
+   "at_mu_star": 0.95,
+   "at_minus_mu_star": 0.95,
+   "min_over_orbit": 0.95,
+   "se_min_over_orbit": 0.006291528696058961
+  },
+  "wilks_refined": {
+   "at_mu_star": 0.95,
+   "at_minus_mu_star": 0.95,
+   "min_over_orbit": 0.95,
+   "se_min_over_orbit": 0.006291528696058961
+  },
+  "mahalanobis_ybar_S": {
+   "at_mu_star": 0.0008333333333333334,
+   "at_minus_mu_star": 0.0,
+   "min_over_orbit": 0.0,
+   "se_min_over_orbit": 2.886751345948129e-08
+  },
+  "wald_box_fair_tiebreak": {
+   "at_mu_star": 0.475,
+   "at_minus_mu_star": 0.475,
+   "min_over_orbit": 0.475,
+   "se_min_over_orbit": 0.014415703243338494
+  },
+  "wald_box_sign_convention": {
+   "at_mu_star": 0.95,
+   "at_minus_mu_star": 0.0,
+   "min_over_orbit": 0.0,
+   "se_min_over_orbit": 2.886751345948129e-08
+  },
+  "sign_invariant_wald_ellipse": {
+   "at_mu_star": 0.99,
+   "at_minus_mu_star": 0.99,
+   "min_over_orbit": 0.99,
+   "se_min_over_orbit": 0.0028722813232690157
+  }
+ },
+ "coverage_datasets": 1200
+}

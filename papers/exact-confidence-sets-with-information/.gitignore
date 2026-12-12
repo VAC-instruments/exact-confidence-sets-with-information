@@ -1,0 +1,14 @@
+# The notebooks, their stored inputs in results/, their outputs (figures/, tables/,
+# results/numbers_*.json) and their record (notebooks/OUTPUTS.json) all ship: a reader
+# needs every one of them to rerun the notebooks and check the paper against them.
+# Model and array blobs elsewhere do not ship; no notebook reads one. Small stored arrays under results/ do ship.
+*.pt
+*.npz
+!results/**/*.npz
+*.h5
+*.parquet
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+.venv/
+.ipynb_checkpoints/

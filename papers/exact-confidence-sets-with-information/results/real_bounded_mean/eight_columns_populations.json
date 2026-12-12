@@ -1,0 +1,147 @@
+{
+ "alpha": 0.05,
+ "paths_per_configuration": {
+  "25": 2000,
+  "100": 2000,
+  "300": 2000,
+  "1000": 500
+ },
+ "columns": {
+  "bc_mean_area": {
+   "label": "breast-cancer Wisconsin mean nucleus area",
+   "N": 569,
+   "m0": 0.2169200864011391,
+   "v0": 0.02224365109522565,
+   "sd": 0.14914305580624815,
+   "skewness": 1.6413905092044114,
+   "raw_range": [
+    143.5,
+    2501.0
+   ],
+   "distinct_values": 539,
+   "q_rare_0.999": 0.9995181336161187,
+   "float64_sha256": "9b7f743a86b416522198e0c050a0aab750138687f10b13c3121293ea4b685761"
+  },
+  "ca_aveoccup": {
+   "label": "California housing AveOccup (residents per household)",
+   "N": 20640,
+   "m0": 0.0019139457156597528,
+   "v0": 6.985353102319506e-05,
+   "sd": 0.00835784248614408,
+   "skewness": 97.63246492211681,
+   "raw_range": [
+    0.6923076923076923,
+    1243.3333333333333
+   ],
+   "distinct_values": 18841,
+   "q_rare_0.999": 0.010411804799063503,
+   "float64_sha256": "fa1df33ffb8d3394a7d4784e1c8359164f828bed800a52c0f84cae41a101f5c6"
+  },
+  "ca_houseage": {
+   "label": "California housing HouseAge (median house age per block group, years)",
+   "N": 20640,
+   "m0": 0.5419507143942848,
+   "v0": 0.06089526573254848,
+   "sd": 0.24676966128871775,
+   "skewness": 0.06032625301661177,
+   "raw_range": [
+    1.0,
+    52.0
+   ],
+   "distinct_values": 52,
+   "q_rare_0.999": 1.0,
+   "float64_sha256": "3a4ad10e31453f27b3302a237a9144556277f84955c1e1408d23a50a64e7e439"
+  },
+  "ca_medinc": {
+   "label": "California housing MedInc (median income per block group, $10k)",
+   "N": 20640,
+   "m0": 0.23246375932104224,
+   "v0": 0.017165508342746424,
+   "sd": 0.13101720628507701,
+   "skewness": 1.6465370299000803,
+   "raw_range": [
+    0.4999,
+    15.0001
+   ],
+   "distinct_values": 12928,
+   "q_rare_0.999": 1.0,
+   "float64_sha256": "55f8589db5c12959dd810e322a0204c97f6b12fec123cf5f11f05c7e429205aa"
+  },
+  "ca_population": {
+   "label": "California housing Population (residents per block group)",
+   "N": 20640,
+   "m0": 0.03986873915149097,
+   "v0": 0.0010073977590834328,
+   "sd": 0.031739529912767024,
+   "skewness": 4.935499508858523,
+   "raw_range": [
+    3.0,
+    35682.0
+   ],
+   "distinct_values": 3888,
+   "q_rare_0.999": 0.2906382185599399,
+   "float64_sha256": "5877722846950d30fe087cf87349256ff59f10251b435592e72f0db43c40c0bb"
+  },
+  "covtype_pool1": {
+   "label": "covtype: elevation above the corpus median (2996 m), cover type 1 (Spruce/Fir)",
+   "N": 211840,
+   "m0": 0.8106873111782478,
+   "v0": 0.15347339467283067,
+   "sd": 0.3917568055220364,
+   "skewness": -1.5861233642858648,
+   "raw_range": [
+    0.0,
+    1.0
+   ],
+   "distinct_values": 2,
+   "q_rare_0.999": 1.0,
+   "float64_sha256": "9eba66b2c0a92d623674bc7ea1ee1f44be0c2487a27d6a598214d0d99f582ff8"
+  },
+  "diabetes_target": {
+   "label": "diabetes progression one year after baseline (Efron et al. 2004)",
+   "N": 442,
+   "m0": 0.39605446779718356,
+   "v0": 0.05754879025737699,
+   "sd": 0.2398932893129297,
+   "skewness": 0.4390663993247732,
+   "raw_range": [
+    25.0,
+    346.0
+   ],
+   "distinct_values": 214,
+   "q_rare_0.999": 0.9931308411214957,
+   "float64_sha256": "4911e8747aff95aa1cd523fea86dd91cfd1cd14c1a8ead274f1913b14fa853c4"
+  },
+  "wine_malic_acid": {
+   "label": "wine malic acid",
+   "N": 178,
+   "m0": 0.3154838566416486,
+   "v0": 0.048469905830591235,
+   "sd": 0.2201588195612232,
+   "skewness": 1.0308694978039965,
+   "raw_range": [
+    0.74,
+    5.8
+   ],
+   "distinct_values": 133,
+   "q_rare_0.999": 0.9947529644268777,
+   "float64_sha256": "6b4012cf02cec1fdca82da814a7b77b2a46eac44e9f738f68dd10668b1bcf278"
+  }
+ },
+ "member_labels": {
+  "markov": "mixture statistic at the Markov threshold log(1/alpha)",
+  "oracle_const": "mixture statistic at the true-law (1-alpha)-quantile at m0 (diagnostic ceiling)",
+  "twopt_oracle_det": "surrogate threshold at the true variance, lattice",
+  "twopt_oracle_int": "surrogate threshold at the true variance, interpolated",
+  "twopt_plugin_det": "surrogate threshold at the raw sample variance, lattice",
+  "twopt_plugin_int": "surrogate threshold at the raw sample variance, interpolated",
+  "twopt_reg_det": "surrogate threshold at the regularized variance, lattice",
+  "twopt_reg_int": "surrogate threshold at the regularized variance, interpolated (THE member)",
+  "floor": "two-point floor F(n, m) (lower bound on any law-free certified threshold)",
+  "cond": "certificate-conditional threshold at alpha - alpha_cert (lower bound)",
+  "lattice_exact": "exact lattice member: Bernoulli(m) quantile (binary column only)",
+  "ge_rand": "randomized Gaussian-efficient interval, per-path uniforms, by bisection",
+  "ge_grid_rand": "randomized Gaussian-efficient interval inverted on the cell grid (matched to the extremal bet)",
+  "extremal_rand": "extremal two-point bet (mean-and-variance rung), randomized inversion on the cell grid"
+ }
+}

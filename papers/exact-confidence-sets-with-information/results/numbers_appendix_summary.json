@@ -1,0 +1,243 @@
+{
+ "plug_in_cumulant_obstruction": {
+  "rare_jump_up_probability": {
+   "value": 0.02,
+   "at": [
+    "instances below; at $(p, \\lambda) = (",
+    "known range. centered bernoulli increments at $(p, \\lambda) = (",
+    "any evidence exists: at $(p, \\lambda, \\alpha) = ("
+   ]
+  },
+  "rare_jump_realized_inflation_and_deficit_moment_T500": {
+   "at": "stays below the deficit's own moment, at",
+   "log_mean_capital": 519.6431902743128,
+   "log_mean_exp_deficit": 625.3552222602526
+  },
+  "symmetric_law_settings": {
+   "at": "on a centered bernoulli at $(p, \\lambda) = (",
+   "p": 0.5,
+   "lambda": 0.5
+  },
+  "symmetric_law_horizon_times_var_xi_T2000": {
+   "value": 0.051639983534967904,
+   "at": "where $t\\var_p(\\xi_\\lambda)$ is $"
+  },
+  "symmetric_law_log_mean_capital_against_mixture_surcharge": {
+   "at": "$\\log\\e_p[m_t]$ is $",
+   "log_mean_capital_T500": 1.8125252080703862,
+   "half_log_T500": 3.1073040492110957,
+   "log_mean_capital_T2000": 6.8656328740284875,
+   "half_log_T2000": 3.800451229771041
+  },
+  "rare_jump_var_xi": {
+   "value": 20.494349583787926,
+   "at": "give $\\var_p(\\xi_\\lambda) = "
+  },
+  "rare_jump_gaussian_order_surcharge_T500": {
+   "value": 10249.86396023736,
+   "at": "surcharge} reads $"
+  },
+  "rare_jump_cgf": {
+   "value": 1.2732757814698636,
+   "at": [
+    "deficit is at most $\\psi(\\lambda) = ",
+    "the exact compensator holds $\\psi(\\lambda) = "
+   ]
+  },
+  "rare_jump_deficit_ceiling_T500": {
+   "value": 635.3646149534619,
+   "at": "is at most $(t-1)\\psi(\\lambda) = "
+  },
+  "rare_jump_deficit_moment_T500": {
+   "value": 625.3552222602526,
+   "at": "= 635.4$ nats; it is $"
+  },
+  "rare_jump_cost_per_failure": {
+   "value": 0.1,
+   "at": "each failure costs only $\\lambda p = "
+  },
+  "rare_jump_first_success_exponent": {
+   "value": 4.9,
+   "at": "multiplies the capital by $e^{"
+  },
+  "level": {
+   "value": 0.05,
+   "at": [
+    "which clears the $\\alpha = ",
+    "\\alpha) = (0.02, 5, "
+   ]
+  },
+  "rare_jump_failure_probability": {
+   "value": 0.98,
+   "at": "with probability $1 - "
+  },
+  "rare_jump_success_within_20_rounds": {
+   "value": 0.33239202824490577,
+   "at": "^{20} \\approx "
+  },
+  "rare_jump_validity_floor_nats": {
+   "value": 1.7042677264460093,
+   "at": "it requires more than $"
+  },
+  "rare_jump_range_envelope_per_round": {
+   "value": 3.125,
+   "at": "the range envelope holds $\\lambda^2/8 = "
+  }
+ },
+ "member_guide_caption": {
+  "hedged_over_composition_in_domain": {
+   "at": [
+    "hedged-capital interval by construction and $",
+    "hedged-capital interval by construction, $"
+   ],
+   "low": 1.0255640577347964,
+   "high": 1.1779396740072585
+  }
+ },
+ "off_policy_value": {
+  "range_calibrated_ips_over_composition_dr_n1000": {
+   "at": "variance adaptation, reaching $",
+   "covtype": 2.75248697487155,
+   "digits": 2.2293210827259826
+  },
+  "range_over_variance_adaptive_on_dr": {
+   "at": "widens with the horizon, from $",
+   "covtype_n100": 3.689859592001728,
+   "digits_n100": 3.551980649034874,
+   "covtype_n1000": 6.684611224688052,
+   "digits_n1000": 5.414065486620243
+  },
+  "held_out_classifier_dr_over_ips_composition_n1000": {
+   "at": "under the composition at $n = 1000$ is $",
+   "covtype": 0.6851334488015596,
+   "digits": 0.45135325839885476
+  },
+  "cross_fit_dr_over_ips_composition_n1000": {
+   "at": "inverse-propensity width, against $",
+   "covtype": 0.878788110813107,
+   "digits": 0.880702302962822
+  },
+  "coverage_every_member_and_configuration": {
+   "at": "every member covers in every configuration, at $",
+   "low": 0.9575,
+   "high": 1.0
+  }
+ },
+ "off_policy_value_caption": {
+  "narrowest_pairing_width_n100": {
+   "value": 0.277335952114358,
+   "at": "the narrowest of the 10 pairings ($"
+  },
+  "narrowest_pairing_width_n1000": {
+   "value": 0.07281380767944613,
+   "at": "the composition is the narrowest ($"
+  },
+  "ips_over_dr_under_composition_n1000": {
+   "value": 1.1379307340363771,
+   "at": "ringed), $"
+  },
+  "composition_over_hedged_all_configurations": {
+   "at": "32 markers overlap at $",
+   "low": 0.9386731324507247,
+   "high": 0.9655014464487883
+  }
+ },
+ "sgd_iterates": {
+  "pointwise_band_anytime_miss_rate": {
+   "value": 0.4425,
+   "at": "is left anytime by $"
+  },
+  "fixed_tilt_envelope_over_pointwise_band": {
+   "value": 1.248873372158025,
+   "at": "\\sqrt{2\\log(1/\\alpha)}/z_{\\alpha/2} = "
+  },
+  "level": {
+   "value": 0.05,
+   "at": "= 1.249$ at $\\alpha="
+  }
+ },
+ "bandit_policies": {
+  "joint_ellipsoid_nominal_coverage": {
+   "value": 0.9500000000000003,
+   "at": "stays within three monte carlo standard errors of $"
+  },
+  "elimination_pull_ratio_every_configuration": {
+   "at": "empirical-bernstein sequences by $",
+   "low": 1.29,
+   "low_extremum": 1.2978924297027625,
+   "high": 1.84,
+   "high_extremum": 1.8325476262233713
+  },
+  "low_mean_arm": {
+   "value": 0.1,
+   "at": "cannot see that a bernoulli$("
+  },
+  "low_mean_arm_variance": {
+   "value": 0.09000000000000001,
+   "at": "bernoulli$(0.1)$ arm's variance is $"
+  },
+  "lilucb_over_mixture_pulls_low_mean": {
+   "value": 1.4409395459352787,
+   "at": "elimination under the mixture finishes $"
+  }
+ },
+ "experimental_detail": {
+  "heavy_tailed_substrate_moments": {
+   "at": "includes a real substrate of skewness $",
+   "skewness": 4.9354995088585225,
+   "kurtosis": 76.53500881922277
+  },
+  "two_tailed_markov_over_calibrated_gaussian": {
+   "value": 1.3858433384012676,
+   "at": "\\sqrt{2\\log(2/\\alpha)}/z_{\\alpha/2} = "
+  },
+  "width_over_calibrated_n40": {
+   "at": "real substrate at $n = 40$ it is $",
+   "markov_threshold": 1.6915424826595122,
+   "catoni": 1.5583323220731184
+  },
+  "state_of_the_art_over_calibrated_n40": {
+   "at": "intervals keep coverage there at $",
+   "low": 6.5518087887523375,
+   "high": 11.771426447513548
+  },
+  "second_column_skewness": {
+   "value": 97.63246492211685,
+   "at": "a second real column of skewness $"
+  },
+  "second_column_calibrated_coverage": {
+   "at": "the calibrated-threshold set covers between $",
+   "low": 0.95,
+   "high": 0.9545
+  },
+  "second_column_catoni_over_calibrated": {
+   "at": "interval at the population variance at $",
+   "low": 1.3761789013951702,
+   "high": 14.52666228192878
+  },
+  "protocol_type_one_ci_level": {
+   "value": 0.95,
+   "at": "the clopper--pearson $"
+  },
+  "protocol_type_one_ci_half_width": {
+   "at": "type-i rate of $0.05$ has half-width below $",
+   "value": 0.01,
+   "extremum": 0.009808727182450277
+  },
+  "domain_gap_mmd_rank_correlation_earlier_subsample": {
+   "value": 0.7832167832167832,
+   "at": "rank correlations with the kernel maximum-mean discrepancy, $"
+  }
+ },
+ "principal_findings_ab_testing": {
+  "detection_band_percent": {
+   "at": "most often where some member detects in between $",
+   "low": 10.0,
+   "high": 95.0
+  },
+  "mixture_comparison_detection_floor_percent": {
+   "value": 10.0,
+   "at": "approximation at every lift at which either detects in at least $"
+  }
+ }
+}

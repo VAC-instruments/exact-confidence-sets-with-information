@@ -1,0 +1,1086 @@
+{
+  "alpha": 0.05,
+  "receipts": {
+    "identity_seq_vs_gamma_max_abs": 1.8562928971732617e-13,
+    "identity_klform_vs_gamma_max_abs": 1.7763568394002505e-13,
+    "projection_identity_max_abs": 8.881784197001252e-16
+  },
+  "cells": {
+    "K3|n25|uniform": {
+      "q_exact_fixed": -0.14954929530067326,
+      "q_exact_anytime": 2.417286463113022,
+      "recovery_fixed_nats": 3.145281568854664,
+      "recovery_anytime_nats": 0.5784458104409689,
+      "solvency_gap_nats": 2.566835758413695,
+      "rho_mean": 3.2535887475114458,
+      "rho_sd": 0.002224040773836143,
+      "kt_envelope": 3.2188758248682006,
+      "r_types": 0.38047701398387823,
+      "r_wilks": 0.1198292909421596,
+      "eps_l1_weissman": 0.6188694041739046,
+      "coverage": {
+        "ville": 0.997,
+        "exact": 0.953,
+        "types": 0.9995,
+        "wilks": 0.937,
+        "weissman": 0.9985,
+        "bonf": 0.972
+      },
+      "proj_width_coord1_mean": {
+        "ville": 0.5832217394395618,
+        "exact": 0.4335408110749627,
+        "types": 0.6827460379347656,
+        "wilks": 0.4267158958301947,
+        "weissman": 0.6188694041739047,
+        "bonf": 0.44874074651801127
+      }
+    },
+    "K3|n25|zipf": {
+      "q_exact_fixed": -0.15780240203158521,
+      "q_exact_anytime": 2.3033724840423213,
+      "recovery_fixed_nats": 3.153534675585576,
+      "recovery_anytime_nats": 0.6923597895116695,
+      "solvency_gap_nats": 2.4611748860739064,
+      "rho_mean": 3.259631912532571,
+      "rho_sd": 0.020704623308216437,
+      "kt_envelope": 3.2188758248682006,
+      "r_types": 0.38047701398387823,
+      "r_wilks": 0.1198292909421596,
+      "eps_l1_weissman": 0.6188694041739046,
+      "coverage": {
+        "ville": 0.9995,
+        "exact": 0.9575,
+        "types": 1.0,
+        "wilks": 0.951,
+        "weissman": 0.999,
+        "bonf": 0.9755
+      },
+      "proj_width_coord1_mean": {
+        "ville": 0.6139874171507967,
+        "exact": 0.4579795414898237,
+        "types": 0.7154006777708523,
+        "wilks": 0.45098408427273057,
+        "weissman": 0.6188694041739047,
+        "bonf": 0.47192543913646734
+      }
+    },
+    "K3|n25|dominant": {
+      "q_exact_fixed": -1.2153961726292017,
+      "q_exact_anytime": 1.8971199858858814,
+      "recovery_fixed_nats": 4.211128446183192,
+      "recovery_anytime_nats": 1.0986122876681095,
+      "solvency_gap_nats": 3.112516158515083,
+      "rho_mean": 3.4689919098646613,
+      "rho_sd": 0.1970298067070745,
+      "kt_envelope": 3.2188758248682006,
+      "r_types": 0.38047701398387823,
+      "r_wilks": 0.1198292909421596,
+      "eps_l1_weissman": 0.6188694041739046,
+      "coverage": {
+        "ville": 0.9985,
+        "exact": 0.9495,
+        "types": 1.0,
+        "wilks": 0.9625,
+        "weissman": 1.0,
+        "bonf": 0.98
+      },
+      "proj_width_coord1_mean": {
+        "ville": 0.40941923455222196,
+        "exact": 0.23882663850498229,
+        "types": 0.49547372759665903,
+        "wilks": 0.27779423100693473,
+        "weissman": 0.6188694041739047,
+        "bonf": 0.309272362526194
+      }
+    },
+    "K3|n100|uniform": {
+      "q_exact_fixed": -1.6075947035553817,
+      "q_exact_anytime": 2.6468739012707445,
+      "recovery_fixed_nats": 4.603326977109372,
+      "recovery_anytime_nats": 0.34885837228324634,
+      "solvency_gap_nats": 4.254468604826126,
+      "rho_mean": 4.613569927784083,
+      "rho_sd": 7.803341395746686e-05,
+      "kt_envelope": 4.605170185988092,
+      "r_types": 0.1222597330723651,
+      "r_wilks": 0.0299573227355399,
+      "eps_l1_weissman": 0.3094347020869523,
+      "coverage": {
+        "ville": 1.0,
+        "exact": 0.95,
+        "types": 1.0,
+        "wilks": 0.9475,
+        "weissman": 0.9975,
+        "bonf": 0.975
+      },
+      "proj_width_coord1_mean": {
+        "ville": 0.35322398248188697,
+        "exact": 0.2267580351785328,
+        "types": 0.4384941052732111,
+        "wilks": 0.22638213160881657,
+        "weissman": 0.30943470208695234,
+        "bonf": 0.23065108380486293
+      }
+    },
+    "K3|n100|zipf": {
+      "q_exact_fixed": -1.6234251975308958,
+      "q_exact_anytime": 2.5451712030698763,
+      "recovery_fixed_nats": 4.619157471084886,
+      "recovery_anytime_nats": 0.45056107048411453,
+      "solvency_gap_nats": 4.168596400600772,
+      "rho_mean": 4.614496688683689,
+      "rho_sd": 0.0005181786470937002,
+      "kt_envelope": 4.605170185988092,
+      "r_types": 0.1222597330723651,
+      "r_wilks": 0.0299573227355399,
+      "eps_l1_weissman": 0.3094347020869523,
+      "coverage": {
+        "ville": 0.9995,
+        "exact": 0.9505,
+        "types": 1.0,
+        "wilks": 0.9505,
+        "weissman": 0.9985,
+        "bonf": 0.962
+      },
+      "proj_width_coord1_mean": {
+        "ville": 0.37233236306907125,
+        "exact": 0.23873205709468476,
+        "types": 0.46160531730059956,
+        "wilks": 0.23891268215912292,
+        "weissman": 0.30943470208695234,
+        "bonf": 0.24283586345095357
+      }
+    },
+    "K3|n100|dominant": {
+      "q_exact_fixed": -1.609914409520691,
+      "q_exact_anytime": 1.8971199858858814,
+      "recovery_fixed_nats": 4.605646683074681,
+      "recovery_anytime_nats": 1.0986122876681095,
+      "solvency_gap_nats": 3.5070343954065724,
+      "rho_mean": 4.633976635674496,
+      "rho_sd": 0.03360129674127616,
+      "kt_envelope": 4.605170185988092,
+      "r_types": 0.1222597330723651,
+      "r_wilks": 0.0299573227355399,
+      "eps_l1_weissman": 0.3094347020869523,
+      "coverage": {
+        "ville": 1.0,
+        "exact": 0.955,
+        "types": 1.0,
+        "wilks": 0.9505,
+        "weissman": 1.0,
+        "bonf": 0.9775
+      },
+      "proj_width_coord1_mean": {
+        "ville": 0.23157734410949365,
+        "exact": 0.1462596824101382,
+        "types": 0.29226547931236246,
+        "wilks": 0.14561339074352947,
+        "weissman": 0.30943470208695234,
+        "bonf": 0.15221898185380026
+      }
+    },
+    "K3|n1000|uniform": {
+      "q_exact_fixed": -3.8839114434581354,
+      "q_exact_anytime": 2.660763013431411,
+      "recovery_fixed_nats": 6.879643717012126,
+      "recovery_anytime_nats": 0.33496926012258,
+      "solvency_gap_nats": 6.544674456889546,
+      "rho_mean": 6.908589264688105,
+      "rho_sd": 7.724541982104541e-07,
+      "kt_envelope": 6.907755278982137,
+      "r_types": 0.016813241832184432,
+      "r_wilks": 0.00299573227355399,
+      "eps_l1_weissman": 0.0978518445690427,
+      "coverage": {
+        "ville": 1.0,
+        "exact": 0.9455,
+        "types": 1.0,
+        "wilks": 0.9445,
+        "weissman": 0.9955,
+        "bonf": 0.9575
+      },
+      "proj_width_coord1_mean": {
+        "ville": 0.1320437242872265,
+        "exact": 0.07320689224543576,
+        "types": 0.17148328708701796,
+        "wilks": 0.07285675708141996,
+        "weissman": 0.09785184456904268,
+        "bonf": 0.0722407941882051
+      }
+    },
+    "K3|n1000|zipf": {
+      "q_exact_fixed": -3.91701676034403,
+      "q_exact_anytime": 2.64171702976694,
+      "recovery_fixed_nats": 6.91274903389802,
+      "recovery_anytime_nats": 0.35401524378705096,
+      "solvency_gap_nats": 6.55873379011097,
+      "rho_mean": 6.908673600200129,
+      "rho_sd": 1.3448516853398199e-05,
+      "kt_envelope": 6.907755278982137,
+      "r_types": 0.016813241832184432,
+      "r_wilks": 0.00299573227355399,
+      "eps_l1_weissman": 0.0978518445690427,
+      "coverage": {
+        "ville": 1.0,
+        "exact": 0.952,
+        "types": 1.0,
+        "wilks": 0.952,
+        "weissman": 0.997,
+        "bonf": 0.963
+      },
+      "proj_width_coord1_mean": {
+        "ville": 0.1393990859631436,
+        "exact": 0.07687642241586047,
+        "types": 0.1810023414024365,
+        "wilks": 0.07692861214746181,
+        "weissman": 0.09785184456904268,
+        "bonf": 0.07622088568772227
+      }
+    },
+    "K3|n1000|dominant": {
+      "q_exact_fixed": -3.8814552274209184,
+      "q_exact_anytime": 1.8971199858858814,
+      "recovery_fixed_nats": 6.877187500974909,
+      "recovery_anytime_nats": 1.0986122876681095,
+      "solvency_gap_nats": 5.7785752133068,
+      "rho_mean": 6.909954337415451,
+      "rho_sd": 0.00017067804480384622,
+      "kt_envelope": 6.907755278982137,
+      "r_types": 0.016813241832184432,
+      "r_wilks": 0.00299573227355399,
+      "eps_l1_weissman": 0.0978518445690427,
+      "coverage": {
+        "ville": 1.0,
+        "exact": 0.9435,
+        "types": 1.0,
+        "wilks": 0.941,
+        "weissman": 1.0,
+        "bonf": 0.9595
+      },
+      "proj_width_coord1_mean": {
+        "ville": 0.08438958889854321,
+        "exact": 0.04669452539521355,
+        "types": 0.10986775701484794,
+        "wilks": 0.04644144469496272,
+        "weissman": 0.09785184456904268,
+        "bonf": 0.04642425611448077
+      }
+    },
+    "K5|n25|uniform": {
+      "q_exact_fixed": -0.4642884975184423,
+      "q_exact_anytime": 2.3788522309133993,
+      "recovery_fixed_nats": 3.460020771072433,
+      "recovery_anytime_nats": 0.6168800426405916,
+      "solvency_gap_nats": 2.8431407284318415,
+      "rho_mean": 5.471842192165608,
+      "rho_sd": 0.042511633884482515,
+      "kt_envelope": 6.437751649736401,
+      "r_types": 0.6411247370255968,
+      "r_wilks": 0.18975458073562307,
+      "eps_l1_weissman": 0.7153700947183155,
+      "coverage": {
+        "ville": 0.998,
+        "exact": 0.9525,
+        "types": 1.0,
+        "wilks": 0.947,
+        "weissman": 0.997,
+        "bonf": 0.977
+      },
+      "proj_width_coord1_mean": {
+        "ville": 0.5736477210913815,
+        "exact": 0.45928951457098083,
+        "types": 0.7273379813953674,
+        "wilks": 0.448456554248891,
+        "weissman": 0.7153700947183151,
+        "bonf": 0.4133580156392038
+      }
+    },
+    "K5|n25|zipf": {
+      "q_exact_fixed": -0.587853621526005,
+      "q_exact_anytime": 2.4134127802589456,
+      "recovery_fixed_nats": 3.5835858950799957,
+      "recovery_anytime_nats": 0.5823194932950453,
+      "solvency_gap_nats": 3.0012664017849504,
+      "rho_mean": 5.5426052113538935,
+      "rho_sd": 0.12847595812781942,
+      "kt_envelope": 6.437751649736401,
+      "r_types": 0.6411247370255968,
+      "r_wilks": 0.18975458073562307,
+      "eps_l1_weissman": 0.7153700947183155,
+      "coverage": {
+        "ville": 0.999,
+        "exact": 0.955,
+        "types": 1.0,
+        "wilks": 0.9385,
+        "weissman": 0.9995,
+        "bonf": 0.981
+      },
+      "proj_width_coord1_mean": {
+        "ville": 0.6868580142597027,
+        "exact": 0.5573174752591562,
+        "types": 0.8336147889419997,
+        "wilks": 0.547458166962876,
+        "weissman": 0.7153700947183151,
+        "bonf": 0.4987627185208605
+      }
+    },
+    "K5|n25|dominant": {
+      "q_exact_fixed": -2.259515738283156,
+      "q_exact_anytime": 2.079441542679836,
+      "recovery_fixed_nats": 5.255248011837146,
+      "recovery_anytime_nats": 0.916290730874155,
+      "solvency_gap_nats": 4.338957280962992,
+      "rho_mean": 6.221398988856477,
+      "rho_sd": 0.29761034257605157,
+      "kt_envelope": 6.437751649736401,
+      "r_types": 0.6411247370255968,
+      "r_wilks": 0.18975458073562307,
+      "eps_l1_weissman": 0.7153700947183155,
+      "coverage": {
+        "ville": 0.9995,
+        "exact": 0.9625,
+        "types": 1.0,
+        "wilks": 0.983,
+        "weissman": 1.0,
+        "bonf": 0.9865
+      },
+      "proj_width_coord1_mean": {
+        "ville": 0.4870105515738231,
+        "exact": 0.3178925166938032,
+        "types": 0.6305551930935965,
+        "wilks": 0.3496672095451924,
+        "weissman": 0.7153700947183151,
+        "bonf": 0.32897081056473637
+      }
+    },
+    "K5|n100|uniform": {
+      "q_exact_fixed": -3.361914376285103,
+      "q_exact_anytime": 2.659194582047639,
+      "recovery_fixed_nats": 6.3576466498390936,
+      "recovery_anytime_nats": 0.33653769150635204,
+      "solvency_gap_nats": 6.021108958332742,
+      "rho_mean": 8.142048384440827,
+      "rho_sd": 0.00036969450418040386,
+      "kt_envelope": 9.210340371976184,
+      "r_types": 0.2145621434091903,
+      "r_wilks": 0.04743864518390577,
+      "eps_l1_weissman": 0.35768504735915774,
+      "coverage": {
+        "ville": 1.0,
+        "exact": 0.9545,
+        "types": 1.0,
+        "wilks": 0.952,
+        "weissman": 0.9985,
+        "bonf": 0.9715
+      },
+      "proj_width_coord1_mean": {
+        "ville": 0.36114908842541277,
+        "exact": 0.24197130625524738,
+        "types": 0.4840939058536102,
+        "wilks": 0.24108305678930692,
+        "weissman": 0.35768504735915757,
+        "bonf": 0.21193210249822056
+      }
+    },
+    "K5|n100|zipf": {
+      "q_exact_fixed": -3.3455715668653063,
+      "q_exact_anytime": 2.4916285591323777,
+      "recovery_fixed_nats": 6.341303840419297,
+      "recovery_anytime_nats": 0.5041037144216132,
+      "solvency_gap_nats": 5.8372001259976845,
+      "rho_mean": 8.146821159748479,
+      "rho_sd": 0.003027826969953751,
+      "kt_envelope": 9.210340371976184,
+      "r_types": 0.2145621434091903,
+      "r_wilks": 0.04743864518390577,
+      "eps_l1_weissman": 0.35768504735915774,
+      "coverage": {
+        "ville": 0.9995,
+        "exact": 0.9395,
+        "types": 1.0,
+        "wilks": 0.937,
+        "weissman": 0.9975,
+        "bonf": 0.9655
+      },
+      "proj_width_coord1_mean": {
+        "ville": 0.4415584102633054,
+        "exact": 0.2988220407511183,
+        "types": 0.5839364393722862,
+        "wilks": 0.29711338128352294,
+        "weissman": 0.35768504735915757,
+        "bonf": 0.25912441353424764
+      }
+    },
+    "K5|n100|dominant": {
+      "q_exact_fixed": -3.3725312720895424,
+      "q_exact_anytime": 2.079441542679836,
+      "recovery_fixed_nats": 6.368263545643533,
+      "recovery_anytime_nats": 0.916290730874155,
+      "solvency_gap_nats": 5.451972814769379,
+      "rho_mean": 8.319181488254799,
+      "rho_sd": 0.17728007164283974,
+      "kt_envelope": 9.210340371976184,
+      "r_types": 0.2145621434091903,
+      "r_wilks": 0.04743864518390577,
+      "eps_l1_weissman": 0.35768504735915774,
+      "coverage": {
+        "ville": 0.9995,
+        "exact": 0.947,
+        "types": 1.0,
+        "wilks": 0.927,
+        "weissman": 1.0,
+        "bonf": 0.9855
+      },
+      "proj_width_coord1_mean": {
+        "ville": 0.2784530628833684,
+        "exact": 0.18456152548207963,
+        "types": 0.3816370691801719,
+        "wilks": 0.18099160692612504,
+        "weissman": 0.35768504735915757,
+        "bonf": 0.16125288762656506
+      }
+    },
+    "K5|n1000|uniform": {
+      "q_exact_fixed": -7.917056983371129,
+      "q_exact_anytime": 2.6703730796723466,
+      "recovery_fixed_nats": 10.91278925692512,
+      "recovery_anytime_nats": 0.32535919388164425,
+      "solvency_gap_nats": 10.587430063043476,
+      "rho_mean": 12.719901216533897,
+      "rho_sd": 2.943377292403992e-06,
+      "kt_envelope": 13.815510557964274,
+      "r_types": 0.03063075139081487,
+      "r_wilks": 0.004743864518390577,
+      "eps_l1_weissman": 0.11310994346401333,
+      "coverage": {
+        "ville": 1.0,
+        "exact": 0.9515,
+        "types": 1.0,
+        "wilks": 0.9515,
+        "weissman": 0.9995,
+        "bonf": 0.955
+      },
+      "proj_width_coord1_mean": {
+        "ville": 0.14098302142169847,
+        "exact": 0.07825566587235136,
+        "types": 0.1957419142278928,
+        "wilks": 0.07777539961571324,
+        "weissman": 0.1131099434640133,
+        "bonf": 0.06606144889305417
+      }
+    },
+    "K5|n1000|zipf": {
+      "q_exact_fixed": -7.948723450258274,
+      "q_exact_anytime": 2.4961191281778614,
+      "recovery_fixed_nats": 10.944455723812265,
+      "recovery_anytime_nats": 0.49961314537612944,
+      "solvency_gap_nats": 10.444842578436136,
+      "rho_mean": 12.720290592321566,
+      "rho_sd": 5.17179938251149e-05,
+      "kt_envelope": 13.815510557964274,
+      "r_types": 0.03063075139081487,
+      "r_wilks": 0.004743864518390577,
+      "eps_l1_weissman": 0.11310994346401333,
+      "coverage": {
+        "ville": 1.0,
+        "exact": 0.951,
+        "types": 1.0,
+        "wilks": 0.9495,
+        "weissman": 0.998,
+        "bonf": 0.9575
+      },
+      "proj_width_coord1_mean": {
+        "ville": 0.1744469880534812,
+        "exact": 0.09664361087959124,
+        "types": 0.24175858552457263,
+        "wilks": 0.09636397846619116,
+        "weissman": 0.1131099434640133,
+        "bonf": 0.08161674005462996
+      }
+    },
+    "K5|n1000|dominant": {
+      "q_exact_fixed": -7.994807255381648,
+      "q_exact_anytime": 2.079441542679836,
+      "recovery_fixed_nats": 10.990539528935638,
+      "recovery_anytime_nats": 0.916290730874155,
+      "solvency_gap_nats": 10.074248798061484,
+      "rho_mean": 12.725847988777375,
+      "rho_sd": 0.0007213165156122346,
+      "kt_envelope": 13.815510557964274,
+      "r_types": 0.03063075139081487,
+      "r_wilks": 0.004743864518390577,
+      "eps_l1_weissman": 0.11310994346401333,
+      "coverage": {
+        "ville": 1.0,
+        "exact": 0.9505,
+        "types": 1.0,
+        "wilks": 0.951,
+        "weissman": 1.0,
+        "bonf": 0.9725
+      },
+      "proj_width_coord1_mean": {
+        "ville": 0.10608363795048321,
+        "exact": 0.05825762295427803,
+        "types": 0.14786152506289685,
+        "wilks": 0.05833662811881237,
+        "weissman": 0.1131099434640133,
+        "bonf": 0.04979332837534839
+      }
+    },
+    "K10|n25|uniform": {
+      "q_exact_fixed": -0.5740991561516432,
+      "q_exact_anytime": 2.472841741391157,
+      "recovery_fixed_nats": 3.569831429705634,
+      "recovery_anytime_nats": 0.5228905321628337,
+      "solvency_gap_nats": 3.0469408975428003,
+      "rho_mean": 9.579796848953212,
+      "rho_sd": 0.22304153921914346,
+      "kt_envelope": 14.484941211906902,
+      "r_types": 1.2927440446298935,
+      "r_wilks": 0.3383795520924089,
+      "eps_l1_weissman": 0.8910779559305747,
+      "coverage": {
+        "ville": 0.998,
+        "exact": 0.9575,
+        "types": 1.0,
+        "wilks": 0.919,
+        "weissman": 1.0,
+        "bonf": 0.9795
+      },
+      "proj_width_coord1_mean": {
+        "ville": 0.5661132758709808,
+        "exact": 0.4828092528708695,
+        "types": 0.8248484737041071,
+        "wilks": 0.468301634534525,
+        "weissman": 0.8910779559305747,
+        "bonf": 0.35612157297553376
+      }
+    },
+    "K10|n25|zipf": {
+      "q_exact_fixed": -1.473809232126893,
+      "q_exact_anytime": 2.4075339192758856,
+      "recovery_fixed_nats": 4.469541505680883,
+      "recovery_anytime_nats": 0.5881983542781053,
+      "solvency_gap_nats": 3.8813431514027785,
+      "rho_mean": 10.007382824781336,
+      "rho_sd": 0.3319277567560225,
+      "kt_envelope": 14.484941211906902,
+      "r_types": 1.2927440446298935,
+      "r_wilks": 0.3383795520924089,
+      "eps_l1_weissman": 0.8910779559305747,
+      "coverage": {
+        "ville": 0.9995,
+        "exact": 0.951,
+        "types": 1.0,
+        "wilks": 0.9365,
+        "weissman": 1.0,
+        "bonf": 0.9865
+      },
+      "proj_width_coord1_mean": {
+        "ville": 0.7611702527812574,
+        "exact": 0.6609960450161492,
+        "types": 0.9349840813539534,
+        "wilks": 0.6590148039192183,
+        "weissman": 0.8910779559305747,
+        "bonf": 0.5131865384869083
+      }
+    },
+    "K10|n25|dominant": {
+      "q_exact_fixed": -4.849826544994929,
+      "q_exact_anytime": 2.1972245783362196,
+      "recovery_fixed_nats": 7.84555881854892,
+      "recovery_anytime_nats": 0.7985076952177712,
+      "solvency_gap_nats": 7.0470511233311495,
+      "rho_mean": 11.588648656374694,
+      "rho_sd": 0.3829322593623635,
+      "kt_envelope": 14.484941211906902,
+      "r_types": 1.2927440446298935,
+      "r_wilks": 0.3383795520924089,
+      "eps_l1_weissman": 0.8910779559305747,
+      "coverage": {
+        "ville": 1.0,
+        "exact": 0.9545,
+        "types": 1.0,
+        "wilks": 0.991,
+        "weissman": 1.0,
+        "bonf": 0.9945
+      },
+      "proj_width_coord1_mean": {
+        "ville": 0.6037583359649313,
+        "exact": 0.4151651293893223,
+        "types": 0.8232918924639077,
+        "wilks": 0.46544398782336693,
+        "weissman": 0.8910779559305747,
+        "bonf": 0.35379121658661183
+      }
+    },
+    "K10|n100|uniform": {
+      "q_exact_fixed": -6.464716866497032,
+      "q_exact_anytime": 2.541834612878109,
+      "recovery_fixed_nats": 9.460449140051022,
+      "recovery_anytime_nats": 0.453897660675882,
+      "solvency_gap_nats": 9.00655147937514,
+      "rho_mean": 15.144300213435757,
+      "rho_sd": 0.008255913017421568,
+      "kt_envelope": 20.723265836946414,
+      "r_types": 0.4453181692512533,
+      "r_wilks": 0.08459488802310222,
+      "eps_l1_weissman": 0.44553897796528735,
+      "coverage": {
+        "ville": 1.0,
+        "exact": 0.9575,
+        "types": 1.0,
+        "wilks": 0.9495,
+        "weissman": 0.9975,
+        "bonf": 0.965
+      },
+      "proj_width_coord1_mean": {
+        "ville": 0.3520891041982568,
+        "exact": 0.24474423400184764,
+        "types": 0.542135448499683,
+        "wilks": 0.2416503976710077,
+        "weissman": 0.44553897796528735,
+        "bonf": 0.1750525077992689
+      }
+    },
+    "K10|n100|zipf": {
+      "q_exact_fixed": -6.423344702605409,
+      "q_exact_anytime": 2.423299211475233,
+      "recovery_fixed_nats": 9.419076976159399,
+      "recovery_anytime_nats": 0.5724330620787579,
+      "solvency_gap_nats": 8.84664391408064,
+      "rho_mean": 15.205025598508902,
+      "rho_sd": 0.08919857168560541,
+      "kt_envelope": 20.723265836946414,
+      "r_types": 0.4453181692512533,
+      "r_wilks": 0.08459488802310222,
+      "eps_l1_weissman": 0.44553897796528735,
+      "coverage": {
+        "ville": 1.0,
+        "exact": 0.9515,
+        "types": 1.0,
+        "wilks": 0.9355,
+        "weissman": 0.999,
+        "bonf": 0.975
+      },
+      "proj_width_coord1_mean": {
+        "ville": 0.5239588453242556,
+        "exact": 0.3796604437809849,
+        "types": 0.7340774706578791,
+        "wilks": 0.37317766834523036,
+        "weissman": 0.44553897796528735,
+        "bonf": 0.26892094958490703
+      }
+    },
+    "K10|n100|dominant": {
+      "q_exact_fixed": -8.185205558337191,
+      "q_exact_anytime": 2.1972245783362196,
+      "recovery_fixed_nats": 11.180937831891182,
+      "recovery_anytime_nats": 0.7985076952177712,
+      "solvency_gap_nats": 10.382430136673412,
+      "rho_mean": 16.293234639108217,
+      "rho_sd": 0.4382156560843811,
+      "kt_envelope": 20.723265836946414,
+      "r_types": 0.4453181692512533,
+      "r_wilks": 0.08459488802310222,
+      "eps_l1_weissman": 0.44553897796528735,
+      "coverage": {
+        "ville": 1.0,
+        "exact": 0.946,
+        "types": 1.0,
+        "wilks": 0.957,
+        "weissman": 1.0,
+        "bonf": 0.984
+      },
+      "proj_width_coord1_mean": {
+        "ville": 0.3623244613793114,
+        "exact": 0.23577832662418488,
+        "types": 0.54176963170907,
+        "wilks": 0.241358148515653,
+        "weissman": 0.44553897796528735,
+        "bonf": 0.17484138169620683
+      }
+    },
+    "K10|n1000|uniform": {
+      "q_exact_fixed": -16.90324372062695,
+      "q_exact_anytime": 2.543134033169352,
+      "recovery_fixed_nats": 19.89897599418094,
+      "recovery_anytime_nats": 0.4525982403846389,
+      "solvency_gap_nats": 19.446377753796302,
+      "rho_mean": 25.374320169141956,
+      "rho_sd": 1.8003096852311944e-05,
+      "kt_envelope": 31.084898755419616,
+      "r_types": 0.06517452528739098,
+      "r_wilks": 0.008459488802310223,
+      "eps_l1_weissman": 0.140891795675388,
+      "coverage": {
+        "ville": 1.0,
+        "exact": 0.9555,
+        "types": 1.0,
+        "wilks": 0.955,
+        "weissman": 0.999,
+        "bonf": 0.9645
+      },
+      "proj_width_coord1_mean": {
+        "ville": 0.1423627896204753,
+        "exact": 0.07794378578883603,
+        "types": 0.21504964309848554,
+        "wilks": 0.07789054824537625,
+        "weissman": 0.14089179567538804,
+        "bonf": 0.05418149149690605
+      }
+    },
+    "K10|n1000|zipf": {
+      "q_exact_fixed": -16.942001117593225,
+      "q_exact_anytime": 2.482896324657961,
+      "recovery_fixed_nats": 19.937733391147216,
+      "recovery_anytime_nats": 0.5128359488960297,
+      "solvency_gap_nats": 19.424897442251186,
+      "rho_mean": 25.376963967593365,
+      "rho_sd": 0.00031944214106469456,
+      "kt_envelope": 31.084898755419616,
+      "r_types": 0.06517452528739098,
+      "r_wilks": 0.008459488802310223,
+      "eps_l1_weissman": 0.140891795675388,
+      "coverage": {
+        "ville": 1.0,
+        "exact": 0.9535,
+        "types": 1.0,
+        "wilks": 0.954,
+        "weissman": 0.9995,
+        "bonf": 0.969
+      },
+      "proj_width_coord1_mean": {
+        "ville": 0.22273459279194563,
+        "exact": 0.12259183474078923,
+        "types": 0.33183352484841416,
+        "wilks": 0.1227684968208263,
+        "weissman": 0.14089179567538804,
+        "bonf": 0.08493650848841736
+      }
+    },
+    "K10|n1000|dominant": {
+      "q_exact_fixed": -16.78560419946199,
+      "q_exact_anytime": 2.1972245783362196,
+      "recovery_fixed_nats": 19.78133647301598,
+      "recovery_anytime_nats": 0.7985076952177712,
+      "solvency_gap_nats": 18.982828777798208,
+      "rho_mean": 25.40766439304495,
+      "rho_sd": 0.004850601640674573,
+      "kt_envelope": 31.084898755419616,
+      "r_types": 0.06517452528739098,
+      "r_wilks": 0.008459488802310223,
+      "eps_l1_weissman": 0.140891795675388,
+      "coverage": {
+        "ville": 1.0,
+        "exact": 0.9555,
+        "types": 1.0,
+        "wilks": 0.949,
+        "weissman": 1.0,
+        "bonf": 0.9655
+      },
+      "proj_width_coord1_mean": {
+        "ville": 0.14240069655036705,
+        "exact": 0.07860794720824092,
+        "types": 0.2149851707741052,
+        "wilks": 0.07786534771264689,
+        "weissman": 0.14089179567538804,
+        "bonf": 0.05416420460291503
+      }
+    },
+    "K20|n25|uniform": {
+      "q_exact_fixed": -0.19451476774127138,
+      "q_exact_anytime": 2.4797527200636953,
+      "recovery_fixed_nats": 3.190247041295262,
+      "recovery_anytime_nats": 0.5159795534902956,
+      "solvency_gap_nats": 2.6742674878049666,
+      "rho_mean": 15.725293790153268,
+      "rho_sd": 0.44055829101842625,
+      "kt_envelope": 30.579320336247907,
+      "r_types": 2.595982659838486,
+      "r_wilks": 0.6028705441129228,
+      "eps_l1_weissman": 1.1613328197343755,
+      "coverage": {
+        "ville": 0.9945,
+        "exact": 0.956,
+        "types": 1.0,
+        "wilks": 0.902,
+        "weissman": 1.0,
+        "bonf": 0.979
+      },
+      "proj_width_coord1_mean": {
+        "ville": 0.6112820745869093,
+        "exact": 0.5538696496883665,
+        "types": 0.9445194604765973,
+        "wilks": 0.5449654765916254,
+        "weissman": 1.0,
+        "bonf": 0.31540765923570596
+      }
+    },
+    "K20|n25|zipf": {
+      "q_exact_fixed": -2.591418316943436,
+      "q_exact_anytime": 2.3843524623687458,
+      "recovery_fixed_nats": 5.587150590497426,
+      "recovery_anytime_nats": 0.6113798111852451,
+      "solvency_gap_nats": 4.975770779312182,
+      "rho_mean": 16.75059213425186,
+      "rho_sd": 0.5122367397767885,
+      "kt_envelope": 30.579320336247907,
+      "r_types": 2.595982659838486,
+      "r_wilks": 0.6028705441129228,
+      "eps_l1_weissman": 1.1613328197343755,
+      "coverage": {
+        "ville": 0.999,
+        "exact": 0.95,
+        "types": 1.0,
+        "wilks": 0.9665,
+        "weissman": 1.0,
+        "bonf": 0.9885
+      },
+      "proj_width_coord1_mean": {
+        "ville": 0.8245020141182441,
+        "exact": 0.7499502637491515,
+        "types": 0.9856740385211422,
+        "wilks": 0.7647681721386297,
+        "weissman": 1.0,
+        "bonf": 0.5174834654962258
+      }
+    },
+    "K20|n25|dominant": {
+      "q_exact_fixed": -9.544656969682759,
+      "q_exact_anytime": 2.251291799606495,
+      "recovery_fixed_nats": 12.54038924323675,
+      "recovery_anytime_nats": 0.7444404739474959,
+      "solvency_gap_nats": 11.795948769289254,
+      "rho_mean": 19.238984172772145,
+      "rho_sd": 0.4374390709796031,
+      "kt_envelope": 30.579320336247907,
+      "r_types": 2.595982659838486,
+      "r_wilks": 0.6028705441129228,
+      "eps_l1_weissman": 1.1613328197343755,
+      "coverage": {
+        "ville": 1.0,
+        "exact": 0.956,
+        "types": 1.0,
+        "wilks": 0.9985,
+        "weissman": 1.0,
+        "bonf": 0.9925
+      },
+      "proj_width_coord1_mean": {
+        "ville": 0.7228430969321926,
+        "exact": 0.4983870078053834,
+        "types": 0.9580976062848193,
+        "wilks": 0.6129274330623996,
+        "weissman": 1.0,
+        "bonf": 0.37874262629512734
+      }
+    },
+    "K20|n100|uniform": {
+      "q_exact_fixed": -9.914109691869147,
+      "q_exact_anytime": 2.5379243529190627,
+      "recovery_fixed_nats": 12.909841965423137,
+      "recovery_anytime_nats": 0.45780792063492814,
+      "solvency_gap_nats": 12.45203404478821,
+      "rho_mean": 25.629297350962222,
+      "rho_sd": 0.12231838592397762,
+      "kt_envelope": 43.74911676688687,
+      "r_types": 0.9068302209353792,
+      "r_wilks": 0.1507176360282307,
+      "eps_l1_weissman": 0.5806664098671878,
+      "coverage": {
+        "ville": 1.0,
+        "exact": 0.9355,
+        "types": 1.0,
+        "wilks": 0.913,
+        "weissman": 1.0,
+        "bonf": 0.992
+      },
+      "proj_width_coord1_mean": {
+        "ville": 0.36493495517153746,
+        "exact": 0.2587211325646471,
+        "types": 0.6796589315432583,
+        "wilks": 0.25267428859089736,
+        "weissman": 0.5806664098671879,
+        "bonf": 0.14244905223384574
+      }
+    },
+    "K20|n100|zipf": {
+      "q_exact_fixed": -10.48212852824351,
+      "q_exact_anytime": 2.3976957160092796,
+      "recovery_fixed_nats": 13.477860801797501,
+      "recovery_anytime_nats": 0.5980365575447113,
+      "solvency_gap_nats": 12.87982424425279,
+      "rho_mean": 26.294084888506855,
+      "rho_sd": 0.37488218307881893,
+      "kt_envelope": 43.74911676688687,
+      "r_types": 0.9068302209353792,
+      "r_wilks": 0.1507176360282307,
+      "eps_l1_weissman": 0.5806664098671878,
+      "coverage": {
+        "ville": 1.0,
+        "exact": 0.9545,
+        "types": 1.0,
+        "wilks": 0.9215,
+        "weissman": 1.0,
+        "bonf": 0.9875
+      },
+      "proj_width_coord1_mean": {
+        "ville": 0.6033901708058254,
+        "exact": 0.46789316899230016,
+        "types": 0.8601960498011326,
+        "wilks": 0.45821838820476457,
+        "weissman": 0.5806664098671879,
+        "bonf": 0.2726607873776003
+      }
+    },
+    "K20|n100|dominant": {
+      "q_exact_fixed": -16.03576812901561,
+      "q_exact_anytime": 2.251291799606495,
+      "recovery_fixed_nats": 19.031500402569602,
+      "recovery_anytime_nats": 0.7444404739474959,
+      "solvency_gap_nats": 18.287059928622106,
+      "rho_mean": 29.542390811478842,
+      "rho_sd": 0.6356329610355482,
+      "kt_envelope": 43.74911676688687,
+      "r_types": 0.9068302209353792,
+      "r_wilks": 0.1507176360282307,
+      "eps_l1_weissman": 0.5806664098671878,
+      "coverage": {
+        "ville": 1.0,
+        "exact": 0.953,
+        "types": 1.0,
+        "wilks": 0.9845,
+        "weissman": 1.0,
+        "bonf": 0.9955
+      },
+      "proj_width_coord1_mean": {
+        "ville": 0.4671686257840578,
+        "exact": 0.30368978913627875,
+        "types": 0.7343093142195637,
+        "wilks": 0.32108508662070745,
+        "weissman": 0.5806664098671879,
+        "bonf": 0.18745126572117018
+      }
+    },
+    "K20|n1000|uniform": {
+      "q_exact_fixed": -31.797377538586705,
+      "q_exact_anytime": 2.5457485121992454,
+      "recovery_fixed_nats": 34.7931098121407,
+      "recovery_anytime_nats": 0.4499837613547455,
+      "solvency_gap_nats": 34.34312605078595,
+      "rho_mean": 46.87125641666641,
+      "rho_sd": 0.00011501815934263071,
+      "kt_envelope": 65.6236751503303,
+      "r_types": 0.13426207308054317,
+      "r_wilks": 0.015071763602823073,
+      "eps_l1_weissman": 0.18362284159331838,
+      "coverage": {
+        "ville": 1.0,
+        "exact": 0.9425,
+        "types": 1.0,
+        "wilks": 0.9425,
+        "weissman": 1.0,
+        "bonf": 0.963
+      },
+      "proj_width_coord1_mean": {
+        "ville": 0.14064116689811812,
+        "exact": 0.07610897529824615,
+        "types": 0.23926898412443337,
+        "wilks": 0.07610356209744852,
+        "weissman": 0.18362284159331835,
+        "bonf": 0.042729746779529225
+      }
+    },
+    "K20|n1000|zipf": {
+      "q_exact_fixed": -31.642328817436454,
+      "q_exact_anytime": 2.383145855839004,
+      "recovery_fixed_nats": 34.63806109099045,
+      "recovery_anytime_nats": 0.6125864177149869,
+      "solvency_gap_nats": 34.025474673275454,
+      "rho_mean": 46.88732135603819,
+      "rho_sd": 0.00198235801699574,
+      "kt_envelope": 65.6236751503303,
+      "r_types": 0.13426207308054317,
+      "r_wilks": 0.015071763602823073,
+      "eps_l1_weissman": 0.18362284159331838,
+      "coverage": {
+        "ville": 1.0,
+        "exact": 0.9585,
+        "types": 1.0,
+        "wilks": 0.953,
+        "weissman": 1.0,
+        "bonf": 0.9635
+      },
+      "proj_width_coord1_mean": {
+        "ville": 0.27667051120686065,
+        "exact": 0.15529318814763762,
+        "types": 0.4378046085973543,
+        "wilks": 0.15442015178335203,
+        "weissman": 0.18362284159331835,
+        "bonf": 0.08640788526500964
+      }
+    },
+    "K20|n1000|dominant": {
+      "q_exact_fixed": -31.390309032734184,
+      "q_exact_anytime": 2.251291799606495,
+      "recovery_fixed_nats": 34.38604130628818,
+      "recovery_anytime_nats": 0.7444404739474959,
+      "solvency_gap_nats": 33.64160083234068,
+      "rho_mean": 47.07682948012354,
+      "rho_sd": 0.10510493446851708,
+      "kt_envelope": 65.6236751503303,
+      "r_types": 0.13426207308054317,
+      "r_wilks": 0.015071763602823073,
+      "eps_l1_weissman": 0.18362284159331838,
+      "coverage": {
+        "ville": 1.0,
+        "exact": 0.9415,
+        "types": 1.0,
+        "wilks": 0.925,
+        "weissman": 1.0,
+        "bonf": 0.98
+      },
+      "proj_width_coord1_mean": {
+        "ville": 0.1886638606055704,
+        "exact": 0.10593485152310006,
+        "types": 0.3067624453745094,
+        "wilks": 0.10385004622405933,
+        "weissman": 0.18362284159331835,
+        "bonf": 0.05824852201702821
+      }
+    }
+  },
+  "volume_K3": {
+    "n25": {
+      "counts": [
+        14,
+        6,
+        5
+      ],
+      "vol_frac": {
+        "ville": 0.399815,
+        "exact": 0.2255,
+        "types": 0.535795,
+        "wilks": 0.219,
+        "weissman": 0.44849,
+        "bonf": 0.26577
+      }
+    },
+    "n100": {
+      "counts": [
+        54,
+        28,
+        18
+      ],
+      "vol_frac": {
+        "ville": 0.145725,
+        "exact": 0.060125,
+        "types": 0.22298,
+        "wilks": 0.060245,
+        "weissman": 0.144125,
+        "bonf": 0.070265
+      }
+    }
+  }
+}

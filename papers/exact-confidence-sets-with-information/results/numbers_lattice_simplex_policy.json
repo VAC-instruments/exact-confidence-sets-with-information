@@ -1,0 +1,400 @@
+{
+ "lattice-threshold-extremality": {
+  "_in": "lattice-threshold-extremality",
+  "largest_violation_factor": {
+   "value": 11.220128088138065,
+   "at": "as much as a factor of"
+  },
+  "largest_worst_tail": {
+   "value": 0.5610064044069033,
+   "at": "excluded with probability"
+  },
+  "nominal_level": {
+   "value": 0.05,
+   "at": "against a nominal"
+  },
+  "smallest_factor_by_sample_size": {
+   "at": "sample size, from",
+   "n10": 0.49984918623530583,
+   "n20": 2.073337813100507,
+   "n40": 3.0042297947060064,
+   "n80": 4.331470561561305
+  },
+  "caption_level": {
+   "value": 0.05,
+   "at": "\\alpha ="
+  }
+ },
+ "lattice-threshold-cost": {
+  "_in": "lattice-threshold-cost",
+  "upper_tail_fraction_n25": {
+   "at": "from between",
+   "low": 0.7192405954211212,
+   "high": 0.7556281661951746
+  },
+  "upper_tail_fraction_n400": {
+   "at": "to between",
+   "low": 0.9372025563804118,
+   "high": 0.9376041384957672
+  },
+  "coverage_at_expected_shortfall": {
+   "at": "runs from",
+   "low": 0.9959226846694946,
+   "high": 0.9996623144523346
+  },
+  "nominal_coverage": {
+   "value": 0.95,
+   "at": "against a nominal"
+  },
+  "expected_shortfall_worst_tail": {
+   "value": 0.02363211656565873,
+   "at": "no law exceeding"
+  },
+  "validity_level": {
+   "value": 0.05,
+   "at": "against the nominal"
+  },
+  "exact_threshold_worst_tail": {
+   "value": 0.5610064044069033,
+   "at": "and against the"
+  },
+  "share_recovered_n25": {
+   "at": "the sample size, from",
+   "low": 0.10085454621683335,
+   "high": 0.19951499343930376
+  },
+  "share_recovered_n400_largest": {
+   "value": 0.01653530910271757,
+   "at": "to under"
+  },
+  "caption_level": {
+   "value": 0.05,
+   "at": "\\alpha ="
+  },
+  "real_column_narrowing_percent": {
+   "at": "narrows by a median of",
+   "median": 1.6177526996021263,
+   "largest": 5.53807097854182
+  },
+  "real_column_median_narrowing_percent": {
+   "value": 1.6177526996021263,
+   "at": "yields a median"
+  },
+  "band_level": {
+   "value": 0.95,
+   "at": "threshold, with a"
+  },
+  "binary_column_band": {
+   "at": "band of",
+   "low": 0.9932244645985844,
+   "high": 1.0067356186424112
+  },
+  "ledger_coverage": {
+   "at": "coverage lies between",
+   "low": 0.99,
+   "high": 1.0
+  },
+  "anytime_deficit_factor": {
+   "at": "by a factor of",
+   "low": 1.2034895120143334,
+   "high": 9.605077741944049
+  }
+ },
+ "simplex-exact-sets": {
+  "_in": "simplex-exact-sets",
+  "regret_uniform_k20_n25": {
+   "value": 15.706612138198741,
+   "at": "the measured regret is"
+  },
+  "leading_term_k20_n25": {
+   "value": 30.579320336247907,
+   "at": "nats against the"
+  },
+  "largest_regret_k20_n25": {
+   "value": 19.96219736132096,
+   "at": "confined to one symbol, is"
+  },
+  "projection_width_k10_n1000": {
+   "at": "narrower at large $k$ (",
+   "rectangle": 0.054144755539031704,
+   "ball": 0.07826424766424057
+  },
+  "volume_calibrated_k3_n100": {
+   "value": 0.06116650972627987,
+   "at": "it occupies"
+  },
+  "volume_rectangle_k3_n100": {
+   "value": 0.06960909771349928,
+   "at": "against the rectangle's"
+  },
+  "volume_l1_ball_k3_n100": {
+   "value": 0.14502096562603117,
+   "at": "weissman $l_1$ ball's"
+  },
+  "volume_types_ball_k3_n100": {
+   "value": 0.22415111347192376,
+   "at": "method-of-types ball's"
+  },
+  "fixed_n_recovery": {
+   "at": "100$, from",
+   "k3_n25": 3.145281569854657,
+   "k20_n1000": 34.7959228786462
+  },
+  "fixed_n_recovery_caption": {
+   "at": "threshold recovers",
+   "k3_n25": 3.145281569854657,
+   "k20_n1000": 34.7959228786462
+  },
+  "running_max_recovery_covering_range": {
+   "at": "recovers between",
+   "low": 0.28,
+   "high": 1.1,
+   "low_extremum": 0.28863125426906366,
+   "high_extremum": 1.0986122886681096
+  },
+  "margin_tracks_recovery_within": {
+   "value": 1.0986122886681091,
+   "at": "to within"
+  },
+  "enumerated_projection_wider_than_wilks_percent_covering_range": {
+   "at": "100$), it is",
+   "low": 0.7,
+   "high": 3.4,
+   "low_extremum": 0.7609576793135453,
+   "high_extremum": 3.3863513377000443
+  },
+  "curve_estimate_over_wilks_covering_range": {
+   "at": "the estimate lies between",
+   "low": 0.81,
+   "high": 1.02,
+   "low_extremum": 0.8176650940324305,
+   "high_extremum": 1.0143901644355617
+  },
+  "monte_carlo_estimate_against_enumerated_percent_covering_range": {
+   "at": "thresholds falls between",
+   "below": 3.8,
+   "above": 0.7,
+   "below_extremum": 3.746651984898852,
+   "above_extremum": 0.6449604924491981
+  },
+  "wilks_coverage_lowest": {
+   "value": 0.9055,
+   "at": "coverage falls to"
+  },
+  "wilks_coverage_mark": {
+   "value": 0.93,
+   "at": "it sits below"
+  },
+  "calibrated_coverage": {
+   "at": "the calibrated set holds",
+   "low": 0.938,
+   "high": 0.9645,
+   "mean": 0.9517222222222222
+  },
+  "coverage_standard_error": {
+   "value": 0.004873397172404482,
+   "at": "monte carlo standard error"
+  },
+  "coverage_standard_error_caption": {
+   "value": 0.004873397172404482,
+   "at": "coverage se $\\approx"
+  },
+  "ville_coverage_covering_range": {
+   "at": "the ville member covers at",
+   "low": 0.994,
+   "high": 1.0,
+   "low_extremum": 0.9945,
+   "high_extremum": 1.0
+  },
+  "types_coverage": {
+   "value": 1.0,
+   "at": "method-of-types member at"
+  },
+  "l1_coverage": {
+   "at": "$l_1$ member at",
+   "low": 0.996,
+   "high": 1.0
+  },
+  "caption_level": {
+   "value": 0.05,
+   "at": "\\alpha ="
+  }
+ },
+ "search-and-policy-value": {
+  "_in": "search-and-policy-value",
+  "level": {
+   "value": 0.05,
+   "at": "\\delta ="
+  },
+  "flat_gap": {
+   "value": 0.2,
+   "at": "at a flat"
+  },
+  "ten_arm_gap": {
+   "value": 0.15,
+   "at": "10 arms at a"
+  },
+  "comparison_pull_ratios": {
+   "at": "sequences need between",
+   "low": 1.2978924297027625,
+   "high": 1.8325476262233713
+  },
+  "width_diagnostic_low_mean": {
+   "value": 0.1,
+   "at": "at a mean of"
+  },
+  "lilucb_pull_ratio_high_mean": {
+   "at": "high-mean configurations (",
+   "low": 0.49315546531732307,
+   "high": 0.7583667389672393
+  },
+  "low_mean_best_arm": {
+   "value": 0.25,
+   "at": "family (best arm"
+  },
+  "low_mean_other_arms": {
+   "value": 0.1,
+   "at": "rest at"
+  },
+  "lilucb_pull_ratio_low_mean": {
+   "value": 1.4409395459352787,
+   "at": "against lil'ucb's"
+  },
+  "bernoulli_arm_mean": {
+   "value": 0.1,
+   "at": "a bernoulli$("
+  },
+  "bernoulli_arm_variance": {
+   "value": 0.09000000000000001,
+   "at": "arm's variance is"
+  },
+  "largest_error_rate": {
+   "value": 0.0,
+   "at": "all error rates are"
+  },
+  "replicates": {
+   "value": 200.0,
+   "at": "\\delta = 0.05$ over"
+  },
+  "mean_pulls_standard_error": {
+   "at": "standard errors of the means are",
+   "low": 28.88527251039879,
+   "high": 289.78657953656165
+  }
+ },
+ "applications-on-real-trajectories": {
+  "_in": "applications-on-real-trajectories",
+  "sgd_step": {
+   "value": 0.02,
+   "at": "the step is"
+  },
+  "largest_squared_row_norm": {
+   "value": 48.781143448277064,
+   "at": "the largest squared row norm"
+  },
+  "mean_e_final_tilt4": {
+   "at": "2{,}000$ is",
+   "point": 0.9866848494844278,
+   "low": 0.951515339738477,
+   "high": 1.0219082138522426
+  },
+  "mean_e_final_tilt10": {
+   "at": "at tilt $4$ and",
+   "point": 0.9293041694461206,
+   "low": 0.745280675227485,
+   "high": 1.1210765635820643
+  },
+  "mean_e_final_tilt25": {
+   "value": 0.033953474932834016,
+   "at": "(point"
+  },
+  "short_horizon_replicates": {
+   "value": 8000.0,
+   "at": "short-horizon run with"
+  },
+  "short_horizon_mean_e_tilt25": {
+   "at": "covers one at all three tilts (",
+   "point": 1.010817390164831,
+   "two_se": 0.06866914936066408
+  },
+  "ville_budget": {
+   "value": 0.05,
+   "at": "stays below the level $"
+  },
+  "clt_band_level": {
+   "value": 0.95,
+   "at": "two-sided"
+  },
+  "clt_band_anytime_exit": {
+   "value": 0.4425,
+   "at": "left anytime by"
+  },
+  "intrinsic_time_median_final": {
+   "value": 0.0566731842786279,
+   "at": "has median"
+  },
+  "first_step_variance_over_horizon": {
+   "value": 0.8417101900692222,
+   "at": "against the"
+  },
+  "surcharge_share_median": {
+   "at": "is a median",
+   "t100": 0.17611316068822228,
+   "t1000": 0.21080740247649474,
+   "t2000": 0.22800165330645553
+  },
+  "surcharge_share_iqr_upper_bound": {
+   "at": "range narrower than",
+   "value": 0.6,
+   "extremum": 0.5099621506487378
+  },
+  "leading_term_crossing": {
+   "value": 0.095,
+   "at": "alone is crossed by"
+  },
+  "width_level": {
+   "value": 0.05,
+   "at": "\\alpha ="
+  },
+  "full_boundary_crossing": {
+   "value": 0.0175,
+   "at": "the full boundary by"
+  },
+  "exact_mixture_crossing": {
+   "value": 0.025,
+   "at": "on this stream, is crossed by"
+  },
+  "log_evidence_gap_final": {
+   "at": "sits a median",
+   "median": 0.340723535134964,
+   "max": 1.0705965179728731
+  },
+  "digits_arm_proportions": {
+   "at": "best arm class",
+   "best": 0.6839080459770115,
+   "runner_up": 0.5423728813559322
+  },
+  "covtype_arm_proportions": {
+   "at": "best arm krummholz at",
+   "best": 0.9959044368600682,
+   "runner_up": 0.8106873111782478
+  },
+  "real_level": {
+   "value": 0.05,
+   "at": "\\delta ="
+  },
+  "digits_hedged_over_mixture": {
+   "value": 1.4363498622755428,
+   "at": "hedged-capital sequence ("
+  },
+  "digits_eb_over_mixture": {
+   "value": 1.3597625382250107,
+   "at": "for empirical bernstein ("
+  },
+  "covtype_comparison_over_mixture": {
+   "at": "finishes in $280$ mean pulls",
+   "hedged": 1.352941176470588,
+   "eb": 1.798079668760708
+  }
+ }
+}

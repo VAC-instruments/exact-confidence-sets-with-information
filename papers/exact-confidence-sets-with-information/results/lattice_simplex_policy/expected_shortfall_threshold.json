@@ -1,0 +1,270 @@
+{
+ "alpha": 0.05,
+ "results": {
+  "cells": {
+   "n100_m0.05": {
+    "coverage_delivered_at_expected_shortfall": 0.9995367266167962,
+    "fraction_of_gap_recovered": 0.04377473615061456,
+    "log_exact_bernoulli_threshold": -0.09573643751356675,
+    "log_expected_shortfall_threshold": 2.860404046409128,
+    "log_markov_threshold": 2.995732273553991,
+    "nats_available": 3.0914687110675576,
+    "nats_recovered_by_expected_shortfall": 0.1353282271448628
+   },
+   "n100_m0.1": {
+    "coverage_delivered_at_expected_shortfall": 0.9993663939418174,
+    "fraction_of_gap_recovered": 0.041578340426493374,
+    "log_exact_bernoulli_threshold": -0.23191418842640177,
+    "log_expected_shortfall_threshold": 2.861532090181403,
+    "log_markov_threshold": 2.995732273553991,
+    "nats_available": 3.2276464619803926,
+    "nats_recovered_by_expected_shortfall": 0.13420018337258766
+   },
+   "n100_m0.25": {
+    "coverage_delivered_at_expected_shortfall": 0.9989198900053383,
+    "fraction_of_gap_recovered": 0.03808807053857075,
+    "log_exact_bernoulli_threshold": -0.5135892374669409,
+    "log_expected_shortfall_threshold": 2.862068988299702,
+    "log_markov_threshold": 2.995732273553991,
+    "nats_available": 3.5093215110209317,
+    "nats_recovered_by_expected_shortfall": 0.13366328525428894
+   },
+   "n100_m0.5": {
+    "coverage_delivered_at_expected_shortfall": 0.9991262801630877,
+    "fraction_of_gap_recovered": 0.04332822044471347,
+    "log_exact_bernoulli_threshold": -0.09105178988540574,
+    "log_expected_shortfall_threshold": 2.8619874131880603,
+    "log_markov_threshold": 2.995732273553991,
+    "nats_available": 3.0867840634393966,
+    "nats_recovered_by_expected_shortfall": 0.13374486036593058
+   },
+   "n200_m0.05": {
+    "coverage_delivered_at_expected_shortfall": 0.9994055446347585,
+    "fraction_of_gap_recovered": 0.02678791744112515,
+    "log_exact_bernoulli_threshold": -0.45736655556172634,
+    "log_expected_shortfall_threshold": 2.903230947203593,
+    "log_markov_threshold": 2.995732273553991,
+    "nats_available": 3.453098829115717,
+    "nats_recovered_by_expected_shortfall": 0.09250132635039776
+   },
+   "n200_m0.1": {
+    "coverage_delivered_at_expected_shortfall": 0.999127261023287,
+    "fraction_of_gap_recovered": 0.024270139197954302,
+    "log_exact_bernoulli_threshold": -0.8337655923232994,
+    "log_expected_shortfall_threshold": 2.90278982729088,
+    "log_markov_threshold": 2.995732273553991,
+    "nats_available": 3.8294978658772902,
+    "nats_recovered_by_expected_shortfall": 0.09294244626311077
+   },
+   "n200_m0.25": {
+    "coverage_delivered_at_expected_shortfall": 0.999230848425297,
+    "fraction_of_gap_recovered": 0.02475605863755549,
+    "log_exact_bernoulli_threshold": -0.7359422355283338,
+    "log_expected_shortfall_threshold": 2.9033507205908777,
+    "log_markov_threshold": 2.995732273553991,
+    "nats_available": 3.7316745090823247,
+    "nats_recovered_by_expected_shortfall": 0.09238155296311312
+   },
+   "n200_m0.5": {
+    "coverage_delivered_at_expected_shortfall": 0.999154930055308,
+    "fraction_of_gap_recovered": 0.025611368285115142,
+    "log_exact_bernoulli_threshold": -0.6177048457691559,
+    "log_expected_shortfall_threshold": 2.9031872047159,
+    "log_markov_threshold": 2.995732273553991,
+    "nats_available": 3.6134371193231467,
+    "nats_recovered_by_expected_shortfall": 0.09254506883809066
+   },
+   "n25_m0.05": {
+    "coverage_delivered_at_expected_shortfall": 0.9987870386779027,
+    "fraction_of_gap_recovered": 0.10085454621683335,
+    "log_exact_bernoulli_threshold": 0.21741559904220775,
+    "log_expected_shortfall_threshold": 2.7155264060994435,
+    "log_markov_threshold": 2.995732273553991,
+    "nats_available": 2.778316674511783,
+    "nats_recovered_by_expected_shortfall": 0.28020586745454734
+   },
+   "n25_m0.1": {
+    "coverage_delivered_at_expected_shortfall": 0.9977386884272201,
+    "fraction_of_gap_recovered": 0.19951499343930376,
+    "log_exact_bernoulli_threshold": 1.343929837604823,
+    "log_expected_shortfall_threshold": 2.6661729213825667,
+    "log_markov_threshold": 2.995732273553991,
+    "nats_available": 1.6518024359491679,
+    "nats_recovered_by_expected_shortfall": 0.3295593521714242
+   },
+   "n25_m0.25": {
+    "coverage_delivered_at_expected_shortfall": 0.9983316251005236,
+    "fraction_of_gap_recovered": 0.11920871258590403,
+    "log_exact_bernoulli_threshold": 0.5591182552928933,
+    "log_expected_shortfall_threshold": 2.705266653368319,
+    "log_markov_threshold": 2.995732273553991,
+    "nats_available": 2.4366140182610976,
+    "nats_recovered_by_expected_shortfall": 0.2904656201856719
+   },
+   "n25_m0.5": {
+    "coverage_delivered_at_expected_shortfall": 0.9959226846694946,
+    "fraction_of_gap_recovered": 0.12354372201128345,
+    "log_exact_bernoulli_threshold": 0.658024418804263,
+    "log_expected_shortfall_threshold": 2.7069231442031967,
+    "log_markov_threshold": 2.995732273553991,
+    "nats_available": 2.337707854749728,
+    "nats_recovered_by_expected_shortfall": 0.28880912935079417
+   },
+   "n400_m0.05": {
+    "coverage_delivered_at_expected_shortfall": 0.9996623144523346,
+    "fraction_of_gap_recovered": 0.01653530910271757,
+    "log_exact_bernoulli_threshold": -0.926531548107965,
+    "log_expected_shortfall_threshold": 2.930876428880404,
+    "log_markov_threshold": 2.995732273553991,
+    "nats_available": 3.922263821661956,
+    "nats_recovered_by_expected_shortfall": 0.06485584467358674
+   },
+   "n400_m0.1": {
+    "coverage_delivered_at_expected_shortfall": 0.9995722608502782,
+    "fraction_of_gap_recovered": 0.015887887162182444,
+    "log_exact_bernoulli_threshold": -1.0701781048976402,
+    "log_expected_shortfall_threshold": 2.931133548249605,
+    "log_markov_threshold": 2.995732273553991,
+    "nats_available": 4.0659103784516315,
+    "nats_recovered_by_expected_shortfall": 0.06459872530438604
+   },
+   "n400_m0.25": {
+    "coverage_delivered_at_expected_shortfall": 0.9995881735473899,
+    "fraction_of_gap_recovered": 0.01530112419817945,
+    "log_exact_bernoulli_threshold": -1.2149025405944696,
+    "log_expected_shortfall_threshold": 2.931304827309527,
+    "log_markov_threshold": 2.995732273553991,
+    "nats_available": 4.21063481414846,
+    "nats_recovered_by_expected_shortfall": 0.06442744624446384
+   },
+   "n400_m0.5": {
+    "coverage_delivered_at_expected_shortfall": 0.9994556392312517,
+    "fraction_of_gap_recovered": 0.016072193097923484,
+    "log_exact_bernoulli_threshold": -1.0130836087632145,
+    "log_expected_shortfall_threshold": 2.9313018105993662,
+    "log_markov_threshold": 2.995732273553991,
+    "nats_available": 4.008815882317205,
+    "nats_recovered_by_expected_shortfall": 0.06443046295462462
+   },
+   "n50_m0.05": {
+    "coverage_delivered_at_expected_shortfall": 0.9992440153087785,
+    "fraction_of_gap_recovered": 0.09814866194692193,
+    "log_exact_bernoulli_threshold": 0.7371795190238113,
+    "log_expected_shortfall_threshold": 2.774058342760319,
+    "log_markov_threshold": 2.995732273553991,
+    "nats_available": 2.2585527545301796,
+    "nats_recovered_by_expected_shortfall": 0.22167393079367192
+   },
+   "n50_m0.1": {
+    "coverage_delivered_at_expected_shortfall": 0.9989953801382137,
+    "fraction_of_gap_recovered": 0.07399932279655702,
+    "log_exact_bernoulli_threshold": 0.33925410611584006,
+    "log_expected_shortfall_threshold": 2.799154688139729,
+    "log_markov_threshold": 2.995732273553991,
+    "nats_available": 2.656478167438151,
+    "nats_recovered_by_expected_shortfall": 0.19657758541426196
+   },
+   "n50_m0.25": {
+    "coverage_delivered_at_expected_shortfall": 0.9984856264688488,
+    "fraction_of_gap_recovered": 0.062459220136880954,
+    "log_exact_bernoulli_threshold": -0.13247535359543194,
+    "log_expected_shortfall_threshold": 2.800346864735995,
+    "log_markov_threshold": 2.995732273553991,
+    "nats_available": 3.128207627149423,
+    "nats_recovered_by_expected_shortfall": 0.19538540881799582
+   },
+   "n50_m0.5": {
+    "coverage_delivered_at_expected_shortfall": 0.9973978285432779,
+    "fraction_of_gap_recovered": 0.07601873156272394,
+    "log_exact_bernoulli_threshold": 0.41840258927223495,
+    "log_expected_shortfall_threshold": 2.799806940135936,
+    "log_markov_threshold": 2.995732273553991,
+    "nats_available": 2.577329684281756,
+    "nats_recovered_by_expected_shortfall": 0.19592533341805485
+   }
+  },
+  "summary": {
+   "fraction_recovered_max": 0.19951499343930376,
+   "fraction_recovered_min": 0.01530112419817945,
+   "nats_recovered_max": 0.3295593521714242,
+   "nats_recovered_min": 0.06442744624446384
+  },
+  "validity_all_pass": true,
+  "validity_checks": [
+   {
+    "m": 0.05,
+    "n": 10,
+    "valid": true,
+    "worst_alternative_tail": 0.009967410914528787
+   },
+   {
+    "m": 0.1,
+    "n": 10,
+    "valid": true,
+    "worst_alternative_tail": 0.015773270364939727
+   },
+   {
+    "m": 0.25,
+    "n": 10,
+    "valid": true,
+    "worst_alternative_tail": 0.02363211656565873
+   },
+   {
+    "m": 0.5,
+    "n": 10,
+    "valid": true,
+    "worst_alternative_tail": 0.0211834280900689
+   },
+   {
+    "m": 0.05,
+    "n": 20,
+    "valid": true,
+    "worst_alternative_tail": 0.00928328820149144
+   },
+   {
+    "m": 0.1,
+    "n": 20,
+    "valid": true,
+    "worst_alternative_tail": 0.02165245450507208
+   },
+   {
+    "m": 0.25,
+    "n": 20,
+    "valid": true,
+    "worst_alternative_tail": 0.011122811652939626
+   },
+   {
+    "m": 0.5,
+    "n": 20,
+    "valid": true,
+    "worst_alternative_tail": 0.013844423902154818
+   },
+   {
+    "m": 0.05,
+    "n": 40,
+    "valid": true,
+    "worst_alternative_tail": 0.004562052847808973
+   },
+   {
+    "m": 0.1,
+    "n": 40,
+    "valid": true,
+    "worst_alternative_tail": 0.015271693990486232
+   },
+   {
+    "m": 0.25,
+    "n": 40,
+    "valid": true,
+    "worst_alternative_tail": 0.008621354251738503
+   },
+   {
+    "m": 0.5,
+    "n": 40,
+    "valid": true,
+    "worst_alternative_tail": 0.00865579034222125
+   }
+  ],
+  "validity_worst_tail": 0.02363211656565873
+ },
+ "smoke": false
+}

@@ -1,0 +1,308 @@
+{
+ "cells": [
+  {
+   "column": "bc_mean_area",
+   "n": 100,
+   "v0": 0.02224365109522565,
+   "own_law_quantile": 0.45169985379110966,
+   "two_point_floor_at_mean": 1.850727957543493,
+   "symmetrized": {
+    "in_domain": true,
+    "coverage": 0.995,
+    "hedged_over_certified_interp": 1.1446431179322984
+   }
+  },
+  {
+   "column": "bc_mean_area",
+   "n": 1000,
+   "v0": 0.02224365109522565,
+   "own_law_quantile": -0.717313990723322,
+   "two_point_floor_at_mean": 1.8471244669467946
+  },
+  {
+   "column": "bc_mean_area",
+   "n": 25,
+   "v0": 0.02224365109522565,
+   "own_law_quantile": 0.592141598687255,
+   "two_point_floor_at_mean": 1.8626214625963375,
+   "symmetrized": {
+    "in_domain": true,
+    "coverage": 0.99,
+    "hedged_over_certified_interp": 1.5376955618918526
+   }
+  },
+  {
+   "column": "bc_mean_area",
+   "n": 300,
+   "v0": 0.02224365109522565,
+   "own_law_quantile": 0.04580299338349099,
+   "two_point_floor_at_mean": 1.8480602601935603
+  },
+  {
+   "column": "ca_aveoccup",
+   "n": 100,
+   "v0": 6.985353102319506e-05,
+   "own_law_quantile": -0.6928711897302917,
+   "two_point_floor_at_mean": 1.998670320249187,
+   "symmetrized": {
+    "in_domain": false,
+    "coverage": 0.994,
+    "hedged_over_certified_interp": 1.418389537327803
+   }
+  },
+  {
+   "column": "ca_aveoccup",
+   "n": 1000,
+   "v0": 6.985353102319506e-05,
+   "own_law_quantile": -1.0741785569941866,
+   "two_point_floor_at_mean": 1.9946668625943533
+  },
+  {
+   "column": "ca_aveoccup",
+   "n": 25,
+   "v0": 6.985353102319506e-05,
+   "own_law_quantile": 0.2579712072654216,
+   "two_point_floor_at_mean": 2.011919784858387,
+   "symmetrized": {
+    "in_domain": false,
+    "coverage": 0.994,
+    "hedged_over_certified_interp": 1.5404699372409565
+   }
+  },
+  {
+   "column": "ca_aveoccup",
+   "n": 300,
+   "v0": 6.985353102319506e-05,
+   "own_law_quantile": -0.7161929639337759,
+   "two_point_floor_at_mean": 1.995706052885887
+  },
+  {
+   "column": "ca_houseage",
+   "n": 100,
+   "v0": 0.06089526573254848,
+   "own_law_quantile": 0.17981663155603025,
+   "two_point_floor_at_mean": 1.6827989580899945,
+   "symmetrized": {
+    "in_domain": true,
+    "coverage": 0.988,
+    "hedged_over_certified_interp": 0.8905242916238018
+   }
+  },
+  {
+   "column": "ca_houseage",
+   "n": 1000,
+   "v0": 0.06089526573254848,
+   "own_law_quantile": -1.0341226395240055,
+   "two_point_floor_at_mean": 1.6484446071803625
+  },
+  {
+   "column": "ca_houseage",
+   "n": 25,
+   "v0": 0.06089526573254848,
+   "own_law_quantile": 0.9943485715739739,
+   "two_point_floor_at_mean": 1.6508326376234916,
+   "symmetrized": {
+    "in_domain": true,
+    "coverage": 0.981,
+    "hedged_over_certified_interp": 1.226538929369479
+   }
+  },
+  {
+   "column": "ca_houseage",
+   "n": 300,
+   "v0": 0.06089526573254848,
+   "own_law_quantile": -0.4209711383334083,
+   "two_point_floor_at_mean": 1.6714845103810174
+  },
+  {
+   "column": "ca_medinc",
+   "n": 100,
+   "v0": 0.017165508342746424,
+   "own_law_quantile": 0.4894236926922845,
+   "two_point_floor_at_mean": 1.8385432086162314,
+   "symmetrized": {
+    "in_domain": true,
+    "coverage": 0.988,
+    "hedged_over_certified_interp": 1.1991922537394395
+   }
+  },
+  {
+   "column": "ca_medinc",
+   "n": 1000,
+   "v0": 0.017165508342746424,
+   "own_law_quantile": -0.564375073081351,
+   "two_point_floor_at_mean": 1.8349696062584626
+  },
+  {
+   "column": "ca_medinc",
+   "n": 25,
+   "v0": 0.017165508342746424,
+   "own_law_quantile": 0.7253281150614537,
+   "two_point_floor_at_mean": 1.8503360839156526,
+   "symmetrized": {
+    "in_domain": true,
+    "coverage": 0.986,
+    "hedged_over_certified_interp": 1.6100937551007712
+   }
+  },
+  {
+   "column": "ca_medinc",
+   "n": 300,
+   "v0": 0.017165508342746424,
+   "own_law_quantile": 0.18194769608780736,
+   "two_point_floor_at_mean": 1.835897664411406
+  },
+  {
+   "column": "ca_population",
+   "n": 100,
+   "v0": 0.0010073977590834328,
+   "own_law_quantile": 0.0676330326815232,
+   "two_point_floor_at_mean": 1.9750774601161107,
+   "symmetrized": {
+    "in_domain": false,
+    "coverage": 1.0,
+    "hedged_over_certified_interp": 1.5941403739487092
+   }
+  },
+  {
+   "column": "ca_population",
+   "n": 1000,
+   "v0": 0.0010073977590834328,
+   "own_law_quantile": -0.6250671790218041,
+   "two_point_floor_at_mean": 1.9711389756880777
+  },
+  {
+   "column": "ca_population",
+   "n": 25,
+   "v0": 0.0010073977590834328,
+   "own_law_quantile": 0.7400562568698826,
+   "two_point_floor_at_mean": 1.9881065177554769,
+   "symmetrized": {
+    "in_domain": false,
+    "coverage": 0.992,
+    "hedged_over_certified_interp": 1.747053564295171
+   }
+  },
+  {
+   "column": "ca_population",
+   "n": 300,
+   "v0": 0.0010073977590834328,
+   "own_law_quantile": -0.37615994841255307,
+   "two_point_floor_at_mean": 1.972161371156004
+  },
+  {
+   "column": "covtype_pool1",
+   "n": 100,
+   "v0": 0.15347339467283067,
+   "own_law_quantile": -0.5988987480758952,
+   "two_point_floor_at_mean": 1.8718231734154909,
+   "symmetrized": {
+    "in_domain": true,
+    "coverage": 0.996,
+    "hedged_over_certified_interp": 0.8195760597376843
+   }
+  },
+  {
+   "column": "covtype_pool1",
+   "n": 1000,
+   "v0": 0.15347339467283067,
+   "own_law_quantile": -1.75629468755271,
+   "two_point_floor_at_mean": 1.8681661102388758
+  },
+  {
+   "column": "covtype_pool1",
+   "n": 25,
+   "v0": 0.15347339467283067,
+   "own_law_quantile": 0.15591530284483035,
+   "two_point_floor_at_mean": 1.883897545918229,
+   "symmetrized": {
+    "in_domain": false,
+    "coverage": 0.989,
+    "hedged_over_certified_interp": 0.9983387472390924
+   }
+  },
+  {
+   "column": "covtype_pool1",
+   "n": 300,
+   "v0": 0.15347339467283067,
+   "own_law_quantile": -1.1849624521344264,
+   "two_point_floor_at_mean": 1.869115762010841
+  },
+  {
+   "column": "diabetes_target",
+   "n": 100,
+   "v0": 0.05754879025737699,
+   "own_law_quantile": 0.23148484696712404,
+   "two_point_floor_at_mean": 1.7014513617189024,
+   "symmetrized": {
+    "in_domain": true,
+    "coverage": 0.994,
+    "hedged_over_certified_interp": 0.9086692594325273
+   }
+  },
+  {
+   "column": "diabetes_target",
+   "n": 1000,
+   "v0": 0.05754879025737699,
+   "own_law_quantile": -1.0352064100068288,
+   "two_point_floor_at_mean": 1.6925811054425455
+  },
+  {
+   "column": "diabetes_target",
+   "n": 25,
+   "v0": 0.05754879025737699,
+   "own_law_quantile": 0.9505465150371127,
+   "two_point_floor_at_mean": 1.7058413673957307,
+   "symmetrized": {
+    "in_domain": true,
+    "coverage": 0.983,
+    "hedged_over_certified_interp": 1.278437310522786
+   }
+  },
+  {
+   "column": "diabetes_target",
+   "n": 300,
+   "v0": 0.05754879025737699,
+   "own_law_quantile": -0.4124835910233066,
+   "two_point_floor_at_mean": 1.692487328044543
+  },
+  {
+   "column": "wine_malic_acid",
+   "n": 100,
+   "v0": 0.048469905830591235,
+   "own_law_quantile": 0.25368896604178237,
+   "two_point_floor_at_mean": 1.7694101545424057,
+   "symmetrized": {
+    "in_domain": true,
+    "coverage": 0.988,
+    "hedged_over_certified_interp": 0.9412848903215155
+   }
+  },
+  {
+   "column": "wine_malic_acid",
+   "n": 1000,
+   "v0": 0.048469905830591235,
+   "own_law_quantile": -1.0100475921849772,
+   "two_point_floor_at_mean": 1.765987502309808
+  },
+  {
+   "column": "wine_malic_acid",
+   "n": 25,
+   "v0": 0.048469905830591235,
+   "own_law_quantile": 0.8259273591669514,
+   "two_point_floor_at_mean": 1.78069992081805,
+   "symmetrized": {
+    "in_domain": true,
+    "coverage": 0.98,
+    "hedged_over_certified_interp": 1.3270394854375713
+   }
+  },
+  {
+   "column": "wine_malic_acid",
+   "n": 300,
+   "v0": 0.048469905830591235,
+   "own_law_quantile": -0.3626498626217837,
+   "two_point_floor_at_mean": 1.766876431556713
+  }
+ ]
+}

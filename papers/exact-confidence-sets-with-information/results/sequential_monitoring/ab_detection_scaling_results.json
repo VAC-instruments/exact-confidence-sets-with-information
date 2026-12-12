@@ -1,0 +1,3464 @@
+{
+ "mode": "full",
+ "work_fraction": 1.0,
+ "workers": 4,
+ "seed_base": 1348,
+ "alpha": 0.05,
+ "n_budget": 102400,
+ "looks": [
+  100,
+  200,
+  400,
+  800,
+  1600,
+  3200,
+  6400,
+  12800,
+  25600,
+  51200,
+  102400
+ ],
+ "n_reps": {
+  "per_original_cell": 300,
+  "per_null_cell": 10000
+ },
+ "bca_resamples": 200,
+ "dists": [
+  "bernoulli",
+  "gaussian",
+  "poisson"
+ ],
+ "deltas": {
+  "bernoulli": [
+   0.0,
+   0.0005,
+   0.002,
+   0.005,
+   0.01,
+   0.02,
+   0.05
+  ],
+  "gaussian": [
+   0.0,
+   0.01,
+   0.02,
+   0.05,
+   0.1,
+   0.2,
+   0.5
+  ],
+  "poisson": [
+   0.0,
+   0.005,
+   0.02,
+   0.05,
+   0.1,
+   0.2,
+   0.5
+  ]
+ },
+ "theta_a": {
+  "bernoulli": 0.05,
+  "gaussian": 0.0,
+  "poisson": 1.0
+ },
+ "methods_new": [
+  "kt_null_mixture",
+  "fixed_tilt_null",
+  "gaussian_mixture_plugin",
+  "hedged_capital"
+ ],
+ "methods_legacy": [
+  "bellman",
+  "always_valid",
+  "wsr",
+  "hoeffding"
+ ],
+ "display_names": {
+  "kt_null_mixture": "Markov-threshold KT mixture, exact null law",
+  "fixed_tilt_null": "Markov-threshold fiber, tilt fixed at the budget, exact null law",
+  "gaussian_mixture_plugin": "Gaussian-approximation mixture, pooled null variance",
+  "hedged_capital": "hedged capital, anytime",
+  "bellman": "former Bellman arm (one-sided radius at eleven looks, true-lift sigma)",
+  "always_valid": "former always-valid arm (true-lift sigma)",
+  "wsr": "former look-spaced betting approximation",
+  "hoeffding": "former fixed-n radius at eleven looks"
+ },
+ "design_tilts": {
+  "bernoulli": 0.024817310590085125,
+  "gaussian": 0.007649208845877551,
+  "poisson": 0.005408807445632141
+ },
+ "mixture_v0": 1.0,
+ "mixture_boundary_at_looks": [
+  3.273018624234933,
+  3.369160622832175,
+  3.4663221920863885,
+  3.562747837139763,
+  3.657622781981114,
+  3.75061030707571,
+  3.841611592589881,
+  3.930642447745694,
+  4.017770747613252,
+  4.103085143812675,
+  4.186679767701803
+ ],
+ "cells": [
+  {
+   "dist": "bernoulli",
+   "delta": 0.0,
+   "n_reps": 10000,
+   "seeds": [
+    [
+     1348,
+     3332421324
+    ],
+    [
+     1348,
+     2980546138
+    ],
+    [
+     1348,
+     682547168
+    ],
+    [
+     1348,
+     1604970358
+    ],
+    [
+     1348,
+     3251466965
+    ]
+   ],
+   "chunks": 5,
+   "sigma_proxy_legacy": 0.3082207001484488,
+   "wall_s": 168.1689896583557,
+   "by_method": {
+    "kt_null_mixture": {
+     "detection_rate": 0.0093,
+     "detection_rate_wilson95": [
+      0.007598063501358216,
+      0.011378792499623792
+     ],
+     "median_detect_n": 200.0,
+     "mean_detect_n": 986.0215053763441,
+     "mean_detect_bca": [
+      551.6590912159767,
+      2280.254315206387
+     ],
+     "n_detected": 93,
+     "n_reps": 10000,
+     "restricted_mean_detect_n": 101456.85,
+     "restricted_mean_note": "mean of min(detection look, N_BUDGET) over ALL replicates"
+    },
+    "fixed_tilt_null": {
+     "detection_rate": 0.0079,
+     "detection_rate_wilson95": [
+      0.006343878268779696,
+      0.00983405292764021
+     ],
+     "median_detect_n": 102400.0,
+     "mean_detect_n": 90086.07594936709,
+     "mean_detect_bca": [
+      83281.01265822785,
+      94270.51881920258
+     ],
+     "n_detected": 79,
+     "n_reps": 10000,
+     "restricted_mean_detect_n": 102302.72,
+     "restricted_mean_note": "mean of min(detection look, N_BUDGET) over ALL replicates"
+    },
+    "gaussian_mixture_plugin": {
+     "detection_rate": 0.0015,
+     "detection_rate_wilson95": [
+      0.0009092618255931228,
+      0.002473584549971443
+     ],
+     "median_detect_n": 400.0,
+     "mean_detect_n": 1093.3333333333333,
+     "mean_detect_bca": [
+      511.40460505278577,
+      2319.43266929297
+     ],
+     "n_detected": 15,
+     "n_reps": 10000,
+     "restricted_mean_detect_n": 102248.04,
+     "restricted_mean_note": "mean of min(detection look, N_BUDGET) over ALL replicates"
+    },
+    "hedged_capital": {
+     "detection_rate": 0.0199,
+     "detection_rate_wilson95": [
+      0.017341459859383034,
+      0.022827255376140634
+     ],
+     "median_detect_n": 800.0,
+     "mean_detect_n": 11130.150753768845,
+     "mean_detect_bca": [
+      7858.0442499106675,
+      15083.252886590128
+     ],
+     "n_detected": 199,
+     "n_reps": 10000,
+     "restricted_mean_detect_n": 100583.73,
+     "restricted_mean_note": "mean of min(detection look, N_BUDGET) over ALL replicates"
+    },
+    "bellman": {
+     "detection_rate": 0.1086,
+     "detection_rate_wilson95": [
+      0.10265144864407348,
+      0.11484914528049216
+     ],
+     "median_detect_n": 3200.0,
+     "mean_detect_n": 17756.44567219153,
+     "mean_detect_bca": [
+      16111.950507719606,
+      19195.84981432815
+     ],
+     "n_detected": 1086,
+     "n_reps": 10000,
+     "restricted_mean_detect_n": 93207.71,
+     "restricted_mean_note": "mean of min(detection look, N_BUDGET) over ALL replicates"
+    },
+    "always_valid": {
+     "detection_rate": 0.0123,
+     "detection_rate_wilson95": [
+      0.01031929142332744,
+      0.01465526058743051
+     ],
+     "median_detect_n": 800.0,
+     "mean_detect_n": 10728.455284552845,
+     "mean_detect_bca": [
+      6974.743425039871,
+      16723.982732187098
+     ],
+     "n_detected": 123,
+     "n_reps": 10000,
+     "restricted_mean_detect_n": 101272.44,
+     "restricted_mean_note": "mean of min(detection look, N_BUDGET) over ALL replicates"
+    },
+    "wsr": {
+     "detection_rate": 0.25,
+     "detection_rate_wilson95": [
+      0.241610193182925,
+      0.25858180600241326
+     ],
+     "median_detect_n": 6400.0,
+     "mean_detect_n": 24776.56,
+     "mean_detect_bca": [
+      23494.070648733494,
+      25805.98792273253
+     ],
+     "n_detected": 2500,
+     "n_reps": 10000,
+     "restricted_mean_detect_n": 82994.14,
+     "restricted_mean_note": "mean of min(detection look, N_BUDGET) over ALL replicates"
+    },
+    "hoeffding": {
+     "detection_rate": 0.0569,
+     "detection_rate_wilson95": [
+      0.05252754896484829,
+      0.06161275039124529
+     ],
+     "median_detect_n": 1600.0,
+     "mean_detect_n": 17022.671353251317,
+     "mean_detect_bca": [
+      14500.62377813012,
+      19899.29375818285
+     ],
+     "n_detected": 569,
+     "n_reps": 10000,
+     "restricted_mean_detect_n": 97542.03,
+     "restricted_mean_note": "mean of min(detection look, N_BUDGET) over ALL replicates"
+    }
+   },
+   "methods_not_applicable": [],
+   "looks": [
+    100,
+    200,
+    400,
+    800,
+    1600,
+    3200,
+    6400,
+    12800,
+    25600,
+    51200,
+    102400
+   ]
+  },
+  {
+   "dist": "bernoulli",
+   "delta": 0.0005,
+   "n_reps": 300,
+   "seeds": [
+    1349
+   ],
+   "chunks": 1,
+   "sigma_proxy_legacy": 0.3089496318172268,
+   "wall_s": 4.618272066116333,
+   "by_method": {
+    "kt_null_mixture": {
+     "detection_rate": 0.01,
+     "detection_rate_wilson95": [
+      0.003406618437715286,
+      0.02898349336233983
+     ],
+     "median_detect_n": 100.0,
+     "mean_detect_n": 133.33333333333334,
+     "mean_detect_bca": [
+      NaN,
+      NaN
+     ],
+     "n_detected": 3,
+     "n_reps": 300,
+     "restricted_mean_detect_n": 101377.33333333333,
+     "restricted_mean_note": "mean of min(detection look, N_BUDGET) over ALL replicates"
+    },
+    "fixed_tilt_null": {
+     "detection_rate": 0.016666666666666666,
+     "detection_rate_wilson95": [
+      0.007139477350633333,
+      0.0384153948330945
+     ],
+     "median_detect_n": 102400.0,
+     "mean_detect_n": 81920.0,
+     "mean_detect_bca": [
+      51200.0,
+      92160.0
+     ],
+     "n_detected": 5,
+     "n_reps": 300,
+     "restricted_mean_detect_n": 102058.66666666667,
+     "restricted_mean_note": "mean of min(detection look, N_BUDGET) over ALL replicates"
+    },
+    "gaussian_mixture_plugin": {
+     "detection_rate": 0.0,
+     "detection_rate_wilson95": [
+      8.563957084937438e-19,
+      0.012642971224546036
+     ],
+     "median_detect_n": Infinity,
+     "mean_detect_n": Infinity,
+     "mean_detect_bca": [
+      NaN,
+      NaN
+     ],
+     "n_detected": 0,
+     "n_reps": 300,
+     "restricted_mean_detect_n": 102400.0,
+     "restricted_mean_note": "mean of min(detection look, N_BUDGET) over ALL replicates"
+    },
+    "hedged_capital": {
+     "detection_rate": 0.023333333333333334,
+     "detection_rate_wilson95": [
+      0.011347660299125234,
+      0.04737197226827532
+     ],
+     "median_detect_n": 1600.0,
+     "mean_detect_n": 24100.0,
+     "mean_detect_bca": [
+      2429.642823286465,
+      58583.02010552791
+     ],
+     "n_detected": 7,
+     "n_reps": 300,
+     "restricted_mean_detect_n": 100573.0,
+     "restricted_mean_note": "mean of min(detection look, N_BUDGET) over ALL replicates"
+    },
+    "bellman": {
+     "detection_rate": 0.12666666666666668,
+     "detection_rate_wilson95": [
+      0.09369224846506602,
+      0.16908117004926168
+     ],
+     "median_detect_n": 3200.0,
+     "mean_detect_n": 23084.21052631579,
+     "mean_detect_bca": [
+      14797.79787001302,
+      37705.467376321445
+     ],
+     "n_detected": 38,
+     "n_reps": 300,
+     "restricted_mean_detect_n": 92353.33333333333,
+     "restricted_mean_note": "mean of min(detection look, N_BUDGET) over ALL replicates"
+    },
+    "always_valid": {
+     "detection_rate": 0.006666666666666667,
+     "detection_rate_wilson95": [
+      0.001830148357911785,
+      0.023977583250306973
+     ],
+     "median_detect_n": 100.0,
+     "mean_detect_n": 100.0,
+     "mean_detect_bca": [
+      NaN,
+      NaN
+     ],
+     "n_detected": 2,
+     "n_reps": 300,
+     "restricted_mean_detect_n": 101718.0,
+     "restricted_mean_note": "mean of min(detection look, N_BUDGET) over ALL replicates"
+    },
+    "wsr": {
+     "detection_rate": 0.27666666666666667,
+     "detection_rate_wilson95": [
+      0.22911058318108624,
+      0.32986994396587765
+     ],
+     "median_detect_n": 6400.0,
+     "mean_detect_n": 23445.78313253012,
+     "mean_detect_bca": [
+      16919.902927460018,
+      30164.010671437012
+     ],
+     "n_detected": 83,
+     "n_reps": 300,
+     "restricted_mean_detect_n": 80556.0,
+     "restricted_mean_note": "mean of min(detection look, N_BUDGET) over ALL replicates"
+    },
+    "hoeffding": {
+     "detection_rate": 0.08,
+     "detection_rate_wilson95": [
+      0.054346855395144764,
+      0.11627324043347391
+     ],
+     "median_detect_n": 4800.0,
+     "mean_detect_n": 22166.666666666668,
+     "mean_detect_bca": [
+      10725.507589055633,
+      37753.808663218355
+     ],
+     "n_detected": 24,
+     "n_reps": 300,
+     "restricted_mean_detect_n": 95981.33333333333,
+     "restricted_mean_note": "mean of min(detection look, N_BUDGET) over ALL replicates"
+    }
+   },
+   "methods_not_applicable": [],
+   "looks": [
+    100,
+    200,
+    400,
+    800,
+    1600,
+    3200,
+    6400,
+    12800,
+    25600,
+    51200,
+    102400
+   ]
+  },
+  {
+   "dist": "bernoulli",
+   "delta": 0.002,
+   "n_reps": 300,
+   "seeds": [
+    1350
+   ],
+   "chunks": 1,
+   "sigma_proxy_legacy": 0.3111237695837462,
+   "wall_s": 4.63423228263855,
+   "by_method": {
+    "kt_null_mixture": {
+     "detection_rate": 0.06666666666666667,
+     "detection_rate_wilson95": [
+      0.043567515545158274,
+      0.10072305951611496
+     ],
+     "median_detect_n": 76800.0,
+     "mean_detect_n": 61645.0,
+     "mean_detect_bca": [
+      38691.9920606972,
+      76984.67181090303
+     ],
+     "n_detected": 20,
+     "n_reps": 300,
+     "restricted_mean_detect_n": 99683.0,
+     "restricted_mean_note": "mean of min(detection look, N_BUDGET) over ALL replicates"
+    },
+    "fixed_tilt_null": {
+     "detection_rate": 0.2866666666666667,
+     "detection_rate_wilson95": [
+      0.23844603884969776,
+      0.3402816288727752
+     ],
+     "median_detect_n": 102400.0,
+     "mean_detect_n": 89004.6511627907,
+     "mean_detect_bca": [
+      83162.52272528145,
+      92576.74418604652
+     ],
+     "n_detected": 86,
+     "n_reps": 300,
+     "restricted_mean_detect_n": 98560.0,
+     "restricted_mean_note": "mean of min(detection look, N_BUDGET) over ALL replicates"
+    },
+    "gaussian_mixture_plugin": {
+     "detection_rate": 0.04,
+     "detection_rate_wilson95": [
+      0.023027321487942308,
+      0.06860421203864003
+     ],
+     "median_detect_n": 102400.0,
+     "mean_detect_n": 85333.33333333333,
+     "mean_detect_bca": [
+      68266.66666666667,
+      93866.66666666667
+     ],
+     "n_detected": 12,
+     "n_reps": 300,
+     "restricted_mean_detect_n": 101717.33333333333,
+     "restricted_mean_note": "mean of min(detection look, N_BUDGET) over ALL replicates"
+    },
+    "hedged_capital": {
+     "detection_rate": 0.07333333333333333,
+     "detection_rate_wilson95": [
+      0.04892399383922858,
+      0.10853134160571734
+     ],
+     "median_detect_n": 51200.0,
+     "mean_detect_n": 49268.181818181816,
+     "mean_detect_bca": [
+      29233.891232912494,
+      67741.57101952759
+     ],
+     "n_detected": 22,
+     "n_reps": 300,
+     "restricted_mean_detect_n": 98503.66666666667,
+     "restricted_mean_note": "mean of min(detection look, N_BUDGET) over ALL replicates"
+    },
+    "bellman": {
+     "detection_rate": 0.45,
+     "detection_rate_wilson95": [
+      0.394689901646408,
+      0.5065743954760465
+     ],
+     "median_detect_n": 51200.0,
+     "mean_detect_n": 59460.74074074074,
+     "mean_detect_bca": [
+      53166.37318826803,
+      66558.11296854261
+     ],
+     "n_detected": 135,
+     "n_reps": 300,
+     "restricted_mean_detect_n": 83077.33333333333,
+     "restricted_mean_note": "mean of min(detection look, N_BUDGET) over ALL replicates"
+    },
+    "always_valid": {
+     "detection_rate": 0.17666666666666667,
+     "detection_rate_wilson95": [
+      0.13767670929949632,
+      0.22383241209237675
+     ],
+     "median_detect_n": 102400.0,
+     "mean_detect_n": 75601.88679245283,
+     "mean_detect_bca": [
+      64623.43838301454,
+      85122.23577861667
+     ],
+     "n_detected": 53,
+     "n_reps": 300,
+     "restricted_mean_detect_n": 97665.66666666667,
+     "restricted_mean_note": "mean of min(detection look, N_BUDGET) over ALL replicates"
+    },
+    "wsr": {
+     "detection_rate": 0.53,
+     "detection_rate_wilson95": [
+      0.4735002333859322,
+      0.5857411883405951
+     ],
+     "median_detect_n": 51200.0,
+     "mean_detect_n": 44598.74213836478,
+     "mean_detect_bca": [
+      38185.6523611395,
+      51907.00679887027
+     ],
+     "n_detected": 159,
+     "n_reps": 300,
+     "restricted_mean_detect_n": 71765.33333333333,
+     "restricted_mean_note": "mean of min(detection look, N_BUDGET) over ALL replicates"
+    },
+    "hoeffding": {
+     "detection_rate": 0.34,
+     "detection_rate_wilson95": [
+      0.2887202040964927,
+      0.395325546695362
+     ],
+     "median_detect_n": 51200.0,
+     "mean_detect_n": 64395.098039215685,
+     "mean_detect_bca": [
+      58377.21445664482,
+      76630.01889867912
+     ],
+     "n_detected": 102,
+     "n_reps": 300,
+     "restricted_mean_detect_n": 89478.33333333333,
+     "restricted_mean_note": "mean of min(detection look, N_BUDGET) over ALL replicates"
+    }
+   },
+   "methods_not_applicable": [],
+   "looks": [
+    100,
+    200,
+    400,
+    800,
+    1600,
+    3200,
+    6400,
+    12800,
+    25600,
+    51200,
+    102400
+   ]
+  },
+  {
+   "dist": "bernoulli",
+   "delta": 0.005,
+   "n_reps": 300,
+   "seeds": [
+    1351
+   ],
+   "chunks": 1,
+   "sigma_proxy_legacy": 0.31541639145738765,
+   "wall_s": 4.611186504364014,
+   "by_method": {
+    "kt_null_mixture": {
+     "detection_rate": 0.8666666666666667,
+     "detection_rate_wilson95": [
+      0.8235282379361115,
+      0.900533583165888
+     ],
+     "median_detect_n": 102400.0,
+     "mean_detect_n": 73466.92307692308,
+     "mean_detect_bca": [
+      68935.54012766303,
+      76863.19247990711
+     ],
+     "n_detected": 260,
+     "n_reps": 300,
+     "restricted_mean_detect_n": 77324.66666666667,
+     "restricted_mean_note": "mean of min(detection look, N_BUDGET) over ALL replicates"
+    },
+    "fixed_tilt_null": {
+     "detection_rate": 0.98,
+     "detection_rate_wilson95": [
+      0.9570603791821393,
+      0.9908023684422964
+     ],
+     "median_detect_n": 51200.0,
+     "mean_detect_n": 60517.00680272109,
+     "mean_detect_bca": [
+      57519.40000439116,
+      63317.77843154808
+     ],
+     "n_detected": 294,
+     "n_reps": 300,
+     "restricted_mean_detect_n": 61354.666666666664,
+     "restricted_mean_note": "mean of min(detection look, N_BUDGET) over ALL replicates"
+    },
+    "gaussian_mixture_plugin": {
+     "detection_rate": 0.82,
+     "detection_rate_wilson95": [
+      0.7725668011129554,
+      0.859341697303335
+     ],
+     "median_detect_n": 102400.0,
+     "mean_detect_n": 78089.43089430894,
+     "mean_detect_bca": [
+      74345.39928412063,
+      81810.86311553756
+     ],
+     "n_detected": 246,
+     "n_reps": 300,
+     "restricted_mean_detect_n": 82465.33333333333,
+     "restricted_mean_note": "mean of min(detection look, N_BUDGET) over ALL replicates"
+    },
+    "hedged_capital": {
+     "detection_rate": 0.56,
+     "detection_rate_wilson95": [
+      0.503422038437878,
+      0.6150608050151765
+     ],
+     "median_detect_n": 76800.0,
+     "mean_detect_n": 68984.52380952382,
+     "mean_detect_bca": [
+      63862.16352798593,
+      74134.55541905627
+     ],
+     "n_detected": 168,
+     "n_reps": 300,
+     "restricted_mean_detect_n": 83687.33333333333,
+     "restricted_mean_note": "mean of min(detection look, N_BUDGET) over ALL replicates"
+    },
+    "bellman": {
+     "detection_rate": 0.9966666666666667,
+     "detection_rate_wilson95": [
+      0.9813633063054688,
+      0.9994113422781489
+     ],
+     "median_detect_n": 25600.0,
+     "mean_detect_n": 32546.822742474917,
+     "mean_detect_bca": [
+      30309.624985711176,
+      36394.91287037081
+     ],
+     "n_detected": 299,
+     "n_reps": 300,
+     "restricted_mean_detect_n": 32779.666666666664,
+     "restricted_mean_note": "mean of min(detection look, N_BUDGET) over ALL replicates"
+    },
+    "always_valid": {
+     "detection_rate": 0.95,
+     "detection_rate_wilson95": [
+      0.9191529665272558,
+      0.9694683593706526
+     ],
+     "median_detect_n": 51200.0,
+     "mean_detect_n": 58344.912280701756,
+     "mean_detect_bca": [
+      55172.79908057418,
+      62763.53244680207
+     ],
+     "n_detected": 285,
+     "n_reps": 300,
+     "restricted_mean_detect_n": 60547.666666666664,
+     "restricted_mean_note": "mean of min(detection look, N_BUDGET) over ALL replicates"
+    },
+    "wsr": {
+     "detection_rate": 0.99,
+     "detection_rate_wilson95": [
+      0.9710165066376601,
+      0.9965933815622846
+     ],
+     "median_detect_n": 25600.0,
+     "mean_detect_n": 31030.976430976432,
+     "mean_detect_bca": [
+      28006.831442308932,
+      34544.281898617875
+     ],
+     "n_detected": 297,
+     "n_reps": 300,
+     "restricted_mean_detect_n": 31744.666666666668,
+     "restricted_mean_note": "mean of min(detection look, N_BUDGET) over ALL replicates"
+    },
+    "hoeffding": {
+     "detection_rate": 0.9833333333333333,
+     "detection_rate_wilson95": [
+      0.9615846051669054,
+      0.9928605226493665
+     ],
+     "median_detect_n": 51200.0,
+     "mean_detect_n": 41933.898305084746,
+     "mean_detect_bca": [
+      38657.853333610656,
+      45503.69525806282
+     ],
+     "n_detected": 295,
+     "n_reps": 300,
+     "restricted_mean_detect_n": 42941.666666666664,
+     "restricted_mean_note": "mean of min(detection look, N_BUDGET) over ALL replicates"
+    }
+   },
+   "methods_not_applicable": [],
+   "looks": [
+    100,
+    200,
+    400,
+    800,
+    1600,
+    3200,
+    6400,
+    12800,
+    25600,
+    51200,
+    102400
+   ]
+  },
+  {
+   "dist": "bernoulli",
+   "delta": 0.01,
+   "n_reps": 300,
+   "seeds": [
+    1352
+   ],
+   "chunks": 1,
+   "sigma_proxy_legacy": 0.32241277890307013,
+   "wall_s": 4.528473138809204,
+   "by_method": {
+    "kt_null_mixture": {
+     "detection_rate": 1.0,
+     "detection_rate_wilson95": [
+      0.9873570287754537,
+      0.9999999999999998
+     ],
+     "median_detect_n": 25600.0,
+     "mean_detect_n": 21938.333333333332,
+     "mean_detect_bca": [
+      20580.015985922553,
+      23417.924427337864
+     ],
+     "n_detected": 300,
+     "n_reps": 300,
+     "restricted_mean_detect_n": 21938.333333333332,
+     "restricted_mean_note": "mean of min(detection look, N_BUDGET) over ALL replicates"
+    },
+    "fixed_tilt_null": {
+     "detection_rate": 1.0,
+     "detection_rate_wilson95": [
+      0.9873570287754537,
+      0.9999999999999998
+     ],
+     "median_detect_n": 25600.0,
+     "mean_detect_n": 25642.666666666668,
+     "mean_detect_bca": [
+      24772.344451693272,
+      26778.519770115654
+     ],
+     "n_detected": 300,
+     "n_reps": 300,
+     "restricted_mean_detect_n": 25642.666666666668,
+     "restricted_mean_note": "mean of min(detection look, N_BUDGET) over ALL replicates"
+    },
+    "gaussian_mixture_plugin": {
+     "detection_rate": 1.0,
+     "detection_rate_wilson95": [
+      0.9873570287754537,
+      0.9999999999999998
+     ],
+     "median_detect_n": 25600.0,
+     "mean_detect_n": 25613.333333333332,
+     "mean_detect_bca": [
+      23979.81149428941,
+      27215.75442102681
+     ],
+     "n_detected": 300,
+     "n_reps": 300,
+     "restricted_mean_detect_n": 25613.333333333332,
+     "restricted_mean_note": "mean of min(detection look, N_BUDGET) over ALL replicates"
+    },
+    "hedged_capital": {
+     "detection_rate": 0.9966666666666667,
+     "detection_rate_wilson95": [
+      0.9813633063054688,
+      0.9994113422781489
+     ],
+     "median_detect_n": 25600.0,
+     "mean_detect_n": 30902.341137123745,
+     "mean_detect_bca": [
+      28019.686378377515,
+      33420.90297889089
+     ],
+     "n_detected": 299,
+     "n_reps": 300,
+     "restricted_mean_detect_n": 31140.666666666668,
+     "restricted_mean_note": "mean of min(detection look, N_BUDGET) over ALL replicates"
+    },
+    "bellman": {
+     "detection_rate": 1.0,
+     "detection_rate_wilson95": [
+      0.9873570287754537,
+      0.9999999999999998
+     ],
+     "median_detect_n": 6400.0,
+     "mean_detect_n": 10140.0,
+     "mean_detect_bca": [
+      9290.324090803371,
+      11405.838689588223
+     ],
+     "n_detected": 300,
+     "n_reps": 300,
+     "restricted_mean_detect_n": 10140.0,
+     "restricted_mean_note": "mean of min(detection look, N_BUDGET) over ALL replicates"
+    },
+    "always_valid": {
+     "detection_rate": 1.0,
+     "detection_rate_wilson95": [
+      0.9873570287754537,
+      0.9999999999999998
+     ],
+     "median_detect_n": 12800.0,
+     "mean_detect_n": 16877.333333333332,
+     "mean_detect_bca": [
+      15699.24414400345,
+      18080.179722010882
+     ],
+     "n_detected": 300,
+     "n_reps": 300,
+     "restricted_mean_detect_n": 16877.333333333332,
+     "restricted_mean_note": "mean of min(detection look, N_BUDGET) over ALL replicates"
+    },
+    "wsr": {
+     "detection_rate": 1.0,
+     "detection_rate_wilson95": [
+      0.9873570287754537,
+      0.9999999999999998
+     ],
+     "median_detect_n": 6400.0,
+     "mean_detect_n": 10298.0,
+     "mean_detect_bca": [
+      9337.644148530122,
+      11611.849656053015
+     ],
+     "n_detected": 300,
+     "n_reps": 300,
+     "restricted_mean_detect_n": 10298.0,
+     "restricted_mean_note": "mean of min(detection look, N_BUDGET) over ALL replicates"
+    },
+    "hoeffding": {
+     "detection_rate": 1.0,
+     "detection_rate_wilson95": [
+      0.9873570287754537,
+      0.9999999999999998
+     ],
+     "median_detect_n": 12800.0,
+     "mean_detect_n": 12283.333333333334,
+     "mean_detect_bca": [
+      11421.351853092694,
+      13482.82254944021
+     ],
+     "n_detected": 300,
+     "n_reps": 300,
+     "restricted_mean_detect_n": 12283.333333333334,
+     "restricted_mean_note": "mean of min(detection look, N_BUDGET) over ALL replicates"
+    }
+   },
+   "methods_not_applicable": [],
+   "looks": [
+    100,
+    200,
+    400,
+    800,
+    1600,
+    3200,
+    6400,
+    12800,
+    25600,
+    51200,
+    102400
+   ]
+  },
+  {
+   "dist": "bernoulli",
+   "delta": 0.02,
+   "n_reps": 300,
+   "seeds": [
+    1353
+   ],
+   "chunks": 1,
+   "sigma_proxy_legacy": 0.3358571124749333,
+   "wall_s": 4.576746940612793,
+   "by_method": {
+    "kt_null_mixture": {
+     "detection_rate": 1.0,
+     "detection_rate_wilson95": [
+      0.9873570287754537,
+      0.9999999999999998
+     ],
+     "median_detect_n": 6400.0,
+     "mean_detect_n": 5206.0,
+     "mean_detect_bca": [
+      4898.4717973203915,
+      5607.005353539067
+     ],
+     "n_detected": 300,
+     "n_reps": 300,
+     "restricted_mean_detect_n": 5206.0,
+     "restricted_mean_note": "mean of min(detection look, N_BUDGET) over ALL replicates"
+    },
+    "fixed_tilt_null": {
+     "detection_rate": 1.0,
+     "detection_rate_wilson95": [
+      0.9873570287754537,
+      0.9999999999999998
+     ],
+     "median_detect_n": 12800.0,
+     "mean_detect_n": 11968.0,
+     "mean_detect_bca": [
+      11690.666666666666,
+      12247.059512343634
+     ],
+     "n_detected": 300,
+     "n_reps": 300,
+     "restricted_mean_detect_n": 11968.0,
+     "restricted_mean_note": "mean of min(detection look, N_BUDGET) over ALL replicates"
+    },
+    "gaussian_mixture_plugin": {
+     "detection_rate": 1.0,
+     "detection_rate_wilson95": [
+      0.9873570287754537,
+      0.9999999999999998
+     ],
+     "median_detect_n": 6400.0,
+     "mean_detect_n": 6012.333333333333,
+     "mean_detect_bca": [
+      5638.720603992728,
+      6429.6496799304705
+     ],
+     "n_detected": 300,
+     "n_reps": 300,
+     "restricted_mean_detect_n": 6012.333333333333,
+     "restricted_mean_note": "mean of min(detection look, N_BUDGET) over ALL replicates"
+    },
+    "hedged_capital": {
+     "detection_rate": 1.0,
+     "detection_rate_wilson95": [
+      0.9873570287754537,
+      0.9999999999999998
+     ],
+     "median_detect_n": 6400.0,
+     "mean_detect_n": 6562.0,
+     "mean_detect_bca": [
+      5891.115208027036,
+      7222.074413726406
+     ],
+     "n_detected": 300,
+     "n_reps": 300,
+     "restricted_mean_detect_n": 6562.0,
+     "restricted_mean_note": "mean of min(detection look, N_BUDGET) over ALL replicates"
+    },
+    "bellman": {
+     "detection_rate": 1.0,
+     "detection_rate_wilson95": [
+      0.9873570287754537,
+      0.9999999999999998
+     ],
+     "median_detect_n": 1600.0,
+     "mean_detect_n": 2617.6666666666665,
+     "mean_detect_bca": [
+      2342.6146902476876,
+      2798.1173618097214
+     ],
+     "n_detected": 300,
+     "n_reps": 300,
+     "restricted_mean_detect_n": 2617.6666666666665,
+     "restricted_mean_note": "mean of min(detection look, N_BUDGET) over ALL replicates"
+    },
+    "always_valid": {
+     "detection_rate": 1.0,
+     "detection_rate_wilson95": [
+      0.9873570287754537,
+      0.9999999999999998
+     ],
+     "median_detect_n": 3200.0,
+     "mean_detect_n": 4315.0,
+     "mean_detect_bca": [
+      3953.5876509733334,
+      4559.243020920765
+     ],
+     "n_detected": 300,
+     "n_reps": 300,
+     "restricted_mean_detect_n": 4315.0,
+     "restricted_mean_note": "mean of min(detection look, N_BUDGET) over ALL replicates"
+    },
+    "wsr": {
+     "detection_rate": 1.0,
+     "detection_rate_wilson95": [
+      0.9873570287754537,
+      0.9999999999999998
+     ],
+     "median_detect_n": 1600.0,
+     "mean_detect_n": 2839.3333333333335,
+     "mean_detect_bca": [
+      2596.3992866591157,
+      3093.8807109529216
+     ],
+     "n_detected": 300,
+     "n_reps": 300,
+     "restricted_mean_detect_n": 2839.3333333333335,
+     "restricted_mean_note": "mean of min(detection look, N_BUDGET) over ALL replicates"
+    },
+    "hoeffding": {
+     "detection_rate": 1.0,
+     "detection_rate_wilson95": [
+      0.9873570287754537,
+      0.9999999999999998
+     ],
+     "median_detect_n": 3200.0,
+     "mean_detect_n": 3211.3333333333335,
+     "mean_detect_bca": [
+      2905.8911443345073,
+      3425.2773251892268
+     ],
+     "n_detected": 300,
+     "n_reps": 300,
+     "restricted_mean_detect_n": 3211.3333333333335,
+     "restricted_mean_note": "mean of min(detection look, N_BUDGET) over ALL replicates"
+    }
+   },
+   "methods_not_applicable": [],
+   "looks": [
+    100,
+    200,
+    400,
+    800,
+    1600,
+    3200,
+    6400,
+    12800,
+    25600,
+    51200,
+    102400
+   ]
+  },
+  {
+   "dist": "bernoulli",
+   "delta": 0.05,
+   "n_reps": 300,
+   "seeds": [
+    1354
+   ],
+   "chunks": 1,
+   "sigma_proxy_legacy": 0.37249161064378356,
+   "wall_s": 4.588395595550537,
+   "by_method": {
+    "kt_null_mixture": {
+     "detection_rate": 1.0,
+     "detection_rate_wilson95": [
+      0.9873570287754537,
+      0.9999999999999998
+     ],
+     "median_detect_n": 800.0,
+     "mean_detect_n": 888.6666666666666,
+     "mean_detect_bca": [
+      827.1272147800692,
+      960.6423081692103
+     ],
+     "n_detected": 300,
+     "n_reps": 300,
+     "restricted_mean_detect_n": 888.6666666666666,
+     "restricted_mean_note": "mean of min(detection look, N_BUDGET) over ALL replicates"
+    },
+    "fixed_tilt_null": {
+     "detection_rate": 1.0,
+     "detection_rate_wilson95": [
+      0.9873570287754537,
+      0.9999999999999998
+     ],
+     "median_detect_n": 3200.0,
+     "mean_detect_n": 4544.0,
+     "mean_detect_bca": [
+      4355.85474063438,
+      4722.936098115007
+     ],
+     "n_detected": 300,
+     "n_reps": 300,
+     "restricted_mean_detect_n": 4544.0,
+     "restricted_mean_note": "mean of min(detection look, N_BUDGET) over ALL replicates"
+    },
+    "gaussian_mixture_plugin": {
+     "detection_rate": 1.0,
+     "detection_rate_wilson95": [
+      0.9873570287754537,
+      0.9999999999999998
+     ],
+     "median_detect_n": 800.0,
+     "mean_detect_n": 1054.0,
+     "mean_detect_bca": [
+      991.182077436294,
+      1121.0976923546175
+     ],
+     "n_detected": 300,
+     "n_reps": 300,
+     "restricted_mean_detect_n": 1054.0,
+     "restricted_mean_note": "mean of min(detection look, N_BUDGET) over ALL replicates"
+    },
+    "hedged_capital": {
+     "detection_rate": 1.0,
+     "detection_rate_wilson95": [
+      0.9873570287754537,
+      0.9999999999999998
+     ],
+     "median_detect_n": 800.0,
+     "mean_detect_n": 904.6666666666666,
+     "mean_detect_bca": [
+      832.5274872353538,
+      990.1229551421072
+     ],
+     "n_detected": 300,
+     "n_reps": 300,
+     "restricted_mean_detect_n": 904.6666666666666,
+     "restricted_mean_note": "mean of min(detection look, N_BUDGET) over ALL replicates"
+    },
+    "bellman": {
+     "detection_rate": 1.0,
+     "detection_rate_wilson95": [
+      0.9873570287754537,
+      0.9999999999999998
+     ],
+     "median_detect_n": 400.0,
+     "mean_detect_n": 535.3333333333334,
+     "mean_detect_bca": [
+      498.4773702844497,
+      579.6666666666666
+     ],
+     "n_detected": 300,
+     "n_reps": 300,
+     "restricted_mean_detect_n": 535.3333333333334,
+     "restricted_mean_note": "mean of min(detection look, N_BUDGET) over ALL replicates"
+    },
+    "always_valid": {
+     "detection_rate": 1.0,
+     "detection_rate_wilson95": [
+      0.9873570287754537,
+      0.9999999999999998
+     ],
+     "median_detect_n": 800.0,
+     "mean_detect_n": 795.3333333333334,
+     "mean_detect_bca": [
+      746.2433233281365,
+      850.8068554374303
+     ],
+     "n_detected": 300,
+     "n_reps": 300,
+     "restricted_mean_detect_n": 795.3333333333334,
+     "restricted_mean_note": "mean of min(detection look, N_BUDGET) over ALL replicates"
+    },
+    "wsr": {
+     "detection_rate": 1.0,
+     "detection_rate_wilson95": [
+      0.9873570287754537,
+      0.9999999999999998
+     ],
+     "median_detect_n": 400.0,
+     "mean_detect_n": 632.6666666666666,
+     "mean_detect_bca": [
+      594.7851363627296,
+      685.4497283161911
+     ],
+     "n_detected": 300,
+     "n_reps": 300,
+     "restricted_mean_detect_n": 632.6666666666666,
+     "restricted_mean_note": "mean of min(detection look, N_BUDGET) over ALL replicates"
+    },
+    "hoeffding": {
+     "detection_rate": 1.0,
+     "detection_rate_wilson95": [
+      0.9873570287754537,
+      0.9999999999999998
+     ],
+     "median_detect_n": 400.0,
+     "mean_detect_n": 661.6666666666666,
+     "mean_detect_bca": [
+      622.2433359747403,
+      725.870777666502
+     ],
+     "n_detected": 300,
+     "n_reps": 300,
+     "restricted_mean_detect_n": 661.6666666666666,
+     "restricted_mean_note": "mean of min(detection look, N_BUDGET) over ALL replicates"
+    }
+   },
+   "methods_not_applicable": [],
+   "looks": [
+    100,
+    200,
+    400,
+    800,
+    1600,
+    3200,
+    6400,
+    12800,
+    25600,
+    51200,
+    102400
+   ]
+  },
+  {
+   "dist": "gaussian",
+   "delta": 0.0,
+   "n_reps": 10000,
+   "seeds": [
+    [
+     1348,
+     2922852636
+    ],
+    [
+     1348,
+     3643801994
+    ],
+    [
+     1348,
+     1077497904
+    ],
+    [
+     1348,
+     926834854
+    ],
+    [
+     1348,
+     2841310469
+    ]
+   ],
+   "chunks": 5,
+   "sigma_proxy_legacy": 1.4142135623730951,
+   "wall_s": 46.86145281791687,
+   "by_method": {
+    "kt_null_mixture": {
+     "detection_rate": 0.003,
+     "detection_rate_wilson95": [
+      0.0021022876940520996,
+      0.004279406686400436
+     ],
+     "median_detect_n": 300.0,
+     "mean_detect_n": 4590.0,
+     "mean_detect_bca": [
+      867.581562615377,
+      18191.122394439863
+     ],
+     "n_detected": 30,
+     "n_reps": 10000,
+     "restricted_mean_detect_n": 102106.57,
+     "restricted_mean_note": "mean of min(detection look, N_BUDGET) over ALL replicates"
+    },
+    "fixed_tilt_null": {
+     "detection_rate": 0.0087,
+     "detection_rate_wilson95": [
+      0.00705909206294159,
+      0.010718224736085231
+     ],
+     "median_detect_n": 102400.0,
+     "mean_detect_n": 85333.33333333333,
+     "mean_detect_bca": [
+      79582.52886646388,
+      89747.1264367816
+     ],
+     "n_detected": 87,
+     "n_reps": 10000,
+     "restricted_mean_detect_n": 102251.52,
+     "restricted_mean_note": "mean of min(detection look, N_BUDGET) over ALL replicates"
+    },
+    "gaussian_mixture_plugin": {
+     "detection_rate": 0.003,
+     "detection_rate_wilson95": [
+      0.0021022876940520996,
+      0.004279406686400436
+     ],
+     "median_detect_n": 300.0,
+     "mean_detect_n": 4590.0,
+     "mean_detect_bca": [
+      1108.5744593027161,
+      15477.963028106089
+     ],
+     "n_detected": 30,
+     "n_reps": 10000,
+     "restricted_mean_detect_n": 102106.57,
+     "restricted_mean_note": "mean of min(detection look, N_BUDGET) over ALL replicates"
+    },
+    "bellman": {
+     "detection_rate": 0.1098,
+     "detection_rate_wilson95": [
+      0.10382154339548161,
+      0.11607812893299439
+     ],
+     "median_detect_n": 3200.0,
+     "mean_detect_n": 16678.415300546447,
+     "mean_detect_bca": [
+      14988.343592838504,
+      18474.40904380042
+     ],
+     "n_detected": 1098,
+     "n_reps": 10000,
+     "restricted_mean_detect_n": 92987.77,
+     "restricted_mean_note": "mean of min(detection look, N_BUDGET) over ALL replicates"
+    },
+    "always_valid": {
+     "detection_rate": 0.0163,
+     "detection_rate_wilson95": [
+      0.013997437725809895,
+      0.01897404229798264
+     ],
+     "median_detect_n": 1600.0,
+     "mean_detect_n": 12361.96319018405,
+     "mean_detect_bca": [
+      8676.812783158064,
+      16044.882916408289
+     ],
+     "n_detected": 163,
+     "n_reps": 10000,
+     "restricted_mean_detect_n": 100932.38,
+     "restricted_mean_note": "mean of min(detection look, N_BUDGET) over ALL replicates"
+    },
+    "wsr": {
+     "detection_rate": 0.2572,
+     "detection_rate_wilson95": [
+      0.24872755474444508,
+      0.26585891486435537
+     ],
+     "median_detect_n": 6400.0,
+     "mean_detect_n": 25065.94090202177,
+     "mean_detect_bca": [
+      23523.288973480852,
+      26531.291489809817
+     ],
+     "n_detected": 2572,
+     "n_reps": 10000,
+     "restricted_mean_detect_n": 82509.68,
+     "restricted_mean_note": "mean of min(detection look, N_BUDGET) over ALL replicates"
+    },
+    "hoeffding": {
+     "detection_rate": 0.0576,
+     "detection_rate_wilson95": [
+      0.05320116648345307,
+      0.06233859527492157
+     ],
+     "median_detect_n": 3200.0,
+     "mean_detect_n": 17356.25,
+     "mean_detect_bca": [
+      15141.540900323647,
+      19860.153028283028
+     ],
+     "n_detected": 576,
+     "n_reps": 10000,
+     "restricted_mean_detect_n": 97501.48,
+     "restricted_mean_note": "mean of min(detection look, N_BUDGET) over ALL replicates"
+    }
+   },
+   "methods_not_applicable": [
+    "hedged_capital"
+   ],
+   "looks": [
+    100,
+    200,
+    400,
+    800,
+    1600,
+    3200,
+    6400,
+    12800,
+    25600,
+    51200,
+    102400
+   ]
+  },
+  {
+   "dist": "gaussian",
+   "delta": 0.01,
+   "n_reps": 300,
+   "seeds": [
+    1355
+   ],
+   "chunks": 1,
+   "sigma_proxy_legacy": 1.4142135623730951,
+   "wall_s": 1.4566781520843506,
+   "by_method": {
+    "kt_null_mixture": {
+     "detection_rate": 0.04,
+     "detection_rate_wilson95": [
+      0.023027321487942308,
+      0.06860421203864003
+     ],
+     "median_detect_n": 102400.0,
+     "mean_detect_n": 91733.33333333333,
+     "mean_detect_bca": [
+      66277.90890744686,
+      98133.33333333333
+     ],
+     "n_detected": 12,
+     "n_reps": 300,
+     "restricted_mean_detect_n": 101973.33333333333,
+     "restricted_mean_note": "mean of min(detection look, N_BUDGET) over ALL replicates"
+    },
+    "fixed_tilt_null": {
+     "detection_rate": 0.35,
+     "detection_rate_wilson95": [
+      0.29823200252235404,
+      0.4055608888450096
+     ],
+     "median_detect_n": 102400.0,
+     "mean_detect_n": 88259.04761904762,
+     "mean_detect_bca": [
+      83252.49096305024,
+      91613.22823341633
+     ],
+     "n_detected": 105,
+     "n_reps": 300,
+     "restricted_mean_detect_n": 97450.66666666667,
+     "restricted_mean_note": "mean of min(detection look, N_BUDGET) over ALL replicates"
+    },
+    "gaussian_mixture_plugin": {
+     "detection_rate": 0.04,
+     "detection_rate_wilson95": [
+      0.023027321487942308,
+      0.06860421203864003
+     ],
+     "median_detect_n": 102400.0,
+     "mean_detect_n": 91733.33333333333,
+     "mean_detect_bca": [
+      64858.26567306387,
+      98133.33333333333
+     ],
+     "n_detected": 12,
+     "n_reps": 300,
+     "restricted_mean_detect_n": 101973.33333333333,
+     "restricted_mean_note": "mean of min(detection look, N_BUDGET) over ALL replicates"
+    },
+    "bellman": {
+     "detection_rate": 0.52,
+     "detection_rate_wilson95": [
+      0.4635710820137406,
+      0.5759231991372776
+     ],
+     "median_detect_n": 51200.0,
+     "mean_detect_n": 58286.53846153846,
+     "mean_detect_bca": [
+      50895.249428917945,
+      63621.803219301495
+     ],
+     "n_detected": 156,
+     "n_reps": 300,
+     "restricted_mean_detect_n": 79461.0,
+     "restricted_mean_note": "mean of min(detection look, N_BUDGET) over ALL replicates"
+    },
+    "always_valid": {
+     "detection_rate": 0.17666666666666667,
+     "detection_rate_wilson95": [
+      0.13767670929949632,
+      0.22383241209237675
+     ],
+     "median_detect_n": 102400.0,
+     "mean_detect_n": 72998.11320754717,
+     "mean_detect_bca": [
+      63398.63174331923,
+      81754.96798599353
+     ],
+     "n_detected": 53,
+     "n_reps": 300,
+     "restricted_mean_detect_n": 97205.66666666667,
+     "restricted_mean_note": "mean of min(detection look, N_BUDGET) over ALL replicates"
+    },
+    "wsr": {
+     "detection_rate": 0.5933333333333334,
+     "detection_rate_wilson95": [
+      0.5369084052348394,
+      0.6473982401365788
+     ],
+     "median_detect_n": 25600.0,
+     "mean_detect_n": 43914.606741573036,
+     "mean_detect_bca": [
+      39311.68340079334,
+      50005.850006392335
+     ],
+     "n_detected": 178,
+     "n_reps": 300,
+     "restricted_mean_detect_n": 67698.66666666667,
+     "restricted_mean_note": "mean of min(detection look, N_BUDGET) over ALL replicates"
+    },
+    "hoeffding": {
+     "detection_rate": 0.4,
+     "detection_rate_wilson95": [
+      0.3461651905860969,
+      0.4563634036588123
+     ],
+     "median_detect_n": 51200.0,
+     "mean_detect_n": 67001.66666666667,
+     "mean_detect_bca": [
+      61315.64300600238,
+      74241.7599744416
+     ],
+     "n_detected": 120,
+     "n_reps": 300,
+     "restricted_mean_detect_n": 88240.66666666667,
+     "restricted_mean_note": "mean of min(detection look, N_BUDGET) over ALL replicates"
+    }
+   },
+   "methods_not_applicable": [
+    "hedged_capital"
+   ],
+   "looks": [
+    100,
+    200,
+    400,
+    800,
+    1600,
+    3200,
+    6400,
+    12800,
+    25600,
+    51200,
+    102400
+   ]
+  },
+  {
+   "dist": "gaussian",
+   "delta": 0.02,
+   "n_reps": 300,
+   "seeds": [
+    1356
+   ],
+   "chunks": 1,
+   "sigma_proxy_legacy": 1.4142135623730951,
+   "wall_s": 1.4426095485687256,
+   "by_method": {
+    "kt_null_mixture": {
+     "detection_rate": 0.61,
+     "detection_rate_wilson95": [
+      0.5537485679615909,
+      0.6634699783690089
+     ],
+     "median_detect_n": 102400.0,
+     "mean_detect_n": 86478.68852459016,
+     "mean_detect_bca": [
+      82892.42791753437,
+      89932.01795207577
+     ],
+     "n_detected": 183,
+     "n_reps": 300,
+     "restricted_mean_detect_n": 92688.0,
+     "restricted_mean_note": "mean of min(detection look, N_BUDGET) over ALL replicates"
+    },
+    "fixed_tilt_null": {
+     "detection_rate": 0.97,
+     "detection_rate_wilson95": [
+      0.943977460858359,
+      0.9841381461905676
+     ],
+     "median_detect_n": 51200.0,
+     "mean_detect_n": 70114.08934707903,
+     "mean_detect_bca": [
+      67189.73709292192,
+      73518.45587987496
+     ],
+     "n_detected": 291,
+     "n_reps": 300,
+     "restricted_mean_detect_n": 71082.66666666667,
+     "restricted_mean_note": "mean of min(detection look, N_BUDGET) over ALL replicates"
+    },
+    "gaussian_mixture_plugin": {
+     "detection_rate": 0.61,
+     "detection_rate_wilson95": [
+      0.5537485679615909,
+      0.6634699783690089
+     ],
+     "median_detect_n": 102400.0,
+     "mean_detect_n": 86478.68852459016,
+     "mean_detect_bca": [
+      82581.53196308331,
+      90127.49197236325
+     ],
+     "n_detected": 183,
+     "n_reps": 300,
+     "restricted_mean_detect_n": 92688.0,
+     "restricted_mean_note": "mean of min(detection look, N_BUDGET) over ALL replicates"
+    },
+    "bellman": {
+     "detection_rate": 0.9866666666666667,
+     "detection_rate_wilson95": [
+      0.9662244697474673,
+      0.9948030382606412
+     ],
+     "median_detect_n": 51200.0,
+     "mean_detect_n": 44607.09459459459,
+     "mean_detect_bca": [
+      41099.06427639254,
+      47647.18905184643
+     ],
+     "n_detected": 296,
+     "n_reps": 300,
+     "restricted_mean_detect_n": 45377.666666666664,
+     "restricted_mean_note": "mean of min(detection look, N_BUDGET) over ALL replicates"
+    },
+    "always_valid": {
+     "detection_rate": 0.9066666666666666,
+     "detection_rate_wilson95": [
+      0.8684146029829267,
+      0.934635780421109
+     ],
+     "median_detect_n": 51200.0,
+     "mean_detect_n": 70476.4705882353,
+     "mean_detect_bca": [
+      66305.15470699553,
+      74316.50474053869
+     ],
+     "n_detected": 272,
+     "n_reps": 300,
+     "restricted_mean_detect_n": 73456.0,
+     "restricted_mean_note": "mean of min(detection look, N_BUDGET) over ALL replicates"
+    },
+    "wsr": {
+     "detection_rate": 0.9666666666666667,
+     "detection_rate_wilson95": [
+      0.9397381741959452,
+      0.9817950526611452
+     ],
+     "median_detect_n": 25600.0,
+     "mean_detect_n": 39621.379310344826,
+     "mean_detect_bca": [
+      35652.495244307494,
+      42892.66825877328
+     ],
+     "n_detected": 290,
+     "n_reps": 300,
+     "restricted_mean_detect_n": 41714.0,
+     "restricted_mean_note": "mean of min(detection look, N_BUDGET) over ALL replicates"
+    },
+    "hoeffding": {
+     "detection_rate": 0.9733333333333334,
+     "detection_rate_wilson95": [
+      0.9482710570494102,
+      0.986426930191353
+     ],
+     "median_detect_n": 51200.0,
+     "mean_detect_n": 53768.150684931505,
+     "mean_detect_bca": [
+      50426.65640174727,
+      57960.72682955532
+     ],
+     "n_detected": 292,
+     "n_reps": 300,
+     "restricted_mean_detect_n": 55065.0,
+     "restricted_mean_note": "mean of min(detection look, N_BUDGET) over ALL replicates"
+    }
+   },
+   "methods_not_applicable": [
+    "hedged_capital"
+   ],
+   "looks": [
+    100,
+    200,
+    400,
+    800,
+    1600,
+    3200,
+    6400,
+    12800,
+    25600,
+    51200,
+    102400
+   ]
+  },
+  {
+   "dist": "gaussian",
+   "delta": 0.05,
+   "n_reps": 300,
+   "seeds": [
+    1357
+   ],
+   "chunks": 1,
+   "sigma_proxy_legacy": 1.4142135623730951,
+   "wall_s": 1.440140962600708,
+   "by_method": {
+    "kt_null_mixture": {
+     "detection_rate": 1.0,
+     "detection_rate_wilson95": [
+      0.9873570287754537,
+      0.9999999999999998
+     ],
+     "median_detect_n": 12800.0,
+     "mean_detect_n": 17637.666666666668,
+     "mean_detect_bca": [
+      16618.983878143477,
+      18699.76298777109
+     ],
+     "n_detected": 300,
+     "n_reps": 300,
+     "restricted_mean_detect_n": 17637.666666666668,
+     "restricted_mean_note": "mean of min(detection look, N_BUDGET) over ALL replicates"
+    },
+    "fixed_tilt_null": {
+     "detection_rate": 1.0,
+     "detection_rate_wilson95": [
+      0.9873570287754537,
+      0.9999999999999998
+     ],
+     "median_detect_n": 25600.0,
+     "mean_detect_n": 22826.666666666668,
+     "mean_detect_bca": [
+      22031.060534126264,
+      23637.333333333332
+     ],
+     "n_detected": 300,
+     "n_reps": 300,
+     "restricted_mean_detect_n": 22826.666666666668,
+     "restricted_mean_note": "mean of min(detection look, N_BUDGET) over ALL replicates"
+    },
+    "gaussian_mixture_plugin": {
+     "detection_rate": 1.0,
+     "detection_rate_wilson95": [
+      0.9873570287754537,
+      0.9999999999999998
+     ],
+     "median_detect_n": 12800.0,
+     "mean_detect_n": 17637.666666666668,
+     "mean_detect_bca": [
+      16508.3891929844,
+      18785.580852242834
+     ],
+     "n_detected": 300,
+     "n_reps": 300,
+     "restricted_mean_detect_n": 17637.666666666668,
+     "restricted_mean_note": "mean of min(detection look, N_BUDGET) over ALL replicates"
+    },
+    "bellman": {
+     "detection_rate": 1.0,
+     "detection_rate_wilson95": [
+      0.9873570287754537,
+      0.9999999999999998
+     ],
+     "median_detect_n": 6400.0,
+     "mean_detect_n": 6763.0,
+     "mean_detect_bca": [
+      6265.416578350325,
+      7502.026745381319
+     ],
+     "n_detected": 300,
+     "n_reps": 300,
+     "restricted_mean_detect_n": 6763.0,
+     "restricted_mean_note": "mean of min(detection look, N_BUDGET) over ALL replicates"
+    },
+    "always_valid": {
+     "detection_rate": 1.0,
+     "detection_rate_wilson95": [
+      0.9873570287754537,
+      0.9999999999999998
+     ],
+     "median_detect_n": 12800.0,
+     "mean_detect_n": 12316.666666666666,
+     "mean_detect_bca": [
+      11509.86615716748,
+      13233.419078803523
+     ],
+     "n_detected": 300,
+     "n_reps": 300,
+     "restricted_mean_detect_n": 12316.666666666666,
+     "restricted_mean_note": "mean of min(detection look, N_BUDGET) over ALL replicates"
+    },
+    "wsr": {
+     "detection_rate": 1.0,
+     "detection_rate_wilson95": [
+      0.9873570287754537,
+      0.9999999999999998
+     ],
+     "median_detect_n": 6400.0,
+     "mean_detect_n": 6842.666666666667,
+     "mean_detect_bca": [
+      6339.333333333333,
+      7464.85948763331
+     ],
+     "n_detected": 300,
+     "n_reps": 300,
+     "restricted_mean_detect_n": 6842.666666666667,
+     "restricted_mean_note": "mean of min(detection look, N_BUDGET) over ALL replicates"
+    },
+    "hoeffding": {
+     "detection_rate": 1.0,
+     "detection_rate_wilson95": [
+      0.9873570287754537,
+      0.9999999999999998
+     ],
+     "median_detect_n": 6400.0,
+     "mean_detect_n": 8414.333333333334,
+     "mean_detect_bca": [
+      7898.293452162352,
+      9174.681621148049
+     ],
+     "n_detected": 300,
+     "n_reps": 300,
+     "restricted_mean_detect_n": 8414.333333333334,
+     "restricted_mean_note": "mean of min(detection look, N_BUDGET) over ALL replicates"
+    }
+   },
+   "methods_not_applicable": [
+    "hedged_capital"
+   ],
+   "looks": [
+    100,
+    200,
+    400,
+    800,
+    1600,
+    3200,
+    6400,
+    12800,
+    25600,
+    51200,
+    102400
+   ]
+  },
+  {
+   "dist": "gaussian",
+   "delta": 0.1,
+   "n_reps": 300,
+   "seeds": [
+    1358
+   ],
+   "chunks": 1,
+   "sigma_proxy_legacy": 1.4142135623730951,
+   "wall_s": 1.4346113204956055,
+   "by_method": {
+    "kt_null_mixture": {
+     "detection_rate": 1.0,
+     "detection_rate_wilson95": [
+      0.9873570287754537,
+      0.9999999999999998
+     ],
+     "median_detect_n": 3200.0,
+     "mean_detect_n": 4373.0,
+     "mean_detect_bca": [
+      4090.161519524787,
+      4645.480709629818
+     ],
+     "n_detected": 300,
+     "n_reps": 300,
+     "restricted_mean_detect_n": 4373.0,
+     "restricted_mean_note": "mean of min(detection look, N_BUDGET) over ALL replicates"
+    },
+    "fixed_tilt_null": {
+     "detection_rate": 1.0,
+     "detection_rate_wilson95": [
+      0.9873570287754537,
+      0.9999999999999998
+     ],
+     "median_detect_n": 12800.0,
+     "mean_detect_n": 11008.0,
+     "mean_detect_bca": [
+      10592.218409193541,
+      11306.666666666666
+     ],
+     "n_detected": 300,
+     "n_reps": 300,
+     "restricted_mean_detect_n": 11008.0,
+     "restricted_mean_note": "mean of min(detection look, N_BUDGET) over ALL replicates"
+    },
+    "gaussian_mixture_plugin": {
+     "detection_rate": 1.0,
+     "detection_rate_wilson95": [
+      0.9873570287754537,
+      0.9999999999999998
+     ],
+     "median_detect_n": 3200.0,
+     "mean_detect_n": 4373.0,
+     "mean_detect_bca": [
+      4086.807432304768,
+      4693.1683102187035
+     ],
+     "n_detected": 300,
+     "n_reps": 300,
+     "restricted_mean_detect_n": 4373.0,
+     "restricted_mean_note": "mean of min(detection look, N_BUDGET) over ALL replicates"
+    },
+    "bellman": {
+     "detection_rate": 1.0,
+     "detection_rate_wilson95": [
+      0.9873570287754537,
+      0.9999999999999998
+     ],
+     "median_detect_n": 1600.0,
+     "mean_detect_n": 1869.0,
+     "mean_detect_bca": [
+      1741.6772276534884,
+      2038.0251185256682
+     ],
+     "n_detected": 300,
+     "n_reps": 300,
+     "restricted_mean_detect_n": 1869.0,
+     "restricted_mean_note": "mean of min(detection look, N_BUDGET) over ALL replicates"
+    },
+    "always_valid": {
+     "detection_rate": 1.0,
+     "detection_rate_wilson95": [
+      0.9873570287754537,
+      0.9999999999999998
+     ],
+     "median_detect_n": 3200.0,
+     "mean_detect_n": 3015.0,
+     "mean_detect_bca": [
+      2803.4846058292546,
+      3204.289557618368
+     ],
+     "n_detected": 300,
+     "n_reps": 300,
+     "restricted_mean_detect_n": 3015.0,
+     "restricted_mean_note": "mean of min(detection look, N_BUDGET) over ALL replicates"
+    },
+    "wsr": {
+     "detection_rate": 1.0,
+     "detection_rate_wilson95": [
+      0.9873570287754537,
+      0.9999999999999998
+     ],
+     "median_detect_n": 1600.0,
+     "mean_detect_n": 1872.6666666666667,
+     "mean_detect_bca": [
+      1715.96322093879,
+      2065.9384444131765
+     ],
+     "n_detected": 300,
+     "n_reps": 300,
+     "restricted_mean_detect_n": 1872.6666666666667,
+     "restricted_mean_note": "mean of min(detection look, N_BUDGET) over ALL replicates"
+    },
+    "hoeffding": {
+     "detection_rate": 1.0,
+     "detection_rate_wilson95": [
+      0.9873570287754537,
+      0.9999999999999998
+     ],
+     "median_detect_n": 1600.0,
+     "mean_detect_n": 2267.6666666666665,
+     "mean_detect_bca": [
+      2132.2874170812834,
+      2462.0
+     ],
+     "n_detected": 300,
+     "n_reps": 300,
+     "restricted_mean_detect_n": 2267.6666666666665,
+     "restricted_mean_note": "mean of min(detection look, N_BUDGET) over ALL replicates"
+    }
+   },
+   "methods_not_applicable": [
+    "hedged_capital"
+   ],
+   "looks": [
+    100,
+    200,
+    400,
+    800,
+    1600,
+    3200,
+    6400,
+    12800,
+    25600,
+    51200,
+    102400
+   ]
+  },
+  {
+   "dist": "gaussian",
+   "delta": 0.2,
+   "n_reps": 300,
+   "seeds": [
+    1359
+   ],
+   "chunks": 1,
+   "sigma_proxy_legacy": 1.4142135623730951,
+   "wall_s": 1.427238941192627,
+   "by_method": {
+    "kt_null_mixture": {
+     "detection_rate": 1.0,
+     "detection_rate_wilson95": [
+      0.9873570287754537,
+      0.9999999999999998
+     ],
+     "median_detect_n": 800.0,
+     "mean_detect_n": 951.0,
+     "mean_detect_bca": [
+      887.6128518630122,
+      1012.0723651889133
+     ],
+     "n_detected": 300,
+     "n_reps": 300,
+     "restricted_mean_detect_n": 951.0,
+     "restricted_mean_note": "mean of min(detection look, N_BUDGET) over ALL replicates"
+    },
+    "fixed_tilt_null": {
+     "detection_rate": 1.0,
+     "detection_rate_wilson95": [
+      0.9873570287754537,
+      0.9999999999999998
+     ],
+     "median_detect_n": 6400.0,
+     "mean_detect_n": 5642.666666666667,
+     "mean_detect_bca": [
+      5506.0145341512825,
+      5793.738090910172
+     ],
+     "n_detected": 300,
+     "n_reps": 300,
+     "restricted_mean_detect_n": 5642.666666666667,
+     "restricted_mean_note": "mean of min(detection look, N_BUDGET) over ALL replicates"
+    },
+    "gaussian_mixture_plugin": {
+     "detection_rate": 1.0,
+     "detection_rate_wilson95": [
+      0.9873570287754537,
+      0.9999999999999998
+     ],
+     "median_detect_n": 800.0,
+     "mean_detect_n": 951.0,
+     "mean_detect_bca": [
+      892.8202360743455,
+      1016.86565785629
+     ],
+     "n_detected": 300,
+     "n_reps": 300,
+     "restricted_mean_detect_n": 951.0,
+     "restricted_mean_note": "mean of min(detection look, N_BUDGET) over ALL replicates"
+    },
+    "bellman": {
+     "detection_rate": 1.0,
+     "detection_rate_wilson95": [
+      0.9873570287754537,
+      0.9999999999999998
+     ],
+     "median_detect_n": 400.0,
+     "mean_detect_n": 486.3333333333333,
+     "mean_detect_bca": [
+      453.58317536987045,
+      526.3829003020396
+     ],
+     "n_detected": 300,
+     "n_reps": 300,
+     "restricted_mean_detect_n": 486.3333333333333,
+     "restricted_mean_note": "mean of min(detection look, N_BUDGET) over ALL replicates"
+    },
+    "always_valid": {
+     "detection_rate": 1.0,
+     "detection_rate_wilson95": [
+      0.9873570287754537,
+      0.9999999999999998
+     ],
+     "median_detect_n": 800.0,
+     "mean_detect_n": 764.0,
+     "mean_detect_bca": [
+      714.0807012437978,
+      822.5199632494578
+     ],
+     "n_detected": 300,
+     "n_reps": 300,
+     "restricted_mean_detect_n": 764.0,
+     "restricted_mean_note": "mean of min(detection look, N_BUDGET) over ALL replicates"
+    },
+    "wsr": {
+     "detection_rate": 1.0,
+     "detection_rate_wilson95": [
+      0.9873570287754537,
+      0.9999999999999998
+     ],
+     "median_detect_n": 400.0,
+     "mean_detect_n": 557.3333333333334,
+     "mean_detect_bca": [
+      518.2845846493877,
+      603.3266887155387
+     ],
+     "n_detected": 300,
+     "n_reps": 300,
+     "restricted_mean_detect_n": 557.3333333333334,
+     "restricted_mean_note": "mean of min(detection look, N_BUDGET) over ALL replicates"
+    },
+    "hoeffding": {
+     "detection_rate": 1.0,
+     "detection_rate_wilson95": [
+      0.9873570287754537,
+      0.9999999999999998
+     ],
+     "median_detect_n": 400.0,
+     "mean_detect_n": 597.6666666666666,
+     "mean_detect_bca": [
+      544.1194708570075,
+      642.3872702754171
+     ],
+     "n_detected": 300,
+     "n_reps": 300,
+     "restricted_mean_detect_n": 597.6666666666666,
+     "restricted_mean_note": "mean of min(detection look, N_BUDGET) over ALL replicates"
+    }
+   },
+   "methods_not_applicable": [
+    "hedged_capital"
+   ],
+   "looks": [
+    100,
+    200,
+    400,
+    800,
+    1600,
+    3200,
+    6400,
+    12800,
+    25600,
+    51200,
+    102400
+   ]
+  },
+  {
+   "dist": "gaussian",
+   "delta": 0.5,
+   "n_reps": 300,
+   "seeds": [
+    1360
+   ],
+   "chunks": 1,
+   "sigma_proxy_legacy": 1.4142135623730951,
+   "wall_s": 1.4209048748016357,
+   "by_method": {
+    "kt_null_mixture": {
+     "detection_rate": 1.0,
+     "detection_rate_wilson95": [
+      0.9873570287754537,
+      0.9999999999999998
+     ],
+     "median_detect_n": 100.0,
+     "mean_detect_n": 146.0,
+     "mean_detect_bca": [
+      138.29731099271012,
+      154.18969440411664
+     ],
+     "n_detected": 300,
+     "n_reps": 300,
+     "restricted_mean_detect_n": 146.0,
+     "restricted_mean_note": "mean of min(detection look, N_BUDGET) over ALL replicates"
+    },
+    "fixed_tilt_null": {
+     "detection_rate": 1.0,
+     "detection_rate_wilson95": [
+      0.9873570287754537,
+      0.9999999999999998
+     ],
+     "median_detect_n": 1600.0,
+     "mean_detect_n": 1632.0,
+     "mean_detect_bca": [
+      1606.6783698831844,
+      1653.3333333333333
+     ],
+     "n_detected": 300,
+     "n_reps": 300,
+     "restricted_mean_detect_n": 1632.0,
+     "restricted_mean_note": "mean of min(detection look, N_BUDGET) over ALL replicates"
+    },
+    "gaussian_mixture_plugin": {
+     "detection_rate": 1.0,
+     "detection_rate_wilson95": [
+      0.9873570287754537,
+      0.9999999999999998
+     ],
+     "median_detect_n": 100.0,
+     "mean_detect_n": 146.0,
+     "mean_detect_bca": [
+      138.66666666666666,
+      155.66666666666666
+     ],
+     "n_detected": 300,
+     "n_reps": 300,
+     "restricted_mean_detect_n": 146.0,
+     "restricted_mean_note": "mean of min(detection look, N_BUDGET) over ALL replicates"
+    },
+    "bellman": {
+     "detection_rate": 1.0,
+     "detection_rate_wilson95": [
+      0.9873570287754537,
+      0.9999999999999998
+     ],
+     "median_detect_n": 100.0,
+     "mean_detect_n": 114.66666666666667,
+     "mean_detect_bca": [
+      110.06627456183962,
+      118.72173207933508
+     ],
+     "n_detected": 300,
+     "n_reps": 300,
+     "restricted_mean_detect_n": 114.66666666666667,
+     "restricted_mean_note": "mean of min(detection look, N_BUDGET) over ALL replicates"
+    },
+    "always_valid": {
+     "detection_rate": 1.0,
+     "detection_rate_wilson95": [
+      0.9873570287754537,
+      0.9999999999999998
+     ],
+     "median_detect_n": 100.0,
+     "mean_detect_n": 132.33333333333334,
+     "mean_detect_bca": [
+      125.08751065545592,
+      138.33333333333334
+     ],
+     "n_detected": 300,
+     "n_reps": 300,
+     "restricted_mean_detect_n": 132.33333333333334,
+     "restricted_mean_note": "mean of min(detection look, N_BUDGET) over ALL replicates"
+    },
+    "wsr": {
+     "detection_rate": 1.0,
+     "detection_rate_wilson95": [
+      0.9873570287754537,
+      0.9999999999999998
+     ],
+     "median_detect_n": 200.0,
+     "mean_detect_n": 205.33333333333334,
+     "mean_detect_bca": [
+      202.0,
+      209.33333333333334
+     ],
+     "n_detected": 300,
+     "n_reps": 300,
+     "restricted_mean_detect_n": 205.33333333333334,
+     "restricted_mean_note": "mean of min(detection look, N_BUDGET) over ALL replicates"
+    },
+    "hoeffding": {
+     "detection_rate": 1.0,
+     "detection_rate_wilson95": [
+      0.9873570287754537,
+      0.9999999999999998
+     ],
+     "median_detect_n": 100.0,
+     "mean_detect_n": 122.66666666666667,
+     "mean_detect_bca": [
+      117.33333333333333,
+      128.44434576762922
+     ],
+     "n_detected": 300,
+     "n_reps": 300,
+     "restricted_mean_detect_n": 122.66666666666667,
+     "restricted_mean_note": "mean of min(detection look, N_BUDGET) over ALL replicates"
+    }
+   },
+   "methods_not_applicable": [
+    "hedged_capital"
+   ],
+   "looks": [
+    100,
+    200,
+    400,
+    800,
+    1600,
+    3200,
+    6400,
+    12800,
+    25600,
+    51200,
+    102400
+   ]
+  },
+  {
+   "dist": "poisson",
+   "delta": 0.0,
+   "n_reps": 10000,
+   "seeds": [
+    [
+     1348,
+     2565671219
+    ],
+    [
+     1348,
+     4025104805
+    ],
+    [
+     1348,
+     1994614815
+    ],
+    [
+     1348,
+     31742089
+    ],
+    [
+     1348,
+     2676018474
+    ]
+   ],
+   "chunks": 5,
+   "sigma_proxy_legacy": 1.4142135623730951,
+   "wall_s": 95.1540207862854,
+   "by_method": {
+    "kt_null_mixture": {
+     "detection_rate": 0.0016,
+     "detection_rate_wilson95": [
+      0.000985132659693478,
+      0.0025976369161969525
+     ],
+     "median_detect_n": 600.0,
+     "mean_detect_n": 4300.0,
+     "mean_detect_bca": [
+      909.2219811351737,
+      12961.40745294133
+     ],
+     "n_detected": 16,
+     "n_reps": 10000,
+     "restricted_mean_detect_n": 102243.04,
+     "restricted_mean_note": "mean of min(detection look, N_BUDGET) over ALL replicates"
+    },
+    "fixed_tilt_null": {
+     "detection_rate": 0.0092,
+     "detection_rate_wilson95": [
+      0.007508093306449299,
+      0.011268839494206848
+     ],
+     "median_detect_n": 102400.0,
+     "mean_detect_n": 87652.17391304347,
+     "mean_detect_bca": [
+      82227.29408552198,
+      92104.34782608696
+     ],
+     "n_detected": 92,
+     "n_reps": 10000,
+     "restricted_mean_detect_n": 102264.32,
+     "restricted_mean_note": "mean of min(detection look, N_BUDGET) over ALL replicates"
+    },
+    "gaussian_mixture_plugin": {
+     "detection_rate": 0.003,
+     "detection_rate_wilson95": [
+      0.0021022876940520996,
+      0.004279406686400436
+     ],
+     "median_detect_n": 400.0,
+     "mean_detect_n": 3163.3333333333335,
+     "mean_detect_bca": [
+      1356.2995051885339,
+      7922.271383703951
+     ],
+     "n_detected": 30,
+     "n_reps": 10000,
+     "restricted_mean_detect_n": 102102.29,
+     "restricted_mean_note": "mean of min(detection look, N_BUDGET) over ALL replicates"
+    },
+    "bellman": {
+     "detection_rate": 0.1164,
+     "detection_rate_wilson95": [
+      0.11026110025139169,
+      0.1228335032985914
+     ],
+     "median_detect_n": 1600.0,
+     "mean_detect_n": 17580.841924398625,
+     "mean_detect_bca": [
+      15904.135865220393,
+      18934.20601438665
+     ],
+     "n_detected": 1164,
+     "n_reps": 10000,
+     "restricted_mean_detect_n": 92527.05,
+     "restricted_mean_note": "mean of min(detection look, N_BUDGET) over ALL replicates"
+    },
+    "always_valid": {
+     "detection_rate": 0.0165,
+     "detection_rate_wilson95": [
+      0.01418248515460822,
+      0.019188841269836047
+     ],
+     "median_detect_n": 1600.0,
+     "mean_detect_n": 14943.636363636364,
+     "mean_detect_bca": [
+      11131.597634497182,
+      20905.287188626633
+     ],
+     "n_detected": 165,
+     "n_reps": 10000,
+     "restricted_mean_detect_n": 100956.97,
+     "restricted_mean_note": "mean of min(detection look, N_BUDGET) over ALL replicates"
+    },
+    "wsr": {
+     "detection_rate": 0.2629,
+     "detection_rate_wilson95": [
+      0.2543642927309935,
+      0.2716177992963813
+     ],
+     "median_detect_n": 6400.0,
+     "mean_detect_n": 23904.374286801067,
+     "mean_detect_bca": [
+      22476.236495304904,
+      24901.661142929992
+     ],
+     "n_detected": 2629,
+     "n_reps": 10000,
+     "restricted_mean_detect_n": 81763.5,
+     "restricted_mean_note": "mean of min(detection look, N_BUDGET) over ALL replicates"
+    },
+    "hoeffding": {
+     "detection_rate": 0.0569,
+     "detection_rate_wilson95": [
+      0.05252754896484829,
+      0.06161275039124529
+     ],
+     "median_detect_n": 3200.0,
+     "mean_detect_n": 18878.383128295256,
+     "mean_detect_bca": [
+      16623.927743229073,
+      21285.627370520164
+     ],
+     "n_detected": 569,
+     "n_reps": 10000,
+     "restricted_mean_detect_n": 97647.62,
+     "restricted_mean_note": "mean of min(detection look, N_BUDGET) over ALL replicates"
+    }
+   },
+   "methods_not_applicable": [
+    "hedged_capital"
+   ],
+   "looks": [
+    100,
+    200,
+    400,
+    800,
+    1600,
+    3200,
+    6400,
+    12800,
+    25600,
+    51200,
+    102400
+   ]
+  },
+  {
+   "dist": "poisson",
+   "delta": 0.005,
+   "n_reps": 300,
+   "seeds": [
+    1361
+   ],
+   "chunks": 1,
+   "sigma_proxy_legacy": 1.4159802258506295,
+   "wall_s": 2.607638359069824,
+   "by_method": {
+    "kt_null_mixture": {
+     "detection_rate": 0.0033333333333333335,
+     "detection_rate_wilson95": [
+      0.0005886577218511591,
+      0.018636693694531237
+     ],
+     "median_detect_n": 102400.0,
+     "mean_detect_n": 102400.0,
+     "mean_detect_bca": [
+      NaN,
+      NaN
+     ],
+     "n_detected": 1,
+     "n_reps": 300,
+     "restricted_mean_detect_n": 102400.0,
+     "restricted_mean_note": "mean of min(detection look, N_BUDGET) over ALL replicates"
+    },
+    "fixed_tilt_null": {
+     "detection_rate": 0.04666666666666667,
+     "detection_rate_wilson95": [
+      0.027998933682334016,
+      0.07679736022792105
+     ],
+     "median_detect_n": 102400.0,
+     "mean_detect_n": 91428.57142857143,
+     "mean_detect_bca": [
+      76800.0,
+      98742.85714285714
+     ],
+     "n_detected": 14,
+     "n_reps": 300,
+     "restricted_mean_detect_n": 101888.0,
+     "restricted_mean_note": "mean of min(detection look, N_BUDGET) over ALL replicates"
+    },
+    "gaussian_mixture_plugin": {
+     "detection_rate": 0.0033333333333333335,
+     "detection_rate_wilson95": [
+      0.0005886577218511591,
+      0.018636693694531237
+     ],
+     "median_detect_n": 102400.0,
+     "mean_detect_n": 102400.0,
+     "mean_detect_bca": [
+      NaN,
+      NaN
+     ],
+     "n_detected": 1,
+     "n_reps": 300,
+     "restricted_mean_detect_n": 102400.0,
+     "restricted_mean_note": "mean of min(detection look, N_BUDGET) over ALL replicates"
+    },
+    "bellman": {
+     "detection_rate": 0.21,
+     "detection_rate_wilson95": [
+      0.1677218007333024,
+      0.25961112257693425
+     ],
+     "median_detect_n": 12800.0,
+     "mean_detect_n": 44204.76190476191,
+     "mean_detect_bca": [
+      33656.8883944154,
+      56390.814824755405
+     ],
+     "n_detected": 63,
+     "n_reps": 300,
+     "restricted_mean_detect_n": 90179.0,
+     "restricted_mean_note": "mean of min(detection look, N_BUDGET) over ALL replicates"
+    },
+    "always_valid": {
+     "detection_rate": 0.03333333333333333,
+     "detection_rate_wilson95": [
+      0.018204947338854808,
+      0.06026182580405482
+     ],
+     "median_detect_n": 102400.0,
+     "mean_detect_n": 71740.0,
+     "mean_detect_bca": [
+      40000.916643746285,
+      92160.0
+     ],
+     "n_detected": 10,
+     "n_reps": 300,
+     "restricted_mean_detect_n": 101378.0,
+     "restricted_mean_note": "mean of min(detection look, N_BUDGET) over ALL replicates"
+    },
+    "wsr": {
+     "detection_rate": 0.32666666666666666,
+     "detection_rate_wilson95": [
+      0.27607843894826856,
+      0.3816377910762407
+     ],
+     "median_detect_n": 12800.0,
+     "mean_detect_n": 30140.816326530614,
+     "mean_detect_bca": [
+      24013.955366980495,
+      39168.59794700527
+     ],
+     "n_detected": 98,
+     "n_reps": 300,
+     "restricted_mean_detect_n": 78795.33333333333,
+     "restricted_mean_note": "mean of min(detection look, N_BUDGET) over ALL replicates"
+    },
+    "hoeffding": {
+     "detection_rate": 0.10333333333333333,
+     "detection_rate_wilson95": [
+      0.07375658473854114,
+      0.142940172432932
+     ],
+     "median_detect_n": 12800.0,
+     "mean_detect_n": 39696.77419354839,
+     "mean_detect_bca": [
+      25999.075105534295,
+      57156.01277139073
+     ],
+     "n_detected": 31,
+     "n_reps": 300,
+     "restricted_mean_detect_n": 95920.66666666667,
+     "restricted_mean_note": "mean of min(detection look, N_BUDGET) over ALL replicates"
+    }
+   },
+   "methods_not_applicable": [
+    "hedged_capital"
+   ],
+   "looks": [
+    100,
+    200,
+    400,
+    800,
+    1600,
+    3200,
+    6400,
+    12800,
+    25600,
+    51200,
+    102400
+   ]
+  },
+  {
+   "dist": "poisson",
+   "delta": 0.02,
+   "n_reps": 300,
+   "seeds": [
+    1362
+   ],
+   "chunks": 1,
+   "sigma_proxy_legacy": 1.4212670403551895,
+   "wall_s": 2.615779161453247,
+   "by_method": {
+    "kt_null_mixture": {
+     "detection_rate": 0.6466666666666666,
+     "detection_rate_wilson95": [
+      0.5910330291100347,
+      0.698591699330765
+     ],
+     "median_detect_n": 102400.0,
+     "mean_detect_n": 88676.28865979382,
+     "mean_detect_bca": [
+      85104.82521130744,
+      92313.53909832107
+     ],
+     "n_detected": 194,
+     "n_reps": 300,
+     "restricted_mean_detect_n": 93525.33333333333,
+     "restricted_mean_note": "mean of min(detection look, N_BUDGET) over ALL replicates"
+    },
+    "fixed_tilt_null": {
+     "detection_rate": 0.97,
+     "detection_rate_wilson95": [
+      0.943977460858359,
+      0.9841381461905676
+     ],
+     "median_detect_n": 51200.0,
+     "mean_detect_n": 66331.27147766323,
+     "mean_detect_bca": [
+      63255.62758889293,
+      69325.50188244469
+     ],
+     "n_detected": 291,
+     "n_reps": 300,
+     "restricted_mean_detect_n": 67413.33333333333,
+     "restricted_mean_note": "mean of min(detection look, N_BUDGET) over ALL replicates"
+    },
+    "gaussian_mixture_plugin": {
+     "detection_rate": 0.6766666666666666,
+     "detection_rate_wilson95": [
+      0.6217915462510746,
+      0.7270746039162524
+     ],
+     "median_detect_n": 102400.0,
+     "mean_detect_n": 85379.31034482758,
+     "mean_detect_bca": [
+      82151.94498452895,
+      88786.91884443251
+     ],
+     "n_detected": 203,
+     "n_reps": 300,
+     "restricted_mean_detect_n": 90882.66666666667,
+     "restricted_mean_note": "mean of min(detection look, N_BUDGET) over ALL replicates"
+    },
+    "bellman": {
+     "detection_rate": 0.99,
+     "detection_rate_wilson95": [
+      0.9710165066376601,
+      0.9965933815622846
+     ],
+     "median_detect_n": 25600.0,
+     "mean_detect_n": 40756.56565656565,
+     "mean_detect_bca": [
+      36569.93887371247,
+      44913.278833135904
+     ],
+     "n_detected": 297,
+     "n_reps": 300,
+     "restricted_mean_detect_n": 41373.0,
+     "restricted_mean_note": "mean of min(detection look, N_BUDGET) over ALL replicates"
+    },
+    "always_valid": {
+     "detection_rate": 0.92,
+     "detection_rate_wilson95": [
+      0.8837267595665261,
+      0.9456531446048552
+     ],
+     "median_detect_n": 51200.0,
+     "mean_detect_n": 66085.50724637682,
+     "mean_detect_bca": [
+      63178.22428209886,
+      69373.00075887293
+     ],
+     "n_detected": 276,
+     "n_reps": 300,
+     "restricted_mean_detect_n": 68990.66666666667,
+     "restricted_mean_note": "mean of min(detection look, N_BUDGET) over ALL replicates"
+    },
+    "wsr": {
+     "detection_rate": 0.9633333333333334,
+     "detection_rate_wilson95": [
+      0.9355461518281071,
+      0.979404694837147
+     ],
+     "median_detect_n": 25600.0,
+     "mean_detect_n": 36206.22837370242,
+     "mean_detect_bca": [
+      32853.38772397071,
+      39919.429803956125
+     ],
+     "n_detected": 289,
+     "n_reps": 300,
+     "restricted_mean_detect_n": 38633.333333333336,
+     "restricted_mean_note": "mean of min(detection look, N_BUDGET) over ALL replicates"
+    },
+    "hoeffding": {
+     "detection_rate": 0.97,
+     "detection_rate_wilson95": [
+      0.943977460858359,
+      0.9841381461905676
+     ],
+     "median_detect_n": 51200.0,
+     "mean_detect_n": 48839.17525773196,
+     "mean_detect_bca": [
+      45893.855826605206,
+      52213.07871848056
+     ],
+     "n_detected": 291,
+     "n_reps": 300,
+     "restricted_mean_detect_n": 50446.0,
+     "restricted_mean_note": "mean of min(detection look, N_BUDGET) over ALL replicates"
+    }
+   },
+   "methods_not_applicable": [
+    "hedged_capital"
+   ],
+   "looks": [
+    100,
+    200,
+    400,
+    800,
+    1600,
+    3200,
+    6400,
+    12800,
+    25600,
+    51200,
+    102400
+   ]
+  },
+  {
+   "dist": "poisson",
+   "delta": 0.05,
+   "n_reps": 300,
+   "seeds": [
+    1363
+   ],
+   "chunks": 1,
+   "sigma_proxy_legacy": 1.4317821063276353,
+   "wall_s": 2.644005060195923,
+   "by_method": {
+    "kt_null_mixture": {
+     "detection_rate": 1.0,
+     "detection_rate_wilson95": [
+      0.9873570287754537,
+      0.9999999999999998
+     ],
+     "median_detect_n": 25600.0,
+     "mean_detect_n": 21376.0,
+     "mean_detect_bca": [
+      19883.93918591786,
+      23018.666666666668
+     ],
+     "n_detected": 300,
+     "n_reps": 300,
+     "restricted_mean_detect_n": 21376.0,
+     "restricted_mean_note": "mean of min(detection look, N_BUDGET) over ALL replicates"
+    },
+    "fixed_tilt_null": {
+     "detection_rate": 1.0,
+     "detection_rate_wilson95": [
+      0.9873570287754537,
+      0.9999999999999998
+     ],
+     "median_detect_n": 25600.0,
+     "mean_detect_n": 23168.0,
+     "mean_detect_bca": [
+      22485.333333333332,
+      23865.749595371755
+     ],
+     "n_detected": 300,
+     "n_reps": 300,
+     "restricted_mean_detect_n": 23168.0,
+     "restricted_mean_note": "mean of min(detection look, N_BUDGET) over ALL replicates"
+    },
+    "gaussian_mixture_plugin": {
+     "detection_rate": 1.0,
+     "detection_rate_wilson95": [
+      0.9873570287754537,
+      0.9999999999999998
+     ],
+     "median_detect_n": 25600.0,
+     "mean_detect_n": 19680.666666666668,
+     "mean_detect_bca": [
+      18624.528989533854,
+      21034.814514644797
+     ],
+     "n_detected": 300,
+     "n_reps": 300,
+     "restricted_mean_detect_n": 19680.666666666668,
+     "restricted_mean_note": "mean of min(detection look, N_BUDGET) over ALL replicates"
+    },
+    "bellman": {
+     "detection_rate": 1.0,
+     "detection_rate_wilson95": [
+      0.9873570287754537,
+      0.9999999999999998
+     ],
+     "median_detect_n": 6400.0,
+     "mean_detect_n": 7600.333333333333,
+     "mean_detect_bca": [
+      6920.541562498434,
+      8256.60154775328
+     ],
+     "n_detected": 300,
+     "n_reps": 300,
+     "restricted_mean_detect_n": 7600.333333333333,
+     "restricted_mean_note": "mean of min(detection look, N_BUDGET) over ALL replicates"
+    },
+    "always_valid": {
+     "detection_rate": 1.0,
+     "detection_rate_wilson95": [
+      0.9873570287754537,
+      0.9999999999999998
+     ],
+     "median_detect_n": 12800.0,
+     "mean_detect_n": 13529.333333333334,
+     "mean_detect_bca": [
+      12570.88753290283,
+      14603.650134600466
+     ],
+     "n_detected": 300,
+     "n_reps": 300,
+     "restricted_mean_detect_n": 13529.333333333334,
+     "restricted_mean_note": "mean of min(detection look, N_BUDGET) over ALL replicates"
+    },
+    "wsr": {
+     "detection_rate": 1.0,
+     "detection_rate_wilson95": [
+      0.9873570287754537,
+      0.9999999999999998
+     ],
+     "median_detect_n": 6400.0,
+     "mean_detect_n": 7868.0,
+     "mean_detect_bca": [
+      7057.772052714274,
+      8650.514164666432
+     ],
+     "n_detected": 300,
+     "n_reps": 300,
+     "restricted_mean_detect_n": 7868.0,
+     "restricted_mean_note": "mean of min(detection look, N_BUDGET) over ALL replicates"
+    },
+    "hoeffding": {
+     "detection_rate": 1.0,
+     "detection_rate_wilson95": [
+      0.9873570287754537,
+      0.9999999999999998
+     ],
+     "median_detect_n": 6400.0,
+     "mean_detect_n": 9184.333333333334,
+     "mean_detect_bca": [
+      8434.444285691647,
+      9893.554163652469
+     ],
+     "n_detected": 300,
+     "n_reps": 300,
+     "restricted_mean_detect_n": 9184.333333333334,
+     "restricted_mean_note": "mean of min(detection look, N_BUDGET) over ALL replicates"
+    }
+   },
+   "methods_not_applicable": [
+    "hedged_capital"
+   ],
+   "looks": [
+    100,
+    200,
+    400,
+    800,
+    1600,
+    3200,
+    6400,
+    12800,
+    25600,
+    51200,
+    102400
+   ]
+  },
+  {
+   "dist": "poisson",
+   "delta": 0.1,
+   "n_reps": 300,
+   "seeds": [
+    1364
+   ],
+   "chunks": 1,
+   "sigma_proxy_legacy": 1.449137674618944,
+   "wall_s": 2.6584973335266113,
+   "by_method": {
+    "kt_null_mixture": {
+     "detection_rate": 1.0,
+     "detection_rate_wilson95": [
+      0.9873570287754537,
+      0.9999999999999998
+     ],
+     "median_detect_n": 3200.0,
+     "mean_detect_n": 4688.666666666667,
+     "mean_detect_bca": [
+      4350.164697899999,
+      5013.224860003546
+     ],
+     "n_detected": 300,
+     "n_reps": 300,
+     "restricted_mean_detect_n": 4688.666666666667,
+     "restricted_mean_note": "mean of min(detection look, N_BUDGET) over ALL replicates"
+    },
+    "fixed_tilt_null": {
+     "detection_rate": 1.0,
+     "detection_rate_wilson95": [
+      0.9873570287754537,
+      0.9999999999999998
+     ],
+     "median_detect_n": 12800.0,
+     "mean_detect_n": 11370.666666666666,
+     "mean_detect_bca": [
+      11029.856796556262,
+      11648.0
+     ],
+     "n_detected": 300,
+     "n_reps": 300,
+     "restricted_mean_detect_n": 11370.666666666666,
+     "restricted_mean_note": "mean of min(detection look, N_BUDGET) over ALL replicates"
+    },
+    "gaussian_mixture_plugin": {
+     "detection_rate": 1.0,
+     "detection_rate_wilson95": [
+      0.9873570287754537,
+      0.9999999999999998
+     ],
+     "median_detect_n": 3200.0,
+     "mean_detect_n": 4289.333333333333,
+     "mean_detect_bca": [
+      4024.696360804469,
+      4562.086721963844
+     ],
+     "n_detected": 300,
+     "n_reps": 300,
+     "restricted_mean_detect_n": 4289.333333333333,
+     "restricted_mean_note": "mean of min(detection look, N_BUDGET) over ALL replicates"
+    },
+    "bellman": {
+     "detection_rate": 1.0,
+     "detection_rate_wilson95": [
+      0.9873570287754537,
+      0.9999999999999998
+     ],
+     "median_detect_n": 1600.0,
+     "mean_detect_n": 1869.6666666666667,
+     "mean_detect_bca": [
+      1726.9718769324043,
+      2050.8129216516886
+     ],
+     "n_detected": 300,
+     "n_reps": 300,
+     "restricted_mean_detect_n": 1869.6666666666667,
+     "restricted_mean_note": "mean of min(detection look, N_BUDGET) over ALL replicates"
+    },
+    "always_valid": {
+     "detection_rate": 1.0,
+     "detection_rate_wilson95": [
+      0.9873570287754537,
+      0.9999999999999998
+     ],
+     "median_detect_n": 3200.0,
+     "mean_detect_n": 3116.0,
+     "mean_detect_bca": [
+      2898.5863444369,
+      3334.8183686066122
+     ],
+     "n_detected": 300,
+     "n_reps": 300,
+     "restricted_mean_detect_n": 3116.0,
+     "restricted_mean_note": "mean of min(detection look, N_BUDGET) over ALL replicates"
+    },
+    "wsr": {
+     "detection_rate": 1.0,
+     "detection_rate_wilson95": [
+      0.9873570287754537,
+      0.9999999999999998
+     ],
+     "median_detect_n": 1600.0,
+     "mean_detect_n": 1985.3333333333333,
+     "mean_detect_bca": [
+      1814.5406299330891,
+      2176.6158441794846
+     ],
+     "n_detected": 300,
+     "n_reps": 300,
+     "restricted_mean_detect_n": 1985.3333333333333,
+     "restricted_mean_note": "mean of min(detection look, N_BUDGET) over ALL replicates"
+    },
+    "hoeffding": {
+     "detection_rate": 1.0,
+     "detection_rate_wilson95": [
+      0.9873570287754537,
+      0.9999999999999998
+     ],
+     "median_detect_n": 1600.0,
+     "mean_detect_n": 2272.6666666666665,
+     "mean_detect_bca": [
+      2123.0015561107157,
+      2470.184327656115
+     ],
+     "n_detected": 300,
+     "n_reps": 300,
+     "restricted_mean_detect_n": 2272.6666666666665,
+     "restricted_mean_note": "mean of min(detection look, N_BUDGET) over ALL replicates"
+    }
+   },
+   "methods_not_applicable": [
+    "hedged_capital"
+   ],
+   "looks": [
+    100,
+    200,
+    400,
+    800,
+    1600,
+    3200,
+    6400,
+    12800,
+    25600,
+    51200,
+    102400
+   ]
+  },
+  {
+   "dist": "poisson",
+   "delta": 0.2,
+   "n_reps": 300,
+   "seeds": [
+    1365
+   ],
+   "chunks": 1,
+   "sigma_proxy_legacy": 1.4832396974191326,
+   "wall_s": 2.6976804733276367,
+   "by_method": {
+    "kt_null_mixture": {
+     "detection_rate": 1.0,
+     "detection_rate_wilson95": [
+      0.9873570287754537,
+      0.9999999999999998
+     ],
+     "median_detect_n": 1200.0,
+     "mean_detect_n": 1214.0,
+     "mean_detect_bca": [
+      1134.6666666666667,
+      1304.8773165689508
+     ],
+     "n_detected": 300,
+     "n_reps": 300,
+     "restricted_mean_detect_n": 1214.0,
+     "restricted_mean_note": "mean of min(detection look, N_BUDGET) over ALL replicates"
+    },
+    "fixed_tilt_null": {
+     "detection_rate": 1.0,
+     "detection_rate_wilson95": [
+      0.9873570287754537,
+      0.9999999999999998
+     ],
+     "median_detect_n": 6400.0,
+     "mean_detect_n": 5845.333333333333,
+     "mean_detect_bca": [
+      5696.0,
+      5965.456547658338
+     ],
+     "n_detected": 300,
+     "n_reps": 300,
+     "restricted_mean_detect_n": 5845.333333333333,
+     "restricted_mean_note": "mean of min(detection look, N_BUDGET) over ALL replicates"
+    },
+    "gaussian_mixture_plugin": {
+     "detection_rate": 1.0,
+     "detection_rate_wilson95": [
+      0.9873570287754537,
+      0.9999999999999998
+     ],
+     "median_detect_n": 800.0,
+     "mean_detect_n": 1108.0,
+     "mean_detect_bca": [
+      1040.8030145414523,
+      1207.4649578510468
+     ],
+     "n_detected": 300,
+     "n_reps": 300,
+     "restricted_mean_detect_n": 1108.0,
+     "restricted_mean_note": "mean of min(detection look, N_BUDGET) over ALL replicates"
+    },
+    "bellman": {
+     "detection_rate": 1.0,
+     "detection_rate_wilson95": [
+      0.9873570287754537,
+      0.9999999999999998
+     ],
+     "median_detect_n": 400.0,
+     "mean_detect_n": 542.0,
+     "mean_detect_bca": [
+      495.69167979041333,
+      590.7130074855407
+     ],
+     "n_detected": 300,
+     "n_reps": 300,
+     "restricted_mean_detect_n": 542.0,
+     "restricted_mean_note": "mean of min(detection look, N_BUDGET) over ALL replicates"
+    },
+    "always_valid": {
+     "detection_rate": 1.0,
+     "detection_rate_wilson95": [
+      0.9873570287754537,
+      0.9999999999999998
+     ],
+     "median_detect_n": 800.0,
+     "mean_detect_n": 842.3333333333334,
+     "mean_detect_bca": [
+      769.3070602960311,
+      904.8970012571957
+     ],
+     "n_detected": 300,
+     "n_reps": 300,
+     "restricted_mean_detect_n": 842.3333333333334,
+     "restricted_mean_note": "mean of min(detection look, N_BUDGET) over ALL replicates"
+    },
+    "wsr": {
+     "detection_rate": 1.0,
+     "detection_rate_wilson95": [
+      0.9873570287754537,
+      0.9999999999999998
+     ],
+     "median_detect_n": 400.0,
+     "mean_detect_n": 598.6666666666666,
+     "mean_detect_bca": [
+      560.8666541784236,
+      651.9665023061597
+     ],
+     "n_detected": 300,
+     "n_reps": 300,
+     "restricted_mean_detect_n": 598.6666666666666,
+     "restricted_mean_note": "mean of min(detection look, N_BUDGET) over ALL replicates"
+    },
+    "hoeffding": {
+     "detection_rate": 1.0,
+     "detection_rate_wilson95": [
+      0.9873570287754537,
+      0.9999999999999998
+     ],
+     "median_detect_n": 400.0,
+     "mean_detect_n": 660.3333333333334,
+     "mean_detect_bca": [
+      606.1430247633058,
+      716.0
+     ],
+     "n_detected": 300,
+     "n_reps": 300,
+     "restricted_mean_detect_n": 660.3333333333334,
+     "restricted_mean_note": "mean of min(detection look, N_BUDGET) over ALL replicates"
+    }
+   },
+   "methods_not_applicable": [
+    "hedged_capital"
+   ],
+   "looks": [
+    100,
+    200,
+    400,
+    800,
+    1600,
+    3200,
+    6400,
+    12800,
+    25600,
+    51200,
+    102400
+   ]
+  },
+  {
+   "dist": "poisson",
+   "delta": 0.5,
+   "n_reps": 300,
+   "seeds": [
+    1366
+   ],
+   "chunks": 1,
+   "sigma_proxy_legacy": 1.5811388300841898,
+   "wall_s": 2.7511556148529053,
+   "by_method": {
+    "kt_null_mixture": {
+     "detection_rate": 1.0,
+     "detection_rate_wilson95": [
+      0.9873570287754537,
+      0.9999999999999998
+     ],
+     "median_detect_n": 200.0,
+     "mean_detect_n": 193.33333333333334,
+     "mean_detect_bca": [
+      181.5865321489031,
+      203.66666666666666
+     ],
+     "n_detected": 300,
+     "n_reps": 300,
+     "restricted_mean_detect_n": 193.33333333333334,
+     "restricted_mean_note": "mean of min(detection look, N_BUDGET) over ALL replicates"
+    },
+    "fixed_tilt_null": {
+     "detection_rate": 1.0,
+     "detection_rate_wilson95": [
+      0.9873570287754537,
+      0.9999999999999998
+     ],
+     "median_detect_n": 1600.0,
+     "mean_detect_n": 1669.3333333333333,
+     "mean_detect_bca": [
+      1637.3333333333333,
+      1706.6666666666667
+     ],
+     "n_detected": 300,
+     "n_reps": 300,
+     "restricted_mean_detect_n": 1669.3333333333333,
+     "restricted_mean_note": "mean of min(detection look, N_BUDGET) over ALL replicates"
+    },
+    "gaussian_mixture_plugin": {
+     "detection_rate": 1.0,
+     "detection_rate_wilson95": [
+      0.9873570287754537,
+      0.9999999999999998
+     ],
+     "median_detect_n": 200.0,
+     "mean_detect_n": 178.0,
+     "mean_detect_bca": [
+      164.3576003070991,
+      188.3218756651239
+     ],
+     "n_detected": 300,
+     "n_reps": 300,
+     "restricted_mean_detect_n": 178.0,
+     "restricted_mean_note": "mean of min(detection look, N_BUDGET) over ALL replicates"
+    },
+    "bellman": {
+     "detection_rate": 1.0,
+     "detection_rate_wilson95": [
+      0.9873570287754537,
+      0.9999999999999998
+     ],
+     "median_detect_n": 100.0,
+     "mean_detect_n": 124.66666666666667,
+     "mean_detect_bca": [
+      119.51720889415346,
+      130.66666666666666
+     ],
+     "n_detected": 300,
+     "n_reps": 300,
+     "restricted_mean_detect_n": 124.66666666666667,
+     "restricted_mean_note": "mean of min(detection look, N_BUDGET) over ALL replicates"
+    },
+    "always_valid": {
+     "detection_rate": 1.0,
+     "detection_rate_wilson95": [
+      0.9873570287754537,
+      0.9999999999999998
+     ],
+     "median_detect_n": 100.0,
+     "mean_detect_n": 157.33333333333334,
+     "mean_detect_bca": [
+      147.41892583777843,
+      167.66666666666666
+     ],
+     "n_detected": 300,
+     "n_reps": 300,
+     "restricted_mean_detect_n": 157.33333333333334,
+     "restricted_mean_note": "mean of min(detection look, N_BUDGET) over ALL replicates"
+    },
+    "wsr": {
+     "detection_rate": 1.0,
+     "detection_rate_wilson95": [
+      0.9873570287754537,
+      0.9999999999999998
+     ],
+     "median_detect_n": 200.0,
+     "mean_detect_n": 216.0,
+     "mean_detect_bca": [
+      210.66666666666666,
+      222.66666666666666
+     ],
+     "n_detected": 300,
+     "n_reps": 300,
+     "restricted_mean_detect_n": 216.0,
+     "restricted_mean_note": "mean of min(detection look, N_BUDGET) over ALL replicates"
+    },
+    "hoeffding": {
+     "detection_rate": 1.0,
+     "detection_rate_wilson95": [
+      0.9873570287754537,
+      0.9999999999999998
+     ],
+     "median_detect_n": 100.0,
+     "mean_detect_n": 140.33333333333334,
+     "mean_detect_bca": [
+      132.0445265561995,
+      148.39975829754246
+     ],
+     "n_detected": 300,
+     "n_reps": 300,
+     "restricted_mean_detect_n": 140.33333333333334,
+     "restricted_mean_note": "mean of min(detection look, N_BUDGET) over ALL replicates"
+    }
+   },
+   "methods_not_applicable": [
+    "hedged_capital"
+   ],
+   "looks": [
+    100,
+    200,
+    400,
+    800,
+    1600,
+    3200,
+    6400,
+    12800,
+    25600,
+    51200,
+    102400
+   ]
+  }
+ ],
+ "headline": {
+  "typeI_bernoulli_kt_null_mixture": 0.0093,
+  "typeI_bernoulli_fixed_tilt_null": 0.0079,
+  "typeI_bernoulli_gaussian_mixture_plugin": 0.0015,
+  "typeI_bernoulli_hedged_capital": 0.0199,
+  "typeI_bernoulli_bellman": 0.1086,
+  "typeI_bernoulli_always_valid": 0.0123,
+  "typeI_bernoulli_wsr": 0.25,
+  "typeI_bernoulli_hoeffding": 0.0569,
+  "typeI_gaussian_kt_null_mixture": 0.003,
+  "typeI_gaussian_fixed_tilt_null": 0.0087,
+  "typeI_gaussian_gaussian_mixture_plugin": 0.003,
+  "typeI_gaussian_bellman": 0.1098,
+  "typeI_gaussian_always_valid": 0.0163,
+  "typeI_gaussian_wsr": 0.2572,
+  "typeI_gaussian_hoeffding": 0.0576,
+  "typeI_poisson_kt_null_mixture": 0.0016,
+  "typeI_poisson_fixed_tilt_null": 0.0092,
+  "typeI_poisson_gaussian_mixture_plugin": 0.003,
+  "typeI_poisson_bellman": 0.1164,
+  "typeI_poisson_always_valid": 0.0165,
+  "typeI_poisson_wsr": 0.2629,
+  "typeI_poisson_hoeffding": 0.0569,
+  "bern_d0.005_mean_detect_kt_null_mixture": 73466.92307692308,
+  "bern_d0.005_restricted_mean_detect_kt_null_mixture": 77324.66666666667,
+  "bern_d0.005_detection_rate_kt_null_mixture": 0.8666666666666667,
+  "bern_d0.005_mean_detect_fixed_tilt_null": 60517.00680272109,
+  "bern_d0.005_restricted_mean_detect_fixed_tilt_null": 61354.666666666664,
+  "bern_d0.005_detection_rate_fixed_tilt_null": 0.98,
+  "bern_d0.005_mean_detect_gaussian_mixture_plugin": 78089.43089430894,
+  "bern_d0.005_restricted_mean_detect_gaussian_mixture_plugin": 82465.33333333333,
+  "bern_d0.005_detection_rate_gaussian_mixture_plugin": 0.82,
+  "bern_d0.005_mean_detect_hedged_capital": 68984.52380952382,
+  "bern_d0.005_restricted_mean_detect_hedged_capital": 83687.33333333333,
+  "bern_d0.005_detection_rate_hedged_capital": 0.56,
+  "bern_d0.005_mean_detect_bellman": 32546.822742474917,
+  "bern_d0.005_restricted_mean_detect_bellman": 32779.666666666664,
+  "bern_d0.005_detection_rate_bellman": 0.9966666666666667,
+  "bern_d0.005_mean_detect_always_valid": 58344.912280701756,
+  "bern_d0.005_restricted_mean_detect_always_valid": 60547.666666666664,
+  "bern_d0.005_detection_rate_always_valid": 0.95,
+  "bern_d0.005_mean_detect_wsr": 31030.976430976432,
+  "bern_d0.005_restricted_mean_detect_wsr": 31744.666666666668,
+  "bern_d0.005_detection_rate_wsr": 0.99,
+  "bern_d0.005_mean_detect_hoeffding": 41933.898305084746,
+  "bern_d0.005_restricted_mean_detect_hoeffding": 42941.666666666664,
+  "bern_d0.005_detection_rate_hoeffding": 0.9833333333333333
+ },
+ "elapsed_seconds": 91.4667284488678,
+ "provenance": {
+  "harness_sha256": "c78ae53a6011f934fd7a503d5e08c3d476217af4ca6abf6c14d92aaba9f004c7",
+  "library_sha256": "4263eed5b6a2520eeea00d8501f6eae075fbec01187b57e9240fb9ef48e4c99a",
+  "python": "3.12.1",
+  "numpy": "2.4.4",
+  "scipy": "1.17.1"
+ },
+ "legacy_reproduction": {
+  "compared": true,
+  "numeric_leaves_compared": 360,
+  "numeric_leaves_identical": 359,
+  "numeric_leaves_changed": 1,
+  "changed": [
+   "bernoulli|0.0005|always_valid|mean_detect_bca"
+  ],
+  "headline_2026_07_01": {
+   "bern_headline_delta": 0.005,
+   "bellman_mean_detect_n": 32546.822742474917,
+   "always_valid_mean_detect_n": 58344.912280701756,
+   "bellman_advantage_factor": 1.792645406353576,
+   "bellman_beats_av_bernoulli_pre_reg_pass": true,
+   "underpowered_cells": [
+    {
+     "dist": "bernoulli",
+     "delta": 0.0005
+    },
+    {
+     "dist": "bernoulli",
+     "delta": 0.002
+    },
+    {
+     "dist": "poisson",
+     "delta": 0.005
+    }
+   ]
+  }
+ }
+}

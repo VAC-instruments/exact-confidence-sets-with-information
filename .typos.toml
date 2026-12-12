@@ -1,0 +1,39 @@
+# Spelling check (typos). Generated files are skipped: the executed notebooks, the record of each run, the stored
+# results and the written tables.
+[files]
+extend-exclude = [
+  "*.ipynb",
+  "*.pdf",
+  "*.png",
+  "*.gz",
+  "OUTPUTS.json",
+  "papers/*/results/",
+  "papers/*/tables/",
+]
+
+[default.extend-words]
+# variable names in the package and its tests: e-values, a gamma, a threshold
+evalues = "evalues"
+gam = "gam"
+thr = "thr"
+# "mis-registered", "mis-normalizes", and a miscoverage variable
+mis = "mis"
+# the journal abbreviation in "J. R. Stat. Soc. Ser. B"
+ser = "ser"
+# NumPy's array flag
+writeable = "writeable"
+# the abbreviation in citations such as "Thm. 3.1"
+thm = "thm"
+# variable names in the paper's notebooks
+ba = "ba"
+fo = "fo"
+hed = "hed"
+nd = "nd"
+ordr = "ordr"
+sur = "sur"
+# Matplotlib's boxplot argument
+whis = "whis"
+# the R package that distributes the meta-analysis tables
+metadat = "metadat"
+# a color name, spelled as in the notebooks' palette
+vermillion = "vermillion"

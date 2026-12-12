@@ -1,0 +1,1351 @@
+{
+ "alpha": 0.05,
+ "threshold_markov": 2.995732273553991,
+ "note": "The fiber with the exact cumulant generating operator in the misspecification arm (Parts 1 and 2 of the real-atom-law run): its stored tilt, log Z_n(+eta) and log Z_n(-eta) there (Part 1 as the run stored them; Part 2 recomputed from each atom law rebuilt by the run's rule, at the stored tilt, which the run's tilt rule reproduces), its stored rank-one radius, the surrogate's stored radius at rho = 1 and, for Part 2, the five stored sharp empirical-Bernstein radii.",
+ "rows": [
+  {
+   "cell_id": "misspec-breast_cancer-d2",
+   "part": 1,
+   "n": 100,
+   "d": 2,
+   "threshold": 2.995732273553991,
+   "tilt": 0.3802685813574959,
+   "log_partition_pos": 3.031678945483391,
+   "log_partition_neg": 1.7452752813387518,
+   "radius_rank_one": 0.17658484144507652,
+   "radius_surrogate_rho1": 0.1377321705238287
+  },
+  {
+   "cell_id": "misspec-breast_cancer-d2",
+   "part": 1,
+   "n": 1000,
+   "d": 2,
+   "threshold": 2.995732273553991,
+   "tilt": 0.15747117655256498,
+   "log_partition_pos": 3.772804967027849,
+   "log_partition_neg": 2.9144853687405194,
+   "radius_rank_one": 0.04737216963011442,
+   "radius_surrogate_rho1": 0.04355473659340053
+  },
+  {
+   "cell_id": "misspec-breast_cancer-d2",
+   "part": 1,
+   "n": 10000,
+   "d": 2,
+   "threshold": 2.995732273553991,
+   "tilt": 0.05513895597425128,
+   "log_partition_pos": 4.114369918616189,
+   "log_partition_neg": 3.7444272027992618,
+   "radius_rank_one": 0.014150157285202388,
+   "radius_surrogate_rho1": 0.01377321705238287
+  },
+  {
+   "cell_id": "misspec-breast_cancer-d2",
+   "part": 2,
+   "n": 100,
+   "d": 2,
+   "threshold": 2.995732273553991,
+   "tilt": 0.3802685505327652,
+   "log_partition_pos": 3.0316784025237116,
+   "log_partition_neg": 1.7452751227068701,
+   "radius_rank_one": 0.17658484144507366,
+   "radius_surrogate_rho1": 0.1377321705238287,
+   "wr_eb_radius": [
+    1.2579230931244711,
+    1.1171398254956857,
+    1.1417466804731178,
+    1.230952537197934,
+    1.1484824383803744
+   ]
+  },
+  {
+   "cell_id": "misspec-breast_cancer-d2",
+   "part": 2,
+   "n": 1000,
+   "d": 2,
+   "threshold": 2.995732273553991,
+   "tilt": 0.15747116867601937,
+   "log_partition_pos": 3.772804594424085,
+   "log_partition_neg": 2.914485140742075,
+   "radius_rank_one": 0.04737216963011795,
+   "radius_surrogate_rho1": 0.04355473659340053,
+   "wr_eb_radius": [
+    0.1571106403282677,
+    0.1570975761989833,
+    0.16913458044759433,
+    0.16844878887804468,
+    0.16480512805213174
+   ]
+  },
+  {
+   "cell_id": "misspec-breast_cancer-d2",
+   "part": 2,
+   "n": 10000,
+   "d": 2,
+   "threshold": 2.995732273553991,
+   "tilt": 0.055138952579877436,
+   "log_partition_pos": 4.114369438749373,
+   "log_partition_neg": 3.7444267977597305,
+   "radius_rank_one": 0.014150157285213847,
+   "radius_surrogate_rho1": 0.01377321705238287,
+   "wr_eb_radius": [
+    0.02704026675278079,
+    0.026949108718924645,
+    0.026956636821939644,
+    0.027714912606525165,
+    0.027034783976608773
+   ]
+  },
+  {
+   "cell_id": "misspec-breast_cancer-d2",
+   "part": 2,
+   "n": 100000,
+   "d": 2,
+   "threshold": 2.995732273553991,
+   "tilt": 0.018036534155298177,
+   "log_partition_pos": 4.235311213864106,
+   "log_partition_neg": 4.105050357233261,
+   "radius_rank_one": 0.004392981510882261,
+   "radius_surrogate_rho1": 0.0043554736593400525,
+   "wr_eb_radius": [
+    0.0060396122558547755,
+    0.005973915094911238,
+    0.006039899098284046,
+    0.006007363334501332,
+    0.005947000591714263
+   ]
+  },
+  {
+   "cell_id": "misspec-breast_cancer-d8",
+   "part": 1,
+   "n": 100,
+   "d": 8,
+   "threshold": 2.995732273553991,
+   "tilt": 0.3835371405438125,
+   "log_partition_pos": 3.732396628983071,
+   "log_partition_neg": 2.5080559060469794,
+   "radius_rank_one": 0.19301036636870228,
+   "radius_surrogate_rho1": 0.13930009856540365
+  },
+  {
+   "cell_id": "misspec-breast_cancer-d8",
+   "part": 1,
+   "n": 1000,
+   "d": 8,
+   "threshold": 2.995732273553991,
+   "tilt": 0.16322821314904365,
+   "log_partition_pos": 4.368603757386542,
+   "log_partition_neg": 3.333842944166257,
+   "radius_rank_one": 0.049311267816522904,
+   "radius_surrogate_rho1": 0.04405055897526292
+  },
+  {
+   "cell_id": "misspec-breast_cancer-d8",
+   "part": 1,
+   "n": 10000,
+   "d": 8,
+   "threshold": 2.995732273553991,
+   "tilt": 0.058123705219016,
+   "log_partition_pos": 4.7119247233919275,
+   "log_partition_neg": 4.207305900903804,
+   "radius_rank_one": 0.014446115195499078,
+   "radius_surrogate_rho1": 0.013930009856540365
+  },
+  {
+   "cell_id": "misspec-breast_cancer-d8",
+   "part": 2,
+   "n": 100,
+   "d": 8,
+   "threshold": 2.995732273553991,
+   "tilt": 0.3835371377259445,
+   "log_partition_pos": 3.7323965749267844,
+   "log_partition_neg": 2.5080558991051083,
+   "radius_rank_one": 0.19301036636870106,
+   "radius_surrogate_rho1": 0.13930009856540365,
+   "wr_eb_radius": [
+    1.4453713616996284,
+    1.5318061982878572,
+    1.5024484255489163,
+    1.5274005205291077,
+    1.4306870393059186
+   ]
+  },
+  {
+   "cell_id": "misspec-breast_cancer-d8",
+   "part": 2,
+   "n": 1000,
+   "d": 8,
+   "threshold": 2.995732273553991,
+   "tilt": 0.16322817754935176,
+   "log_partition_pos": 4.368602010640931,
+   "log_partition_neg": 3.3338421790480117,
+   "radius_rank_one": 0.049311267816517075,
+   "radius_surrogate_rho1": 0.04405055897526292,
+   "wr_eb_radius": [
+    0.2063282840948346,
+    0.18935764626269747,
+    0.1950192548805366,
+    0.1958741528897665,
+    0.2030336158556374
+   ]
+  },
+  {
+   "cell_id": "misspec-breast_cancer-d8",
+   "part": 2,
+   "n": 10000,
+   "d": 8,
+   "threshold": 2.995732273553991,
+   "tilt": 0.05812368499412774,
+   "log_partition_pos": 4.711921812073097,
+   "log_partition_neg": 4.207303682891993,
+   "radius_rank_one": 0.014446115195483228,
+   "radius_surrogate_rho1": 0.013930009856540365,
+   "wr_eb_radius": [
+    0.032586159637889925,
+    0.031158182490847012,
+    0.033340875266990144,
+    0.03188420109592255,
+    0.03354656321500716
+   ]
+  },
+  {
+   "cell_id": "misspec-breast_cancer-d8",
+   "part": 2,
+   "n": 100000,
+   "d": 8,
+   "threshold": 2.995732273553991,
+   "tilt": 0.01913342996144181,
+   "log_partition_pos": 4.840518815866295,
+   "log_partition_neg": 4.655245550650465,
+   "radius_rank_one": 0.004456255905969678,
+   "radius_surrogate_rho1": 0.004405055897526293,
+   "wr_eb_radius": [
+    0.006911669808799658,
+    0.0070106908443787275,
+    0.006968871615638579,
+    0.007028583788573843,
+    0.006912980720688222
+   ]
+  },
+  {
+   "cell_id": "misspec-california_housing-d2",
+   "part": 1,
+   "n": 100,
+   "d": 2,
+   "threshold": 2.995732273553991,
+   "tilt": 0.2454006640111234,
+   "log_partition_pos": 2.1720885894892614,
+   "log_partition_neg": 0.9650292526079456,
+   "radius_rank_one": 0.23832414169283692,
+   "radius_surrogate_rho1": 0.13644671932231422
+  },
+  {
+   "cell_id": "misspec-california_housing-d2",
+   "part": 1,
+   "n": 1000,
+   "d": 2,
+   "threshold": 2.995732273553991,
+   "tilt": 0.12137468053411045,
+   "log_partition_pos": 2.897703470524214,
+   "log_partition_neg": 1.6201282079518107,
+   "radius_rank_one": 0.05421419294741688,
+   "radius_surrogate_rho1": 0.04314824123162195
+  },
+  {
+   "cell_id": "misspec-california_housing-d2",
+   "part": 1,
+   "n": 10000,
+   "d": 2,
+   "threshold": 2.995732273553991,
+   "tilt": 0.04855769462041268,
+   "log_partition_pos": 3.495500209203747,
+   "log_partition_neg": 2.668394894219796,
+   "radius_rank_one": 0.014790411407515072,
+   "radius_surrogate_rho1": 0.013644671932231428
+  },
+  {
+   "cell_id": "misspec-california_housing-d2",
+   "part": 2,
+   "n": 100,
+   "d": 2,
+   "threshold": 2.995732273553991,
+   "tilt": 0.24540071936233257,
+   "log_partition_pos": 2.1720899038138213,
+   "log_partition_neg": 0.965029356094833,
+   "radius_rank_one": 0.23832414169283872,
+   "radius_surrogate_rho1": 0.13644671932231422,
+   "wr_eb_radius": [
+    2.435357583100915,
+    2.2860390221832185,
+    2.154498754923752,
+    2.153699236214275,
+    2.1467143399541433
+   ]
+  },
+  {
+   "cell_id": "misspec-california_housing-d2",
+   "part": 2,
+   "n": 1000,
+   "d": 2,
+   "threshold": 2.995732273553991,
+   "tilt": 0.12137463298356785,
+   "log_partition_pos": 2.897700899760525,
+   "log_partition_neg": 1.620127492378642,
+   "radius_rank_one": 0.05421419294740416,
+   "radius_surrogate_rho1": 0.04314824123162195,
+   "wr_eb_radius": [
+    0.29085051741714474,
+    0.2968288003489132,
+    0.30107849422720373,
+    0.275778872664787,
+    0.2768277874417597
+   ]
+  },
+  {
+   "cell_id": "misspec-california_housing-d2",
+   "part": 2,
+   "n": 10000,
+   "d": 2,
+   "threshold": 2.995732273553991,
+   "tilt": 0.04855764937048459,
+   "log_partition_pos": 3.495493528721533,
+   "log_partition_neg": 2.668390824275756,
+   "radius_rank_one": 0.014790411407515153,
+   "radius_surrogate_rho1": 0.013644671932231428,
+   "wr_eb_radius": [
+    0.03905259643410089,
+    0.038431052869593474,
+    0.04229419383329947,
+    0.039698573090394075,
+    0.03811281890128622
+   ]
+  },
+  {
+   "cell_id": "misspec-california_housing-d2",
+   "part": 2,
+   "n": 100000,
+   "d": 2,
+   "threshold": 2.995732273553991,
+   "tilt": 0.01688993536009035,
+   "log_partition_pos": 3.796067556312915,
+   "log_partition_neg": 3.4423848130226,
+   "radius_rank_one": 0.004430795200079578,
+   "radius_surrogate_rho1": 0.004314824123162195,
+   "wr_eb_radius": [
+    0.007209540532508236,
+    0.007369756964647376,
+    0.007283838811998421,
+    0.007423333753816506,
+    0.007386055293596238
+   ]
+  },
+  {
+   "cell_id": "misspec-california_housing-d8",
+   "part": 1,
+   "n": 100,
+   "d": 8,
+   "threshold": 2.995732273553991,
+   "tilt": 0.26523562023377345,
+   "log_partition_pos": 3.2900556273756716,
+   "log_partition_neg": 2.2739150373420087,
+   "radius_rank_one": 0.2621857005917211,
+   "radius_surrogate_rho1": 0.14073033814782326
+  },
+  {
+   "cell_id": "misspec-california_housing-d8",
+   "part": 1,
+   "n": 1000,
+   "d": 8,
+   "threshold": 2.995732273553991,
+   "tilt": 0.13352800726321923,
+   "log_partition_pos": 3.9949979831542697,
+   "log_partition_neg": 2.7682599198508067,
+   "radius_rank_one": 0.05743790174013065,
+   "radius_surrogate_rho1": 0.04450284044328032
+  },
+  {
+   "cell_id": "misspec-california_housing-d8",
+   "part": 1,
+   "n": 10000,
+   "d": 8,
+   "threshold": 2.995732273553991,
+   "tilt": 0.05405310942083599,
+   "log_partition_pos": 4.63695427674501,
+   "log_partition_neg": 3.708341512181646,
+   "radius_rank_one": 0.015391953863643896,
+   "radius_surrogate_rho1": 0.014073033814782325
+  },
+  {
+   "cell_id": "misspec-california_housing-d8",
+   "part": 2,
+   "n": 100,
+   "d": 8,
+   "threshold": 2.995732273553991,
+   "tilt": 0.2652356412384447,
+   "log_partition_pos": 3.290056173909456,
+   "log_partition_neg": 2.27391506577669,
+   "radius_rank_one": 0.2621857005917301,
+   "radius_surrogate_rho1": 0.14073033814782326,
+   "wr_eb_radius": [
+    2.747440631842722,
+    2.690424755106252,
+    2.734681568737226,
+    2.881225364899687,
+    2.7052600437947665
+   ]
+  },
+  {
+   "cell_id": "misspec-california_housing-d8",
+   "part": 2,
+   "n": 1000,
+   "d": 8,
+   "threshold": 2.995732273553991,
+   "tilt": 0.13352798503188817,
+   "log_partition_pos": 3.9949967132064295,
+   "log_partition_neg": 2.7682596666117076,
+   "radius_rank_one": 0.05743790174013264,
+   "radius_surrogate_rho1": 0.04450284044328032,
+   "wr_eb_radius": [
+    0.3491073234870756,
+    0.33133607702766615,
+    0.3487478249737708,
+    0.33369791616011046,
+    0.31754535679404994
+   ]
+  },
+  {
+   "cell_id": "misspec-california_housing-d8",
+   "part": 2,
+   "n": 10000,
+   "d": 8,
+   "threshold": 2.995732273553991,
+   "tilt": 0.05405308849000607,
+   "log_partition_pos": 4.636951067697858,
+   "log_partition_neg": 3.70833985838898,
+   "radius_rank_one": 0.015391953863651772,
+   "radius_surrogate_rho1": 0.014073033814782325,
+   "wr_eb_radius": [
+    0.04559537025724549,
+    0.046437921204664175,
+    0.04780262965875221,
+    0.048936785400233274,
+    0.048723385847245386
+   ]
+  },
+  {
+   "cell_id": "misspec-california_housing-d8",
+   "part": 2,
+   "n": 100000,
+   "d": 8,
+   "threshold": 2.995732273553991,
+   "tilt": 0.0189032436546091,
+   "log_partition_pos": 4.977261732284689,
+   "log_partition_neg": 4.545028733360092,
+   "radius_rank_one": 0.004582849301641773,
+   "radius_surrogate_rho1": 0.004450284044328034,
+   "wr_eb_radius": [
+    0.008696183654279148,
+    0.008841703346812023,
+    0.008697619851008608,
+    0.008440512531417449,
+    0.008764760238945082
+   ]
+  },
+  {
+   "cell_id": "misspec-covtype-d2",
+   "part": 1,
+   "n": 100,
+   "d": 2,
+   "threshold": 2.995732273553991,
+   "tilt": 0.45366127673817674,
+   "log_partition_pos": 3.5116656212169235,
+   "log_partition_neg": 2.3379333473297295,
+   "radius_rank_one": 0.15865094243275393,
+   "radius_surrogate_rho1": 0.1377092859970072
+  },
+  {
+   "cell_id": "misspec-covtype-d2",
+   "part": 1,
+   "n": 1000,
+   "d": 2,
+   "threshold": 2.995732273553991,
+   "tilt": 0.16786579470447088,
+   "log_partition_pos": 3.9833310677059384,
+   "log_partition_neg": 3.3815238084172865,
+   "radius_rank_one": 0.0456965863401612,
+   "radius_surrogate_rho1": 0.043547499870607416
+  },
+  {
+   "cell_id": "misspec-covtype-d2",
+   "part": 1,
+   "n": 10000,
+   "d": 2,
+   "threshold": 2.995732273553991,
+   "tilt": 0.05628051722016171,
+   "log_partition_pos": 4.184261856841799,
+   "log_partition_neg": 3.9548187166532887,
+   "radius_rank_one": 0.013987577331212801,
+   "radius_surrogate_rho1": 0.013770928599700721
+  },
+  {
+   "cell_id": "misspec-covtype-d2",
+   "part": 2,
+   "n": 100,
+   "d": 2,
+   "threshold": 2.995732273553991,
+   "tilt": 0.45366134916300926,
+   "log_partition_pos": 3.5116667681516676,
+   "log_partition_neg": 2.3379338556994487,
+   "radius_rank_one": 0.15865094243275746,
+   "radius_surrogate_rho1": 0.1377092859970072,
+   "wr_eb_radius": [
+    0.8280420135822107,
+    0.8128086569685807,
+    0.8218326781618182,
+    0.8507615414129762,
+    0.7897256608109479
+   ]
+  },
+  {
+   "cell_id": "misspec-covtype-d2",
+   "part": 2,
+   "n": 1000,
+   "d": 2,
+   "threshold": 2.995732273553991,
+   "tilt": 0.16786592820288965,
+   "log_partition_pos": 3.983337161444769,
+   "log_partition_neg": 3.381528318557695,
+   "radius_rank_one": 0.04569658634016171,
+   "radius_surrogate_rho1": 0.043547499870607416,
+   "wr_eb_radius": [
+    0.11634023667937694,
+    0.11584739247657345,
+    0.12206059592043557,
+    0.11803317686700536,
+    0.11904394367807535
+   ]
+  },
+  {
+   "cell_id": "misspec-covtype-d2",
+   "part": 2,
+   "n": 10000,
+   "d": 2,
+   "threshold": 2.995732273553991,
+   "tilt": 0.056280506558549034,
+   "log_partition_pos": 4.18426036676145,
+   "log_partition_neg": 3.954817368939358,
+   "radius_rank_one": 0.013987577331223995,
+   "radius_surrogate_rho1": 0.013770928599700721,
+   "wr_eb_radius": [
+    0.022688843034960583,
+    0.02232832938380959,
+    0.022307109166737286,
+    0.023177926686690803,
+    0.022766803346201965
+   ]
+  },
+  {
+   "cell_id": "misspec-covtype-d2",
+   "part": 2,
+   "n": 100000,
+   "d": 2,
+   "threshold": 2.995732273553991,
+   "tilt": 0.018149058434210247,
+   "log_partition_pos": 4.254739654543404,
+   "log_partition_neg": 4.177435398771459,
+   "radius_rank_one": 0.004376469646599453,
+   "radius_surrogate_rho1": 0.004354749987060741,
+   "wr_eb_radius": [
+    0.00555555815775602,
+    0.0055090654555569624,
+    0.005494374475512518,
+    0.005506362271382262,
+    0.005515685773940967
+   ]
+  },
+  {
+   "cell_id": "misspec-covtype-d8",
+   "part": 1,
+   "n": 100,
+   "d": 8,
+   "threshold": 2.995732273553991,
+   "tilt": 0.47402762573526797,
+   "log_partition_pos": 4.6006544726420096,
+   "log_partition_neg": 3.1591841788286867,
+   "radius_rank_one": 0.17467974958760996,
+   "radius_surrogate_rho1": 0.14193456222975398
+  },
+  {
+   "cell_id": "misspec-covtype-d8",
+   "part": 1,
+   "n": 1000,
+   "d": 8,
+   "threshold": 2.995732273553991,
+   "tilt": 0.18648092777883898,
+   "log_partition_pos": 5.233585351738076,
+   "log_partition_neg": 4.370679820519558,
+   "radius_rank_one": 0.04782963026959267,
+   "radius_surrogate_rho1": 0.04488364953449296
+  },
+  {
+   "cell_id": "misspec-covtype-d8",
+   "part": 1,
+   "n": 10000,
+   "d": 8,
+   "threshold": 2.995732273553991,
+   "tilt": 0.06279575104169405,
+   "log_partition_pos": 5.40853437524235,
+   "log_partition_neg": 5.071149798124306,
+   "radius_rank_one": 0.014484308321869073,
+   "radius_surrogate_rho1": 0.014193456222975395
+  },
+  {
+   "cell_id": "misspec-covtype-d8",
+   "part": 2,
+   "n": 100,
+   "d": 8,
+   "threshold": 2.995732273553991,
+   "tilt": 0.4740276061787288,
+   "log_partition_pos": 4.600654132342385,
+   "log_partition_neg": 3.1591840842164727,
+   "radius_rank_one": 0.17467974958761173,
+   "radius_surrogate_rho1": 0.14193456222975398,
+   "wr_eb_radius": [
+    1.6031285027746005,
+    1.5759240720661265,
+    1.551347192504518,
+    1.5754859670648582,
+    1.5685848308355888
+   ]
+  },
+  {
+   "cell_id": "misspec-covtype-d8",
+   "part": 2,
+   "n": 1000,
+   "d": 8,
+   "threshold": 2.995732273553991,
+   "tilt": 0.18648104377787547,
+   "log_partition_pos": 5.233590886813049,
+   "log_partition_neg": 4.370683394407704,
+   "radius_rank_one": 0.04782963026959121,
+   "radius_surrogate_rho1": 0.04488364953449296,
+   "wr_eb_radius": [
+    0.2049660067718448,
+    0.21005062617597262,
+    0.2049990130486541,
+    0.21004939745328696,
+    0.2103836402508403
+   ]
+  },
+  {
+   "cell_id": "misspec-covtype-d8",
+   "part": 2,
+   "n": 10000,
+   "d": 8,
+   "threshold": 2.995732273553991,
+   "tilt": 0.06279576979333516,
+   "log_partition_pos": 5.408537086570971,
+   "log_partition_neg": 5.071152149725686,
+   "radius_rank_one": 0.014484308321868002,
+   "radius_surrogate_rho1": 0.014193456222975395,
+   "wr_eb_radius": [
+    0.03348286604153867,
+    0.03379549991749322,
+    0.033451840444025466,
+    0.033107640819539125,
+    0.033673826517736614
+   ]
+  },
+  {
+   "cell_id": "misspec-covtype-d8",
+   "part": 2,
+   "n": 100000,
+   "d": 8,
+   "threshold": 2.995732273553991,
+   "tilt": 0.02027282253218882,
+   "log_partition_pos": 5.470682672664099,
+   "log_partition_neg": 5.356011338199332,
+   "radius_rank_one": 0.004517377128334756,
+   "radius_surrogate_rho1": 0.004488364953449296,
+   "wr_eb_radius": [
+    0.007145995003509851,
+    0.007107952403286982,
+    0.007095451077286002,
+    0.007117620713943744,
+    0.007099784941376141
+   ]
+  },
+  {
+   "cell_id": "misspec-digits-d2",
+   "part": 1,
+   "n": 100,
+   "d": 2,
+   "threshold": 2.995732273553991,
+   "tilt": 0.42840344285949755,
+   "log_partition_pos": 3.3684925971889825,
+   "log_partition_neg": 2.2370177852472013,
+   "radius_rank_one": 0.16465397647816937,
+   "radius_surrogate_rho1": 0.13860561178871836
+  },
+  {
+   "cell_id": "misspec-digits-d2",
+   "part": 1,
+   "n": 1000,
+   "d": 2,
+   "threshold": 2.995732273553991,
+   "tilt": 0.1669955201901138,
+   "log_partition_pos": 4.05092241318019,
+   "log_partition_neg": 3.4039814871964893,
+   "radius_rank_one": 0.04633977318319587,
+   "radius_surrogate_rho1": 0.0438309429733435
+  },
+  {
+   "cell_id": "misspec-digits-d2",
+   "part": 1,
+   "n": 10000,
+   "d": 2,
+   "threshold": 2.995732273553991,
+   "tilt": 0.05679454329921964,
+   "log_partition_pos": 4.323994464767625,
+   "log_partition_neg": 4.067252327838204,
+   "radius_rank_one": 0.01410719013142667,
+   "radius_surrogate_rho1": 0.013860561178871836
+  },
+  {
+   "cell_id": "misspec-digits-d2",
+   "part": 2,
+   "n": 100,
+   "d": 2,
+   "threshold": 2.995732273553991,
+   "tilt": 0.4284034199415393,
+   "log_partition_pos": 3.368492220581457,
+   "log_partition_neg": 2.237017628796262,
+   "radius_rank_one": 0.16465397647816934,
+   "radius_surrogate_rho1": 0.13860561178871836,
+   "wr_eb_radius": [
+    1.045809154096082,
+    1.1022026846771504,
+    1.0715469737743064,
+    1.0758937805812039,
+    1.0171456699271957
+   ]
+  },
+  {
+   "cell_id": "misspec-digits-d2",
+   "part": 2,
+   "n": 1000,
+   "d": 2,
+   "threshold": 2.995732273553991,
+   "tilt": 0.16699543859309057,
+   "log_partition_pos": 4.050918635888041,
+   "log_partition_neg": 3.4039787868261624,
+   "radius_rank_one": 0.04633977318319793,
+   "radius_surrogate_rho1": 0.0438309429733435,
+   "wr_eb_radius": [
+    0.1420777527354349,
+    0.14524187145697487,
+    0.14750950725605144,
+    0.14666019601821811,
+    0.15113914405326065
+   ]
+  },
+  {
+   "cell_id": "misspec-digits-d2",
+   "part": 2,
+   "n": 10000,
+   "d": 2,
+   "threshold": 2.995732273553991,
+   "tilt": 0.05679452226783798,
+   "log_partition_pos": 4.323991499956198,
+   "log_partition_neg": 4.0672496822695035,
+   "radius_rank_one": 0.014107190131442005,
+   "radius_surrogate_rho1": 0.013860561178871836,
+   "wr_eb_radius": [
+    0.025837043194622794,
+    0.02624972681908181,
+    0.026155448319843972,
+    0.02554980823384994,
+    0.025813041227575096
+   ]
+  },
+  {
+   "cell_id": "misspec-digits-d2",
+   "part": 2,
+   "n": 100000,
+   "d": 2,
+   "threshold": 2.995732273553991,
+   "tilt": 0.018386349620525988,
+   "log_partition_pos": 4.415740511782384,
+   "log_partition_neg": 4.328090674729305,
+   "radius_rank_one": 0.004407611013474109,
+   "radius_surrogate_rho1": 0.00438309429733435,
+   "wr_eb_radius": [
+    0.005780154944984203,
+    0.0058786667267882176,
+    0.005885234024665653,
+    0.00593573717152554,
+    0.005897318094922022
+   ]
+  },
+  {
+   "cell_id": "misspec-digits-d8",
+   "part": 1,
+   "n": 100,
+   "d": 8,
+   "threshold": 2.995732273553991,
+   "tilt": 0.25269915508525154,
+   "log_partition_pos": 3.2056020568347745,
+   "log_partition_neg": 2.2854135975402845,
+   "radius_rank_one": 0.2718357725847105,
+   "radius_surrogate_rho1": 0.14029806528957137
+  },
+  {
+   "cell_id": "misspec-digits-d8",
+   "part": 1,
+   "n": 1000,
+   "d": 8,
+   "threshold": 2.995732273553991,
+   "tilt": 0.1334759393426823,
+   "log_partition_pos": 3.982361299340182,
+   "log_partition_neg": 2.817418328415701,
+   "radius_rank_one": 0.05736932666382109,
+   "radius_surrogate_rho1": 0.044366143763005614
+  },
+  {
+   "cell_id": "misspec-digits-d8",
+   "part": 1,
+   "n": 10000,
+   "d": 8,
+   "threshold": 2.995732273553991,
+   "tilt": 0.05478993064402122,
+   "log_partition_pos": 4.678662909066187,
+   "log_partition_neg": 3.7985056208556673,
+   "radius_rank_one": 0.015261892017729574,
+   "radius_surrogate_rho1": 0.01402980652895714
+  },
+  {
+   "cell_id": "misspec-digits-d8",
+   "part": 2,
+   "n": 100,
+   "d": 8,
+   "threshold": 2.995732273553991,
+   "tilt": 0.2526991462470511,
+   "log_partition_pos": 3.2056018185595816,
+   "log_partition_neg": 2.2854135841459446,
+   "radius_rank_one": 0.2718357725847145,
+   "radius_surrogate_rho1": 0.14029806528957137,
+   "wr_eb_radius": [
+    3.3500237493129075,
+    3.1967232929056646,
+    3.211650864353666,
+    3.199552431466344,
+    3.246811847193624
+   ]
+  },
+  {
+   "cell_id": "misspec-digits-d8",
+   "part": 2,
+   "n": 1000,
+   "d": 8,
+   "threshold": 2.995732273553991,
+   "tilt": 0.1334759426503245,
+   "log_partition_pos": 3.9823614880517186,
+   "log_partition_neg": 2.8174183680957468,
+   "radius_rank_one": 0.05736932666381685,
+   "radius_surrogate_rho1": 0.044366143763005614,
+   "wr_eb_radius": [
+    0.40311569209730463,
+    0.38658794168382893,
+    0.3895734837710447,
+    0.3958858805109136,
+    0.393208275859804
+   ]
+  },
+  {
+   "cell_id": "misspec-digits-d8",
+   "part": 2,
+   "n": 10000,
+   "d": 8,
+   "threshold": 2.995732273553991,
+   "tilt": 0.05478988344996015,
+   "log_partition_pos": 4.678655733406087,
+   "log_partition_neg": 3.798501739240171,
+   "radius_rank_one": 0.015261892017745297,
+   "radius_surrogate_rho1": 0.01402980652895714,
+   "wr_eb_radius": [
+    0.051535434536533434,
+    0.05376375147349477,
+    0.05312596542779484,
+    0.051441248453160726,
+    0.05088641422965918
+   ]
+  },
+  {
+   "cell_id": "misspec-digits-d8",
+   "part": 2,
+   "n": 100000,
+   "d": 8,
+   "threshold": 2.995732273553991,
+   "tilt": 0.019048939193295842,
+   "log_partition_pos": 4.993135549691117,
+   "log_partition_neg": 4.598270781986219,
+   "radius_rank_one": 0.004556191363924537,
+   "radius_surrogate_rho1": 0.004436614376300562,
+   "wr_eb_radius": [
+    0.009586336200880822,
+    0.009279812874629444,
+    0.009374359332048141,
+    0.009319356999053306,
+    0.009465683083970326
+   ]
+  },
+  {
+   "cell_id": "misspec-olivetti_faces-d2",
+   "part": 1,
+   "n": 100,
+   "d": 2,
+   "threshold": 2.995732273553991,
+   "tilt": 0.49674522272731575,
+   "log_partition_pos": 3.676937903275504,
+   "log_partition_neg": 2.797237794554272,
+   "radius_rank_one": 0.148238105927373,
+   "radius_surrogate_rho1": 0.13695392835958115
+  },
+  {
+   "cell_id": "misspec-olivetti_faces-d2",
+   "part": 1,
+   "n": 1000,
+   "d": 2,
+   "threshold": 2.995732273553991,
+   "tilt": 0.17149478351239564,
+   "log_partition_pos": 3.943253021771996,
+   "log_partition_neg": 3.5698794460593692,
+   "radius_rank_one": 0.04449664685511219,
+   "radius_surrogate_rho1": 0.04330863481238042
+  },
+  {
+   "cell_id": "misspec-olivetti_faces-d2",
+   "part": 1,
+   "n": 10000,
+   "d": 2,
+   "threshold": 2.995732273553991,
+   "tilt": 0.056040119173108326,
+   "log_partition_pos": 4.054631057551236,
+   "log_partition_neg": 3.923139531219512,
+   "radius_rank_one": 0.0138161409376199,
+   "radius_surrogate_rho1": 0.013695392835958116
+  },
+  {
+   "cell_id": "misspec-olivetti_faces-d2",
+   "part": 2,
+   "n": 100,
+   "d": 2,
+   "threshold": 2.995732273553991,
+   "tilt": 0.4967452208150185,
+   "log_partition_pos": 3.676937874972047,
+   "log_partition_neg": 2.7972377775018002,
+   "radius_rank_one": 0.1482381059273738,
+   "radius_surrogate_rho1": 0.13695392835958115,
+   "wr_eb_radius": [
+    0.4777396753892854,
+    0.48281565818133837,
+    0.4974600320726983,
+    0.5207596500067466,
+    0.4795683671895714
+   ]
+  },
+  {
+   "cell_id": "misspec-olivetti_faces-d2",
+   "part": 2,
+   "n": 1000,
+   "d": 2,
+   "threshold": 2.995732273553991,
+   "tilt": 0.17149482117772236,
+   "log_partition_pos": 3.9432546959492827,
+   "log_partition_neg": 3.569880851466533,
+   "radius_rank_one": 0.04449664685511494,
+   "radius_surrogate_rho1": 0.04330863481238042,
+   "wr_eb_radius": [
+    0.08306355298257123,
+    0.08228550963749989,
+    0.08845233484596136,
+    0.08382810432398298,
+    0.08557403294499356
+   ]
+  },
+  {
+   "cell_id": "misspec-olivetti_faces-d2",
+   "part": 2,
+   "n": 10000,
+   "d": 2,
+   "threshold": 2.995732273553991,
+   "tilt": 0.05604009716785012,
+   "log_partition_pos": 4.05462802002165,
+   "log_partition_neg": 3.9231366616899352,
+   "radius_rank_one": 0.013816140937634658,
+   "radius_surrogate_rho1": 0.013695392835958116,
+   "wr_eb_radius": [
+    0.01901101986864661,
+    0.019127334062008516,
+    0.01900990878320117,
+    0.019032183403846728,
+    0.01899616940627313
+   ]
+  },
+  {
+   "cell_id": "misspec-olivetti_faces-d2",
+   "part": 2,
+   "n": 100000,
+   "d": 2,
+   "threshold": 2.995732273553991,
+   "tilt": 0.01791683541347615,
+   "log_partition_pos": 4.093256305496766,
+   "log_partition_neg": 4.0501641847847205,
+   "radius_rank_one": 0.004343000550145379,
+   "radius_surrogate_rho1": 0.0043308634812380415,
+   "wr_eb_radius": [
+    0.005118502474760077,
+    0.005131429134714457,
+    0.0051237666809298655,
+    0.005129050650665157,
+    0.005115852346670971
+   ]
+  },
+  {
+   "cell_id": "misspec-olivetti_faces-d8",
+   "part": 1,
+   "n": 100,
+   "d": 8,
+   "threshold": 2.995732273553991,
+   "tilt": 0.5375102716203982,
+   "log_partition_pos": 4.504869831501915,
+   "log_partition_neg": 3.4868213837436275,
+   "radius_rank_one": 0.15230282155828795,
+   "radius_surrogate_rho1": 0.13905808613890164
+  },
+  {
+   "cell_id": "misspec-olivetti_faces-d8",
+   "part": 1,
+   "n": 1000,
+   "d": 8,
+   "threshold": 2.995732273553991,
+   "tilt": 0.1855549678674427,
+   "log_partition_pos": 4.734158891685863,
+   "log_partition_neg": 4.272709885138982,
+   "radius_rank_one": 0.04537227980553069,
+   "radius_surrogate_rho1": 0.04397402792628187
+  },
+  {
+   "cell_id": "misspec-olivetti_faces-d8",
+   "part": 1,
+   "n": 10000,
+   "d": 8,
+   "threshold": 2.995732273553991,
+   "tilt": 0.060650172288937924,
+   "log_partition_pos": 4.834314995869647,
+   "log_partition_neg": 4.668244350991852,
+   "radius_rank_one": 0.01404803121734557,
+   "radius_surrogate_rho1": 0.013905808613890165
+  },
+  {
+   "cell_id": "misspec-olivetti_faces-d8",
+   "part": 2,
+   "n": 100,
+   "d": 8,
+   "threshold": 2.995732273553991,
+   "tilt": 0.5375102465855702,
+   "log_partition_pos": 4.504869451930451,
+   "log_partition_neg": 3.486821202786506,
+   "radius_rank_one": 0.15230282155829,
+   "radius_surrogate_rho1": 0.13905808613890164,
+   "wr_eb_radius": [
+    0.6152484122365026,
+    0.6062487477127853,
+    0.6331468919549604,
+    0.621627925930884,
+    0.6281966479103387
+   ]
+  },
+  {
+   "cell_id": "misspec-olivetti_faces-d8",
+   "part": 2,
+   "n": 1000,
+   "d": 8,
+   "threshold": 2.995732273553991,
+   "tilt": 0.18555492431274664,
+   "log_partition_pos": 4.734156922326727,
+   "log_partition_neg": 4.272708344083322,
+   "radius_rank_one": 0.04537227980552822,
+   "radius_surrogate_rho1": 0.04397402792628187,
+   "wr_eb_radius": [
+    0.10257586680463046,
+    0.1046096914325444,
+    0.1043972428229212,
+    0.1004941888461501,
+    0.10154833755704272
+   ]
+  },
+  {
+   "cell_id": "misspec-olivetti_faces-d8",
+   "part": 2,
+   "n": 10000,
+   "d": 8,
+   "threshold": 2.995732273553991,
+   "tilt": 0.06065014929182105,
+   "log_partition_pos": 4.834311774623047,
+   "log_partition_neg": 4.668241371577918,
+   "radius_rank_one": 0.014048031217326904,
+   "radius_surrogate_rho1": 0.013905808613890165,
+   "wr_eb_radius": [
+    0.022039801142898593,
+    0.02242037884027692,
+    0.022026112336273437,
+    0.022148650319237698,
+    0.022349660235066186
+   ]
+  },
+  {
+   "cell_id": "misspec-olivetti_faces-d8",
+   "part": 2,
+   "n": 100000,
+   "d": 8,
+   "threshold": 2.995732273553991,
+   "tilt": 0.019392981205759472,
+   "log_partition_pos": 4.869491599276587,
+   "log_partition_neg": 4.814701352608666,
+   "radius_rank_one": 0.004411701527849591,
+   "radius_surrogate_rho1": 0.004397402792628189,
+   "wr_eb_radius": [
+    0.0059393524678216375,
+    0.005926407615344546,
+    0.005935264901894673,
+    0.00592393276045802,
+    0.005937479900242907
+   ]
+  },
+  {
+   "cell_id": "misspec-wine-d2",
+   "part": 1,
+   "n": 100,
+   "d": 2,
+   "threshold": 2.995732273553991,
+   "tilt": 0.5424714273898787,
+   "log_partition_pos": 4.251280666050654,
+   "log_partition_neg": 3.5679853273601942,
+   "radius_rank_one": 0.14635052536387483,
+   "radius_surrogate_rho1": 0.13916769131398832
+  },
+  {
+   "cell_id": "misspec-wine-d2",
+   "part": 1,
+   "n": 1000,
+   "d": 2,
+   "threshold": 2.995732273553991,
+   "tilt": 0.18158638851430667,
+   "log_partition_pos": 4.439388155354241,
+   "log_partition_neg": 4.179277497878486,
+   "radius_rank_one": 0.044758803316606505,
+   "radius_surrogate_rho1": 0.04400868812594344
+  },
+  {
+   "cell_id": "misspec-wine-d2",
+   "part": 1,
+   "n": 10000,
+   "d": 2,
+   "threshold": 2.995732273553991,
+   "tilt": 0.058611677122628034,
+   "log_partition_pos": 4.513123912704491,
+   "log_partition_neg": 4.425306406806066,
+   "radius_rank_one": 0.013992825585995199,
+   "radius_surrogate_rho1": 0.013916769131398833
+  },
+  {
+   "cell_id": "misspec-wine-d2",
+   "part": 2,
+   "n": 100,
+   "d": 2,
+   "threshold": 2.995732273553991,
+   "tilt": 0.5424714022558131,
+   "log_partition_pos": 4.25128029853252,
+   "log_partition_neg": 3.5679850594751756,
+   "radius_rank_one": 0.146350525363873,
+   "radius_surrogate_rho1": 0.13916769131398832,
+   "wr_eb_radius": [
+    0.5211423146572416,
+    0.5250771583915924,
+    0.5320312108442804,
+    0.5128060779570084,
+    0.521704296550771
+   ]
+  },
+  {
+   "cell_id": "misspec-wine-d2",
+   "part": 2,
+   "n": 1000,
+   "d": 2,
+   "threshold": 2.995732273553991,
+   "tilt": 0.1815863853643897,
+   "log_partition_pos": 4.439388014458288,
+   "log_partition_neg": 4.179277371242222,
+   "radius_rank_one": 0.04475880331660884,
+   "radius_surrogate_rho1": 0.04400868812594344,
+   "wr_eb_radius": [
+    0.09028006365685716,
+    0.0859406533777872,
+    0.08878630446538045,
+    0.08702229259999406,
+    0.08822305330592613
+   ]
+  },
+  {
+   "cell_id": "misspec-wine-d2",
+   "part": 2,
+   "n": 10000,
+   "d": 2,
+   "threshold": 2.995732273553991,
+   "tilt": 0.058611636234219416,
+   "log_partition_pos": 4.513118194483206,
+   "log_partition_neg": 4.425300882232492,
+   "radius_rank_one": 0.013992825585993404,
+   "radius_surrogate_rho1": 0.013916769131398833,
+   "wr_eb_radius": [
+    0.01934592224929672,
+    0.01943763278214318,
+    0.019299767972244794,
+    0.019341044409921144,
+    0.019361836233307658
+   ]
+  },
+  {
+   "cell_id": "misspec-wine-d2",
+   "part": 2,
+   "n": 100000,
+   "d": 2,
+   "threshold": 2.995732273553991,
+   "tilt": 0.018660404996114342,
+   "log_partition_pos": 4.538117433615876,
+   "log_partition_neg": 4.509745163101986,
+   "radius_rank_one": 0.004408507907060686,
+   "radius_surrogate_rho1": 0.004400868812594344,
+   "wr_eb_radius": [
+    0.00516777594168719,
+    0.005171205951641858,
+    0.00514329186066753,
+    0.005183482413886725,
+    0.005147618544639985
+   ]
+  },
+  {
+   "cell_id": "misspec-wine-d8",
+   "part": 1,
+   "n": 100,
+   "d": 8,
+   "threshold": 2.995732273553991,
+   "tilt": 0.572176767499206,
+   "log_partition_pos": 5.157830493165194,
+   "log_partition_neg": 4.053677505704879,
+   "radius_rank_one": 0.1545441458166847,
+   "radius_surrogate_rho1": 0.1418925800329787
+  },
+  {
+   "cell_id": "misspec-wine-d8",
+   "part": 1,
+   "n": 1000,
+   "d": 8,
+   "threshold": 2.995732273553991,
+   "tilt": 0.1957729350004946,
+   "log_partition_pos": 5.347256669084883,
+   "log_partition_neg": 4.891665615196023,
+   "radius_rank_one": 0.046145226992671554,
+   "radius_surrogate_rho1": 0.04487037359819425
+  },
+  {
+   "cell_id": "misspec-wine-d8",
+   "part": 1,
+   "n": 10000,
+   "d": 8,
+   "threshold": 2.995732273553991,
+   "tilt": 0.06362445740633905,
+   "log_partition_pos": 5.422102119246059,
+   "log_partition_neg": 5.263920795956794,
+   "radius_rank_one": 0.01431729522786823,
+   "radius_surrogate_rho1": 0.014189258003297874
+  },
+  {
+   "cell_id": "misspec-wine-d8",
+   "part": 2,
+   "n": 100,
+   "d": 8,
+   "threshold": 2.995732273553991,
+   "tilt": 0.5721767722817048,
+   "log_partition_pos": 5.157830566876317,
+   "log_partition_neg": 4.053677546690747,
+   "radius_rank_one": 0.1545441458166838,
+   "radius_surrogate_rho1": 0.1418925800329787,
+   "wr_eb_radius": [
+    0.7390533364734536,
+    0.7452619177139245,
+    0.7602555826588561,
+    0.7416806244442381,
+    0.7417896978061407
+   ]
+  },
+  {
+   "cell_id": "misspec-wine-d8",
+   "part": 2,
+   "n": 1000,
+   "d": 8,
+   "threshold": 2.995732273553991,
+   "tilt": 0.1957729821775981,
+   "log_partition_pos": 5.347258841908763,
+   "log_partition_neg": 4.891667407387107,
+   "radius_rank_one": 0.046145226992672775,
+   "radius_surrogate_rho1": 0.04487037359819425,
+   "wr_eb_radius": [
+    0.11471808288826713,
+    0.11318770802115259,
+    0.11580272600227609,
+    0.11508878501350932,
+    0.11488474116945477
+   ]
+  },
+  {
+   "cell_id": "misspec-wine-d8",
+   "part": 2,
+   "n": 10000,
+   "d": 8,
+   "threshold": 2.995732273553991,
+   "tilt": 0.06362450770170652,
+   "log_partition_pos": 5.422109308484607,
+   "log_partition_neg": 5.263927556086417,
+   "radius_rank_one": 0.014317295227871979,
+   "radius_surrogate_rho1": 0.014189258003297874,
+   "wr_eb_radius": [
+    0.023671133977033843,
+    0.023614643938655304,
+    0.02358465439316929,
+    0.02338124143846261,
+    0.023580165653517476
+   ]
+  },
+  {
+   "cell_id": "misspec-wine-d8",
+   "part": 2,
+   "n": 100000,
+   "d": 8,
+   "threshold": 2.995732273553991,
+   "tilt": 0.020301101804016144,
+   "log_partition_pos": 5.447881699234476,
+   "log_partition_neg": 5.396303735952294,
+   "radius_rank_one": 0.004499860773835795,
+   "radius_surrogate_rho1": 0.004487037359819426,
+   "wr_eb_radius": [
+    0.0060878398961730276,
+    0.006085872627787559,
+    0.006079303877690811,
+    0.006093858604305911,
+    0.006080398796430777
+   ]
+  }
+ ]
+}

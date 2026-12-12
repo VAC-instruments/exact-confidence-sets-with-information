@@ -1,0 +1,445 @@
+{
+ "real-bimodal-geometry": {
+  "_in": "real-bimodal-geometry",
+  "levels": {
+   "at": "alpha =",
+   "level_0": 0.2,
+   "level_1": 0.1,
+   "level_2": 0.05,
+   "level_3": 0.01,
+   "level_4": 0.0003
+  },
+  "density_minimum_latitude_deg": {
+   "value": 35.8311475,
+   "at": "a density minimum at"
+  },
+  "south_cluster_share": {
+   "value": 0.5712693798449613,
+   "at": "cluster, which holds"
+  },
+  "latitude_mean_deg": {
+   "value": 35.63186143410852,
+   "at": "standardized by its mean,"
+  },
+  "latitude_sd_deg": {
+   "value": 2.135900653797483,
+   "at": "by its standard deviation,"
+  },
+  "sampling_fraction_1d": {
+   "value": 0.0009689922480620155,
+   "at": "without replacement ($n/N ="
+  },
+  "sampling_fraction_2d": {
+   "value": 0.0014534883720930232,
+   "at": "have $n = 30$ ($n/N ="
+  },
+  "heavy_cloud_whitened_skewness": {
+   "value": 4.942333108637034,
+   "at": "with whitened skewness"
+  },
+  "heavy_cloud_whitened_excess_kurtosis": {
+   "value": 73.7539034841268,
+   "at": "and excess kurtosis"
+  },
+  "split_fraction_se_bound": {
+   "at": "fitted to the two clusters. each fraction has standard error at most",
+   "value": 0.035,
+   "extremum": 0.034139420030223126
+  },
+  "subsamples_per_row": {
+   "value": 200.0,
+   "at": "each row of the table has"
+  },
+  "fiber_boundary_budget_residual_bound": {
+   "at": "traced fiber boundary the budget is met to",
+   "value": 2e-13,
+   "extremum": 1.438849039914203e-13
+  },
+  "cauchy_parent_split_rate": {
+   "value": 0.215,
+   "at": "intervals on $43$ of $200$ parent subsamples ("
+  },
+  "clopper_pearson_level": {
+   "value": 0.95,
+   "at": "clopper--pearson"
+  },
+  "cauchy_parent_clopper_pearson": {
+   "at": "pearson $95\\%$ interval",
+   "low": 0.16018169533233637,
+   "high": 0.278471043884057
+  },
+  "student_t2_parent_split_rate": {
+   "at": "fiber splits on $34$ (",
+   "rate": 0.17,
+   "low": 0.12069562323621744,
+   "high": 0.22937160039388627
+  },
+  "tied_fit_scales": {
+   "at": "scale of its own tied fit,",
+   "cauchy": 0.11822068957977512,
+   "student_t2": 0.17480355503875863,
+   "gaussian": 0.35715142830431695
+  },
+  "cauchy_half_scale_split_rate": {
+   "value": 0.3,
+   "at": "raises the rate to"
+  },
+  "cauchy_double_scale_split_rate": {
+   "value": 0.11,
+   "at": "lowers the rate to"
+  },
+  "parent_median_defects_1d": {
+   "at": "the median convexity defect is",
+   "cauchy": 0.6866827754520577,
+   "student_t2": 0.40357735479380086
+  },
+  "mixture_split_rates_1d": {
+   "at": "the fitted mixtures split at",
+   "cauchy": 0.3,
+   "student_t2": 0.205
+  },
+  "newcombe_level": {
+   "value": 0.95,
+   "at": "have newcombe"
+  },
+  "newcombe_parent_minus_mixture": {
+   "at": "newcombe $95\\%$ intervals",
+   "cauchy_low": -0.16920665500810605,
+   "cauchy_high": 0.0007771922077794424,
+   "student_t2_low": -0.11143834292110068,
+   "student_t2_high": 0.04178732410824923
+  },
+  "drawn_cauchy_subsample_barrier_nats": {
+   "value": 6.4721408240242795,
+   "at": "barrier between them, at"
+  },
+  "mvt3_parent_split_rate_alpha_0p01": {
+   "at": "two components on $9$ of $200$ parent subsamples (",
+   "rate": 0.045,
+   "low": 0.020780422227004353,
+   "high": 0.08370268807585404
+  },
+  "gaussian_2d_pixel_defect_median": {
+   "value": 0.022220700755551825,
+   "at": "convexity defect, with median"
+  },
+  "mvt3_parent_median_defect": {
+   "value": 0.8613730025485853,
+   "at": "the median defect is"
+  },
+  "tested_budget_range_nats": {
+   "at": "tested range of budgets,",
+   "low": 1.6094379124341003,
+   "high": 8.111728083308073
+  },
+  "mvt3_parent_bisected_merge_median_nats": {
+   "value": 3.720850651648348,
+   "at": "merge budget has median"
+  },
+  "mvt3_mixture_split_rate_alpha_0p05": {
+   "value": 0.195,
+   "at": "splits more often, at"
+  },
+  "mvt3_mixture_split_rate_alpha_0p01": {
+   "value": 0.165,
+   "at": "\\alpha = 0.05$ and"
+  },
+  "drawn_mvt3_subsample_defect": {
+   "value": 0.9094417643004826,
+   "at": "two middle ones by defect ("
+  },
+  "drawn_mvt3_subsample_merge_nats": {
+   "value": 8.061674199916325,
+   "at": "two components merge at"
+  },
+  "fieller_mean_first_coordinate": {
+   "value": 0.5,
+   "at": [
+    "and mean $(",
+    "coverage of the true ratio"
+   ]
+  },
+  "fieller_denominator_means": {
+   "at": "with $\\mu_2$ from",
+   "low": 0.1,
+   "high": 0.5
+  },
+  "fieller_max_split_gap_to_gaussian": {
+   "value": 0.02675900351879279,
+   "at": "the split fraction lies within"
+  },
+  "fieller_coverage_range": {
+   "at": "the true ratio runs from",
+   "low": 0.9766666666666667,
+   "high": 0.9883333333333333
+  },
+  "gaussian_coverage": {
+   "value": 0.9856247375753563,
+   "at": [
+    "against the gaussian value",
+    "for a coverage near"
+   ]
+  },
+  "diabetes_coverage_smallest_three": {
+   "at": "the three smallest $\\mu_2$, at",
+   "low": 0.9766666666666667,
+   "high": 0.9791666666666666
+  },
+  "gaussian_noise_check_tolerance_se": {
+   "value": 2.5,
+   "at": "both closed forms within"
+  },
+  "fieller_max_endpoint_budget_residual": {
+   "value": 4.624123306484762e-11,
+   "at": "endpoints of the set the budget is met to"
+  },
+  "fiber_and_fieller_endpoint_budget_residual_largest": {
+   "value": 4.624123306484762e-11,
+   "at": "traced fiber boundary the budget is met to"
+  },
+  "pullback_denominator_mean": {
+   "value": 0.3,
+   "at": "at $\\mu_2 ="
+  },
+  "pullback_median_defect_range": {
+   "at": "with median convexity defect",
+   "low": 0.6283201396803527,
+   "high": 0.6938203746197773
+  },
+  "mc_se_split_fraction_bound": {
+   "at": "standard error is at most",
+   "value": 0.015,
+   "extremum": 0.014173012789772638
+  },
+  "max_mc_se_coverage": {
+   "at": "for a split fraction and",
+   "value": 0.0035,
+   "extremum": 0.0034361575263252915
+  },
+  "design_point_first_coordinate": {
+   "value": 1.5,
+   "at": "\\mu^\\ast = ("
+  },
+  "wilks_coverage_three_clouds": {
+   "at": "$-\\mu^\\ast$, is",
+   "diabetes_bmi_bp": 0.9591666666666666,
+   "california_medinc_houseage": 0.9525,
+   "california_population_houseage": 0.95
+  },
+  "mahalanobis_coverage_max": {
+   "value": 0.0,
+   "at": "sample mean and covariance covers"
+  },
+  "wald_box_coverage_range": {
+   "at": "box of wald marginals covers",
+   "low": 0.475,
+   "high": 0.47875
+  },
+  "sign_invariant_coverage_range": {
+   "at": "wald ellipse covers",
+   "low": 0.985,
+   "high": 0.99
+  },
+  "area_ratio_median_range": {
+   "at": "at a median",
+   "low": 4.605402167688391,
+   "high": 4.711834778708123
+  },
+  "heavy_cloud_median_area_ratio": {
+   "value": 4.605402167688391,
+   "at": "at the median area ratio,"
+  },
+  "nominal_coverage": {
+   "value": 0.95,
+   "at": "error of a coverage near"
+  },
+  "mc_se_coverage_near_nominal": {
+   "value": 0.006291528696058958,
+   "at": "near $0.95$ is"
+  },
+  "transition_frequency_se_bound": {
+   "at": "scale and tail index. each fraction has standard error at most",
+   "value": 0.079,
+   "extremum": 0.07895805848676878
+  },
+  "fitted_tail_index": {
+   "value": 1.4289857030945856,
+   "at": "tail indices $1$, $"
+  },
+  "transition_budget_grid_nats": {
+   "at": "at some budget from",
+   "low": 0.6931471805599453,
+   "high": 13.815510557964274
+  },
+  "transition_budget_grid_top_nats": {
+   "value": 13.815510557964274,
+   "at": [
+    "the largest budget up to",
+    "statistic stops at",
+    "some budget up to"
+   ]
+  },
+  "tail_index_monotonicity": {
+   "at": "the tail index (spearman correlation",
+   "spearman": -0.9185077184075773,
+   "p": 5.589902997238024e-12
+  },
+  "pooled_separation_test": {
+   "at": "configurations, fails (spearman correlation",
+   "spearman": 0.16950647605449137,
+   "p": 0.38851412225124227
+  },
+  "pooled_separation_test_equal_weights": {
+   "at": "fails it as well (",
+   "spearman": 0.35094639750916773,
+   "p": 0.06708490174329543
+  },
+  "within_block_min_rank_correlation": {
+   "value": 0.9642857142857145,
+   "at": "rank correlation is at least"
+  },
+  "within_block_max_exact_p": {
+   "value": 0.001388888888888889,
+   "at": "one-sided $p$ of at most"
+  },
+  "within_block_equal_weight_min_rank_correlation": {
+   "value": 1.0,
+   "at": "equal-weight mixture it is"
+  },
+  "monotonicity_2d": {
+   "at": "falls with the tail index (spearman correlation",
+   "separation": 0.8084357446627283,
+   "tail_index": -0.9422776349015236
+  },
+  "parent_vs_mixture_at_fit": {
+   "at": "the parent disconnects at a rate of",
+   "parent": 0.595,
+   "mixture": 0.65
+  },
+  "capped_slope_fitted": {
+   "value": 1.247972317905764,
+   "at": "two components remain, the slope is"
+  },
+  "capped_slope_fitted_bootstrap": {
+   "at": "over configurations gives the interval",
+   "low": 0.38224514002032534,
+   "high": 2.2338477122810896
+  },
+  "capped_slope_simulated_grid": {
+   "value": 1.1315058031064469,
+   "at": "the simulated grid gives"
+  },
+  "censored_share_fitted": {
+   "value": 0.18137254901960784,
+   "at": "it censors"
+  },
+  "censored_share_simulated": {
+   "value": 0.03624733475479744,
+   "at": "draws on the fitted mixtures, against"
+  },
+  "two_well_slope_fitted": {
+   "at": "two deepest wells. it is",
+   "slope": 2.4356288931321397,
+   "low": 1.3335570153418368,
+   "high": 3.6611843964807873
+  },
+  "two_well_slope_simulated": {
+   "value": 0.9617913684766939,
+   "at": ") on the fitted mixtures, against"
+  },
+  "two_well_slope_difference": {
+   "at": [
+    "the difference,",
+    "has bootstrap interval"
+   ],
+   "difference": 1.4738375246554458,
+   "low": 0.26479963557380903,
+   "high": 2.8694288879991574
+  },
+  "two_well_slope_equal_weights": {
+   "at": "the same parameters the slope is",
+   "slope": 0.9646675825715528,
+   "low": 0.4211461637654291,
+   "high": 2.0789131983622506
+  },
+  "slopes_2d": {
+   "at": "in two dimensions the slopes,",
+   "capped": 0.8868560329546092,
+   "two_well": 3.7077665832091458
+  },
+  "bootstrap_level": {
+   "value": 0.95,
+   "at": "with a bootstrap"
+  },
+  "barrier_height_fitted": {
+   "at": "against $g$ rises from",
+   "single": 0.5992170558065356,
+   "averaged": 0.7715300960548699
+  },
+  "critical_budget_fitted": {
+   "at": "the critical budget it rises from",
+   "single": 0.4952345031031364,
+   "averaged": 0.743274045222223
+  },
+  "averaged_bootstrap_upper": {
+   "at": "averaged values reach up to",
+   "barrier_height": 0.9262951837272935,
+   "critical_budget": 0.9120374766954393
+  },
+  "barrier_height_equal_weights": {
+   "at": "with probability one half, it rises from",
+   "single": 0.6621105152114172,
+   "averaged": 0.734323848056563
+  },
+  "critical_budget_equal_weights": {
+   "at": "the barrier height and from",
+   "single": 0.4998225936802336,
+   "averaged": 0.641770822404041
+  },
+  "lift_difference_barrier_height": {
+   "value": 0.10009970740318874,
+   "at": "the rise on that mixture by"
+  },
+  "lift_difference_paired_bootstrap": {
+   "at": "paired bootstrap interval",
+   "low": 0.035330699279764545,
+   "high": 0.13283835044813794
+  },
+  "jensen_term_median_abs_nats": {
+   "value": 0.0009729273016299332,
+   "at": "has median size"
+  },
+  "jensen_term_over_residual_sd": {
+   "value": 3.3398499900707615e-05,
+   "at": "that size is"
+  },
+  "jensen_change_r2": {
+   "value": 0.0006171725103172321,
+   "at": "coefficient of determination by"
+  }
+ },
+ "full-geometry-spectrum-fixed-information": {
+  "_in": "full-geometry-spectrum-fixed-information",
+  "levels": {
+   "at": "alpha =",
+   "level_0": 0.2,
+   "level_1": 0.1,
+   "level_2": 0.05,
+   "level_3": 0.01,
+   "level_4": 0.0003
+  },
+  "budget_nats": {
+   "value": 2.995732273553991,
+   "at": "\\approx"
+  },
+  "pullback_denominator_mean": {
+   "value": 0.3,
+   "at": "pullback at $\\mu_2 ="
+  },
+  "nonconvex_median_defect_range": {
+   "at": "over the split samples is",
+   "low": 0.6283201396803527,
+   "high": 0.8613730025485853
+  }
+ }
+}

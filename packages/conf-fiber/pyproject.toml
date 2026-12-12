@@ -1,0 +1,56 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "conf-fiber"
+version = "0.1.0"
+description = "Confidence sets as informational fibers: confidence sets read off unit-mean e-processes over the candidate parameter, with the cost of each set counted in nats."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { file = "LICENSE" }
+authors = [{ name = "Akshay Balsubramani", email = "akshay@vac.bio" }]
+keywords = [
+    "confidence sets",
+    "confidence intervals",
+    "anytime-valid inference",
+    "e-values",
+    "e-processes",
+    "confidence sequences",
+    "sequential testing",
+    "information theory",
+    "over-coverage",
+]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Intended Audience :: Science/Research",
+    "Topic :: Scientific/Engineering :: Mathematics",
+]
+dependencies = ["numpy>=1.24", "scipy>=1.11"]  # >=1.11 for stats.false_discovery_control (BH/BY)
+
+[project.urls]
+Homepage = "https://github.com/VAC-instruments/exact-confidence-sets-with-information"
+Documentation = "https://github.com/VAC-instruments/exact-confidence-sets-with-information/blob/main/packages/conf-fiber/README.md"
+Repository = "https://github.com/VAC-instruments/exact-confidence-sets-with-information"
+Changelog = "https://github.com/VAC-instruments/exact-confidence-sets-with-information/blob/main/packages/conf-fiber/CHANGELOG.md"
+
+[project.optional-dependencies]
+# The published implementations of the benchmark's comparators. A competitor is never
+# reimplemented here for the comparison; see the README, "Benchmarking". confseq's code needs
+# NumPy below 2, and on Python 3.11 or later it builds from source against the Boost headers.
+bench = ["confseq>=0.0.11", "statsmodels>=0.14"]
+plot = ["matplotlib>=3.7"]
+dev = ["pytest>=7", "ruff"]
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/conf_fiber"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "--import-mode=importlib -m 'not slow'"
+markers = ["slow: checks that take more than about half a second; the default run deselects them, and python -m pytest -m slow runs them"]
+
+[tool.ruff]
+line-length = 110
+target-version = "py310"

@@ -1,0 +1,684 @@
+{
+ "seed": 1342,
+ "n": 100,
+ "alpha": 0.05,
+ "sigma": 1.0,
+ "theta_grid": [
+  -3.0,
+  -2.0,
+  -1.0,
+  -0.5,
+  0.0,
+  0.5,
+  1.0,
+  2.0,
+  3.0
+ ],
+ "tau_grid": [
+  0.1,
+  0.3,
+  0.5,
+  1.0,
+  3.0,
+  10.0
+ ],
+ "n_sims": 5000,
+ "cells": [
+  {
+   "theta": -3.0,
+   "tau": 0.1,
+   "conflict_ratio_abs": 30.0,
+   "bayes_coverage": 0.0,
+   "bayes_coverage_wilson95": [
+    0.0,
+    0.0007677019450571244
+   ],
+   "bellman_coverage": 0.9934,
+   "wald_coverage": 0.9494
+  },
+  {
+   "theta": -3.0,
+   "tau": 0.3,
+   "conflict_ratio_abs": 10.0,
+   "bayes_coverage": 0.1092,
+   "bayes_coverage_wilson95": [
+    0.10085314022754299,
+    0.11814689561271369
+   ],
+   "bellman_coverage": 0.9926,
+   "wald_coverage": 0.9466
+  },
+  {
+   "theta": -3.0,
+   "tau": 0.5,
+   "conflict_ratio_abs": 6.0,
+   "bayes_coverage": 0.7812,
+   "bayes_coverage_wilson95": [
+    0.7695269298958711,
+    0.7924413145302287
+   ],
+   "bellman_coverage": 0.9938,
+   "wald_coverage": 0.9516
+  },
+  {
+   "theta": -3.0,
+   "tau": 1.0,
+   "conflict_ratio_abs": 3.0,
+   "bayes_coverage": 0.94,
+   "bayes_coverage_wilson95": [
+    0.9330733955440581,
+    0.9462510267442915
+   ],
+   "bellman_coverage": 0.9922,
+   "wald_coverage": 0.9534
+  },
+  {
+   "theta": -3.0,
+   "tau": 3.0,
+   "conflict_ratio_abs": 1.0,
+   "bayes_coverage": 0.9496,
+   "bayes_coverage_wilson95": [
+    0.9431834964737694,
+    0.9553261859372354
+   ],
+   "bellman_coverage": 0.9944,
+   "wald_coverage": 0.9484
+  },
+  {
+   "theta": -3.0,
+   "tau": 10.0,
+   "conflict_ratio_abs": 0.3,
+   "bayes_coverage": 0.9518,
+   "bayes_coverage_wilson95": [
+    0.9455084082601064,
+    0.95739789626234
+   ],
+   "bellman_coverage": 0.9942,
+   "wald_coverage": 0.9514
+  },
+  {
+   "theta": -2.0,
+   "tau": 0.1,
+   "conflict_ratio_abs": 20.0,
+   "bayes_coverage": 0.0,
+   "bayes_coverage_wilson95": [
+    0.0,
+    0.0007677019450571244
+   ],
+   "bellman_coverage": 0.9954,
+   "wald_coverage": 0.9522
+  },
+  {
+   "theta": -2.0,
+   "tau": 0.3,
+   "conflict_ratio_abs": 6.666666666666667,
+   "bayes_coverage": 0.4372,
+   "bayes_coverage_wilson95": [
+    0.4235041177872585,
+    0.45099230557704073
+   ],
+   "bellman_coverage": 0.9932,
+   "wald_coverage": 0.9482
+  },
+  {
+   "theta": -2.0,
+   "tau": 0.5,
+   "conflict_ratio_abs": 4.0,
+   "bayes_coverage": 0.881,
+   "bayes_coverage_wilson95": [
+    0.8717313896274238,
+    0.8896836214904428
+   ],
+   "bellman_coverage": 0.993,
+   "wald_coverage": 0.9528
+  },
+  {
+   "theta": -2.0,
+   "tau": 1.0,
+   "conflict_ratio_abs": 2.0,
+   "bayes_coverage": 0.9444,
+   "bayes_coverage_wilson95": [
+    0.9377005803660425,
+    0.9504170861451908
+   ],
+   "bellman_coverage": 0.9926,
+   "wald_coverage": 0.9498
+  },
+  {
+   "theta": -2.0,
+   "tau": 3.0,
+   "conflict_ratio_abs": 0.6666666666666666,
+   "bayes_coverage": 0.9466,
+   "bayes_coverage_wilson95": [
+    0.940018259336372,
+    0.9524960292863032
+   ],
+   "bellman_coverage": 0.9938,
+   "wald_coverage": 0.9464
+  },
+  {
+   "theta": -2.0,
+   "tau": 10.0,
+   "conflict_ratio_abs": 0.2,
+   "bayes_coverage": 0.9534,
+   "bayes_coverage_wilson95": [
+    0.9472013721052741,
+    0.9589024757709483
+   ],
+   "bellman_coverage": 0.9942,
+   "wald_coverage": 0.9532
+  },
+  {
+   "theta": -1.0,
+   "tau": 0.1,
+   "conflict_ratio_abs": 10.0,
+   "bayes_coverage": 0.0,
+   "bayes_coverage_wilson95": [
+    0.0,
+    0.0007677019450571244
+   ],
+   "bellman_coverage": 0.992,
+   "wald_coverage": 0.9536
+  },
+  {
+   "theta": -1.0,
+   "tau": 0.3,
+   "conflict_ratio_abs": 3.3333333333333335,
+   "bayes_coverage": 0.8268,
+   "bayes_coverage_wilson95": [
+    0.8160610640429687,
+    0.837037165965742
+   ],
+   "bellman_coverage": 0.993,
+   "wald_coverage": 0.9456
+  },
+  {
+   "theta": -1.0,
+   "tau": 0.5,
+   "conflict_ratio_abs": 2.0,
+   "bayes_coverage": 0.9376,
+   "bayes_coverage_wilson95": [
+    0.9305537470628006,
+    0.9439743601948855
+   ],
+   "bellman_coverage": 0.994,
+   "wald_coverage": 0.9516
+  },
+  {
+   "theta": -1.0,
+   "tau": 1.0,
+   "conflict_ratio_abs": 1.0,
+   "bayes_coverage": 0.9456,
+   "bayes_coverage_wilson95": [
+    0.938964415086006,
+    0.9515514089405591
+   ],
+   "bellman_coverage": 0.9942,
+   "wald_coverage": 0.9468
+  },
+  {
+   "theta": -1.0,
+   "tau": 3.0,
+   "conflict_ratio_abs": 0.3333333333333333,
+   "bayes_coverage": 0.9532,
+   "bayes_coverage_wilson95": [
+    0.9469896505406614,
+    0.958714504416339
+   ],
+   "bellman_coverage": 0.9916,
+   "wald_coverage": 0.9538
+  },
+  {
+   "theta": -1.0,
+   "tau": 10.0,
+   "conflict_ratio_abs": 0.1,
+   "bayes_coverage": 0.9462,
+   "bayes_coverage_wilson95": [
+    0.9395966497681233,
+    0.952118253016108
+   ],
+   "bellman_coverage": 0.993,
+   "wald_coverage": 0.9462
+  },
+  {
+   "theta": -0.5,
+   "tau": 0.1,
+   "conflict_ratio_abs": 5.0,
+   "bayes_coverage": 0.0142,
+   "bayes_coverage_wilson95": [
+    0.011273607305690402,
+    0.017872291904127105
+   ],
+   "bellman_coverage": 0.9934,
+   "wald_coverage": 0.9508
+  },
+  {
+   "theta": -0.5,
+   "tau": 0.3,
+   "conflict_ratio_abs": 1.6666666666666667,
+   "bayes_coverage": 0.9296,
+   "bayes_coverage_wilson95": [
+    0.9221744123815461,
+    0.9363659781072609
+   ],
+   "bellman_coverage": 0.9932,
+   "wald_coverage": 0.9466
+  },
+  {
+   "theta": -0.5,
+   "tau": 0.5,
+   "conflict_ratio_abs": 1.0,
+   "bayes_coverage": 0.947,
+   "bayes_coverage_wilson95": [
+    0.9404399659104586,
+    0.9528737085506603
+   ],
+   "bellman_coverage": 0.9944,
+   "wald_coverage": 0.948
+  },
+  {
+   "theta": -0.5,
+   "tau": 1.0,
+   "conflict_ratio_abs": 0.5,
+   "bayes_coverage": 0.9484,
+   "bayes_coverage_wilson95": [
+    0.9419167179483694,
+    0.9541948069473034
+   ],
+   "bellman_coverage": 0.995,
+   "wald_coverage": 0.9488
+  },
+  {
+   "theta": -0.5,
+   "tau": 3.0,
+   "conflict_ratio_abs": 0.16666666666666666,
+   "bayes_coverage": 0.95,
+   "bayes_coverage_wilson95": [
+    0.9436059649500191,
+    0.9557031032994295
+   ],
+   "bellman_coverage": 0.9924,
+   "wald_coverage": 0.9502
+  },
+  {
+   "theta": -0.5,
+   "tau": 10.0,
+   "conflict_ratio_abs": 0.05,
+   "bayes_coverage": 0.9452,
+   "bayes_coverage_wilson95": [
+    0.9385430436311213,
+    0.951173394557
+   ],
+   "bellman_coverage": 0.9926,
+   "wald_coverage": 0.9452
+  },
+  {
+   "theta": 0.0,
+   "tau": 0.1,
+   "conflict_ratio_abs": 0.0,
+   "bayes_coverage": 0.9942,
+   "bayes_coverage_wilson95": [
+    0.9916826613677592,
+    0.9959585420297463
+   ],
+   "bellman_coverage": 0.9942,
+   "wald_coverage": 0.9526
+  },
+  {
+   "theta": 0.0,
+   "tau": 0.3,
+   "conflict_ratio_abs": 0.0,
+   "bayes_coverage": 0.9602,
+   "bayes_coverage_wilson95": [
+    0.9544186942432927,
+    0.9652747128864768
+   ],
+   "bellman_coverage": 0.994,
+   "wald_coverage": 0.9502
+  },
+  {
+   "theta": 0.0,
+   "tau": 0.5,
+   "conflict_ratio_abs": 0.0,
+   "bayes_coverage": 0.9552,
+   "bayes_coverage_wilson95": [
+    0.9491082115835664,
+    0.9605928725656537
+   ],
+   "bellman_coverage": 0.9942,
+   "wald_coverage": 0.9494
+  },
+  {
+   "theta": 0.0,
+   "tau": 1.0,
+   "conflict_ratio_abs": 0.0,
+   "bayes_coverage": 0.9496,
+   "bayes_coverage_wilson95": [
+    0.9431834964737694,
+    0.9553261859372354
+   ],
+   "bellman_coverage": 0.9928,
+   "wald_coverage": 0.9488
+  },
+  {
+   "theta": 0.0,
+   "tau": 3.0,
+   "conflict_ratio_abs": 0.0,
+   "bayes_coverage": 0.9472,
+   "bayes_coverage_wilson95": [
+    0.9406508558971115,
+    0.9530625114832295
+   ],
+   "bellman_coverage": 0.9932,
+   "wald_coverage": 0.947
+  },
+  {
+   "theta": 0.0,
+   "tau": 10.0,
+   "conflict_ratio_abs": 0.0,
+   "bayes_coverage": 0.9506,
+   "bayes_coverage_wilson95": [
+    0.9442398676450816,
+    0.956268279362033
+   ],
+   "bellman_coverage": 0.995,
+   "wald_coverage": 0.9504
+  },
+  {
+   "theta": 0.5,
+   "tau": 0.1,
+   "conflict_ratio_abs": 5.0,
+   "bayes_coverage": 0.014,
+   "bayes_coverage_wilson95": [
+    0.011096433554600585,
+    0.017649772735994947
+   ],
+   "bellman_coverage": 0.9946,
+   "wald_coverage": 0.949
+  },
+  {
+   "theta": 0.5,
+   "tau": 0.3,
+   "conflict_ratio_abs": 1.6666666666666667,
+   "bayes_coverage": 0.9318,
+   "bayes_coverage_wilson95": [
+    0.9244759105924472,
+    0.9384611020078015
+   ],
+   "bellman_coverage": 0.9944,
+   "wald_coverage": 0.9458
+  },
+  {
+   "theta": 0.5,
+   "tau": 0.5,
+   "conflict_ratio_abs": 1.0,
+   "bayes_coverage": 0.9486,
+   "bayes_coverage_wilson95": [
+    0.9421277832433311,
+    0.9543834345715637
+   ],
+   "bellman_coverage": 0.9942,
+   "wald_coverage": 0.9464
+  },
+  {
+   "theta": 0.5,
+   "tau": 1.0,
+   "conflict_ratio_abs": 0.5,
+   "bayes_coverage": 0.9516,
+   "bayes_coverage_wilson95": [
+    0.9452969156918606,
+    0.957209695911364
+   ],
+   "bellman_coverage": 0.9936,
+   "wald_coverage": 0.952
+  },
+  {
+   "theta": 0.5,
+   "tau": 3.0,
+   "conflict_ratio_abs": 0.16666666666666666,
+   "bayes_coverage": 0.9522,
+   "bayes_coverage_wilson95": [
+    0.945931477658468,
+    0.9577742127024225
+   ],
+   "bellman_coverage": 0.9946,
+   "wald_coverage": 0.9526
+  },
+  {
+   "theta": 0.5,
+   "tau": 10.0,
+   "conflict_ratio_abs": 0.05,
+   "bayes_coverage": 0.9472,
+   "bayes_coverage_wilson95": [
+    0.9406508558971115,
+    0.9530625114832295
+   ],
+   "bellman_coverage": 0.9934,
+   "wald_coverage": 0.9468
+  },
+  {
+   "theta": 1.0,
+   "tau": 0.1,
+   "conflict_ratio_abs": 10.0,
+   "bayes_coverage": 0.0,
+   "bayes_coverage_wilson95": [
+    0.0,
+    0.0007677019450571244
+   ],
+   "bellman_coverage": 0.9942,
+   "wald_coverage": 0.9524
+  },
+  {
+   "theta": 1.0,
+   "tau": 0.3,
+   "conflict_ratio_abs": 3.3333333333333335,
+   "bayes_coverage": 0.825,
+   "bayes_coverage_wilson95": [
+    0.814219627002049,
+    0.8352813667336638
+   ],
+   "bellman_coverage": 0.9942,
+   "wald_coverage": 0.9518
+  },
+  {
+   "theta": 1.0,
+   "tau": 0.5,
+   "conflict_ratio_abs": 2.0,
+   "bayes_coverage": 0.9314,
+   "bayes_coverage_wilson95": [
+    0.92405730403111,
+    0.9380803227306949
+   ],
+   "bellman_coverage": 0.993,
+   "wald_coverage": 0.9414
+  },
+  {
+   "theta": 1.0,
+   "tau": 1.0,
+   "conflict_ratio_abs": 1.0,
+   "bayes_coverage": 0.9504,
+   "bayes_coverage_wilson95": [
+    0.944028539880243,
+    0.9560799142076497
+   ],
+   "bellman_coverage": 0.994,
+   "wald_coverage": 0.9492
+  },
+  {
+   "theta": 1.0,
+   "tau": 3.0,
+   "conflict_ratio_abs": 0.3333333333333333,
+   "bayes_coverage": 0.9492,
+   "bayes_coverage_wilson95": [
+    0.9427611332579215,
+    0.9549491633146394
+   ],
+   "bellman_coverage": 0.9926,
+   "wald_coverage": 0.9494
+  },
+  {
+   "theta": 1.0,
+   "tau": 10.0,
+   "conflict_ratio_abs": 0.1,
+   "bayes_coverage": 0.9548,
+   "bayes_coverage_wilson95": [
+    0.9486842567086267,
+    0.9602174416021494
+   ],
+   "bellman_coverage": 0.9954,
+   "wald_coverage": 0.9548
+  },
+  {
+   "theta": 2.0,
+   "tau": 0.1,
+   "conflict_ratio_abs": 20.0,
+   "bayes_coverage": 0.0,
+   "bayes_coverage_wilson95": [
+    0.0,
+    0.0007677019450571244
+   ],
+   "bellman_coverage": 0.9932,
+   "wald_coverage": 0.9472
+  },
+  {
+   "theta": 2.0,
+   "tau": 0.3,
+   "conflict_ratio_abs": 6.666666666666667,
+   "bayes_coverage": 0.4398,
+   "bayes_coverage_wilson95": [
+    0.4260932000025433,
+    0.45359923131164176
+   ],
+   "bellman_coverage": 0.993,
+   "wald_coverage": 0.9532
+  },
+  {
+   "theta": 2.0,
+   "tau": 0.5,
+   "conflict_ratio_abs": 4.0,
+   "bayes_coverage": 0.8824,
+   "bayes_coverage_wilson95": [
+    0.8731761005484862,
+    0.8910367610039343
+   ],
+   "bellman_coverage": 0.9928,
+   "wald_coverage": 0.9538
+  },
+  {
+   "theta": 2.0,
+   "tau": 1.0,
+   "conflict_ratio_abs": 2.0,
+   "bayes_coverage": 0.9444,
+   "bayes_coverage_wilson95": [
+    0.9377005803660425,
+    0.9504170861451908
+   ],
+   "bellman_coverage": 0.992,
+   "wald_coverage": 0.949
+  },
+  {
+   "theta": 2.0,
+   "tau": 3.0,
+   "conflict_ratio_abs": 0.6666666666666666,
+   "bayes_coverage": 0.9502,
+   "bayes_coverage_wilson95": [
+    0.9438172390328634,
+    0.9558915221358073
+   ],
+   "bellman_coverage": 0.9956,
+   "wald_coverage": 0.9494
+  },
+  {
+   "theta": 2.0,
+   "tau": 10.0,
+   "conflict_ratio_abs": 0.2,
+   "bayes_coverage": 0.9438,
+   "bayes_coverage_wilson95": [
+    0.9370689738970595,
+    0.9498496138565078
+   ],
+   "bellman_coverage": 0.9928,
+   "wald_coverage": 0.9438
+  },
+  {
+   "theta": 3.0,
+   "tau": 0.1,
+   "conflict_ratio_abs": 30.0,
+   "bayes_coverage": 0.0,
+   "bayes_coverage_wilson95": [
+    0.0,
+    0.0007677019450571244
+   ],
+   "bellman_coverage": 0.9952,
+   "wald_coverage": 0.9516
+  },
+  {
+   "theta": 3.0,
+   "tau": 0.3,
+   "conflict_ratio_abs": 10.0,
+   "bayes_coverage": 0.106,
+   "bayes_coverage_wilson95": [
+    0.09776772219825867,
+    0.11483722693444635
+   ],
+   "bellman_coverage": 0.9952,
+   "wald_coverage": 0.9558
+  },
+  {
+   "theta": 3.0,
+   "tau": 0.5,
+   "conflict_ratio_abs": 6.0,
+   "bayes_coverage": 0.7914,
+   "bayes_coverage_wilson95": [
+    0.779916321873757,
+    0.8024362614326637
+   ],
+   "bellman_coverage": 0.9924,
+   "wald_coverage": 0.946
+  },
+  {
+   "theta": 3.0,
+   "tau": 1.0,
+   "conflict_ratio_abs": 3.0,
+   "bayes_coverage": 0.943,
+   "bayes_coverage_wilson95": [
+    0.9362271473719421,
+    0.9490926687047372
+   ],
+   "bellman_coverage": 0.993,
+   "wald_coverage": 0.9556
+  },
+  {
+   "theta": 3.0,
+   "tau": 3.0,
+   "conflict_ratio_abs": 1.0,
+   "bayes_coverage": 0.9494,
+   "bayes_coverage_wilson95": [
+    0.9429723017819809,
+    0.9551376877098019
+   ],
+   "bellman_coverage": 0.9934,
+   "wald_coverage": 0.9506
+  },
+  {
+   "theta": 3.0,
+   "tau": 10.0,
+   "conflict_ratio_abs": 0.3,
+   "bayes_coverage": 0.9474,
+   "bayes_coverage_wilson95": [
+    0.9408617705245412,
+    0.9532512897750218
+   ],
+   "bellman_coverage": 0.9928,
+   "wald_coverage": 0.9474
+  }
+ ],
+ "bellman_uniform_coverage_pass": true,
+ "wald_uniform_coverage_pass": true,
+ "bayes_min_coverage": 0.0,
+ "bayes_drops_below_0_95": true,
+ "bayes_to_wald_consistency_at_tau10": true,
+ "monotone_decline_in_conflict_spearman_rho": -0.889365321763079,
+ "monotone_pass": true,
+ "pass_overall": true
+}

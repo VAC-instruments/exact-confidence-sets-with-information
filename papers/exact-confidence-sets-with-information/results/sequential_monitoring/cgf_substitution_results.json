@@ -1,0 +1,3820 @@
+{
+ "mode": "full",
+ "work_fraction": 1.0,
+ "alphas": [
+  0.05,
+  0.1
+ ],
+ "sample_sizes": [
+  50,
+  200,
+  1000
+ ],
+ "bernoulli_ps": [
+  0.05,
+  0.3,
+  0.5
+ ],
+ "poisson_lambdas": [
+  0.5,
+  2.0,
+  10.0
+ ],
+ "gamma_thetas": [
+  0.5,
+  1.0,
+  5.0
+ ],
+ "gamma_kappa": 2.0,
+ "mixture_multipliers": [
+  0.25,
+  0.3535533905932738,
+  0.5,
+  0.7071067811865476,
+  1.0,
+  1.4142135623730951,
+  2.0,
+  2.8284271247461903,
+  4.0
+ ],
+ "constructions": {
+  "fixed_tilt": "fixed-tilt fiber, exact CGF",
+  "tilt_mixture": "tilt-mixture fiber, exact CGF",
+  "chernoff_sup": "Chernoff set, sup over tilts (valid at $2\\alpha$)",
+  "gauss_stub": "fixed-tilt fiber, Gaussian CGF"
+ },
+ "coverage_method": "no simulation: enumeration of T (Bernoulli, Poisson) or Gamma CDF",
+ "grid": {
+  "fine": 8000,
+  "coarse": 2000,
+  "gauss_legendre_nodes": 64
+ },
+ "cells": [
+  {
+   "family": "bernoulli",
+   "theta": 0.05,
+   "n": 50,
+   "alpha": 0.05,
+   "nominal_coverage": 0.95,
+   "coverage_fixed_tilt": 0.9968116567777027,
+   "support_mass_fixed_tilt": 1.0000000000000002,
+   "coverage_tilt_mixture": 0.9992440153087788,
+   "support_mass_tilt_mixture": 1.0000000000000002,
+   "coverage_chernoff_sup": 0.9968116567777027,
+   "support_mass_chernoff_sup": 1.0000000000000002,
+   "coverage_gauss_stub": 0.9882135522027359,
+   "support_mass_gauss_stub": 1.0000000000000002,
+   "widths": {
+    "grid_points": 10085,
+    "domain": [
+     0.0,
+     1.0
+    ],
+    "outcomes": 22,
+    "outcome_mass": 0.9999999999999997,
+    "fixed_tilt": {
+     "half_width_component": 0.09261358668329797,
+     "half_width_lebesgue": 0.0930159067262394,
+     "half_width_hull": 0.4655721207239014,
+     "p_disconnected": 0.9230550247232864,
+     "p_point_estimate_outside": 0.0,
+     "p_touches_grid_top": 0.9230550247232864
+    },
+    "tilt_mixture": {
+     "half_width_component": 0.09501496102068882,
+     "half_width_lebesgue": 0.09505790496618902,
+     "half_width_hull": 0.4649488419940091,
+     "p_disconnected": 0.9230550247232864,
+     "p_point_estimate_outside": 0.0,
+     "p_touches_grid_top": 0.9230550247232864
+    },
+    "chernoff_sup": {
+     "half_width_component": 0.07405275411195839,
+     "half_width_lebesgue": 0.07405275411195839,
+     "half_width_hull": 0.07405275411195839,
+     "p_disconnected": 0.0,
+     "p_point_estimate_outside": 0.0,
+     "p_touches_grid_top": 0.0
+    },
+    "gauss_stub": {
+     "half_width_component": 0.09599620145113619,
+     "half_width_lebesgue": 0.09599620145113619,
+     "half_width_hull": 0.09599620145113619,
+     "p_disconnected": 0.0,
+     "p_point_estimate_outside": 0.0,
+     "p_touches_grid_top": 0.0
+    }
+   },
+   "predicted_half_width_fixed_tilt": 0.09484111939023426,
+   "half_width_rel_error_fixed_tilt": 0.023486992996896865,
+   "predicted_half_width_tilt_mixture": 0.09862888708087425,
+   "half_width_rel_error_tilt_mixture": 0.03664165912388389,
+   "predicted_half_width_chernoff_sup": 0.07749200300559925,
+   "half_width_rel_error_chernoff_sup": 0.044381984724183164,
+   "predicted_half_width_gauss_stub": 0.09786245680345507,
+   "half_width_rel_error_gauss_stub": 0.0190701870081499
+  },
+  {
+   "family": "bernoulli",
+   "theta": 0.05,
+   "n": 50,
+   "alpha": 0.1,
+   "nominal_coverage": 0.9,
+   "coverage_fixed_tilt": 0.9968116567777027,
+   "support_mass_fixed_tilt": 1.0000000000000002,
+   "coverage_tilt_mixture": 0.9992440153087788,
+   "support_mass_tilt_mixture": 1.0000000000000002,
+   "coverage_chernoff_sup": 0.9112685769260226,
+   "support_mass_chernoff_sup": 1.0000000000000002,
+   "coverage_gauss_stub": 0.9882135522027359,
+   "support_mass_gauss_stub": 1.0000000000000002,
+   "widths": {
+    "grid_points": 10085,
+    "domain": [
+     0.0,
+     1.0
+    ],
+    "outcomes": 22,
+    "outcome_mass": 0.9999999999999997,
+    "fixed_tilt": {
+     "half_width_component": 0.08277720845661445,
+     "half_width_lebesgue": 0.08341683783337747,
+     "half_width_hull": 0.46493668089679163,
+     "p_disconnected": 0.9230550247232864,
+     "p_point_estimate_outside": 0.0,
+     "p_touches_grid_top": 0.9230550247232864
+    },
+    "tilt_mixture": {
+     "half_width_component": 0.08595525725117434,
+     "half_width_lebesgue": 0.08598363056957409,
+     "half_width_hull": 0.46441672549566604,
+     "p_disconnected": 0.9230550247232864,
+     "p_point_estimate_outside": 0.0,
+     "p_touches_grid_top": 0.9230550247232864
+    },
+    "chernoff_sup": {
+     "half_width_component": 0.0642424921328213,
+     "half_width_lebesgue": 0.0642424921328213,
+     "half_width_hull": 0.0642424921328213,
+     "p_disconnected": 0.0,
+     "p_point_estimate_outside": 0.0,
+     "p_touches_grid_top": 0.0
+    },
+    "gauss_stub": {
+     "half_width_component": 0.08497476727194597,
+     "half_width_lebesgue": 0.08497476727194597,
+     "half_width_hull": 0.08497476727194597,
+     "p_disconnected": 0.0,
+     "p_point_estimate_outside": 0.0,
+     "p_touches_grid_top": 0.0
+    }
+   },
+   "predicted_half_width_fixed_tilt": 0.08623903810258411,
+   "half_width_rel_error_fixed_tilt": 0.04014225717420118,
+   "predicted_half_width_tilt_mixture": 0.08954742715608696,
+   "half_width_rel_error_tilt_mixture": 0.04011471930568411,
+   "predicted_half_width_chernoff_sup": 0.06752204629770764,
+   "half_width_rel_error_chernoff_sup": 0.04857012405143422,
+   "predicted_half_width_gauss_stub": 0.08690728225802781,
+   "half_width_rel_error_gauss_stub": 0.022236513855584606
+  },
+  {
+   "family": "bernoulli",
+   "theta": 0.05,
+   "n": 200,
+   "alpha": 0.05,
+   "nominal_coverage": 0.95,
+   "coverage_fixed_tilt": 0.994999126260106,
+   "support_mass_fixed_tilt": 0.9999999999999996,
+   "coverage_tilt_mixture": 0.9971825966414799,
+   "support_mass_tilt_mixture": 0.9999999999999996,
+   "coverage_chernoff_sup": 0.9851280656361074,
+   "support_mass_chernoff_sup": 0.9999999999999996,
+   "coverage_gauss_stub": 0.9937724139317617,
+   "support_mass_gauss_stub": 0.9999999999999996,
+   "widths": {
+    "grid_points": 10085,
+    "domain": [
+     0.0,
+     1.0
+    ],
+    "outcomes": 43,
+    "outcome_mass": 0.999999999999999,
+    "fixed_tilt": {
+     "half_width_component": 0.04361728116037959,
+     "half_width_lebesgue": 0.04404600760349753,
+     "half_width_hull": 0.4999829674525399,
+     "p_disconnected": 0.9999649473337502,
+     "p_point_estimate_outside": 0.0,
+     "p_touches_grid_top": 0.9999649473337502
+    },
+    "tilt_mixture": {
+     "half_width_component": 0.047950607045146025,
+     "half_width_lebesgue": 0.047959966691412954,
+     "half_width_hull": 0.4999828802441507,
+     "p_disconnected": 0.9999649473337502,
+     "p_point_estimate_outside": 0.0,
+     "p_touches_grid_top": 0.9999649473337502
+    },
+    "chernoff_sup": {
+     "half_width_component": 0.037489234342500996,
+     "half_width_lebesgue": 0.037489234342500996,
+     "half_width_hull": 0.037489234342500996,
+     "p_disconnected": 0.0,
+     "p_point_estimate_outside": 0.0,
+     "p_touches_grid_top": 0.0
+    },
+    "gauss_stub": {
+     "half_width_component": 0.043942832855295155,
+     "half_width_lebesgue": 0.043942832855295155,
+     "half_width_hull": 0.043942832855295155,
+     "p_disconnected": 0.0,
+     "p_point_estimate_outside": 0.0,
+     "p_touches_grid_top": 0.0
+    }
+   },
+   "predicted_half_width_fixed_tilt": 0.043972109852697325,
+   "half_width_rel_error_fixed_tilt": 0.008069403390157468,
+   "predicted_half_width_tilt_mixture": 0.048561680065060855,
+   "half_width_rel_error_tilt_mixture": 0.012583440669600824,
+   "predicted_half_width_chernoff_sup": 0.037976510782037745,
+   "half_width_rel_error_chernoff_sup": 0.012830995515449584,
+   "predicted_half_width_gauss_stub": 0.044376640402760216,
+   "half_width_rel_error_gauss_stub": 0.009775583359349528
+  },
+  {
+   "family": "bernoulli",
+   "theta": 0.05,
+   "n": 200,
+   "alpha": 0.1,
+   "nominal_coverage": 0.9,
+   "coverage_fixed_tilt": 0.9918401478421448,
+   "support_mass_fixed_tilt": 0.9999999999999996,
+   "coverage_tilt_mixture": 0.9965037975591875,
+   "support_mass_tilt_mixture": 0.9999999999999996,
+   "coverage_chernoff_sup": 0.9614637562599899,
+   "support_mass_chernoff_sup": 0.9999999999999996,
+   "coverage_gauss_stub": 0.9855742620790461,
+   "support_mass_gauss_stub": 0.9999999999999996,
+   "widths": {
+    "grid_points": 10085,
+    "domain": [
+     0.0,
+     1.0
+    ],
+    "outcomes": 43,
+    "outcome_mass": 0.999999999999999,
+    "fixed_tilt": {
+     "half_width_component": 0.03905010293728884,
+     "half_width_lebesgue": 0.039335622907120456,
+     "half_width_hull": 0.4999828854364072,
+     "p_disconnected": 0.9999649473337502,
+     "p_point_estimate_outside": 0.0,
+     "p_touches_grid_top": 0.9999649473337502
+    },
+    "tilt_mixture": {
+     "half_width_component": 0.04378233769834492,
+     "half_width_lebesgue": 0.04378949833658805,
+     "half_width_hull": 0.49998281495520724,
+     "p_disconnected": 0.9999649473337502,
+     "p_point_estimate_outside": 0.0,
+     "p_touches_grid_top": 0.9999649473337502
+    },
+    "chernoff_sup": {
+     "half_width_component": 0.03280870400892862,
+     "half_width_lebesgue": 0.03280870400892862,
+     "half_width_hull": 0.03280870400892862,
+     "p_disconnected": 0.0,
+     "p_point_estimate_outside": 0.0,
+     "p_touches_grid_top": 0.0
+    },
+    "gauss_stub": {
+     "half_width_component": 0.03936348040213755,
+     "half_width_lebesgue": 0.03936348040213755,
+     "half_width_hull": 0.03936348040213755,
+     "p_disconnected": 0.0,
+     "p_point_estimate_outside": 0.0,
+     "p_touches_grid_top": 0.0
+    }
+   },
+   "predicted_half_width_fixed_tilt": 0.03944001439959628,
+   "half_width_rel_error_fixed_tilt": 0.009886189653912329,
+   "predicted_half_width_tilt_mixture": 0.044360558432708405,
+   "half_width_rel_error_tilt_mixture": 0.013034568427279854,
+   "predicted_half_width_chernoff_sup": 0.03324265558021177,
+   "half_width_rel_error_chernoff_sup": 0.01305405851936403,
+   "predicted_half_width_gauss_stub": 0.03977520009724349,
+   "half_width_rel_error_gauss_stub": 0.010351165904869177
+  },
+  {
+   "family": "bernoulli",
+   "theta": 0.05,
+   "n": 1000,
+   "alpha": 0.05,
+   "nominal_coverage": 0.95,
+   "coverage_fixed_tilt": 0.9928656062250277,
+   "support_mass_fixed_tilt": 1.0000000000000004,
+   "coverage_tilt_mixture": 0.9980753153425247,
+   "support_mass_tilt_mixture": 1.0000000000000004,
+   "coverage_chernoff_sup": 0.9832878224261311,
+   "support_mass_chernoff_sup": 1.0000000000000004,
+   "coverage_gauss_stub": 0.9926954702699671,
+   "support_mass_gauss_stub": 1.0000000000000004,
+   "widths": {
+    "grid_points": 10085,
+    "domain": [
+     0.0,
+     1.0
+    ],
+    "outcomes": 108,
+    "outcome_mass": 0.9999999999999994,
+    "fixed_tilt": {
+     "half_width_component": 0.01894263690389332,
+     "half_width_lebesgue": 0.018981632834660603,
+     "half_width_hull": 0.4999999999999998,
+     "p_disconnected": 0.9999999999999996,
+     "p_point_estimate_outside": 0.0,
+     "p_touches_grid_top": 0.9999999999999996
+    },
+    "tilt_mixture": {
+     "half_width_component": 0.021597167958442912,
+     "half_width_lebesgue": 0.02159850309099197,
+     "half_width_hull": 0.4999999999999998,
+     "p_disconnected": 0.9999999999999996,
+     "p_point_estimate_outside": 0.0,
+     "p_touches_grid_top": 0.9999999999999996
+    },
+    "chernoff_sup": {
+     "half_width_component": 0.016848314306397588,
+     "half_width_lebesgue": 0.016848314306397588,
+     "half_width_hull": 0.016848314306397588,
+     "p_disconnected": 0.0,
+     "p_point_estimate_outside": 0.0,
+     "p_touches_grid_top": 0.0
+    },
+    "gauss_stub": {
+     "half_width_component": 0.018998292832581455,
+     "half_width_lebesgue": 0.018998292832581455,
+     "half_width_hull": 0.018998292832581455,
+     "p_disconnected": 0.0,
+     "p_point_estimate_outside": 0.0,
+     "p_touches_grid_top": 0.0
+    }
+   },
+   "predicted_half_width_fixed_tilt": 0.018990500693190263,
+   "half_width_rel_error_fixed_tilt": 0.0025204069166067733,
+   "predicted_half_width_tilt_mixture": 0.021653748035412153,
+   "half_width_rel_error_tilt_mixture": 0.002612946122616301,
+   "predicted_half_width_chernoff_sup": 0.016892568347636944,
+   "half_width_rel_error_chernoff_sup": 0.0026197343310170344,
+   "predicted_half_width_gauss_stub": 0.01904539449245895,
+   "half_width_rel_error_gauss_stub": 0.0024731259778390875
+  },
+  {
+   "family": "bernoulli",
+   "theta": 0.05,
+   "n": 1000,
+   "alpha": 0.1,
+   "nominal_coverage": 0.9,
+   "coverage_fixed_tilt": 0.9866716787377855,
+   "support_mass_fixed_tilt": 1.0000000000000004,
+   "coverage_tilt_mixture": 0.9962626103893026,
+   "support_mass_tilt_mixture": 1.0000000000000004,
+   "coverage_chernoff_sup": 0.970849635882106,
+   "support_mass_chernoff_sup": 1.0000000000000004,
+   "coverage_gauss_stub": 0.9889322487246818,
+   "support_mass_gauss_stub": 1.0000000000000004,
+   "widths": {
+    "grid_points": 10085,
+    "domain": [
+     0.0,
+     1.0
+    ],
+    "outcomes": 108,
+    "outcome_mass": 0.9999999999999994,
+    "fixed_tilt": {
+     "half_width_component": 0.017098509744728783,
+     "half_width_lebesgue": 0.017125916045330175,
+     "half_width_hull": 0.4999999999999998,
+     "p_disconnected": 0.9999999999999996,
+     "p_point_estimate_outside": 0.0,
+     "p_touches_grid_top": 0.9999999999999996
+    },
+    "tilt_mixture": {
+     "half_width_component": 0.0197572746670506,
+     "half_width_lebesgue": 0.01975810802724888,
+     "half_width_hull": 0.4999999999999998,
+     "p_disconnected": 0.9999999999999996,
+     "p_point_estimate_outside": 0.0,
+     "p_touches_grid_top": 0.9999999999999996
+    },
+    "chernoff_sup": {
+     "half_width_component": 0.01476639673820655,
+     "half_width_lebesgue": 0.01476639673820655,
+     "half_width_hull": 0.01476639673820655,
+     "p_disconnected": 0.0,
+     "p_point_estimate_outside": 0.0,
+     "p_touches_grid_top": 0.0
+    },
+    "gauss_stub": {
+     "half_width_component": 0.01713912871758489,
+     "half_width_lebesgue": 0.01713912871758489,
+     "half_width_hull": 0.01713912871758489,
+     "p_disconnected": 0.0,
+     "p_point_estimate_outside": 0.0,
+     "p_touches_grid_top": 0.0
+    }
+   },
+   "predicted_half_width_fixed_tilt": 0.017142109381140504,
+   "half_width_rel_error_fixed_tilt": 0.0025434230666902605,
+   "predicted_half_width_tilt_mixture": 0.019809345822965906,
+   "half_width_rel_error_tilt_mixture": 0.002628615623184143,
+   "predicted_half_width_chernoff_sup": 0.014805300309547038,
+   "half_width_rel_error_chernoff_sup": 0.0026276786371837646,
+   "predicted_half_width_gauss_stub": 0.01718216354276551,
+   "half_width_rel_error_gauss_stub": 0.00250462202117374
+  },
+  {
+   "family": "bernoulli",
+   "theta": 0.3,
+   "n": 50,
+   "alpha": 0.05,
+   "nominal_coverage": 0.95,
+   "coverage_fixed_tilt": 0.9951367300653481,
+   "support_mass_fixed_tilt": 0.9999999999999989,
+   "coverage_tilt_mixture": 0.9983439589655806,
+   "support_mass_tilt_mixture": 0.9999999999999989,
+   "coverage_chernoff_sup": 0.9871436273686423,
+   "support_mass_chernoff_sup": 0.9999999999999989,
+   "coverage_gauss_stub": 0.9919141083505776,
+   "support_mass_gauss_stub": 0.9999999999999989,
+   "widths": {
+    "grid_points": 10085,
+    "domain": [
+     0.0,
+     1.0
+    ],
+    "outcomes": 43,
+    "outcome_mass": 0.9999999999999988,
+    "fixed_tilt": {
+     "half_width_component": 0.1697132425492545,
+     "half_width_lebesgue": 0.17055814602021743,
+     "half_width_hull": 0.4999999919530364,
+     "p_disconnected": 0.9999999820153486,
+     "p_point_estimate_outside": 0.0,
+     "p_touches_grid_top": 0.9999999820153486
+    },
+    "tilt_mixture": {
+     "half_width_component": 0.19249115060644773,
+     "half_width_lebesgue": 0.19251316751309433,
+     "half_width_hull": 0.499999991807355,
+     "p_disconnected": 0.9999999820153486,
+     "p_point_estimate_outside": 0.0,
+     "p_touches_grid_top": 0.9999999820153486
+    },
+    "chernoff_sup": {
+     "half_width_component": 0.15258356900710265,
+     "half_width_lebesgue": 0.15258356900710265,
+     "half_width_hull": 0.15258356900710265,
+     "p_disconnected": 0.0,
+     "p_point_estimate_outside": 0.0,
+     "p_touches_grid_top": 0.0
+    },
+    "gauss_stub": {
+     "half_width_component": 0.16544987736938707,
+     "half_width_lebesgue": 0.16544987736938707,
+     "half_width_hull": 0.16544987736938707,
+     "p_disconnected": 0.0,
+     "p_point_estimate_outside": 0.0,
+     "p_touches_grid_top": 0.0
+    }
+   },
+   "predicted_half_width_fixed_tilt": 0.17149368168405266,
+   "half_width_rel_error_fixed_tilt": 0.010381951785712534,
+   "predicted_half_width_tilt_mixture": 0.19475983202961283,
+   "half_width_rel_error_tilt_mixture": 0.011648610493873092,
+   "predicted_half_width_chernoff_sup": 0.15439179162971162,
+   "half_width_rel_error_chernoff_sup": 0.011711909056316585,
+   "predicted_half_width_gauss_stub": 0.1671273537856302,
+   "half_width_rel_error_gauss_stub": 0.01003711468078881
+  },
+  {
+   "family": "bernoulli",
+   "theta": 0.3,
+   "n": 50,
+   "alpha": 0.1,
+   "nominal_coverage": 0.9,
+   "coverage_fixed_tilt": 0.9871436273686423,
+   "support_mass_fixed_tilt": 0.9999999999999989,
+   "coverage_tilt_mixture": 0.9951367300653481,
+   "support_mass_tilt_mixture": 0.9999999999999989,
+   "coverage_chernoff_sup": 0.9694705275289586,
+   "support_mass_chernoff_sup": 0.9999999999999989,
+   "coverage_gauss_stub": 0.9919141083505776,
+   "support_mass_gauss_stub": 0.9999999999999989,
+   "widths": {
+    "grid_points": 10085,
+    "domain": [
+     0.0,
+     1.0
+    ],
+    "outcomes": 43,
+    "outcome_mass": 0.9999999999999988,
+    "fixed_tilt": {
+     "half_width_component": 0.1540349710982487,
+     "half_width_lebesgue": 0.15460420635389496,
+     "half_width_hull": 0.4999999918045126,
+     "p_disconnected": 0.9999999820153486,
+     "p_point_estimate_outside": 0.0,
+     "p_touches_grid_top": 0.9999999820153486
+    },
+    "tilt_mixture": {
+     "half_width_component": 0.17738046604916288,
+     "half_width_lebesgue": 0.1773962458465971,
+     "half_width_hull": 0.4999999916829813,
+     "p_disconnected": 0.9999999820153486,
+     "p_point_estimate_outside": 0.0,
+     "p_touches_grid_top": 0.9999999820153486
+    },
+    "chernoff_sup": {
+     "half_width_component": 0.13459014193028168,
+     "half_width_lebesgue": 0.13459014193028168,
+     "half_width_hull": 0.13459014193028168,
+     "p_disconnected": 0.0,
+     "p_point_estimate_outside": 0.0,
+     "p_touches_grid_top": 0.0
+    },
+    "gauss_stub": {
+     "half_width_component": 0.1510354615138149,
+     "half_width_lebesgue": 0.1510354615138149,
+     "half_width_hull": 0.1510354615138149,
+     "p_disconnected": 0.0,
+     "p_point_estimate_outside": 0.0,
+     "p_touches_grid_top": 0.0
+    }
+   },
+   "predicted_half_width_fixed_tilt": 0.15570484300741538,
+   "half_width_rel_error_fixed_tilt": 0.010724598393430504,
+   "predicted_half_width_tilt_mixture": 0.17949119025500834,
+   "half_width_rel_error_tilt_mixture": 0.011759486372822493,
+   "predicted_half_width_chernoff_sup": 0.136200280296439,
+   "half_width_rel_error_chernoff_sup": 0.011821843263852721,
+   "predicted_half_width_gauss_stub": 0.15261826722334249,
+   "half_width_rel_error_gauss_stub": 0.010371010877821779
+  },
+  {
+   "family": "bernoulli",
+   "theta": 0.3,
+   "n": 200,
+   "alpha": 0.05,
+   "nominal_coverage": 0.95,
+   "coverage_fixed_tilt": 0.9946691090556627,
+   "support_mass_fixed_tilt": 1.0000000000000002,
+   "coverage_tilt_mixture": 0.9980632744361821,
+   "support_mass_tilt_mixture": 1.0000000000000002,
+   "coverage_chernoff_sup": 0.9866106311337599,
+   "support_mass_chernoff_sup": 1.0000000000000002,
+   "coverage_gauss_stub": 0.9932043786482686,
+   "support_mass_gauss_stub": 1.0000000000000002,
+   "widths": {
+    "grid_points": 10085,
+    "domain": [
+     0.0,
+     1.0
+    ],
+    "outcomes": 101,
+    "outcome_mass": 0.9999999999999993,
+    "fixed_tilt": {
+     "half_width_component": 0.08751022980289605,
+     "half_width_lebesgue": 0.08762883894116492,
+     "half_width_hull": 0.49999999999999967,
+     "p_disconnected": 0.9999999999999993,
+     "p_point_estimate_outside": 0.0,
+     "p_touches_grid_top": 0.9999999999999993
+    },
+    "tilt_mixture": {
+     "half_width_component": 0.10032785417037572,
+     "half_width_lebesgue": 0.10033174337982287,
+     "half_width_hull": 0.49999999999999967,
+     "p_disconnected": 0.9999999999999993,
+     "p_point_estimate_outside": 0.0,
+     "p_touches_grid_top": 0.9999999999999993
+    },
+    "chernoff_sup": {
+     "half_width_component": 0.07854223666669485,
+     "half_width_lebesgue": 0.07854223666669485,
+     "half_width_hull": 0.07854223666669485,
+     "p_disconnected": 0.0,
+     "p_point_estimate_outside": 0.0,
+     "p_touches_grid_top": 0.0
+    },
+    "gauss_stub": {
+     "half_width_component": 0.08693582828917351,
+     "half_width_lebesgue": 0.08693582828917351,
+     "half_width_hull": 0.08693582828917351,
+     "p_disconnected": 0.0,
+     "p_point_estimate_outside": 0.0,
+     "p_touches_grid_top": 0.0
+    }
+   },
+   "predicted_half_width_fixed_tilt": 0.0877634273334524,
+   "half_width_rel_error_fixed_tilt": 0.002885000486527665,
+   "predicted_half_width_tilt_mixture": 0.10062607087282859,
+   "half_width_rel_error_tilt_mixture": 0.0029636127085767914,
+   "predicted_half_width_chernoff_sup": 0.07877580005193849,
+   "half_width_rel_error_chernoff_sup": 0.0029649128931682274,
+   "predicted_half_width_gauss_stub": 0.0871838493429651,
+   "half_width_rel_error_gauss_stub": 0.002844805037409102
+  },
+  {
+   "family": "bernoulli",
+   "theta": 0.3,
+   "n": 200,
+   "alpha": 0.1,
+   "nominal_coverage": 0.9,
+   "coverage_fixed_tilt": 0.9866106311337599,
+   "support_mass_fixed_tilt": 1.0000000000000002,
+   "coverage_tilt_mixture": 0.9956385327972653,
+   "support_mass_tilt_mixture": 1.0000000000000002,
+   "coverage_chernoff_sup": 0.9692970110062246,
+   "support_mass_chernoff_sup": 1.0000000000000002,
+   "coverage_gauss_stub": 0.9892869407111354,
+   "support_mass_gauss_stub": 1.0000000000000002,
+   "widths": {
+    "grid_points": 10085,
+    "domain": [
+     0.0,
+     1.0
+    ],
+    "outcomes": 101,
+    "outcome_mass": 0.9999999999999993,
+    "fixed_tilt": {
+     "half_width_component": 0.07920895614183515,
+     "half_width_lebesgue": 0.0792951316303683,
+     "half_width_hull": 0.49999999999999967,
+     "p_disconnected": 0.9999999999999993,
+     "p_point_estimate_outside": 0.0,
+     "p_touches_grid_top": 0.9999999999999993
+    },
+    "tilt_mixture": {
+     "half_width_component": 0.0919785761315199,
+     "half_width_lebesgue": 0.09198139193552675,
+     "half_width_hull": 0.49999999999999967,
+     "p_disconnected": 0.9999999999999993,
+     "p_point_estimate_outside": 0.0,
+     "p_touches_grid_top": 0.9999999999999993
+    },
+    "chernoff_sup": {
+     "half_width_component": 0.0689671078187131,
+     "half_width_lebesgue": 0.0689671078187131,
+     "half_width_hull": 0.0689671078187131,
+     "p_disconnected": 0.0,
+     "p_point_estimate_outside": 0.0,
+     "p_touches_grid_top": 0.0
+    },
+    "gauss_stub": {
+     "half_width_component": 0.07880605933394895,
+     "half_width_lebesgue": 0.07880605933394895,
+     "half_width_hull": 0.07880605933394895,
+     "p_disconnected": 0.0,
+     "p_point_estimate_outside": 0.0,
+     "p_touches_grid_top": 0.0
+    }
+   },
+   "predicted_half_width_fixed_tilt": 0.07943959124947783,
+   "half_width_rel_error_fixed_tilt": 0.0029032766157919446,
+   "predicted_half_width_tilt_mixture": 0.09225272725918636,
+   "half_width_rel_error_tilt_mixture": 0.002971740086298224,
+   "predicted_half_width_chernoff_sup": 0.06917264646703716,
+   "half_width_rel_error_chernoff_sup": 0.0029713862172674214,
+   "predicted_half_width_gauss_stub": 0.07903294078870393,
+   "half_width_rel_error_gauss_stub": 0.002870720138853921
+  },
+  {
+   "family": "bernoulli",
+   "theta": 0.3,
+   "n": 1000,
+   "alpha": 0.05,
+   "nominal_coverage": 0.95,
+   "coverage_fixed_tilt": 0.9936095171845826,
+   "support_mass_fixed_tilt": 1.0000000000000004,
+   "coverage_tilt_mixture": 0.9983131438365028,
+   "support_mass_tilt_mixture": 1.0000000000000004,
+   "coverage_chernoff_sup": 0.9857474116402068,
+   "support_mass_chernoff_sup": 1.0000000000000004,
+   "coverage_gauss_stub": 0.9936095171845826,
+   "support_mass_gauss_stub": 1.0000000000000004,
+   "widths": {
+    "grid_points": 10085,
+    "domain": [
+     0.0,
+     1.0
+    ],
+    "outcomes": 231,
+    "outcome_mass": 0.9999999999999993,
+    "fixed_tilt": {
+     "half_width_component": 0.03948528444830878,
+     "half_width_lebesgue": 0.039501026645221135,
+     "half_width_hull": 0.4999999999999996,
+     "p_disconnected": 0.9999999999999992,
+     "p_point_estimate_outside": 0.0,
+     "p_touches_grid_top": 0.9999999999999992
+    },
+    "tilt_mixture": {
+     "half_width_component": 0.04537980642279709,
+     "half_width_lebesgue": 0.04538036538873099,
+     "half_width_hull": 0.4999999999999996,
+     "p_disconnected": 0.9999999999999992,
+     "p_point_estimate_outside": 0.0,
+     "p_touches_grid_top": 0.9999999999999992
+    },
+    "chernoff_sup": {
+     "half_width_component": 0.03540157420506184,
+     "half_width_lebesgue": 0.03540157420506184,
+     "half_width_hull": 0.03540157420506184,
+     "p_disconnected": 0.0,
+     "p_point_estimate_outside": 0.0,
+     "p_touches_grid_top": 0.0
+    },
+    "gauss_stub": {
+     "half_width_component": 0.039432609632987205,
+     "half_width_lebesgue": 0.039432609632987205,
+     "half_width_hull": 0.039432609632987205,
+     "p_disconnected": 0.0,
+     "p_point_estimate_outside": 0.0,
+     "p_touches_grid_top": 0.0
+    }
+   },
+   "predicted_half_width_fixed_tilt": 0.03950865683952118,
+   "half_width_rel_error_fixed_tilt": 0.0005915764564543911,
+   "predicted_half_width_tilt_mixture": 0.04540682389737047,
+   "half_width_rel_error_tilt_mixture": 0.0005950091253782325,
+   "predicted_half_width_chernoff_sup": 0.03542265062290584,
+   "half_width_rel_error_chernoff_sup": 0.0005949983265896086,
+   "predicted_half_width_gauss_stub": 0.03945588091250443,
+   "half_width_rel_error_gauss_stub": 0.0005898050931579113
+  },
+  {
+   "family": "bernoulli",
+   "theta": 0.3,
+   "n": 1000,
+   "alpha": 0.1,
+   "nominal_coverage": 0.9,
+   "coverage_fixed_tilt": 0.9870498842941821,
+   "support_mass_fixed_tilt": 1.0000000000000004,
+   "coverage_tilt_mixture": 0.9958037335495513,
+   "support_mass_tilt_mixture": 1.0000000000000004,
+   "coverage_chernoff_sup": 0.9675875363432092,
+   "support_mass_chernoff_sup": 1.0000000000000004,
+   "coverage_gauss_stub": 0.9857474116402068,
+   "support_mass_gauss_stub": 1.0000000000000004,
+   "widths": {
+    "grid_points": 10085,
+    "domain": [
+     0.0,
+     1.0
+    ],
+    "outcomes": 231,
+    "outcome_mass": 0.9999999999999993,
+    "fixed_tilt": {
+     "half_width_component": 0.035706340895472956,
+     "half_width_lebesgue": 0.035717663503736015,
+     "half_width_hull": 0.4999999999999996,
+     "p_disconnected": 0.9999999999999992,
+     "p_point_estimate_outside": 0.0,
+     "p_touches_grid_top": 0.9999999999999992
+    },
+    "tilt_mixture": {
+     "half_width_component": 0.04153853286582889,
+     "half_width_lebesgue": 0.041538960134471954,
+     "half_width_hull": 0.4999999999999996,
+     "p_disconnected": 0.9999999999999992,
+     "p_point_estimate_outside": 0.0,
+     "p_touches_grid_top": 0.9999999999999992
+    },
+    "chernoff_sup": {
+     "half_width_component": 0.031046768629970356,
+     "half_width_lebesgue": 0.031046768629970356,
+     "half_width_hull": 0.031046768629970356,
+     "p_disconnected": 0.0,
+     "p_point_estimate_outside": 0.0,
+     "p_touches_grid_top": 0.0
+    },
+    "gauss_stub": {
+     "half_width_component": 0.03566948365344659,
+     "half_width_lebesgue": 0.03566948365344659,
+     "half_width_hull": 0.03566948365344659,
+     "p_disconnected": 0.0,
+     "p_point_estimate_outside": 0.0,
+     "p_touches_grid_top": 0.0
+    }
+   },
+   "predicted_half_width_fixed_tilt": 0.03572750263615035,
+   "half_width_rel_error_fixed_tilt": 0.0005923095407172661,
+   "predicted_half_width_tilt_mixture": 0.0415632701645037,
+   "half_width_rel_error_tilt_mixture": 0.0005951720973085836,
+   "predicted_half_width_chernoff_sup": 0.031065262526899035,
+   "half_width_rel_error_chernoff_sup": 0.0005953240186740702,
+   "predicted_half_width_gauss_stub": 0.035690573488814686,
+   "half_width_rel_error_gauss_stub": 0.0005909077189444866
+  },
+  {
+   "family": "bernoulli",
+   "theta": 0.5,
+   "n": 50,
+   "alpha": 0.05,
+   "nominal_coverage": 0.95,
+   "coverage_fixed_tilt": 0.9933995520331886,
+   "support_mass_fixed_tilt": 0.9999999999999996,
+   "coverage_tilt_mixture": 0.9973978285432774,
+   "support_mass_tilt_mixture": 0.9999999999999996,
+   "coverage_chernoff_sup": 0.9846533221673694,
+   "support_mass_chernoff_sup": 0.9999999999999996,
+   "coverage_gauss_stub": 0.9933995520331886,
+   "support_mass_gauss_stub": 0.9999999999999996,
+   "widths": {
+    "grid_points": 10085,
+    "domain": [
+     0.0,
+     1.0
+    ],
+    "outcomes": 49,
+    "outcome_mass": 0.9999999999999979,
+    "fixed_tilt": {
+     "half_width_component": 0.18365954594871267,
+     "half_width_lebesgue": 0.18423231547570024,
+     "half_width_hull": 0.4999999999999989,
+     "p_disconnected": 0.9999999999999978,
+     "p_point_estimate_outside": 0.0,
+     "p_touches_grid_top": 0.9999999999999978
+    },
+    "tilt_mixture": {
+     "half_width_component": 0.2098055958738975,
+     "half_width_lebesgue": 0.20982253227752173,
+     "half_width_hull": 0.4999999999999989,
+     "p_disconnected": 0.9999999999999978,
+     "p_point_estimate_outside": 0.0,
+     "p_touches_grid_top": 0.9999999999999978
+    },
+    "chernoff_sup": {
+     "half_width_component": 0.1663641985343037,
+     "half_width_lebesgue": 0.1663641985343037,
+     "half_width_hull": 0.1663641985343037,
+     "p_disconnected": 0.0,
+     "p_point_estimate_outside": 0.0,
+     "p_touches_grid_top": 0.0
+    },
+    "gauss_stub": {
+     "half_width_component": 0.1785489955413358,
+     "half_width_lebesgue": 0.1785489955413358,
+     "half_width_hull": 0.1785489955413358,
+     "p_disconnected": 0.0,
+     "p_point_estimate_outside": 0.0,
+     "p_touches_grid_top": 0.0
+    }
+   },
+   "predicted_half_width_fixed_tilt": 0.18535134811410064,
+   "half_width_rel_error_fixed_tilt": 0.009127541734126018,
+   "predicted_half_width_tilt_mixture": 0.2118948062537304,
+   "half_width_rel_error_tilt_mixture": 0.009859658274640297,
+   "predicted_half_width_chernoff_sup": 0.16802391571353964,
+   "half_width_rel_error_chernoff_sup": 0.009877862756546828,
+   "predicted_half_width_gauss_stub": 0.18013767281330506,
+   "half_width_rel_error_gauss_stub": 0.008819239458121403
+  },
+  {
+   "family": "bernoulli",
+   "theta": 0.5,
+   "n": 50,
+   "alpha": 0.1,
+   "nominal_coverage": 0.9,
+   "coverage_fixed_tilt": 0.9846533221673694,
+   "support_mass_fixed_tilt": 0.9999999999999996,
+   "coverage_tilt_mixture": 0.9933995520331886,
+   "support_mass_tilt_mixture": 0.9999999999999996,
+   "coverage_chernoff_sup": 0.9671608624357312,
+   "support_mass_chernoff_sup": 0.9999999999999996,
+   "coverage_gauss_stub": 0.9846533221673694,
+   "support_mass_gauss_stub": 0.9999999999999996,
+   "widths": {
+    "grid_points": 10085,
+    "domain": [
+     0.0,
+     1.0
+    ],
+    "outcomes": 49,
+    "outcome_mass": 0.9999999999999979,
+    "fixed_tilt": {
+     "half_width_component": 0.16698950355687386,
+     "half_width_lebesgue": 0.16738792827378352,
+     "half_width_hull": 0.4999999999999989,
+     "p_disconnected": 0.9999999999999978,
+     "p_point_estimate_outside": 0.0,
+     "p_touches_grid_top": 0.9999999999999978
+    },
+    "tilt_mixture": {
+     "half_width_component": 0.19350727563065354,
+     "half_width_lebesgue": 0.19351950946482246,
+     "half_width_hull": 0.4999999999999989,
+     "p_disconnected": 0.9999999999999978,
+     "p_point_estimate_outside": 0.0,
+     "p_touches_grid_top": 0.9999999999999978
+    },
+    "chernoff_sup": {
+     "half_width_component": 0.14684017067168356,
+     "half_width_lebesgue": 0.14684017067168356,
+     "half_width_hull": 0.14684017067168356,
+     "p_disconnected": 0.0,
+     "p_point_estimate_outside": 0.0,
+     "p_touches_grid_top": 0.0
+    },
+    "gauss_stub": {
+     "half_width_component": 0.163333712196898,
+     "half_width_lebesgue": 0.163333712196898,
+     "half_width_hull": 0.163333712196898,
+     "p_disconnected": 0.0,
+     "p_point_estimate_outside": 0.0,
+     "p_touches_grid_top": 0.0
+    }
+   },
+   "predicted_half_width_fixed_tilt": 0.16855731181215244,
+   "half_width_rel_error_fixed_tilt": 0.009301336372911626,
+   "predicted_half_width_tilt_mixture": 0.19545062273759306,
+   "half_width_rel_error_tilt_mixture": 0.009942905679807488,
+   "predicted_half_width_chernoff_sup": 0.14831483459527492,
+   "half_width_rel_error_chernoff_sup": 0.009942794512871592,
+   "predicted_half_width_gauss_stub": 0.1648231296016385,
+   "half_width_rel_error_gauss_stub": 0.009036458707829957
+  },
+  {
+   "family": "bernoulli",
+   "theta": 0.5,
+   "n": 200,
+   "alpha": 0.05,
+   "nominal_coverage": 0.95,
+   "coverage_fixed_tilt": 0.9943148440032492,
+   "support_mass_fixed_tilt": 0.9999999999999996,
+   "coverage_tilt_mixture": 0.9985983094212038,
+   "support_mass_tilt_mixture": 0.9999999999999996,
+   "coverage_chernoff_sup": 0.986869644059468,
+   "support_mass_chernoff_sup": 0.9999999999999996,
+   "coverage_gauss_stub": 0.9943148440032492,
+   "support_mass_gauss_stub": 0.9999999999999996,
+   "widths": {
+    "grid_points": 10085,
+    "domain": [
+     0.0,
+     1.0
+    ],
+    "outcomes": 111,
+    "outcome_mass": 0.9999999999999988,
+    "fixed_tilt": {
+     "half_width_component": 0.09528898747506245,
+     "half_width_lebesgue": 0.09537873202925652,
+     "half_width_hull": 0.4999999999999994,
+     "p_disconnected": 0.9999999999999988,
+     "p_point_estimate_outside": 0.0,
+     "p_touches_grid_top": 0.9999999999999988
+    },
+    "tilt_mixture": {
+     "half_width_component": 0.10945271370333993,
+     "half_width_lebesgue": 0.10945574377022736,
+     "half_width_hull": 0.4999999999999994,
+     "p_disconnected": 0.9999999999999988,
+     "p_point_estimate_outside": 0.0,
+     "p_touches_grid_top": 0.9999999999999988
+    },
+    "chernoff_sup": {
+     "half_width_component": 0.08568268959290888,
+     "half_width_lebesgue": 0.08568268959290888,
+     "half_width_hull": 0.08568268959290888,
+     "p_disconnected": 0.0,
+     "p_point_estimate_outside": 0.0,
+     "p_touches_grid_top": 0.0
+    },
+    "gauss_stub": {
+     "half_width_component": 0.09457203979704303,
+     "half_width_lebesgue": 0.09457203979704303,
+     "half_width_hull": 0.09457203979704303,
+     "p_disconnected": 0.0,
+     "p_point_estimate_outside": 0.0,
+     "p_touches_grid_top": 0.0
+    }
+   },
+   "predicted_half_width_fixed_tilt": 0.09552247728671562,
+   "half_width_rel_error_fixed_tilt": 0.002444344182493646,
+   "predicted_half_width_tilt_mixture": 0.10972638422934675,
+   "half_width_rel_error_tilt_mixture": 0.002494117781506346,
+   "predicted_half_width_chernoff_sup": 0.08589681252385639,
+   "half_width_rel_error_chernoff_sup": 0.0024927925106422505,
+   "predicted_half_width_gauss_stub": 0.09480135759104424,
+   "half_width_rel_error_gauss_stub": 0.0024189294312688407
+  },
+  {
+   "family": "bernoulli",
+   "theta": 0.5,
+   "n": 200,
+   "alpha": 0.1,
+   "nominal_coverage": 0.9,
+   "coverage_fixed_tilt": 0.986869644059468,
+   "support_mass_fixed_tilt": 0.9999999999999996,
+   "coverage_tilt_mixture": 0.9963650520474696,
+   "support_mass_tilt_mixture": 0.9999999999999996,
+   "coverage_chernoff_sup": 0.971874592767073,
+   "support_mass_chernoff_sup": 0.9999999999999996,
+   "coverage_gauss_stub": 0.986869644059468,
+   "support_mass_gauss_stub": 0.9999999999999996,
+   "widths": {
+    "grid_points": 10085,
+    "domain": [
+     0.0,
+     1.0
+    ],
+    "outcomes": 111,
+    "outcome_mass": 0.9999999999999988,
+    "fixed_tilt": {
+     "half_width_component": 0.08628630790712666,
+     "half_width_lebesgue": 0.08635121414651921,
+     "half_width_hull": 0.4999999999999994,
+     "p_disconnected": 0.9999999999999988,
+     "p_point_estimate_outside": 0.0,
+     "p_touches_grid_top": 0.9999999999999988
+    },
+    "tilt_mixture": {
+     "half_width_component": 0.10035288794035435,
+     "half_width_lebesgue": 0.10035512643307766,
+     "half_width_hull": 0.4999999999999994,
+     "p_disconnected": 0.9999999999999988,
+     "p_point_estimate_outside": 0.0,
+     "p_touches_grid_top": 0.9999999999999988
+    },
+    "chernoff_sup": {
+     "half_width_component": 0.07524834946769783,
+     "half_width_lebesgue": 0.07524834946769783,
+     "half_width_hull": 0.07524834946769783,
+     "p_disconnected": 0.0,
+     "p_point_estimate_outside": 0.0,
+     "p_touches_grid_top": 0.0
+    },
+    "gauss_stub": {
+     "half_width_component": 0.08578074058181075,
+     "half_width_lebesgue": 0.08578074058181075,
+     "half_width_hull": 0.08578074058181075,
+     "p_disconnected": 0.0,
+     "p_point_estimate_outside": 0.0,
+     "p_touches_grid_top": 0.0
+    }
+   },
+   "predicted_half_width_fixed_tilt": 0.08649869225171053,
+   "half_width_rel_error_fixed_tilt": 0.002455347463125044,
+   "predicted_half_width_tilt_mixture": 0.10060396212532174,
+   "half_width_rel_error_tilt_mixture": 0.0024956689544158406,
+   "predicted_half_width_chernoff_sup": 0.0754366937308848,
+   "half_width_rel_error_chernoff_sup": 0.0024967194858628145,
+   "predicted_half_width_gauss_stub": 0.08599012460493138,
+   "half_width_rel_error_gauss_stub": 0.0024349775521621876
+  },
+  {
+   "family": "bernoulli",
+   "theta": 0.5,
+   "n": 1000,
+   "alpha": 0.05,
+   "nominal_coverage": 0.95,
+   "coverage_fixed_tilt": 0.9940892451447322,
+   "support_mass_fixed_tilt": 1.0000000000000002,
+   "coverage_tilt_mixture": 0.998269463915024,
+   "support_mass_tilt_mixture": 1.0000000000000002,
+   "coverage_chernoff_sup": 0.9851475067728314,
+   "support_mass_chernoff_sup": 1.0000000000000002,
+   "coverage_gauss_stub": 0.9940892451447322,
+   "support_mass_gauss_stub": 1.0000000000000002,
+   "widths": {
+    "grid_points": 10085,
+    "domain": [
+     0.0,
+     1.0
+    ],
+    "outcomes": 253,
+    "outcome_mass": 0.9999999999999993,
+    "fixed_tilt": {
+     "half_width_component": 0.043064544444521416,
+     "half_width_lebesgue": 0.04307679501429959,
+     "half_width_hull": 0.4999999999999997,
+     "p_disconnected": 0.9999999999999994,
+     "p_point_estimate_outside": 0.0,
+     "p_touches_grid_top": 0.9999999999999994
+    },
+    "tilt_mixture": {
+     "half_width_component": 0.04951228760056886,
+     "half_width_lebesgue": 0.04951275093222971,
+     "half_width_hull": 0.4999999999999997,
+     "p_disconnected": 0.9999999999999994,
+     "p_point_estimate_outside": 0.0,
+     "p_touches_grid_top": 0.9999999999999994
+    },
+    "chernoff_sup": {
+     "half_width_component": 0.03862505763513235,
+     "half_width_lebesgue": 0.03862505763513235,
+     "half_width_hull": 0.03862505763513235,
+     "p_disconnected": 0.0,
+     "p_point_estimate_outside": 0.0,
+     "p_touches_grid_top": 0.0
+    },
+    "gauss_stub": {
+     "half_width_component": 0.042998209733677545,
+     "half_width_lebesgue": 0.042998209733677545,
+     "half_width_hull": 0.042998209733677545,
+     "p_disconnected": 0.0,
+     "p_point_estimate_outside": 0.0,
+     "p_touches_grid_top": 0.0
+    }
+   },
+   "predicted_half_width_fixed_tilt": 0.04308599080620376,
+   "half_width_rel_error_fixed_tilt": 0.0004977571893102939,
+   "predicted_half_width_tilt_mixture": 0.049537051501416574,
+   "half_width_rel_error_tilt_mixture": 0.000499906637499505,
+   "predicted_half_width_chernoff_sup": 0.038644377069470076,
+   "half_width_rel_error_chernoff_sup": 0.0004999287296829541,
+   "predicted_half_width_gauss_stub": 0.04301957636724987,
+   "half_width_rel_error_gauss_stub": 0.0004966723379590148
+  },
+  {
+   "family": "bernoulli",
+   "theta": 0.5,
+   "n": 1000,
+   "alpha": 0.1,
+   "nominal_coverage": 0.9,
+   "coverage_fixed_tilt": 0.9875558537228284,
+   "support_mass_fixed_tilt": 1.0000000000000002,
+   "coverage_tilt_mixture": 0.9960159744692411,
+   "support_mass_tilt_mixture": 1.0000000000000002,
+   "coverage_chernoff_sup": 0.9659385006933525,
+   "support_mass_chernoff_sup": 1.0000000000000002,
+   "coverage_gauss_stub": 0.9875558537228284,
+   "support_mass_gauss_stub": 1.0000000000000002,
+   "widths": {
+    "grid_points": 10085,
+    "domain": [
+     0.0,
+     1.0
+    ],
+    "outcomes": 253,
+    "outcome_mass": 0.9999999999999993,
+    "fixed_tilt": {
+     "half_width_component": 0.03894635672515857,
+     "half_width_lebesgue": 0.03895520207221536,
+     "half_width_hull": 0.4999999999999997,
+     "p_disconnected": 0.9999999999999994,
+     "p_point_estimate_outside": 0.0,
+     "p_touches_grid_top": 0.9999999999999994
+    },
+    "tilt_mixture": {
+     "half_width_component": 0.045321727864975354,
+     "half_width_lebesgue": 0.045322058758091886,
+     "half_width_hull": 0.4999999999999997,
+     "p_disconnected": 0.9999999999999994,
+     "p_point_estimate_outside": 0.0,
+     "p_touches_grid_top": 0.9999999999999994
+    },
+    "chernoff_sup": {
+     "half_width_component": 0.03387472429584298,
+     "half_width_lebesgue": 0.03387472429584298,
+     "half_width_hull": 0.03387472429584298,
+     "p_disconnected": 0.0,
+     "p_point_estimate_outside": 0.0,
+     "p_touches_grid_top": 0.0
+    },
+    "gauss_stub": {
+     "half_width_component": 0.038899800972696,
+     "half_width_lebesgue": 0.038899800972696,
+     "half_width_hull": 0.038899800972696,
+     "p_disconnected": 0.0,
+     "p_point_estimate_outside": 0.0,
+     "p_touches_grid_top": 0.0
+    }
+   },
+   "predicted_half_width_fixed_tilt": 0.0389657695614192,
+   "half_width_rel_error_fixed_tilt": 0.0004982023062584295,
+   "predicted_half_width_tilt_mixture": 0.04534440052858707,
+   "half_width_rel_error_tilt_mixture": 0.000500010218404403,
+   "predicted_half_width_chernoff_sup": 0.033891675410316374,
+   "half_width_rel_error_chernoff_sup": 0.0005001556951131842,
+   "predicted_half_width_gauss_stub": 0.03891915723821354,
+   "half_width_rel_error_gauss_stub": 0.0004973454435066305
+  },
+  {
+   "family": "poisson",
+   "theta": 0.5,
+   "n": 50,
+   "alpha": 0.05,
+   "nominal_coverage": 0.95,
+   "coverage_fixed_tilt": 0.9934123096624717,
+   "support_mass_fixed_tilt": 0.9999999999999962,
+   "coverage_tilt_mixture": 0.9979179682943785,
+   "support_mass_tilt_mixture": 0.9999999999999962,
+   "coverage_chernoff_sup": 0.9878361957872355,
+   "support_mass_chernoff_sup": 0.9999999999999962,
+   "coverage_gauss_stub": 0.9928877071789762,
+   "support_mass_gauss_stub": 0.9999999999999962,
+   "widths": {
+    "grid_points": 10054,
+    "domain": [
+     0.0,
+     5.300000000000001
+    ],
+    "outcomes": 75,
+    "outcome_mass": 0.9999999999999957,
+    "fixed_tilt": {
+     "half_width_component": 0.27900855811913416,
+     "half_width_lebesgue": 0.2801235898467754,
+     "half_width_hull": 0.41666440275643574,
+     "p_disconnected": 0.999998602887888,
+     "p_point_estimate_outside": 0.0,
+     "p_touches_grid_top": 0.0
+    },
+    "tilt_mixture": {
+     "half_width_component": 0.3146941952207707,
+     "half_width_lebesgue": 0.3148254613286049,
+     "half_width_hull": 0.4382940887167652,
+     "p_disconnected": 0.9999999996389091,
+     "p_point_estimate_outside": 0.0,
+     "p_touches_grid_top": 0.0
+    },
+    "chernoff_sup": {
+     "half_width_component": 0.24518693968728927,
+     "half_width_lebesgue": 0.24518693968728927,
+     "half_width_hull": 0.24518693968728927,
+     "p_disconnected": 0.0,
+     "p_point_estimate_outside": 0.0,
+     "p_touches_grid_top": 0.0
+    },
+    "gauss_stub": {
+     "half_width_component": 0.28184926562282625,
+     "half_width_lebesgue": 0.28184926562282625,
+     "half_width_hull": 0.28184926562282625,
+     "p_disconnected": 0.0,
+     "p_point_estimate_outside": 0.0,
+     "p_touches_grid_top": 0.0
+    }
+   },
+   "predicted_half_width_fixed_tilt": 0.28028154129779353,
+   "half_width_rel_error_fixed_tilt": 0.004541801692559023,
+   "predicted_half_width_tilt_mixture": 0.31625822921461577,
+   "half_width_rel_error_tilt_mixture": 0.0049454333496053125,
+   "predicted_half_width_chernoff_sup": 0.2464073610463219,
+   "half_width_rel_error_chernoff_sup": 0.004952860798680484,
+   "predicted_half_width_gauss_stub": 0.28309281933546304,
+   "half_width_rel_error_gauss_stub": 0.004392741983198057
+  },
+  {
+   "family": "poisson",
+   "theta": 0.5,
+   "n": 50,
+   "alpha": 0.1,
+   "nominal_coverage": 0.9,
+   "coverage_fixed_tilt": 0.9878361957872355,
+   "support_mass_fixed_tilt": 0.9999999999999962,
+   "coverage_tilt_mixture": 0.9948202791109166,
+   "support_mass_tilt_mixture": 0.9999999999999962,
+   "coverage_chernoff_sup": 0.9631546436525295,
+   "support_mass_chernoff_sup": 0.9999999999999962,
+   "coverage_gauss_stub": 0.9876452668016414,
+   "support_mass_gauss_stub": 0.9999999999999962,
+   "widths": {
+    "grid_points": 10054,
+    "domain": [
+     0.0,
+     5.300000000000001
+    ],
+    "outcomes": 75,
+    "outcome_mass": 0.9999999999999957,
+    "fixed_tilt": {
+     "half_width_component": 0.2511040931327554,
+     "half_width_lebesgue": 0.2518712672800175,
+     "half_width_hull": 0.3982733531378759,
+     "p_disconnected": 0.9999997330916531,
+     "p_point_estimate_outside": 0.0,
+     "p_touches_grid_top": 0.0
+    },
+    "tilt_mixture": {
+     "half_width_component": 0.2873936662951787,
+     "half_width_lebesgue": 0.28752493237549065,
+     "half_width_hull": 0.4193216095629375,
+     "p_disconnected": 0.9999999996389091,
+     "p_point_estimate_outside": 0.0,
+     "p_touches_grid_top": 0.0
+    },
+    "chernoff_sup": {
+     "half_width_component": 0.2146210035547278,
+     "half_width_lebesgue": 0.2146210035547278,
+     "half_width_hull": 0.2146210035547278,
+     "p_disconnected": 0.0,
+     "p_point_estimate_outside": 0.0,
+     "p_touches_grid_top": 0.0
+    },
+    "gauss_stub": {
+     "half_width_component": 0.25316245086846506,
+     "half_width_lebesgue": 0.25316245086846506,
+     "half_width_hull": 0.25316245086846506,
+     "p_disconnected": 0.0,
+     "p_point_estimate_outside": 0.0,
+     "p_touches_grid_top": 0.0
+    }
+   },
+   "predicted_half_width_fixed_tilt": 0.25227517846008873,
+   "half_width_rel_error_fixed_tilt": 0.004642094931739847,
+   "predicted_half_width_tilt_mixture": 0.28882789527145264,
+   "half_width_rel_error_tilt_mixture": 0.004965687178262278,
+   "predicted_half_width_chernoff_sup": 0.21569631376612688,
+   "half_width_rel_error_chernoff_sup": 0.0049852971180815615,
+   "predicted_half_width_gauss_stub": 0.2543091828374348,
+   "half_width_rel_error_gauss_stub": 0.004509203938981588
+  },
+  {
+   "family": "poisson",
+   "theta": 0.5,
+   "n": 200,
+   "alpha": 0.05,
+   "nominal_coverage": 0.95,
+   "coverage_fixed_tilt": 0.9941215009531503,
+   "support_mass_fixed_tilt": 1.000000000000061,
+   "coverage_tilt_mixture": 0.9983436373230903,
+   "support_mass_tilt_mixture": 1.000000000000061,
+   "coverage_chernoff_sup": 0.9857566897778919,
+   "support_mass_chernoff_sup": 1.000000000000061,
+   "coverage_gauss_stub": 0.9939890124681109,
+   "support_mass_gauss_stub": 1.000000000000061,
+   "widths": {
+    "grid_points": 10054,
+    "domain": [
+     0.0,
+     2.9000000000000004
+    ],
+    "outcomes": 159,
+    "outcome_mass": 1.0000000000000602,
+    "fixed_tilt": {
+     "half_width_component": 0.13727502904913733,
+     "half_width_lebesgue": 0.13744160653015117,
+     "half_width_hull": 0.3254557189591384,
+     "p_disconnected": 1.00000000000006,
+     "p_point_estimate_outside": 0.0,
+     "p_touches_grid_top": 0.0
+    },
+    "tilt_mixture": {
+     "half_width_component": 0.15707770316733527,
+     "half_width_lebesgue": 0.15715896294253706,
+     "half_width_hull": 0.33631259904010913,
+     "p_disconnected": 1.00000000000006,
+     "p_point_estimate_outside": 0.0,
+     "p_touches_grid_top": 0.0
+    },
+    "chernoff_sup": {
+     "half_width_component": 0.12243822741314768,
+     "half_width_lebesgue": 0.12243822741314768,
+     "half_width_hull": 0.12243822741314768,
+     "p_disconnected": 0.0,
+     "p_point_estimate_outside": 0.0,
+     "p_touches_grid_top": 0.0
+    },
+    "gauss_stub": {
+     "half_width_component": 0.13764654206469493,
+     "half_width_lebesgue": 0.13764654206469493,
+     "half_width_hull": 0.13764654206469493,
+     "p_disconnected": 0.0,
+     "p_point_estimate_outside": 0.0,
+     "p_touches_grid_top": 0.0
+    }
+   },
+   "predicted_half_width_fixed_tilt": 0.13744305570342275,
+   "half_width_rel_error_fixed_tilt": 0.0012225183253200534,
+   "predicted_half_width_tilt_mixture": 0.15727375093584517,
+   "half_width_rel_error_tilt_mixture": 0.0012465383914565045,
+   "predicted_half_width_chernoff_sup": 0.1225911312881221,
+   "half_width_rel_error_chernoff_sup": 0.001247267019790012,
+   "predicted_half_width_gauss_stub": 0.1378132555198065,
+   "half_width_rel_error_gauss_stub": 0.0012097055140505863
+  },
+  {
+   "family": "poisson",
+   "theta": 0.5,
+   "n": 200,
+   "alpha": 0.1,
+   "nominal_coverage": 0.9,
+   "coverage_fixed_tilt": 0.9857566897778919,
+   "support_mass_fixed_tilt": 1.000000000000061,
+   "coverage_tilt_mixture": 0.996276792391645,
+   "support_mass_tilt_mixture": 1.000000000000061,
+   "coverage_chernoff_sup": 0.9682424184826965,
+   "support_mass_chernoff_sup": 1.000000000000061,
+   "coverage_gauss_stub": 0.9857537370843146,
+   "support_mass_gauss_stub": 1.000000000000061,
+   "widths": {
+    "grid_points": 10054,
+    "domain": [
+     0.0,
+     2.9000000000000004
+    ],
+    "outcomes": 159,
+    "outcome_mass": 1.0000000000000602,
+    "fixed_tilt": {
+     "half_width_component": 0.12396784803614191,
+     "half_width_lebesgue": 0.12410501287481046,
+     "half_width_hull": 0.31768020678837827,
+     "p_disconnected": 1.00000000000006,
+     "p_point_estimate_outside": 0.0,
+     "p_touches_grid_top": 0.0
+    },
+    "tilt_mixture": {
+     "half_width_component": 0.14368590002370712,
+     "half_width_lebesgue": 0.14376715971521056,
+     "half_width_hull": 0.32826508126104803,
+     "p_disconnected": 1.00000000000006,
+     "p_point_estimate_outside": 0.0,
+     "p_touches_grid_top": 0.0
+    },
+    "chernoff_sup": {
+     "half_width_component": 0.10730139572731834,
+     "half_width_lebesgue": 0.10730139572731834,
+     "half_width_hull": 0.10730139572731834,
+     "p_disconnected": 0.0,
+     "p_point_estimate_outside": 0.0,
+     "p_touches_grid_top": 0.0
+    },
+    "gauss_stub": {
+     "half_width_component": 0.12423331036225836,
+     "half_width_lebesgue": 0.12423331036225836,
+     "half_width_hull": 0.12423331036225836,
+     "p_disconnected": 0.0,
+     "p_point_estimate_outside": 0.0,
+     "p_touches_grid_top": 0.0
+    }
+   },
+   "predicted_half_width_fixed_tilt": 0.12412028786435136,
+   "half_width_rel_error_fixed_tilt": 0.0012281620582128216,
+   "predicted_half_width_tilt_mixture": 0.14386566817863983,
+   "half_width_rel_error_tilt_mixture": 0.001249555625109126,
+   "predicted_half_width_chernoff_sup": 0.10743561120409525,
+   "half_width_rel_error_chernoff_sup": 0.0012492643293288263,
+   "predicted_half_width_gauss_stub": 0.12438479671138314,
+   "half_width_rel_error_gauss_stub": 0.0012178847667072936
+  },
+  {
+   "family": "poisson",
+   "theta": 0.5,
+   "n": 1000,
+   "alpha": 0.05,
+   "nominal_coverage": 0.95,
+   "coverage_fixed_tilt": 0.994063097945556,
+   "support_mass_fixed_tilt": 0.9999999999998097,
+   "coverage_tilt_mixture": 0.9983785166821983,
+   "support_mass_tilt_mixture": 0.9999999999998097,
+   "coverage_chernoff_sup": 0.9852103890033748,
+   "support_mass_chernoff_sup": 0.9999999999998097,
+   "coverage_gauss_stub": 0.9940369491025925,
+   "support_mass_gauss_stub": 0.9999999999998097,
+   "widths": {
+    "grid_points": 10054,
+    "domain": [
+     0.0,
+     1.5733126291998993
+    ],
+    "outcomes": 358,
+    "outcome_mass": 0.9999999999998088,
+    "fixed_tilt": {
+     "half_width_component": 0.061130299882212843,
+     "half_width_lebesgue": 0.061151534760666856,
+     "half_width_hull": 0.2819300465909531,
+     "p_disconnected": 0.9999999999998088,
+     "p_point_estimate_outside": 0.0,
+     "p_touches_grid_top": 0.0
+    },
+    "tilt_mixture": {
+     "half_width_component": 0.07022650953441234,
+     "half_width_lebesgue": 0.07022753959696132,
+     "half_width_hull": 0.28666828923555965,
+     "p_disconnected": 0.9999999999998088,
+     "p_point_estimate_outside": 0.0,
+     "p_touches_grid_top": 0.0
+    },
+    "chernoff_sup": {
+     "half_width_component": 0.05473780978902213,
+     "half_width_lebesgue": 0.05473780978902213,
+     "half_width_hull": 0.05473780978902213,
+     "p_disconnected": 0.0,
+     "p_point_estimate_outside": 0.0,
+     "p_touches_grid_top": 0.0
+    },
+    "gauss_stub": {
+     "half_width_component": 0.061163868167533525,
+     "half_width_lebesgue": 0.061163868167533525,
+     "half_width_hull": 0.061163868167533525,
+     "p_disconnected": 0.0,
+     "p_point_estimate_outside": 0.0,
+     "p_touches_grid_top": 0.0
+    }
+   },
+   "predicted_half_width_fixed_tilt": 0.06114551941570945,
+   "half_width_rel_error_fixed_tilt": 0.0002489067660564298,
+   "predicted_half_width_tilt_mixture": 0.07024407426197607,
+   "half_width_rel_error_tilt_mixture": 0.0002500528015818292,
+   "predicted_half_width_chernoff_sup": 0.05475150334157797,
+   "half_width_rel_error_chernoff_sup": 0.0002501036815447173,
+   "predicted_half_width_gauss_stub": 0.06117906288734962,
+   "half_width_rel_error_gauss_stub": 0.0002483647035272533
+  },
+  {
+   "family": "poisson",
+   "theta": 0.5,
+   "n": 1000,
+   "alpha": 0.1,
+   "nominal_coverage": 0.9,
+   "coverage_fixed_tilt": 0.9861256277880527,
+   "support_mass_fixed_tilt": 0.9999999999998097,
+   "coverage_tilt_mixture": 0.995792165307065,
+   "support_mass_tilt_mixture": 0.9999999999998097,
+   "coverage_chernoff_sup": 0.9682181384392626,
+   "support_mass_chernoff_sup": 0.9999999999998097,
+   "coverage_gauss_stub": 0.9869420207839851,
+   "support_mass_gauss_stub": 0.9999999999998097,
+   "widths": {
+    "grid_points": 10054,
+    "domain": [
+     0.0,
+     1.5733126291998993
+    ],
+    "outcomes": 358,
+    "outcome_mass": 0.9999999999998088,
+    "fixed_tilt": {
+     "half_width_component": 0.05525390167574195,
+     "half_width_lebesgue": 0.05527276343439182,
+     "half_width_hull": 0.2787669434127724,
+     "p_disconnected": 0.9999999999998088,
+     "p_point_estimate_outside": 0.0,
+     "p_touches_grid_top": 0.0
+    },
+    "tilt_mixture": {
+     "half_width_component": 0.06425426093273087,
+     "half_width_lebesgue": 0.06425486525449702,
+     "half_width_hull": 0.28341194836530803,
+     "p_disconnected": 0.9999999999998088,
+     "p_point_estimate_outside": 0.0,
+     "p_touches_grid_top": 0.0
+    },
+    "chernoff_sup": {
+     "half_width_component": 0.047985525548867126,
+     "half_width_lebesgue": 0.047985525548867126,
+     "half_width_hull": 0.047985525548867126,
+     "p_disconnected": 0.0,
+     "p_point_estimate_outside": 0.0,
+     "p_touches_grid_top": 0.0
+    },
+    "gauss_stub": {
+     "half_width_component": 0.05527781721155956,
+     "half_width_lebesgue": 0.05527781721155956,
+     "half_width_hull": 0.05527781721155956,
+     "p_disconnected": 0.0,
+     "p_point_estimate_outside": 0.0,
+     "p_touches_grid_top": 0.0
+    }
+   },
+   "predicted_half_width_fixed_tilt": 0.05526767058390705,
+   "half_width_rel_error_fixed_tilt": 0.00024913132794694286,
+   "predicted_half_width_tilt_mixture": 0.06427033738240334,
+   "half_width_rel_error_tilt_mixture": 0.000250137938078901,
+   "predicted_half_width_chernoff_sup": 0.04799753674567622,
+   "half_width_rel_error_chernoff_sup": 0.00025024610893553987,
+   "predicted_half_width_gauss_stub": 0.0552915683662846,
+   "half_width_rel_error_gauss_stub": 0.0002487025622775206
+  },
+  {
+   "family": "poisson",
+   "theta": 2.0,
+   "n": 50,
+   "alpha": 0.05,
+   "nominal_coverage": 0.95,
+   "coverage_fixed_tilt": 0.9941215009531503,
+   "support_mass_fixed_tilt": 1.000000000000061,
+   "coverage_tilt_mixture": 0.9983436373230903,
+   "support_mass_tilt_mixture": 1.000000000000061,
+   "coverage_chernoff_sup": 0.9857566897778919,
+   "support_mass_chernoff_sup": 1.000000000000061,
+   "coverage_gauss_stub": 0.9939890124681109,
+   "support_mass_gauss_stub": 1.000000000000061,
+   "widths": {
+    "grid_points": 10054,
+    "domain": [
+     0.0,
+     11.600000000000001
+    ],
+    "outcomes": 159,
+    "outcome_mass": 1.0000000000000602,
+    "fixed_tilt": {
+     "half_width_component": 0.5491001161965493,
+     "half_width_lebesgue": 0.549766426120606,
+     "half_width_hull": 1.3018228758365538,
+     "p_disconnected": 1.00000000000006,
+     "p_point_estimate_outside": 0.0,
+     "p_touches_grid_top": 0.0
+    },
+    "tilt_mixture": {
+     "half_width_component": 0.628310812669341,
+     "half_width_lebesgue": 0.6286358525347817,
+     "half_width_hull": 1.3452503961604365,
+     "p_disconnected": 1.00000000000006,
+     "p_point_estimate_outside": 0.0,
+     "p_touches_grid_top": 0.0
+    },
+    "chernoff_sup": {
+     "half_width_component": 0.4897529096525907,
+     "half_width_lebesgue": 0.4897529096525907,
+     "half_width_hull": 0.4897529096525907,
+     "p_disconnected": 0.0,
+     "p_point_estimate_outside": 0.0,
+     "p_touches_grid_top": 0.0
+    },
+    "gauss_stub": {
+     "half_width_component": 0.5505861682587797,
+     "half_width_lebesgue": 0.5505861682587797,
+     "half_width_hull": 0.5505861682587797,
+     "p_disconnected": 0.0,
+     "p_point_estimate_outside": 0.0,
+     "p_touches_grid_top": 0.0
+    }
+   },
+   "predicted_half_width_fixed_tilt": 0.549772222813691,
+   "half_width_rel_error_fixed_tilt": 0.0012225183253200534,
+   "predicted_half_width_tilt_mixture": 0.6290950037433808,
+   "half_width_rel_error_tilt_mixture": 0.0012465383914568573,
+   "predicted_half_width_chernoff_sup": 0.4903645251524896,
+   "half_width_rel_error_chernoff_sup": 0.0012472670197924995,
+   "predicted_half_width_gauss_stub": 0.551253022079226,
+   "half_width_rel_error_gauss_stub": 0.0012097055140505863
+  },
+  {
+   "family": "poisson",
+   "theta": 2.0,
+   "n": 50,
+   "alpha": 0.1,
+   "nominal_coverage": 0.9,
+   "coverage_fixed_tilt": 0.9857566897778919,
+   "support_mass_fixed_tilt": 1.000000000000061,
+   "coverage_tilt_mixture": 0.996276792391645,
+   "support_mass_tilt_mixture": 1.000000000000061,
+   "coverage_chernoff_sup": 0.9682424184826965,
+   "support_mass_chernoff_sup": 1.000000000000061,
+   "coverage_gauss_stub": 0.9857537370843146,
+   "support_mass_gauss_stub": 1.000000000000061,
+   "widths": {
+    "grid_points": 10054,
+    "domain": [
+     0.0,
+     11.600000000000001
+    ],
+    "outcomes": 159,
+    "outcome_mass": 1.0000000000000602,
+    "fixed_tilt": {
+     "half_width_component": 0.49587139214456766,
+     "half_width_lebesgue": 0.4964200514992407,
+     "half_width_hull": 1.270720827153513,
+     "p_disconnected": 1.00000000000006,
+     "p_point_estimate_outside": 0.0,
+     "p_touches_grid_top": 0.0
+    },
+    "tilt_mixture": {
+     "half_width_component": 0.5747436000948285,
+     "half_width_lebesgue": 0.5750686397928716,
+     "half_width_hull": 1.3130603250441923,
+     "p_disconnected": 1.00000000000006,
+     "p_point_estimate_outside": 0.0,
+     "p_touches_grid_top": 0.0
+    },
+    "chernoff_sup": {
+     "half_width_component": 0.42920558290927335,
+     "half_width_lebesgue": 0.42920558290927335,
+     "half_width_hull": 0.42920558290927335,
+     "p_disconnected": 0.0,
+     "p_point_estimate_outside": 0.0,
+     "p_touches_grid_top": 0.0
+    },
+    "gauss_stub": {
+     "half_width_component": 0.49693324144903345,
+     "half_width_lebesgue": 0.49693324144903345,
+     "half_width_hull": 0.49693324144903345,
+     "p_disconnected": 0.0,
+     "p_point_estimate_outside": 0.0,
+     "p_touches_grid_top": 0.0
+    }
+   },
+   "predicted_half_width_fixed_tilt": 0.49648115145740546,
+   "half_width_rel_error_fixed_tilt": 0.0012281620582128216,
+   "predicted_half_width_tilt_mixture": 0.5754626727145588,
+   "half_width_rel_error_tilt_mixture": 0.0012495556251081626,
+   "predicted_half_width_chernoff_sup": 0.4297424448163816,
+   "half_width_rel_error_chernoff_sup": 0.0012492643293301163,
+   "predicted_half_width_gauss_stub": 0.49753918684553256,
+   "half_width_rel_error_gauss_stub": 0.0012178847667072936
+  },
+  {
+   "family": "poisson",
+   "theta": 2.0,
+   "n": 200,
+   "alpha": 0.05,
+   "nominal_coverage": 0.95,
+   "coverage_fixed_tilt": 0.9935901011269271,
+   "support_mass_fixed_tilt": 0.9999999999998775,
+   "coverage_tilt_mixture": 0.9982143405398372,
+   "support_mass_tilt_mixture": 0.9999999999998775,
+   "coverage_chernoff_sup": 0.9846993411323596,
+   "support_mass_chernoff_sup": 0.9999999999998775,
+   "coverage_gauss_stub": 0.9935584309885813,
+   "support_mass_gauss_stub": 0.9999999999998775,
+   "widths": {
+    "grid_points": 10054,
+    "domain": [
+     0.0,
+     6.800000000000001
+    ],
+    "outcomes": 320,
+    "outcome_mass": 0.9999999999998763,
+    "fixed_tilt": {
+     "half_width_component": 0.27345573715299953,
+     "half_width_lebesgue": 0.27357036790028216,
+     "half_width_hull": 1.1435519714063347,
+     "p_disconnected": 0.9999999999998764,
+     "p_point_estimate_outside": 0.0,
+     "p_touches_grid_top": 0.0
+    },
+    "tilt_mixture": {
+     "half_width_component": 0.3140675957677377,
+     "half_width_lebesgue": 0.31407280659462267,
+     "half_width_hull": 1.1648091008292534,
+     "p_disconnected": 0.9999999999998764,
+     "p_point_estimate_outside": 0.0,
+     "p_touches_grid_top": 0.0
+    },
+    "chernoff_sup": {
+     "half_width_component": 0.24480000808139724,
+     "half_width_lebesgue": 0.24480000808139724,
+     "half_width_hull": 0.24480000808139724,
+     "p_disconnected": 0.0,
+     "p_point_estimate_outside": 0.0,
+     "p_touches_grid_top": 0.0
+    },
+    "gauss_stub": {
+     "half_width_component": 0.27364327409956624,
+     "half_width_lebesgue": 0.27364327409956624,
+     "half_width_hull": 0.27364327409956624,
+     "p_disconnected": 0.0,
+     "p_point_estimate_outside": 0.0,
+     "p_touches_grid_top": 0.0
+    }
+   },
+   "predicted_half_width_fixed_tilt": 0.2735407512435849,
+   "half_width_rel_error_fixed_tilt": 0.0003107913179256528,
+   "predicted_half_width_tilt_mixture": 0.3141657711325201,
+   "half_width_rel_error_tilt_mixture": 0.0003124954205816162,
+   "predicted_half_width_chernoff_sup": 0.2448765401230787,
+   "half_width_rel_error_chernoff_sup": 0.000312533171380925,
+   "predicted_half_width_gauss_stub": 0.27372811491516336,
+   "half_width_rel_error_gauss_stub": 0.0003099455663274306
+  },
+  {
+   "family": "poisson",
+   "theta": 2.0,
+   "n": 200,
+   "alpha": 0.1,
+   "nominal_coverage": 0.9,
+   "coverage_fixed_tilt": 0.9866888689076109,
+   "support_mass_fixed_tilt": 0.9999999999998775,
+   "coverage_tilt_mixture": 0.9959198641349221,
+   "support_mass_tilt_mixture": 0.9999999999998775,
+   "coverage_chernoff_sup": 0.9684964214792211,
+   "support_mass_chernoff_sup": 0.9999999999998775,
+   "coverage_gauss_stub": 0.9866838728264633,
+   "support_mass_gauss_stub": 0.9999999999998775,
+   "widths": {
+    "grid_points": 10054,
+    "domain": [
+     0.0,
+     6.800000000000001
+    ],
+    "outcomes": 320,
+    "outcome_mass": 0.9999999999998763,
+    "fixed_tilt": {
+     "half_width_component": 0.24715487967449257,
+     "half_width_lebesgue": 0.24725004797580016,
+     "half_width_hull": 1.1292771785755975,
+     "p_disconnected": 0.9999999999998764,
+     "p_point_estimate_outside": 0.0,
+     "p_touches_grid_top": 0.0
+    },
+    "tilt_mixture": {
+     "half_width_component": 0.28735561168662804,
+     "half_width_lebesgue": 0.28735867348232724,
+     "half_width_hull": 1.1501017630099208,
+     "p_disconnected": 0.9999999999998764,
+     "p_point_estimate_outside": 0.0,
+     "p_touches_grid_top": 0.0
+    },
+    "chernoff_sup": {
+     "half_width_component": 0.21459810861700207,
+     "half_width_lebesgue": 0.21459810861700207,
+     "half_width_hull": 0.21459810861700207,
+     "p_disconnected": 0.0,
+     "p_point_estimate_outside": 0.0,
+     "p_touches_grid_top": 0.0
+    },
+    "gauss_stub": {
+     "half_width_component": 0.24728851305764787,
+     "half_width_lebesgue": 0.24728851305764787,
+     "half_width_hull": 0.24728851305764787,
+     "p_disconnected": 0.0,
+     "p_point_estimate_outside": 0.0,
+     "p_touches_grid_top": 0.0
+    }
+   },
+   "predicted_half_width_fixed_tilt": 0.24723180384657573,
+   "half_width_rel_error_fixed_tilt": 0.000311141895526095,
+   "predicted_half_width_tilt_mixture": 0.28744547111349683,
+   "half_width_rel_error_tilt_mixture": 0.000312613820355887,
+   "predicted_half_width_chernoff_sup": 0.21466523794632397,
+   "half_width_rel_error_chernoff_sup": 0.00031271634832039064,
+   "predicted_half_width_gauss_stub": 0.2473653131419119,
+   "half_width_rel_error_gauss_stub": 0.00031047232648972274
+  },
+  {
+   "family": "poisson",
+   "theta": 2.0,
+   "n": 1000,
+   "alpha": 0.05,
+   "nominal_coverage": 0.95,
+   "coverage_fixed_tilt": 0.99384481388455,
+   "support_mass_fixed_tilt": 0.9999999999997472,
+   "coverage_tilt_mixture": 0.998318852675463,
+   "support_mass_tilt_mixture": 0.9999999999997472,
+   "coverage_chernoff_sup": 0.9856565474635351,
+   "support_mass_chernoff_sup": 0.9999999999997472,
+   "coverage_gauss_stub": 0.9938383799764119,
+   "support_mass_gauss_stub": 0.9999999999997472,
+   "widths": {
+    "grid_points": 10054,
+    "domain": [
+     0.0,
+     4.146625258399799
+    ],
+    "outcomes": 718,
+    "outcome_mass": 0.9999999999997461,
+    "fixed_tilt": {
+     "half_width_component": 0.12216310189551771,
+     "half_width_lebesgue": 0.12218036159685354,
+     "half_width_hull": 1.0624466741928957,
+     "p_disconnected": 0.9999999999997461,
+     "p_point_estimate_outside": 0.0,
+     "p_touches_grid_top": 0.0
+    },
+    "tilt_mixture": {
+     "half_width_component": 0.14044637261928242,
+     "half_width_lebesgue": 0.14044710740083682,
+     "half_width_hull": 1.0717781015173533,
+     "p_disconnected": 0.9999999999997461,
+     "p_point_estimate_outside": 0.0,
+     "p_touches_grid_top": 0.0
+    },
+    "chernoff_sup": {
+     "half_width_component": 0.10946881081979185,
+     "half_width_lebesgue": 0.10946881081979185,
+     "half_width_hull": 0.10946881081979185,
+     "p_disconnected": 0.0,
+     "p_point_estimate_outside": 0.0,
+     "p_touches_grid_top": 0.0
+    },
+    "gauss_stub": {
+     "half_width_component": 0.12217991698206107,
+     "half_width_lebesgue": 0.12217991698206107,
+     "half_width_hull": 0.12217991698206107,
+     "p_disconnected": 0.0,
+     "p_point_estimate_outside": 0.0,
+     "p_touches_grid_top": 0.0
+    }
+   },
+   "predicted_half_width_fixed_tilt": 0.12217072930442296,
+   "half_width_rel_error_fixed_tilt": 6.243237597646809e-05,
+   "predicted_half_width_tilt_mixture": 0.1404551732136332,
+   "half_width_rel_error_tilt_mixture": 6.265767325927039e-05,
+   "predicted_half_width_chernoff_sup": 0.10947567556637361,
+   "half_width_rel_error_chernoff_sup": 6.270567910404851e-05,
+   "predicted_half_width_gauss_stub": 0.12218754124452236,
+   "half_width_rel_error_gauss_stub": 6.239803488662435e-05
+  },
+  {
+   "family": "poisson",
+   "theta": 2.0,
+   "n": 1000,
+   "alpha": 0.1,
+   "nominal_coverage": 0.9,
+   "coverage_fixed_tilt": 0.9865233712332423,
+   "support_mass_fixed_tilt": 0.9999999999997472,
+   "coverage_tilt_mixture": 0.9959305104731961,
+   "support_mass_tilt_mixture": 0.9999999999997472,
+   "coverage_chernoff_sup": 0.968187175262738,
+   "support_mass_chernoff_sup": 0.9999999999997472,
+   "coverage_gauss_stub": 0.9865225489252143,
+   "support_mass_gauss_stub": 0.9999999999997472,
+   "widths": {
+    "grid_points": 10054,
+    "domain": [
+     0.0,
+     4.146625258399799
+    ],
+    "outcomes": 718,
+    "outcome_mass": 0.9999999999997461,
+    "fixed_tilt": {
+     "half_width_component": 0.11043818970702778,
+     "half_width_lebesgue": 0.11045146487235263,
+     "half_width_hull": 1.0563592210724104,
+     "p_disconnected": 0.9999999999997461,
+     "p_point_estimate_outside": 0.0,
+     "p_touches_grid_top": 0.0
+    },
+    "tilt_mixture": {
+     "half_width_component": 0.1285057688023223,
+     "half_width_lebesgue": 0.1285062273460211,
+     "half_width_hull": 1.0655377863326552,
+     "p_disconnected": 0.9999999999997461,
+     "p_point_estimate_outside": 0.0,
+     "p_touches_grid_top": 0.0
+    },
+    "chernoff_sup": {
+     "half_width_component": 0.09597063170745708,
+     "half_width_lebesgue": 0.09597063170745708,
+     "half_width_hull": 0.09597063170745708,
+     "p_disconnected": 0.0,
+     "p_point_estimate_outside": 0.0,
+     "p_touches_grid_top": 0.0
+    },
+    "gauss_stub": {
+     "half_width_component": 0.11045016321089662,
+     "half_width_lebesgue": 0.11045016321089662,
+     "half_width_hull": 0.11045016321089662,
+     "p_disconnected": 0.0,
+     "p_point_estimate_outside": 0.0,
+     "p_touches_grid_top": 0.0
+    }
+   },
+   "predicted_half_width_fixed_tilt": 0.11044508661579089,
+   "half_width_rel_error_fixed_tilt": 6.244649693747968e-05,
+   "predicted_half_width_tilt_mixture": 0.1285138249121225,
+   "half_width_rel_error_tilt_mixture": 6.268671721259554e-05,
+   "predicted_half_width_chernoff_sup": 0.09597665670275757,
+   "half_width_rel_error_chernoff_sup": 6.277563219510499e-05,
+   "predicted_half_width_gauss_stub": 0.1104570578595011,
+   "half_width_rel_error_gauss_stub": 6.241926716220166e-05
+  },
+  {
+   "family": "poisson",
+   "theta": 10.0,
+   "n": 50,
+   "alpha": 0.05,
+   "nominal_coverage": 0.95,
+   "coverage_fixed_tilt": 0.994063097945556,
+   "support_mass_fixed_tilt": 0.9999999999998097,
+   "coverage_tilt_mixture": 0.9983785166821983,
+   "support_mass_tilt_mixture": 0.9999999999998097,
+   "coverage_chernoff_sup": 0.9852103890033748,
+   "support_mass_chernoff_sup": 0.9999999999998097,
+   "coverage_gauss_stub": 0.9940369491025925,
+   "support_mass_gauss_stub": 0.9999999999998097,
+   "widths": {
+    "grid_points": 10054,
+    "domain": [
+     0.0,
+     31.46625258399798
+    ],
+    "outcomes": 358,
+    "outcome_mass": 0.9999999999998088,
+    "fixed_tilt": {
+     "half_width_component": 1.2226059976442571,
+     "half_width_lebesgue": 1.2230481492852743,
+     "half_width_hull": 5.638600931819062,
+     "p_disconnected": 0.9999999999998088,
+     "p_point_estimate_outside": 0.0,
+     "p_touches_grid_top": 0.0
+    },
+    "tilt_mixture": {
+     "half_width_component": 1.4045301906882475,
+     "half_width_lebesgue": 1.4045461418103364,
+     "half_width_hull": 5.733365784711193,
+     "p_disconnected": 0.9999999999998088,
+     "p_point_estimate_outside": 0.0,
+     "p_touches_grid_top": 0.0
+    },
+    "chernoff_sup": {
+     "half_width_component": 1.0947561957804424,
+     "half_width_lebesgue": 1.0947561957804424,
+     "half_width_hull": 1.0947561957804424,
+     "p_disconnected": 0.0,
+     "p_point_estimate_outside": 0.0,
+     "p_touches_grid_top": 0.0
+    },
+    "gauss_stub": {
+     "half_width_component": 1.2232773633506708,
+     "half_width_lebesgue": 1.2232773633506708,
+     "half_width_hull": 1.2232773633506708,
+     "p_disconnected": 0.0,
+     "p_point_estimate_outside": 0.0,
+     "p_touches_grid_top": 0.0
+    }
+   },
+   "predicted_half_width_fixed_tilt": 1.2229103883141903,
+   "half_width_rel_error_fixed_tilt": 0.00024890676605729195,
+   "predicted_half_width_tilt_mixture": 1.404881485239521,
+   "half_width_rel_error_tilt_mixture": 0.000250052801581118,
+   "predicted_half_width_chernoff_sup": 1.0950300668315283,
+   "half_width_rel_error_chernoff_sup": 0.00025010368151656405,
+   "predicted_half_width_gauss_stub": 1.223581257746992,
+   "half_width_rel_error_gauss_stub": 0.00024836470352670894
+  },
+  {
+   "family": "poisson",
+   "theta": 10.0,
+   "n": 50,
+   "alpha": 0.1,
+   "nominal_coverage": 0.9,
+   "coverage_fixed_tilt": 0.9861256277880527,
+   "support_mass_fixed_tilt": 0.9999999999998097,
+   "coverage_tilt_mixture": 0.995792165307065,
+   "support_mass_tilt_mixture": 0.9999999999998097,
+   "coverage_chernoff_sup": 0.9682181384392626,
+   "support_mass_chernoff_sup": 0.9999999999998097,
+   "coverage_gauss_stub": 0.9869420207839851,
+   "support_mass_gauss_stub": 0.9999999999998097,
+   "widths": {
+    "grid_points": 10054,
+    "domain": [
+     0.0,
+     31.46625258399798
+    ],
+    "outcomes": 358,
+    "outcome_mass": 0.9999999999998088,
+    "fixed_tilt": {
+     "half_width_component": 1.1050780335148387,
+     "half_width_lebesgue": 1.105464463582968,
+     "half_width_hull": 5.575338868255449,
+     "p_disconnected": 0.9999999999998088,
+     "p_point_estimate_outside": 0.0,
+     "p_touches_grid_top": 0.0
+    },
+    "tilt_mixture": {
+     "half_width_component": 1.2850852186546176,
+     "half_width_lebesgue": 1.285098377716774,
+     "half_width_hull": 5.668238967306159,
+     "p_disconnected": 0.9999999999998088,
+     "p_point_estimate_outside": 0.0,
+     "p_touches_grid_top": 0.0
+    },
+    "chernoff_sup": {
+     "half_width_component": 0.9597105109773425,
+     "half_width_lebesgue": 0.9597105109773425,
+     "half_width_hull": 0.9597105109773425,
+     "p_disconnected": 0.0,
+     "p_point_estimate_outside": 0.0,
+     "p_touches_grid_top": 0.0
+    },
+    "gauss_stub": {
+     "half_width_component": 1.105556344231191,
+     "half_width_lebesgue": 1.105556344231191,
+     "half_width_hull": 1.105556344231191,
+     "p_disconnected": 0.0,
+     "p_point_estimate_outside": 0.0,
+     "p_touches_grid_top": 0.0
+    }
+   },
+   "predicted_half_width_fixed_tilt": 1.1053534116781423,
+   "half_width_rel_error_fixed_tilt": 0.00024913132794832365,
+   "predicted_half_width_tilt_mixture": 1.2854067476480662,
+   "half_width_rel_error_tilt_mixture": 0.0002501379380782965,
+   "predicted_half_width_chernoff_sup": 0.9599507349135079,
+   "half_width_rel_error_chernoff_sup": 0.00025024610891834063,
+   "predicted_half_width_gauss_stub": 1.105831367325691,
+   "half_width_rel_error_gauss_stub": 0.00024870256227674275
+  },
+  {
+   "family": "poisson",
+   "theta": 10.0,
+   "n": 200,
+   "alpha": 0.05,
+   "nominal_coverage": 0.95,
+   "coverage_fixed_tilt": 0.99384481388455,
+   "support_mass_fixed_tilt": 0.9999999999997472,
+   "coverage_tilt_mixture": 0.998318852675463,
+   "support_mass_tilt_mixture": 0.9999999999997472,
+   "coverage_chernoff_sup": 0.9856565474635351,
+   "support_mass_chernoff_sup": 0.9999999999997472,
+   "coverage_gauss_stub": 0.9938383799764119,
+   "support_mass_gauss_stub": 0.9999999999997472,
+   "widths": {
+    "grid_points": 10054,
+    "domain": [
+     0.0,
+     20.733126291998992
+    ],
+    "outcomes": 718,
+    "outcome_mass": 0.9999999999997461,
+    "fixed_tilt": {
+     "half_width_component": 0.6108155094775886,
+     "half_width_lebesgue": 0.610895346407753,
+     "half_width_hull": 5.312233370964478,
+     "p_disconnected": 0.9999999999997461,
+     "p_point_estimate_outside": 0.0,
+     "p_touches_grid_top": 0.0
+    },
+    "tilt_mixture": {
+     "half_width_component": 0.702231863096412,
+     "half_width_lebesgue": 0.7022359608410484,
+     "half_width_hull": 5.358890507586765,
+     "p_disconnected": 0.9999999999997461,
+     "p_point_estimate_outside": 0.0,
+     "p_touches_grid_top": 0.0
+    },
+    "chernoff_sup": {
+     "half_width_component": 0.5473440540989596,
+     "half_width_lebesgue": 0.5473440540989596,
+     "half_width_hull": 0.5473440540989596,
+     "p_disconnected": 0.0,
+     "p_point_estimate_outside": 0.0,
+     "p_touches_grid_top": 0.0
+    },
+    "gauss_stub": {
+     "half_width_component": 0.6108995849103054,
+     "half_width_lebesgue": 0.6108995849103054,
+     "half_width_hull": 0.6108995849103054,
+     "p_disconnected": 0.0,
+     "p_point_estimate_outside": 0.0,
+     "p_touches_grid_top": 0.0
+    }
+   },
+   "predicted_half_width_fixed_tilt": 0.6108536465221146,
+   "half_width_rel_error_fixed_tilt": 6.243237597610461e-05,
+   "predicted_half_width_tilt_mixture": 0.702275866068165,
+   "half_width_rel_error_tilt_mixture": 6.26576732578872e-05,
+   "predicted_half_width_chernoff_sup": 0.547378377831846,
+   "half_width_rel_error_chernoff_sup": 6.270567906302958e-05,
+   "predicted_half_width_gauss_stub": 0.6109377062226127,
+   "half_width_rel_error_gauss_stub": 6.239803488803262e-05
+  },
+  {
+   "family": "poisson",
+   "theta": 10.0,
+   "n": 200,
+   "alpha": 0.1,
+   "nominal_coverage": 0.9,
+   "coverage_fixed_tilt": 0.9865233712332423,
+   "support_mass_fixed_tilt": 0.9999999999997472,
+   "coverage_tilt_mixture": 0.9959305104731961,
+   "support_mass_tilt_mixture": 0.9999999999997472,
+   "coverage_chernoff_sup": 0.968187175262738,
+   "support_mass_chernoff_sup": 0.9999999999997472,
+   "coverage_gauss_stub": 0.9865225489252143,
+   "support_mass_gauss_stub": 0.9999999999997472,
+   "widths": {
+    "grid_points": 10054,
+    "domain": [
+     0.0,
+     20.733126291998992
+    ],
+    "outcomes": 718,
+    "outcome_mass": 0.9999999999997461,
+    "fixed_tilt": {
+     "half_width_component": 0.5521909485351388,
+     "half_width_lebesgue": 0.5522645733179768,
+     "half_width_hull": 5.281796105362051,
+     "p_disconnected": 0.9999999999997461,
+     "p_point_estimate_outside": 0.0,
+     "p_touches_grid_top": 0.0
+    },
+    "tilt_mixture": {
+     "half_width_component": 0.6425288440116116,
+     "half_width_lebesgue": 0.6425312368948723,
+     "half_width_hull": 5.327688931663276,
+     "p_disconnected": 0.9999999999997461,
+     "p_point_estimate_outside": 0.0,
+     "p_touches_grid_top": 0.0
+    },
+    "chernoff_sup": {
+     "half_width_component": 0.4798531585372862,
+     "half_width_lebesgue": 0.4798531585372862,
+     "half_width_hull": 0.4798531585372862,
+     "p_disconnected": 0.0,
+     "p_point_estimate_outside": 0.0,
+     "p_touches_grid_top": 0.0
+    },
+    "gauss_stub": {
+     "half_width_component": 0.5522508160544832,
+     "half_width_lebesgue": 0.5522508160544832,
+     "half_width_hull": 0.5522508160544832,
+     "p_disconnected": 0.0,
+     "p_point_estimate_outside": 0.0,
+     "p_touches_grid_top": 0.0
+    }
+   },
+   "predicted_half_width_fixed_tilt": 0.5522254330789531,
+   "half_width_rel_error_fixed_tilt": 6.244649693514268e-05,
+   "predicted_half_width_tilt_mixture": 0.6425691245606107,
+   "half_width_rel_error_tilt_mixture": 6.268671720978805e-05,
+   "predicted_half_width_chernoff_sup": 0.47988328351367127,
+   "half_width_rel_error_chernoff_sup": 6.277563195049367e-05,
+   "predicted_half_width_gauss_stub": 0.5522852892975054,
+   "half_width_rel_error_gauss_stub": 6.241926716179963e-05
+  },
+  {
+   "family": "poisson",
+   "theta": 10.0,
+   "n": 1000,
+   "alpha": 0.05,
+   "nominal_coverage": 0.95,
+   "coverage_fixed_tilt": 0.9937627766609909,
+   "support_mass_fixed_tilt": 1.0000000000140308,
+   "coverage_tilt_mixture": 0.9983108054017531,
+   "support_mass_tilt_mixture": 1.0000000000140308,
+   "coverage_chernoff_sup": 0.9855151740903589,
+   "support_mass_chernoff_sup": 1.0000000000140308,
+   "coverage_gauss_stub": 0.993761497747335,
+   "support_mass_gauss_stub": 1.0000000000140308,
+   "widths": {
+    "grid_points": 10054,
+    "domain": [
+     0.0,
+     14.8
+    ],
+    "outcomes": 1606,
+    "outcome_mass": 1.0000000000140297,
+    "fixed_tilt": {
+     "half_width_component": 0.27310690478411837,
+     "half_width_lebesgue": 0.27312015907481585,
+     "half_width_hull": 5.137918635694767,
+     "p_disconnected": 1.0000000000140297,
+     "p_point_estimate_outside": 0.0,
+     "p_touches_grid_top": 0.0
+    },
+    "tilt_mixture": {
+     "half_width_component": 0.31404377404807843,
+     "half_width_lebesgue": 0.31404438997205253,
+     "half_width_hull": 5.158576760188488,
+     "p_disconnected": 1.0000000000140297,
+     "p_point_estimate_outside": 0.0,
+     "p_touches_grid_top": 0.0
+    },
+    "chernoff_sup": {
+     "half_width_component": 0.24477564381735237,
+     "half_width_lebesgue": 0.24477564381735237,
+     "half_width_hull": 0.24477564381735237,
+     "p_disconnected": 0.0,
+     "p_point_estimate_outside": 0.0,
+     "p_touches_grid_top": 0.0
+    },
+    "gauss_stub": {
+     "half_width_component": 0.2731144283850735,
+     "half_width_lebesgue": 0.2731144283850735,
+     "half_width_hull": 0.2731144283850735,
+     "p_disconnected": 0.0,
+     "p_point_estimate_outside": 0.0,
+     "p_touches_grid_top": 0.0
+    }
+   },
+   "predicted_half_width_fixed_tilt": 0.27311031797757845,
+   "half_width_rel_error_fixed_tilt": 1.2497489971686683e-05,
+   "predicted_half_width_tilt_mixture": 0.31404774971309113,
+   "half_width_rel_error_tilt_mixture": 1.2659428435112401e-05,
+   "predicted_half_width_chernoff_sup": 0.24477875686286765,
+   "half_width_rel_error_chernoff_sup": 1.2717792814958361e-05,
+   "predicted_half_width_gauss_stub": 0.27311784129435956,
+   "half_width_rel_error_gauss_stub": 1.2496105233905058e-05
+  },
+  {
+   "family": "poisson",
+   "theta": 10.0,
+   "n": 1000,
+   "alpha": 0.1,
+   "nominal_coverage": 0.9,
+   "coverage_fixed_tilt": 0.9864902614963906,
+   "support_mass_fixed_tilt": 1.0000000000140308,
+   "coverage_tilt_mixture": 0.9958952860627854,
+   "support_mass_tilt_mixture": 1.0000000000140308,
+   "coverage_chernoff_sup": 0.9680450687466537,
+   "support_mass_chernoff_sup": 1.0000000000140308,
+   "coverage_gauss_stub": 0.9862990168495123,
+   "support_mass_gauss_stub": 1.0000000000140308,
+   "widths": {
+    "grid_points": 10054,
+    "domain": [
+     0.0,
+     14.8
+    ],
+    "outcomes": 1606,
+    "outcome_mass": 1.0000000000140297,
+    "fixed_tilt": {
+     "half_width_component": 0.24690581441654968,
+     "half_width_lebesgue": 0.24691537858681883,
+     "half_width_hull": 5.124593068931089,
+     "p_disconnected": 1.0000000000140297,
+     "p_point_estimate_outside": 0.0,
+     "p_touches_grid_top": 0.0
+    },
+    "tilt_mixture": {
+     "half_width_component": 0.28734580938926924,
+     "half_width_lebesgue": 0.28734622344850586,
+     "half_width_hull": 5.144957830270588,
+     "p_disconnected": 1.0000000000140297,
+     "p_point_estimate_outside": 0.0,
+     "p_touches_grid_top": 0.0
+    },
+    "chernoff_sup": {
+     "half_width_component": 0.21459660487861912,
+     "half_width_lebesgue": 0.21459660487861912,
+     "half_width_hull": 0.21459660487861912,
+     "p_disconnected": 0.0,
+     "p_point_estimate_outside": 0.0,
+     "p_touches_grid_top": 0.0
+    },
+    "gauss_stub": {
+     "half_width_component": 0.24691117104051613,
+     "half_width_lebesgue": 0.24691117104051613,
+     "half_width_hull": 0.24691117104051613,
+     "p_disconnected": 0.0,
+     "p_point_estimate_outside": 0.0,
+     "p_touches_grid_top": 0.0
+    }
+   },
+   "predicted_half_width_fixed_tilt": 0.2469089003231959,
+   "half_width_rel_error_fixed_tilt": 1.2498158803416871e-05,
+   "predicted_half_width_tilt_mixture": 0.2873494557072078,
+   "half_width_rel_error_tilt_mixture": 1.2689489630714821e-05,
+   "predicted_half_width_chernoff_sup": 0.2145993477889805,
+   "half_width_rel_error_chernoff_sup": 1.278154099548708e-05,
+   "predicted_half_width_gauss_stub": 0.24691425668984657,
+   "half_width_rel_error_gauss_stub": 1.2496845551986391e-05
+  },
+  {
+   "family": "gamma",
+   "theta": 0.5,
+   "n": 50,
+   "alpha": 0.05,
+   "nominal_coverage": 0.95,
+   "coverage_fixed_tilt": 0.9944125298758756,
+   "support_mass_fixed_tilt": 1.0,
+   "coverage_tilt_mixture": 0.9982586539313414,
+   "support_mass_tilt_mixture": 1.0,
+   "coverage_chernoff_sup": 0.9855433294246372,
+   "support_mass_chernoff_sup": 1.0,
+   "coverage_gauss_stub": 0.9932134288832162,
+   "support_mass_gauss_stub": 1.0,
+   "widths": {
+    "grid_points": 10054,
+    "domain": [
+     0.0,
+     2.9000000000000004
+    ],
+    "outcomes": 64,
+    "outcome_mass": 1.0,
+    "fixed_tilt": {
+     "half_width_component": 0.1434489050070784,
+     "half_width_lebesgue": 0.1434489050070784,
+     "half_width_hull": 0.1434489050070784,
+     "p_disconnected": 0.0,
+     "p_point_estimate_outside": 0.0,
+     "p_touches_grid_top": 0.0
+    },
+    "tilt_mixture": {
+     "half_width_component": 0.16189622529913317,
+     "half_width_lebesgue": 0.16189622529913317,
+     "half_width_hull": 0.16189622529913317,
+     "p_disconnected": 0.0,
+     "p_point_estimate_outside": 0.0,
+     "p_touches_grid_top": 0.0
+    },
+    "chernoff_sup": {
+     "half_width_component": 0.12506714405586628,
+     "half_width_lebesgue": 0.12506714405586628,
+     "half_width_hull": 0.12506714405586628,
+     "p_disconnected": 0.0,
+     "p_point_estimate_outside": 0.0,
+     "p_touches_grid_top": 0.0
+    },
+    "gauss_stub": {
+     "half_width_component": 0.14755013709215686,
+     "half_width_lebesgue": 0.14755013709215686,
+     "half_width_hull": 0.14755013709215686,
+     "p_disconnected": 0.0,
+     "p_point_estimate_outside": 0.0,
+     "p_touches_grid_top": 0.0
+    }
+   },
+   "predicted_half_width_fixed_tilt": 0.14344918086386704,
+   "half_width_rel_error_fixed_tilt": 1.923027980869777e-06,
+   "predicted_half_width_tilt_mixture": 0.16189655418250548,
+   "half_width_rel_error_tilt_mixture": 2.0314414594820667e-06,
+   "predicted_half_width_chernoff_sup": 0.1250674005289087,
+   "half_width_rel_error_chernoff_sup": 2.0506786047379813e-06,
+   "predicted_half_width_gauss_stub": 0.14755042106557137,
+   "half_width_rel_error_gauss_stub": 1.9245855921975357e-06
+  },
+  {
+   "family": "gamma",
+   "theta": 0.5,
+   "n": 50,
+   "alpha": 0.1,
+   "nominal_coverage": 0.9,
+   "coverage_fixed_tilt": 0.9874881352492665,
+   "support_mass_fixed_tilt": 1.0,
+   "coverage_tilt_mixture": 0.9958296233285007,
+   "support_mass_tilt_mixture": 1.0,
+   "coverage_chernoff_sup": 0.9679815946749286,
+   "support_mass_chernoff_sup": 1.0,
+   "coverage_gauss_stub": 0.98617077360927,
+   "support_mass_gauss_stub": 1.0,
+   "widths": {
+    "grid_points": 10054,
+    "domain": [
+     0.0,
+     2.9000000000000004
+    ],
+    "outcomes": 64,
+    "outcome_mass": 1.0,
+    "fixed_tilt": {
+     "half_width_component": 0.12863191477687042,
+     "half_width_lebesgue": 0.12863191477687042,
+     "half_width_hull": 0.12863191477687042,
+     "p_disconnected": 0.0,
+     "p_point_estimate_outside": 0.0,
+     "p_touches_grid_top": 0.0
+    },
+    "tilt_mixture": {
+     "half_width_component": 0.1472704475210706,
+     "half_width_lebesgue": 0.1472704475210706,
+     "half_width_hull": 0.1472704475210706,
+     "p_disconnected": 0.0,
+     "p_point_estimate_outside": 0.0,
+     "p_touches_grid_top": 0.0
+    },
+    "chernoff_sup": {
+     "half_width_component": 0.10909901507307224,
+     "half_width_lebesgue": 0.10909901507307224,
+     "half_width_hull": 0.10909901507307224,
+     "p_disconnected": 0.0,
+     "p_point_estimate_outside": 0.0,
+     "p_touches_grid_top": 0.0
+    },
+    "gauss_stub": {
+     "half_width_component": 0.13146100045113238,
+     "half_width_lebesgue": 0.13146100045113238,
+     "half_width_hull": 0.13146100045113238,
+     "p_disconnected": 0.0,
+     "p_point_estimate_outside": 0.0,
+     "p_touches_grid_top": 0.0
+    }
+   },
+   "predicted_half_width_fixed_tilt": 0.1286321622849611,
+   "half_width_rel_error_fixed_tilt": 1.9241540085526883e-06,
+   "predicted_half_width_tilt_mixture": 0.14727074822235775,
+   "half_width_rel_error_tilt_mixture": 2.041826301405636e-06,
+   "predicted_half_width_chernoff_sup": 0.10909924446559094,
+   "half_width_rel_error_chernoff_sup": 2.1026040998369466e-06,
+   "predicted_half_width_gauss_stub": 0.1314612534319896,
+   "half_width_rel_error_gauss_stub": 1.924375818961634e-06
+  },
+  {
+   "family": "gamma",
+   "theta": 0.5,
+   "n": 200,
+   "alpha": 0.05,
+   "nominal_coverage": 0.95,
+   "coverage_fixed_tilt": 0.9938693023554117,
+   "support_mass_fixed_tilt": 1.0,
+   "coverage_tilt_mixture": 0.9982975119272216,
+   "support_mass_tilt_mixture": 1.0,
+   "coverage_chernoff_sup": 0.9856043915330182,
+   "support_mass_chernoff_sup": 1.0,
+   "coverage_gauss_stub": 0.9935670660857706,
+   "support_mass_gauss_stub": 1.0,
+   "widths": {
+    "grid_points": 10054,
+    "domain": [
+     0.0,
+     1.7000000000000002
+    ],
+    "outcomes": 64,
+    "outcome_mass": 1.0,
+    "fixed_tilt": {
+     "half_width_component": 0.06910362997036648,
+     "half_width_lebesgue": 0.06910362997036648,
+     "half_width_hull": 0.06910362997036648,
+     "p_disconnected": 0.0,
+     "p_point_estimate_outside": 0.0,
+     "p_touches_grid_top": 0.0
+    },
+    "tilt_mixture": {
+     "half_width_component": 0.07910471409208739,
+     "half_width_lebesgue": 0.07910471409208739,
+     "half_width_hull": 0.07910471409208739,
+     "p_disconnected": 0.0,
+     "p_point_estimate_outside": 0.0,
+     "p_touches_grid_top": 0.0
+    },
+    "chernoff_sup": {
+     "half_width_component": 0.061525618355404474,
+     "half_width_lebesgue": 0.061525618355404474,
+     "half_width_hull": 0.061525618355404474,
+     "p_disconnected": 0.0,
+     "p_point_estimate_outside": 0.0,
+     "p_touches_grid_top": 0.0
+    },
+    "gauss_stub": {
+     "half_width_component": 0.06957018947965152,
+     "half_width_lebesgue": 0.06957018947965152,
+     "half_width_hull": 0.06957018947965152,
+     "p_disconnected": 0.0,
+     "p_point_estimate_outside": 0.0,
+     "p_touches_grid_top": 0.0
+    }
+   },
+   "predicted_half_width_fixed_tilt": 0.06910366357771605,
+   "half_width_rel_error_fixed_tilt": 4.863323857225571e-07,
+   "predicted_half_width_tilt_mixture": 0.07910476478748826,
+   "half_width_rel_error_tilt_mixture": 6.408640618981795e-07,
+   "predicted_half_width_chernoff_sup": 0.06152566182359173,
+   "half_width_rel_error_chernoff_sup": 7.065049927071273e-07,
+   "predicted_half_width_gauss_stub": 0.06957022315253583,
+   "half_width_rel_error_gauss_stub": 4.840128835060403e-07
+  },
+  {
+   "family": "gamma",
+   "theta": 0.5,
+   "n": 200,
+   "alpha": 0.1,
+   "nominal_coverage": 0.9,
+   "coverage_fixed_tilt": 0.9867107026794244,
+   "support_mass_fixed_tilt": 1.0,
+   "coverage_tilt_mixture": 0.9959152816504561,
+   "support_mass_tilt_mixture": 1.0,
+   "coverage_chernoff_sup": 0.9680886372104124,
+   "support_mass_chernoff_sup": 1.0,
+   "coverage_gauss_stub": 0.9863817732280487,
+   "support_mass_gauss_stub": 1.0,
+   "widths": {
+    "grid_points": 10054,
+    "domain": [
+     0.0,
+     1.7000000000000002
+    ],
+    "outcomes": 64,
+    "outcome_mass": 1.0,
+    "fixed_tilt": {
+     "half_width_component": 0.06235161313878512,
+     "half_width_lebesgue": 0.06235161313878512,
+     "half_width_hull": 0.06235161313878512,
+     "p_disconnected": 0.0,
+     "p_point_estimate_outside": 0.0,
+     "p_touches_grid_top": 0.0
+    },
+    "tilt_mixture": {
+     "half_width_component": 0.07228704150851731,
+     "half_width_lebesgue": 0.07228704150851731,
+     "half_width_hull": 0.07228704150851731,
+     "p_disconnected": 0.0,
+     "p_point_estimate_outside": 0.0,
+     "p_touches_grid_top": 0.0
+    },
+    "chernoff_sup": {
+     "half_width_component": 0.053872669554829694,
+     "half_width_lebesgue": 0.053872669554829694,
+     "half_width_hull": 0.053872669554829694,
+     "p_disconnected": 0.0,
+     "p_point_estimate_outside": 0.0,
+     "p_touches_grid_top": 0.0
+    },
+    "gauss_stub": {
+     "half_width_component": 0.06267901829228334,
+     "half_width_lebesgue": 0.06267901829228334,
+     "half_width_hull": 0.06267901829228334,
+     "p_disconnected": 0.0,
+     "p_point_estimate_outside": 0.0,
+     "p_touches_grid_top": 0.0
+    }
+   },
+   "predicted_half_width_fixed_tilt": 0.06235164333824095,
+   "half_width_rel_error_fixed_tilt": 4.843409765660534e-07,
+   "predicted_half_width_tilt_mixture": 0.07228709019811869,
+   "half_width_rel_error_tilt_mixture": 6.735587398116128e-07,
+   "predicted_half_width_chernoff_sup": 0.05387271013573269,
+   "half_width_rel_error_chernoff_sup": 7.532738356179371e-07,
+   "predicted_half_width_gauss_stub": 0.0626790485389023,
+   "half_width_rel_error_gauss_stub": 4.825634668126459e-07
+  },
+  {
+   "family": "gamma",
+   "theta": 0.5,
+   "n": 1000,
+   "alpha": 0.05,
+   "nominal_coverage": 0.95,
+   "coverage_fixed_tilt": 0.9937214486854163,
+   "support_mass_fixed_tilt": 1.0,
+   "coverage_tilt_mixture": 0.9983097671767627,
+   "support_mass_tilt_mixture": 1.0,
+   "coverage_chernoff_sup": 0.9856206687005877,
+   "support_mass_chernoff_sup": 1.0,
+   "coverage_gauss_stub": 0.9936608778802857,
+   "support_mass_gauss_stub": 1.0,
+   "widths": {
+    "grid_points": 10054,
+    "domain": [
+     0.0,
+     1.0366563145999497
+    ],
+    "outcomes": 64,
+    "outcome_mass": 1.0,
+    "fixed_tilt": {
+     "half_width_component": 0.030606207837960385,
+     "half_width_lebesgue": 0.030606207837960385,
+     "half_width_hull": 0.030606207837960385,
+     "p_disconnected": 0.0,
+     "p_point_estimate_outside": 0.0,
+     "p_touches_grid_top": 0.0
+    },
+    "tilt_mixture": {
+     "half_width_component": 0.03516370808997869,
+     "half_width_lebesgue": 0.03516370808997869,
+     "half_width_hull": 0.03516370808997869,
+     "p_disconnected": 0.0,
+     "p_point_estimate_outside": 0.0,
+     "p_touches_grid_top": 0.0
+    },
+    "chernoff_sup": {
+     "half_width_component": 0.02739625623089301,
+     "half_width_lebesgue": 0.02739625623089301,
+     "half_width_hull": 0.02739625623089301,
+     "p_disconnected": 0.0,
+     "p_point_estimate_outside": 0.0,
+     "p_touches_grid_top": 0.0
+    },
+    "gauss_stub": {
+     "half_width_component": 0.030646935321309073,
+     "half_width_lebesgue": 0.030646935321309073,
+     "half_width_hull": 0.030646935321309073,
+     "p_disconnected": 0.0,
+     "p_point_estimate_outside": 0.0,
+     "p_touches_grid_top": 0.0
+    }
+   },
+   "predicted_half_width_fixed_tilt": 0.030606210794551114,
+   "half_width_rel_error_fixed_tilt": 9.660100523494272e-08,
+   "predicted_half_width_tilt_mixture": 0.03516371717874259,
+   "half_width_rel_error_tilt_mixture": 2.5846994070825947e-07,
+   "predicted_half_width_chernoff_sup": 0.027396264347366667,
+   "half_width_rel_error_chernoff_sup": 2.962620579745845e-07,
+   "predicted_half_width_gauss_stub": 0.030646938286921777,
+   "half_width_rel_error_gauss_stub": 9.676701390401932e-08
+  },
+  {
+   "family": "gamma",
+   "theta": 0.5,
+   "n": 1000,
+   "alpha": 0.1,
+   "nominal_coverage": 0.9,
+   "coverage_fixed_tilt": 0.9865015563382782,
+   "support_mass_fixed_tilt": 1.0,
+   "coverage_tilt_mixture": 0.9959353299371317,
+   "support_mass_tilt_mixture": 1.0,
+   "coverage_chernoff_sup": 0.9681171763088636,
+   "support_mass_chernoff_sup": 1.0,
+   "coverage_gauss_stub": 0.9864357967736656,
+   "support_mass_gauss_stub": 1.0,
+   "widths": {
+    "grid_points": 10054,
+    "domain": [
+     0.0,
+     1.0366563145999497
+    ],
+    "outcomes": 64,
+    "outcome_mass": 1.0,
+    "fixed_tilt": {
+     "half_width_component": 0.02765943332742328,
+     "half_width_lebesgue": 0.02765943332742328,
+     "half_width_hull": 0.02765943332742328,
+     "p_disconnected": 0.0,
+     "p_point_estimate_outside": 0.0,
+     "p_touches_grid_top": 0.0
+    },
+    "tilt_mixture": {
+     "half_width_component": 0.03216668283725317,
+     "half_width_lebesgue": 0.03216668283725317,
+     "half_width_hull": 0.03216668283725317,
+     "p_disconnected": 0.0,
+     "p_point_estimate_outside": 0.0,
+     "p_touches_grid_top": 0.0
+    },
+    "chernoff_sup": {
+     "half_width_component": 0.024012579231523012,
+     "half_width_lebesgue": 0.024012579231523012,
+     "half_width_hull": 0.024012579231523012,
+     "p_disconnected": 0.0,
+     "p_point_estimate_outside": 0.0,
+     "p_touches_grid_top": 0.0
+    },
+    "gauss_stub": {
+     "half_width_component": 0.027688136990528613,
+     "half_width_lebesgue": 0.027688136990528613,
+     "half_width_hull": 0.027688136990528613,
+     "p_disconnected": 0.0,
+     "p_point_estimate_outside": 0.0,
+     "p_touches_grid_top": 0.0
+    }
+   },
+   "predicted_half_width_fixed_tilt": 0.027659436016777506,
+   "half_width_rel_error_fixed_tilt": 9.723098561357646e-08,
+   "predicted_half_width_tilt_mixture": 0.032166692266812735,
+   "half_width_rel_error_tilt_mixture": 2.931466961389332e-07,
+   "predicted_half_width_chernoff_sup": 0.02401258838957901,
+   "half_width_rel_error_chernoff_sup": 3.813856236152873e-07,
+   "predicted_half_width_gauss_stub": 0.027688139689922286,
+   "half_width_rel_error_gauss_stub": 9.749277864444911e-08
+  },
+  {
+   "family": "gamma",
+   "theta": 1.0,
+   "n": 50,
+   "alpha": 0.05,
+   "nominal_coverage": 0.95,
+   "coverage_fixed_tilt": 0.9944125298758756,
+   "support_mass_fixed_tilt": 1.0,
+   "coverage_tilt_mixture": 0.9982586539313414,
+   "support_mass_tilt_mixture": 1.0,
+   "coverage_chernoff_sup": 0.9855433294246372,
+   "support_mass_chernoff_sup": 1.0,
+   "coverage_gauss_stub": 0.9932134288832162,
+   "support_mass_gauss_stub": 1.0,
+   "widths": {
+    "grid_points": 10054,
+    "domain": [
+     0.0,
+     5.800000000000001
+    ],
+    "outcomes": 64,
+    "outcome_mass": 1.0,
+    "fixed_tilt": {
+     "half_width_component": 0.2868978100141568,
+     "half_width_lebesgue": 0.2868978100141568,
+     "half_width_hull": 0.2868978100141568,
+     "p_disconnected": 0.0,
+     "p_point_estimate_outside": 0.0,
+     "p_touches_grid_top": 0.0
+    },
+    "tilt_mixture": {
+     "half_width_component": 0.32379245059826633,
+     "half_width_lebesgue": 0.32379245059826633,
+     "half_width_hull": 0.32379245059826633,
+     "p_disconnected": 0.0,
+     "p_point_estimate_outside": 0.0,
+     "p_touches_grid_top": 0.0
+    },
+    "chernoff_sup": {
+     "half_width_component": 0.25013428811173255,
+     "half_width_lebesgue": 0.25013428811173255,
+     "half_width_hull": 0.25013428811173255,
+     "p_disconnected": 0.0,
+     "p_point_estimate_outside": 0.0,
+     "p_touches_grid_top": 0.0
+    },
+    "gauss_stub": {
+     "half_width_component": 0.2951002741843137,
+     "half_width_lebesgue": 0.2951002741843137,
+     "half_width_hull": 0.2951002741843137,
+     "p_disconnected": 0.0,
+     "p_point_estimate_outside": 0.0,
+     "p_touches_grid_top": 0.0
+    }
+   },
+   "predicted_half_width_fixed_tilt": 0.2868983617277341,
+   "half_width_rel_error_fixed_tilt": 1.923027980869777e-06,
+   "predicted_half_width_tilt_mixture": 0.32379310836501096,
+   "half_width_rel_error_tilt_mixture": 2.0314414594820667e-06,
+   "predicted_half_width_chernoff_sup": 0.2501348010578174,
+   "half_width_rel_error_chernoff_sup": 2.0506786047379813e-06,
+   "predicted_half_width_gauss_stub": 0.2951008421311428,
+   "half_width_rel_error_gauss_stub": 1.9245855923856444e-06
+  },
+  {
+   "family": "gamma",
+   "theta": 1.0,
+   "n": 50,
+   "alpha": 0.1,
+   "nominal_coverage": 0.9,
+   "coverage_fixed_tilt": 0.9874881352492665,
+   "support_mass_fixed_tilt": 1.0,
+   "coverage_tilt_mixture": 0.9958296233285007,
+   "support_mass_tilt_mixture": 1.0,
+   "coverage_chernoff_sup": 0.9679815946749286,
+   "support_mass_chernoff_sup": 1.0,
+   "coverage_gauss_stub": 0.98617077360927,
+   "support_mass_gauss_stub": 1.0,
+   "widths": {
+    "grid_points": 10054,
+    "domain": [
+     0.0,
+     5.800000000000001
+    ],
+    "outcomes": 64,
+    "outcome_mass": 1.0,
+    "fixed_tilt": {
+     "half_width_component": 0.2572638295537408,
+     "half_width_lebesgue": 0.2572638295537408,
+     "half_width_hull": 0.2572638295537408,
+     "p_disconnected": 0.0,
+     "p_point_estimate_outside": 0.0,
+     "p_touches_grid_top": 0.0
+    },
+    "tilt_mixture": {
+     "half_width_component": 0.2945408950421412,
+     "half_width_lebesgue": 0.2945408950421412,
+     "half_width_hull": 0.2945408950421412,
+     "p_disconnected": 0.0,
+     "p_point_estimate_outside": 0.0,
+     "p_touches_grid_top": 0.0
+    },
+    "chernoff_sup": {
+     "half_width_component": 0.21819803014614447,
+     "half_width_lebesgue": 0.21819803014614447,
+     "half_width_hull": 0.21819803014614447,
+     "p_disconnected": 0.0,
+     "p_point_estimate_outside": 0.0,
+     "p_touches_grid_top": 0.0
+    },
+    "gauss_stub": {
+     "half_width_component": 0.26292200090226475,
+     "half_width_lebesgue": 0.26292200090226475,
+     "half_width_hull": 0.26292200090226475,
+     "p_disconnected": 0.0,
+     "p_point_estimate_outside": 0.0,
+     "p_touches_grid_top": 0.0
+    }
+   },
+   "predicted_half_width_fixed_tilt": 0.2572643245699222,
+   "half_width_rel_error_fixed_tilt": 1.9241540087684628e-06,
+   "predicted_half_width_tilt_mixture": 0.2945414964447155,
+   "half_width_rel_error_tilt_mixture": 2.041826301405636e-06,
+   "predicted_half_width_chernoff_sup": 0.21819848893118188,
+   "half_width_rel_error_chernoff_sup": 2.1026040998369466e-06,
+   "predicted_half_width_gauss_stub": 0.2629225068639793,
+   "half_width_rel_error_gauss_stub": 1.924375819172765e-06
+  },
+  {
+   "family": "gamma",
+   "theta": 1.0,
+   "n": 200,
+   "alpha": 0.05,
+   "nominal_coverage": 0.95,
+   "coverage_fixed_tilt": 0.9938693023554117,
+   "support_mass_fixed_tilt": 1.0,
+   "coverage_tilt_mixture": 0.9982975119272216,
+   "support_mass_tilt_mixture": 1.0,
+   "coverage_chernoff_sup": 0.9856043915330182,
+   "support_mass_chernoff_sup": 1.0,
+   "coverage_gauss_stub": 0.9935670660857706,
+   "support_mass_gauss_stub": 1.0,
+   "widths": {
+    "grid_points": 10054,
+    "domain": [
+     0.0,
+     3.4000000000000004
+    ],
+    "outcomes": 64,
+    "outcome_mass": 1.0,
+    "fixed_tilt": {
+     "half_width_component": 0.13820725994073296,
+     "half_width_lebesgue": 0.13820725994073296,
+     "half_width_hull": 0.13820725994073296,
+     "p_disconnected": 0.0,
+     "p_point_estimate_outside": 0.0,
+     "p_touches_grid_top": 0.0
+    },
+    "tilt_mixture": {
+     "half_width_component": 0.15820942818417477,
+     "half_width_lebesgue": 0.15820942818417477,
+     "half_width_hull": 0.15820942818417477,
+     "p_disconnected": 0.0,
+     "p_point_estimate_outside": 0.0,
+     "p_touches_grid_top": 0.0
+    },
+    "chernoff_sup": {
+     "half_width_component": 0.12305123671080895,
+     "half_width_lebesgue": 0.12305123671080895,
+     "half_width_hull": 0.12305123671080895,
+     "p_disconnected": 0.0,
+     "p_point_estimate_outside": 0.0,
+     "p_touches_grid_top": 0.0
+    },
+    "gauss_stub": {
+     "half_width_component": 0.13914037895930303,
+     "half_width_lebesgue": 0.13914037895930303,
+     "half_width_hull": 0.13914037895930303,
+     "p_disconnected": 0.0,
+     "p_point_estimate_outside": 0.0,
+     "p_touches_grid_top": 0.0
+    }
+   },
+   "predicted_half_width_fixed_tilt": 0.1382073271554321,
+   "half_width_rel_error_fixed_tilt": 4.863323857225571e-07,
+   "predicted_half_width_tilt_mixture": 0.15820952957497653,
+   "half_width_rel_error_tilt_mixture": 6.408640618981795e-07,
+   "predicted_half_width_chernoff_sup": 0.12305132364718346,
+   "half_width_rel_error_chernoff_sup": 7.065049927071273e-07,
+   "predicted_half_width_gauss_stub": 0.13914044630507166,
+   "half_width_rel_error_gauss_stub": 4.840128835060403e-07
+  },
+  {
+   "family": "gamma",
+   "theta": 1.0,
+   "n": 200,
+   "alpha": 0.1,
+   "nominal_coverage": 0.9,
+   "coverage_fixed_tilt": 0.9867107026794244,
+   "support_mass_fixed_tilt": 1.0,
+   "coverage_tilt_mixture": 0.9959152816504561,
+   "support_mass_tilt_mixture": 1.0,
+   "coverage_chernoff_sup": 0.9680886372104124,
+   "support_mass_chernoff_sup": 1.0,
+   "coverage_gauss_stub": 0.9863817732280487,
+   "support_mass_gauss_stub": 1.0,
+   "widths": {
+    "grid_points": 10054,
+    "domain": [
+     0.0,
+     3.4000000000000004
+    ],
+    "outcomes": 64,
+    "outcome_mass": 1.0,
+    "fixed_tilt": {
+     "half_width_component": 0.12470322627757024,
+     "half_width_lebesgue": 0.12470322627757024,
+     "half_width_hull": 0.12470322627757024,
+     "p_disconnected": 0.0,
+     "p_point_estimate_outside": 0.0,
+     "p_touches_grid_top": 0.0
+    },
+    "tilt_mixture": {
+     "half_width_component": 0.14457408301703462,
+     "half_width_lebesgue": 0.14457408301703462,
+     "half_width_hull": 0.14457408301703462,
+     "p_disconnected": 0.0,
+     "p_point_estimate_outside": 0.0,
+     "p_touches_grid_top": 0.0
+    },
+    "chernoff_sup": {
+     "half_width_component": 0.10774533910965939,
+     "half_width_lebesgue": 0.10774533910965939,
+     "half_width_hull": 0.10774533910965939,
+     "p_disconnected": 0.0,
+     "p_point_estimate_outside": 0.0,
+     "p_touches_grid_top": 0.0
+    },
+    "gauss_stub": {
+     "half_width_component": 0.12535803658456668,
+     "half_width_lebesgue": 0.12535803658456668,
+     "half_width_hull": 0.12535803658456668,
+     "p_disconnected": 0.0,
+     "p_point_estimate_outside": 0.0,
+     "p_touches_grid_top": 0.0
+    }
+   },
+   "predicted_half_width_fixed_tilt": 0.1247032866764819,
+   "half_width_rel_error_fixed_tilt": 4.843409765660534e-07,
+   "predicted_half_width_tilt_mixture": 0.14457418039623737,
+   "half_width_rel_error_tilt_mixture": 6.735587398116128e-07,
+   "predicted_half_width_chernoff_sup": 0.10774542027146533,
+   "half_width_rel_error_chernoff_sup": 7.532738351027309e-07,
+   "predicted_half_width_gauss_stub": 0.1253580970778046,
+   "half_width_rel_error_gauss_stub": 4.825634668126459e-07
+  },
+  {
+   "family": "gamma",
+   "theta": 1.0,
+   "n": 1000,
+   "alpha": 0.05,
+   "nominal_coverage": 0.95,
+   "coverage_fixed_tilt": 0.9937214486854163,
+   "support_mass_fixed_tilt": 1.0,
+   "coverage_tilt_mixture": 0.9983097671767627,
+   "support_mass_tilt_mixture": 1.0,
+   "coverage_chernoff_sup": 0.9856206687005877,
+   "support_mass_chernoff_sup": 1.0,
+   "coverage_gauss_stub": 0.9936608778802857,
+   "support_mass_gauss_stub": 1.0,
+   "widths": {
+    "grid_points": 10054,
+    "domain": [
+     0.0,
+     2.0733126291998993
+    ],
+    "outcomes": 64,
+    "outcome_mass": 1.0,
+    "fixed_tilt": {
+     "half_width_component": 0.06121241567592077,
+     "half_width_lebesgue": 0.06121241567592077,
+     "half_width_hull": 0.06121241567592077,
+     "p_disconnected": 0.0,
+     "p_point_estimate_outside": 0.0,
+     "p_touches_grid_top": 0.0
+    },
+    "tilt_mixture": {
+     "half_width_component": 0.07032741617995739,
+     "half_width_lebesgue": 0.07032741617995739,
+     "half_width_hull": 0.07032741617995739,
+     "p_disconnected": 0.0,
+     "p_point_estimate_outside": 0.0,
+     "p_touches_grid_top": 0.0
+    },
+    "chernoff_sup": {
+     "half_width_component": 0.05479251246178602,
+     "half_width_lebesgue": 0.05479251246178602,
+     "half_width_hull": 0.05479251246178602,
+     "p_disconnected": 0.0,
+     "p_point_estimate_outside": 0.0,
+     "p_touches_grid_top": 0.0
+    },
+    "gauss_stub": {
+     "half_width_component": 0.061293870642618146,
+     "half_width_lebesgue": 0.061293870642618146,
+     "half_width_hull": 0.061293870642618146,
+     "p_disconnected": 0.0,
+     "p_point_estimate_outside": 0.0,
+     "p_touches_grid_top": 0.0
+    }
+   },
+   "predicted_half_width_fixed_tilt": 0.06121242158910223,
+   "half_width_rel_error_fixed_tilt": 9.660100523494272e-08,
+   "predicted_half_width_tilt_mixture": 0.07032743435748517,
+   "half_width_rel_error_tilt_mixture": 2.5846994070825947e-07,
+   "predicted_half_width_chernoff_sup": 0.05479252869473328,
+   "half_width_rel_error_chernoff_sup": 2.9626205696146946e-07,
+   "predicted_half_width_gauss_stub": 0.06129387657384355,
+   "half_width_rel_error_gauss_stub": 9.676701390401932e-08
+  },
+  {
+   "family": "gamma",
+   "theta": 1.0,
+   "n": 1000,
+   "alpha": 0.1,
+   "nominal_coverage": 0.9,
+   "coverage_fixed_tilt": 0.9865015563382782,
+   "support_mass_fixed_tilt": 1.0,
+   "coverage_tilt_mixture": 0.9959353299371317,
+   "support_mass_tilt_mixture": 1.0,
+   "coverage_chernoff_sup": 0.9681171763088636,
+   "support_mass_chernoff_sup": 1.0,
+   "coverage_gauss_stub": 0.9864357967736656,
+   "support_mass_gauss_stub": 1.0,
+   "widths": {
+    "grid_points": 10054,
+    "domain": [
+     0.0,
+     2.0733126291998993
+    ],
+    "outcomes": 64,
+    "outcome_mass": 1.0,
+    "fixed_tilt": {
+     "half_width_component": 0.05531886665484656,
+     "half_width_lebesgue": 0.05531886665484656,
+     "half_width_hull": 0.05531886665484656,
+     "p_disconnected": 0.0,
+     "p_point_estimate_outside": 0.0,
+     "p_touches_grid_top": 0.0
+    },
+    "tilt_mixture": {
+     "half_width_component": 0.06433336567450634,
+     "half_width_lebesgue": 0.06433336567450634,
+     "half_width_hull": 0.06433336567450634,
+     "p_disconnected": 0.0,
+     "p_point_estimate_outside": 0.0,
+     "p_touches_grid_top": 0.0
+    },
+    "chernoff_sup": {
+     "half_width_component": 0.048025158463046023,
+     "half_width_lebesgue": 0.048025158463046023,
+     "half_width_hull": 0.048025158463046023,
+     "p_disconnected": 0.0,
+     "p_point_estimate_outside": 0.0,
+     "p_touches_grid_top": 0.0
+    },
+    "gauss_stub": {
+     "half_width_component": 0.055376273981057225,
+     "half_width_lebesgue": 0.055376273981057225,
+     "half_width_hull": 0.055376273981057225,
+     "p_disconnected": 0.0,
+     "p_point_estimate_outside": 0.0,
+     "p_touches_grid_top": 0.0
+    }
+   },
+   "predicted_half_width_fixed_tilt": 0.05531887203355501,
+   "half_width_rel_error_fixed_tilt": 9.723098561357646e-08,
+   "predicted_half_width_tilt_mixture": 0.06433338453362547,
+   "half_width_rel_error_tilt_mixture": 2.931466961389332e-07,
+   "predicted_half_width_chernoff_sup": 0.04802517677915796,
+   "half_width_rel_error_chernoff_sup": 3.8138562245941167e-07,
+   "predicted_half_width_gauss_stub": 0.05537627937984457,
+   "half_width_rel_error_gauss_stub": 9.749277864444911e-08
+  },
+  {
+   "family": "gamma",
+   "theta": 5.0,
+   "n": 50,
+   "alpha": 0.05,
+   "nominal_coverage": 0.95,
+   "coverage_fixed_tilt": 0.9944125298758756,
+   "support_mass_fixed_tilt": 1.0,
+   "coverage_tilt_mixture": 0.9982586539313414,
+   "support_mass_tilt_mixture": 1.0,
+   "coverage_chernoff_sup": 0.9855433294246371,
+   "support_mass_chernoff_sup": 1.0,
+   "coverage_gauss_stub": 0.9932134288832162,
+   "support_mass_gauss_stub": 1.0,
+   "widths": {
+    "grid_points": 10054,
+    "domain": [
+     0.0,
+     29.0
+    ],
+    "outcomes": 64,
+    "outcome_mass": 1.0,
+    "fixed_tilt": {
+     "half_width_component": 1.4344890500707839,
+     "half_width_lebesgue": 1.4344890500707839,
+     "half_width_hull": 1.4344890500707839,
+     "p_disconnected": 0.0,
+     "p_point_estimate_outside": 0.0,
+     "p_touches_grid_top": 0.0
+    },
+    "tilt_mixture": {
+     "half_width_component": 1.6189622529913315,
+     "half_width_lebesgue": 1.6189622529913315,
+     "half_width_hull": 1.6189622529913315,
+     "p_disconnected": 0.0,
+     "p_point_estimate_outside": 0.0,
+     "p_touches_grid_top": 0.0
+    },
+    "chernoff_sup": {
+     "half_width_component": 1.2506714405586625,
+     "half_width_lebesgue": 1.2506714405586625,
+     "half_width_hull": 1.2506714405586625,
+     "p_disconnected": 0.0,
+     "p_point_estimate_outside": 0.0,
+     "p_touches_grid_top": 0.0
+    },
+    "gauss_stub": {
+     "half_width_component": 1.4755013709215685,
+     "half_width_lebesgue": 1.4755013709215685,
+     "half_width_hull": 1.4755013709215685,
+     "p_disconnected": 0.0,
+     "p_point_estimate_outside": 0.0,
+     "p_touches_grid_top": 0.0
+    }
+   },
+   "predicted_half_width_fixed_tilt": 1.4344918086386709,
+   "half_width_rel_error_fixed_tilt": 1.923027981334146e-06,
+   "predicted_half_width_tilt_mixture": 1.6189655418250546,
+   "half_width_rel_error_tilt_mixture": 2.031441459482067e-06,
+   "predicted_half_width_chernoff_sup": 1.2506740052890863,
+   "half_width_rel_error_chernoff_sup": 2.050678604471672e-06,
+   "predicted_half_width_gauss_stub": 1.4755042106557132,
+   "half_width_rel_error_gauss_stub": 1.9245855919718052e-06
+  },
+  {
+   "family": "gamma",
+   "theta": 5.0,
+   "n": 50,
+   "alpha": 0.1,
+   "nominal_coverage": 0.9,
+   "coverage_fixed_tilt": 0.9874881352492665,
+   "support_mass_fixed_tilt": 1.0,
+   "coverage_tilt_mixture": 0.9958296233285007,
+   "support_mass_tilt_mixture": 1.0,
+   "coverage_chernoff_sup": 0.9679815946749285,
+   "support_mass_chernoff_sup": 1.0,
+   "coverage_gauss_stub": 0.98617077360927,
+   "support_mass_gauss_stub": 1.0,
+   "widths": {
+    "grid_points": 10054,
+    "domain": [
+     0.0,
+     29.0
+    ],
+    "outcomes": 64,
+    "outcome_mass": 1.0,
+    "fixed_tilt": {
+     "half_width_component": 1.2863191477687042,
+     "half_width_lebesgue": 1.2863191477687042,
+     "half_width_hull": 1.2863191477687042,
+     "p_disconnected": 0.0,
+     "p_point_estimate_outside": 0.0,
+     "p_touches_grid_top": 0.0
+    },
+    "tilt_mixture": {
+     "half_width_component": 1.4727044752107061,
+     "half_width_lebesgue": 1.4727044752107061,
+     "half_width_hull": 1.4727044752107061,
+     "p_disconnected": 0.0,
+     "p_point_estimate_outside": 0.0,
+     "p_touches_grid_top": 0.0
+    },
+    "chernoff_sup": {
+     "half_width_component": 1.0909901507307223,
+     "half_width_lebesgue": 1.0909901507307223,
+     "half_width_hull": 1.0909901507307223,
+     "p_disconnected": 0.0,
+     "p_point_estimate_outside": 0.0,
+     "p_touches_grid_top": 0.0
+    },
+    "gauss_stub": {
+     "half_width_component": 1.3146100045113238,
+     "half_width_lebesgue": 1.3146100045113238,
+     "half_width_hull": 1.3146100045113238,
+     "p_disconnected": 0.0,
+     "p_point_estimate_outside": 0.0,
+     "p_touches_grid_top": 0.0
+    }
+   },
+   "predicted_half_width_fixed_tilt": 1.2863216228496108,
+   "half_width_rel_error_fixed_tilt": 1.9241540083800685e-06,
+   "predicted_half_width_tilt_mixture": 1.4727074822235768,
+   "half_width_rel_error_tilt_mixture": 2.0418263008779316e-06,
+   "predicted_half_width_chernoff_sup": 1.090992444655909,
+   "half_width_rel_error_chernoff_sup": 2.1026040995316594e-06,
+   "predicted_half_width_gauss_stub": 1.3146125343198962,
+   "half_width_rel_error_gauss_stub": 1.92437581900386e-06
+  },
+  {
+   "family": "gamma",
+   "theta": 5.0,
+   "n": 200,
+   "alpha": 0.05,
+   "nominal_coverage": 0.95,
+   "coverage_fixed_tilt": 0.9938693023554117,
+   "support_mass_fixed_tilt": 1.0,
+   "coverage_tilt_mixture": 0.9982975119272216,
+   "support_mass_tilt_mixture": 1.0,
+   "coverage_chernoff_sup": 0.985604391533018,
+   "support_mass_chernoff_sup": 1.0,
+   "coverage_gauss_stub": 0.9935670660857706,
+   "support_mass_gauss_stub": 1.0,
+   "widths": {
+    "grid_points": 10054,
+    "domain": [
+     0.0,
+     17.0
+    ],
+    "outcomes": 64,
+    "outcome_mass": 1.0,
+    "fixed_tilt": {
+     "half_width_component": 0.691036299703665,
+     "half_width_lebesgue": 0.691036299703665,
+     "half_width_hull": 0.691036299703665,
+     "p_disconnected": 0.0,
+     "p_point_estimate_outside": 0.0,
+     "p_touches_grid_top": 0.0
+    },
+    "tilt_mixture": {
+     "half_width_component": 0.7910471409208739,
+     "half_width_lebesgue": 0.7910471409208739,
+     "half_width_hull": 0.7910471409208739,
+     "p_disconnected": 0.0,
+     "p_point_estimate_outside": 0.0,
+     "p_touches_grid_top": 0.0
+    },
+    "chernoff_sup": {
+     "half_width_component": 0.6152561835540447,
+     "half_width_lebesgue": 0.6152561835540447,
+     "half_width_hull": 0.6152561835540447,
+     "p_disconnected": 0.0,
+     "p_point_estimate_outside": 0.0,
+     "p_touches_grid_top": 0.0
+    },
+    "gauss_stub": {
+     "half_width_component": 0.6957018947965152,
+     "half_width_lebesgue": 0.6957018947965152,
+     "half_width_hull": 0.6957018947965152,
+     "p_disconnected": 0.0,
+     "p_point_estimate_outside": 0.0,
+     "p_touches_grid_top": 0.0
+    }
+   },
+   "predicted_half_width_fixed_tilt": 0.6910366357771607,
+   "half_width_rel_error_fixed_tilt": 4.86332385722557e-07,
+   "predicted_half_width_tilt_mixture": 0.7910476478748825,
+   "half_width_rel_error_tilt_mixture": 6.408640616174827e-07,
+   "predicted_half_width_chernoff_sup": 0.6152566182359176,
+   "half_width_rel_error_chernoff_sup": 7.065049932935855e-07,
+   "predicted_half_width_gauss_stub": 0.6957022315253583,
+   "half_width_rel_error_gauss_stub": 4.840128833464573e-07
+  },
+  {
+   "family": "gamma",
+   "theta": 5.0,
+   "n": 200,
+   "alpha": 0.1,
+   "nominal_coverage": 0.9,
+   "coverage_fixed_tilt": 0.9867107026794245,
+   "support_mass_fixed_tilt": 1.0,
+   "coverage_tilt_mixture": 0.9959152816504561,
+   "support_mass_tilt_mixture": 1.0,
+   "coverage_chernoff_sup": 0.9680886372104125,
+   "support_mass_chernoff_sup": 1.0,
+   "coverage_gauss_stub": 0.9863817732280487,
+   "support_mass_gauss_stub": 1.0,
+   "widths": {
+    "grid_points": 10054,
+    "domain": [
+     0.0,
+     17.0
+    ],
+    "outcomes": 64,
+    "outcome_mass": 1.0,
+    "fixed_tilt": {
+     "half_width_component": 0.6235161313878514,
+     "half_width_lebesgue": 0.6235161313878514,
+     "half_width_hull": 0.6235161313878514,
+     "p_disconnected": 0.0,
+     "p_point_estimate_outside": 0.0,
+     "p_touches_grid_top": 0.0
+    },
+    "tilt_mixture": {
+     "half_width_component": 0.722870415085173,
+     "half_width_lebesgue": 0.722870415085173,
+     "half_width_hull": 0.722870415085173,
+     "p_disconnected": 0.0,
+     "p_point_estimate_outside": 0.0,
+     "p_touches_grid_top": 0.0
+    },
+    "chernoff_sup": {
+     "half_width_component": 0.5387266955482969,
+     "half_width_lebesgue": 0.5387266955482969,
+     "half_width_hull": 0.5387266955482969,
+     "p_disconnected": 0.0,
+     "p_point_estimate_outside": 0.0,
+     "p_touches_grid_top": 0.0
+    },
+    "gauss_stub": {
+     "half_width_component": 0.6267901829228333,
+     "half_width_lebesgue": 0.6267901829228333,
+     "half_width_hull": 0.6267901829228333,
+     "p_disconnected": 0.0,
+     "p_point_estimate_outside": 0.0,
+     "p_touches_grid_top": 0.0
+    }
+   },
+   "predicted_half_width_fixed_tilt": 0.6235164333824095,
+   "half_width_rel_error_fixed_tilt": 4.843409762099367e-07,
+   "predicted_half_width_tilt_mixture": 0.722870901981187,
+   "half_width_rel_error_tilt_mixture": 6.735587400419905e-07,
+   "predicted_half_width_chernoff_sup": 0.5387271013573263,
+   "half_width_rel_error_chernoff_sup": 7.532738344844836e-07,
+   "predicted_half_width_gauss_stub": 0.6267904853890238,
+   "half_width_rel_error_gauss_stub": 4.825634683182353e-07
+  },
+  {
+   "family": "gamma",
+   "theta": 5.0,
+   "n": 1000,
+   "alpha": 0.05,
+   "nominal_coverage": 0.95,
+   "coverage_fixed_tilt": 0.9937214486854162,
+   "support_mass_fixed_tilt": 1.0,
+   "coverage_tilt_mixture": 0.9983097671767627,
+   "support_mass_tilt_mixture": 1.0,
+   "coverage_chernoff_sup": 0.9856206687005875,
+   "support_mass_chernoff_sup": 1.0,
+   "coverage_gauss_stub": 0.9936608778802857,
+   "support_mass_gauss_stub": 1.0,
+   "widths": {
+    "grid_points": 10054,
+    "domain": [
+     0.0,
+     10.366563145999496
+    ],
+    "outcomes": 64,
+    "outcome_mass": 1.0,
+    "fixed_tilt": {
+     "half_width_component": 0.30606207837960386,
+     "half_width_lebesgue": 0.30606207837960386,
+     "half_width_hull": 0.30606207837960386,
+     "p_disconnected": 0.0,
+     "p_point_estimate_outside": 0.0,
+     "p_touches_grid_top": 0.0
+    },
+    "tilt_mixture": {
+     "half_width_component": 0.35163708089978696,
+     "half_width_lebesgue": 0.35163708089978696,
+     "half_width_hull": 0.35163708089978696,
+     "p_disconnected": 0.0,
+     "p_point_estimate_outside": 0.0,
+     "p_touches_grid_top": 0.0
+    },
+    "chernoff_sup": {
+     "half_width_component": 0.2739625623089301,
+     "half_width_lebesgue": 0.2739625623089301,
+     "half_width_hull": 0.2739625623089301,
+     "p_disconnected": 0.0,
+     "p_point_estimate_outside": 0.0,
+     "p_touches_grid_top": 0.0
+    },
+    "gauss_stub": {
+     "half_width_component": 0.30646935321309066,
+     "half_width_lebesgue": 0.30646935321309066,
+     "half_width_hull": 0.30646935321309066,
+     "p_disconnected": 0.0,
+     "p_point_estimate_outside": 0.0,
+     "p_touches_grid_top": 0.0
+    }
+   },
+   "predicted_half_width_fixed_tilt": 0.3060621079455115,
+   "half_width_rel_error_fixed_tilt": 9.660100627783264e-08,
+   "predicted_half_width_tilt_mixture": 0.35163717178742626,
+   "half_width_rel_error_tilt_mixture": 2.5846994173438075e-07,
+   "predicted_half_width_chernoff_sup": 0.27396264347366595,
+   "half_width_rel_error_chernoff_sup": 2.9626205526450173e-07,
+   "predicted_half_width_gauss_stub": 0.306469382869218,
+   "half_width_rel_error_gauss_stub": 9.676701487759917e-08
+  },
+  {
+   "family": "gamma",
+   "theta": 5.0,
+   "n": 1000,
+   "alpha": 0.1,
+   "nominal_coverage": 0.9,
+   "coverage_fixed_tilt": 0.9865015563382782,
+   "support_mass_fixed_tilt": 1.0,
+   "coverage_tilt_mixture": 0.9959353299371317,
+   "support_mass_tilt_mixture": 1.0,
+   "coverage_chernoff_sup": 0.9681171763088636,
+   "support_mass_chernoff_sup": 1.0,
+   "coverage_gauss_stub": 0.9864357967736656,
+   "support_mass_gauss_stub": 1.0,
+   "widths": {
+    "grid_points": 10054,
+    "domain": [
+     0.0,
+     10.366563145999496
+    ],
+    "outcomes": 64,
+    "outcome_mass": 1.0,
+    "fixed_tilt": {
+     "half_width_component": 0.2765943332742327,
+     "half_width_lebesgue": 0.2765943332742327,
+     "half_width_hull": 0.2765943332742327,
+     "p_disconnected": 0.0,
+     "p_point_estimate_outside": 0.0,
+     "p_touches_grid_top": 0.0
+    },
+    "tilt_mixture": {
+     "half_width_component": 0.32166682837253163,
+     "half_width_lebesgue": 0.32166682837253163,
+     "half_width_hull": 0.32166682837253163,
+     "p_disconnected": 0.0,
+     "p_point_estimate_outside": 0.0,
+     "p_touches_grid_top": 0.0
+    },
+    "chernoff_sup": {
+     "half_width_component": 0.24012579231523018,
+     "half_width_lebesgue": 0.24012579231523018,
+     "half_width_hull": 0.24012579231523018,
+     "p_disconnected": 0.0,
+     "p_point_estimate_outside": 0.0,
+     "p_touches_grid_top": 0.0
+    },
+    "gauss_stub": {
+     "half_width_component": 0.27688136990528606,
+     "half_width_lebesgue": 0.27688136990528606,
+     "half_width_hull": 0.27688136990528606,
+     "p_disconnected": 0.0,
+     "p_point_estimate_outside": 0.0,
+     "p_touches_grid_top": 0.0
+    }
+   },
+   "predicted_half_width_fixed_tilt": 0.2765943601677745,
+   "half_width_rel_error_fixed_tilt": 9.723098390766773e-08,
+   "predicted_half_width_tilt_mixture": 0.3216669226681277,
+   "half_width_rel_error_tilt_mixture": 2.931466974332333e-07,
+   "predicted_half_width_chernoff_sup": 0.24012588389579026,
+   "half_width_rel_error_chernoff_sup": 3.813856240487405e-07,
+   "predicted_half_width_gauss_stub": 0.27688139689922275,
+   "half_width_rel_error_gauss_stub": 9.749277849408382e-08
+  }
+ ],
+ "summary": {
+  "fixed_tilt": {
+   "min_coverage": 0.9846533221673694,
+   "min_coverage_minus_nominal": 0.042865606225027775,
+   "cells_below_nominal": 0,
+   "cells_below_1_minus_2alpha": 0,
+   "cells": 54,
+   "half_width_rel_error": {
+    "mean": 0.0028712031661995755,
+    "max": 0.04014225717420118,
+    "cells_within_5pct": 54,
+    "cells_within_3pct": 53
+   }
+  },
+  "tilt_mixture": {
+   "min_coverage": 0.9933995520331886,
+   "min_coverage_minus_nominal": 0.047182596641479946,
+   "cells_below_nominal": 0,
+   "cells_below_1_minus_2alpha": 0,
+   "cells": 54,
+   "half_width_rel_error": {
+    "mean": 0.0033474907889748475,
+    "max": 0.04011471930568411,
+    "cells_within_5pct": 54,
+    "cells_within_3pct": 52
+   }
+  },
+  "chernoff_sup": {
+   "min_coverage": 0.9112685769260226,
+   "min_coverage_minus_nominal": 0.011268576926022567,
+   "cells_below_nominal": 0,
+   "cells_below_1_minus_2alpha": 0,
+   "cells": 54,
+   "half_width_rel_error": {
+    "mean": 0.0036556982786037136,
+    "max": 0.04857012405143422,
+    "cells_within_5pct": 54,
+    "cells_within_3pct": 52
+   }
+  },
+  "gauss_stub": {
+   "min_coverage": 0.9846533221673694,
+   "min_coverage_minus_nominal": 0.03821355220273592,
+   "cells_below_nominal": 0,
+   "cells_below_1_minus_2alpha": 0,
+   "cells": 54,
+   "half_width_rel_error": {
+    "mean": 0.002464454082601109,
+    "max": 0.022236513855584606,
+    "cells_within_5pct": 54,
+    "cells_within_3pct": 54
+   }
+  }
+ },
+ "stress": {
+  "cells": [
+   {
+    "family": "bernoulli",
+    "n": 40,
+    "p": 0.056,
+    "alpha": 0.1,
+    "fixed_tilt": 0.993713709570946,
+    "tilt_mixture": 0.998521226759106,
+    "chernoff_sup": 0.8772864066392344,
+    "gauss_stub": 0.9770287969767438
+   },
+   {
+    "family": "bernoulli",
+    "n": 5,
+    "p": 0.451,
+    "alpha": 0.05,
+    "fixed_tilt": 0.9999999999999993,
+    "tilt_mixture": 0.9999999999999993,
+    "chernoff_sup": 0.9314686759949995,
+    "gauss_stub": 0.9999999999999993
+   }
+  ],
+  "bernoulli_scan": {
+   "alpha=0.05": {
+    "n_range": [
+     1,
+     60
+    ],
+    "p_grid": [
+     0.005,
+     0.995,
+     199
+    ],
+    "min_coverage": {
+     "fixed_tilt": 0.9775,
+     "tilt_mixture": 0.98,
+     "chernoff_sup": 0.9324169968749999,
+     "gauss_stub": 0.885
+    },
+    "argmin": {
+     "fixed_tilt": {
+      "n": 2,
+      "p": 0.15
+     },
+     "tilt_mixture": {
+      "n": 1,
+      "p": 0.02
+     },
+     "chernoff_sup": {
+      "n": 5,
+      "p": 0.455
+     },
+     "gauss_stub": {
+      "n": 1,
+      "p": 0.115
+     }
+    },
+    "cells_below_nominal": {
+     "fixed_tilt": 0,
+     "tilt_mixture": 0,
+     "chernoff_sup": 145,
+     "gauss_stub": 94
+    },
+    "cells_scanned": 11940
+   },
+   "alpha=0.1": {
+    "n_range": [
+     1,
+     60
+    ],
+    "p_grid": [
+     0.005,
+     0.995,
+     199
+    ],
+    "min_coverage": {
+     "fixed_tilt": 0.955,
+     "tilt_mixture": 0.96,
+     "chernoff_sup": 0.86417408,
+     "gauss_stub": 0.86
+    },
+    "argmin": {
+     "fixed_tilt": {
+      "n": 1,
+      "p": 0.045
+     },
+     "tilt_mixture": {
+      "n": 1,
+      "p": 0.04
+     },
+     "chernoff_sup": {
+      "n": 4,
+      "p": 0.44
+     },
+     "gauss_stub": {
+      "n": 1,
+      "p": 0.14
+     }
+    },
+    "cells_below_nominal": {
+     "fixed_tilt": 0,
+     "tilt_mixture": 0,
+     "chernoff_sup": 149,
+     "gauss_stub": 48
+    },
+    "cells_scanned": 11940
+   }
+  },
+  "poisson_scan": {
+   "alpha=0.05": {
+    "min_coverage": {
+     "fixed_tilt": 0.9927419452591211,
+     "tilt_mixture": 0.9910723421494388,
+     "chernoff_sup": 0.9478598072791442,
+     "gauss_stub": 0.8987486305060202
+    },
+    "argmin": {
+     "fixed_tilt": {
+      "n": 3,
+      "lambda": 10.502234009283718
+     },
+     "tilt_mixture": {
+      "n": 10,
+      "lambda": 0.4769686428122221
+     },
+     "chernoff_sup": {
+      "n": 50,
+      "lambda": 0.06071489568801156
+     },
+     "gauss_stub": {
+      "n": 2,
+      "lambda": 0.053375946862187586
+     }
+    },
+    "cells_below_nominal": {
+     "fixed_tilt": 0,
+     "tilt_mixture": 0,
+     "chernoff_sup": 3,
+     "gauss_stub": 23
+    },
+    "cells_scanned": 420
+   },
+   "alpha=0.1": {
+    "min_coverage": {
+     "fixed_tilt": 0.9839136578073134,
+     "tilt_mixture": 0.9806476500686324,
+     "chernoff_sup": 0.8913609852943388,
+     "gauss_stub": 0.8835950942815362
+    },
+    "argmin": {
+     "fixed_tilt": {
+      "n": 2,
+      "lambda": 13.588797061707075
+     },
+     "tilt_mixture": {
+      "n": 5,
+      "lambda": 0.7985249165584933
+     },
+     "chernoff_sup": {
+      "n": 20,
+      "lambda": 0.11562282012444415
+     },
+     "gauss_stub": {
+      "n": 3,
+      "lambda": 0.04125211980635517
+     }
+    },
+    "cells_below_nominal": {
+     "fixed_tilt": 0,
+     "tilt_mixture": 0,
+     "chernoff_sup": 5,
+     "gauss_stub": 8
+    },
+    "cells_scanned": 420
+   }
+  },
+  "gamma_scan": {
+   "alpha=0.05": {
+    "note": "scale family: coverage is free of theta",
+    "by_n": {
+     "4": {
+      "fixed_tilt": 0.999717607148015,
+      "tilt_mixture": 0.9991868219990632,
+      "chernoff_sup": 0.9846051091431515,
+      "gauss_stub": 0.9882128055836332
+     },
+     "5": {
+      "fixed_tilt": 0.9991468352545725,
+      "tilt_mixture": 0.9991302815241028,
+      "chernoff_sup": 0.9848090618754668,
+      "gauss_stub": 0.9891445280778045
+     },
+     "10": {
+      "fixed_tilt": 0.9969692154416914,
+      "tilt_mixture": 0.9985930798907451,
+      "chernoff_sup": 0.9852171966902633,
+      "gauss_stub": 0.9913200539717596
+     },
+     "20": {
+      "fixed_tilt": 0.9954423223976308,
+      "tilt_mixture": 0.9977710587383006,
+      "chernoff_sup": 0.985421109677799,
+      "gauss_stub": 0.992500946607529
+     },
+     "50": {
+      "fixed_tilt": 0.9944125298758756,
+      "tilt_mixture": 0.9982586539313414,
+      "chernoff_sup": 0.9855433294246372,
+      "gauss_stub": 0.9932134288832162
+     }
+    }
+   },
+   "alpha=0.1": {
+    "note": "scale family: coverage is free of theta",
+    "by_n": {
+     "4": {
+      "fixed_tilt": 0.9973130158125147,
+      "tilt_mixture": 0.9978856839626292,
+      "chernoff_sup": 0.9663394309256472,
+      "gauss_stub": 0.9818118730788095
+     },
+     "5": {
+      "fixed_tilt": 0.9956245883358648,
+      "tilt_mixture": 0.9976749896308053,
+      "chernoff_sup": 0.9666961501782559,
+      "gauss_stub": 0.9828389914026462
+     },
+     "10": {
+      "fixed_tilt": 0.991417879575131,
+      "tilt_mixture": 0.995199253103022,
+      "chernoff_sup": 0.9674103208290945,
+      "gauss_stub": 0.9848399947274753
+     },
+     "20": {
+      "fixed_tilt": 0.9890076859507725,
+      "tilt_mixture": 0.9950130375928116,
+      "chernoff_sup": 0.9677674261435142,
+      "gauss_stub": 0.9857103386495237
+     },
+     "50": {
+      "fixed_tilt": 0.9874881352492665,
+      "tilt_mixture": 0.9958296233285007,
+      "chernoff_sup": 0.9679815946749286,
+      "gauss_stub": 0.98617077360927
+     }
+    }
+   }
+  }
+ },
+ "legacy_keys": {
+  "coverage_exact": "was the chernoff_sup construction; now coverage_chernoff_sup (computed without simulation) and coverage_fixed_tilt for the fiber",
+  "empirical_halfwidth_exact": "now widths[...]['half_width_component']",
+  "predicted_halfwidth": "now predicted_half_width_<construction>"
+ },
+ "wall_s": 88.44
+}

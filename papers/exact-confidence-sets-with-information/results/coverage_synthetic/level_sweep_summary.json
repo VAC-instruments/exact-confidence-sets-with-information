@@ -1,0 +1,112 @@
+{
+ "config": {
+  "alpha_min": 0.001,
+  "alpha_max": 0.5,
+  "n_alpha": 40,
+  "null_reps": 20000,
+  "size_reps": 600,
+  "boot_reps": 2000,
+  "probe_reps": 200,
+  "cells": "all",
+  "probe_shifts": [
+   0.0,
+   0.005,
+   0.01,
+   0.02,
+   0.05
+  ],
+  "probe_stretches": [
+   1.0,
+   1.01,
+   1.02,
+   1.05
+  ]
+ },
+ "headline": {
+  "exhausted_slope_median": 1.0006326684506563,
+  "exhausted_slope_range": [
+   0.9914063190896318,
+   1.013326378524307
+  ],
+  "exhausted_intercept_median": 6.72558319735569e-05,
+  "cells_tracing_identity": 34,
+  "n_cells": 36
+ },
+ "falsification_probe": {
+  "critical_value_curve": 4.183145786102011,
+  "critical_value_pointwise": 2.759408142125082,
+  "fixed_point_alpha": 0.05371665702027626,
+  "threshold_shift": [
+   {
+    "shift_nats": 0.0,
+    "rejection_rate": 0.07,
+    "detected": false
+   },
+   {
+    "shift_nats": 0.005,
+    "rejection_rate": 0.09,
+    "detected": false
+   },
+   {
+    "shift_nats": 0.01,
+    "rejection_rate": 0.335,
+    "detected": false
+   },
+   {
+    "shift_nats": 0.02,
+    "rejection_rate": 0.95,
+    "detected": true
+   },
+   {
+    "shift_nats": 0.05,
+    "rejection_rate": 1.0,
+    "detected": true
+   }
+  ],
+  "shape_stretch": [
+   {
+    "stretch": 1.0,
+    "curve_rejection_rate": 0.045,
+    "pointwise_rejection_rate": 0.04,
+    "curve_detects": false,
+    "pointwise_blind": true
+   },
+   {
+    "stretch": 1.01,
+    "curve_rejection_rate": 0.71,
+    "pointwise_rejection_rate": 0.04,
+    "curve_detects": true,
+    "pointwise_blind": true
+   },
+   {
+    "stretch": 1.02,
+    "curve_rejection_rate": 1.0,
+    "pointwise_rejection_rate": 0.04,
+    "curve_detects": true,
+    "pointwise_blind": true
+   },
+   {
+    "stretch": 1.05,
+    "curve_rejection_rate": 1.0,
+    "pointwise_rejection_rate": 0.04,
+    "curve_detects": true,
+    "pointwise_blind": true
+   }
+  ],
+  "passes_at_zero_perturbation": true,
+  "rejection_rate_at_zero_shift": 0.07,
+  "rejection_rate_at_unit_stretch": 0.045,
+  "smallest_detected_shift_nats": 0.02,
+  "smallest_detected_stretch": 1.01,
+  "interpretation": "the shape probe stretches the evaluation law about the level-0.05 calibration quantile, which is its fixed point, so coverage at that single level is unchanged by construction; a correctly sized pointwise test there is blind while the curve test detects it"
+ },
+ "null_size": {
+  "nominal": 0.05,
+  "replicates": 600,
+  "standard_error": 0.008897565210026092,
+  "measured_size_calibrated": 0.056666666666666664,
+  "measured_size_deterministic": 0.04833333333333333,
+  "calibrated_within_3se": true,
+  "deterministic_within_3se": true
+ }
+}

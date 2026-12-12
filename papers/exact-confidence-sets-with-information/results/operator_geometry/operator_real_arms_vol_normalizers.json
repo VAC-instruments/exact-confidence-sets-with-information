@@ -1,0 +1,929 @@
+{
+ "alpha": 0.05,
+ "note": "log_partition_pos and log_partition_neg are log Z_n(+eta) and log Z_n(-eta) of each configuration's atom law at its stored volume-minimising tilt, recomputed from the vendored dataset rows by the run's own rule; the threshold and the ball radius are the run's stored values.",
+ "rows": [
+  {
+   "cell_id": "vol-breast_cancer-d2-n10",
+   "config": {
+    "dataset": "breast_cancer",
+    "d": 2,
+    "n": 10
+   },
+   "tilt": 0.01456412118530526,
+   "log_partition_pos": 2.459385648724412,
+   "log_partition_neg": 1.0166142947026575,
+   "fiber_threshold": 0.06177254554682831,
+   "oracle_ball_radius": 18.775951094658573
+  },
+  {
+   "cell_id": "vol-breast_cancer-d2-n200",
+   "config": {
+    "dataset": "breast_cancer",
+    "d": 2,
+    "n": 200
+   },
+   "tilt": 0.00019226647899690192,
+   "log_partition_pos": 0.6949539924606646,
+   "log_partition_neg": 0.6949223047189368,
+   "fiber_threshold": 0.003333350764834067,
+   "oracle_ball_radius": 3.5572541274365452
+  },
+  {
+   "cell_id": "vol-breast_cancer-d2-n50",
+   "config": {
+    "dataset": "breast_cancer",
+    "d": 2,
+    "n": 50
+   },
+   "tilt": 0.006513273000577474,
+   "log_partition_pos": 1.4811490264961007,
+   "log_partition_neg": 1.1019090754700311,
+   "fiber_threshold": 0.5144703094399576,
+   "oracle_ball_radius": 7.285953419603332
+  },
+  {
+   "cell_id": "vol-breast_cancer-d3-n10",
+   "config": {
+    "dataset": "breast_cancer",
+    "d": 3,
+    "n": 10
+   },
+   "tilt": 0.01317842119115275,
+   "log_partition_pos": 2.955608645056214,
+   "log_partition_neg": 1.3334856763670395,
+   "fiber_threshold": 0.005468865186388024,
+   "oracle_ball_radius": 23.65218790610813
+  },
+  {
+   "cell_id": "vol-breast_cancer-d3-n200",
+   "config": {
+    "dataset": "breast_cancer",
+    "d": 3,
+    "n": 200
+   },
+   "tilt": 0.00017397332862882178,
+   "log_partition_pos": 1.0999476406901674,
+   "log_partition_neg": 1.09992142994818,
+   "fiber_threshold": 0.0019854304429843188,
+   "oracle_ball_radius": 3.8072940781324456
+  },
+  {
+   "cell_id": "vol-breast_cancer-d3-n50",
+   "config": {
+    "dataset": "breast_cancer",
+    "d": 3,
+    "n": 50
+   },
+   "tilt": 0.00589356912390826,
+   "log_partition_pos": 1.7622263688098572,
+   "log_partition_neg": 1.4011329362120675,
+   "fiber_threshold": 0.4057519456140248,
+   "oracle_ball_radius": 8.234612326859356
+  },
+  {
+   "cell_id": "vol-breast_cancer-d5-n10",
+   "config": {
+    "dataset": "breast_cancer",
+    "d": 5,
+    "n": 10
+   },
+   "tilt": 0.012552123403107764,
+   "log_partition_pos": 3.169987086488612,
+   "log_partition_neg": 1.7732696251165359,
+   "fiber_threshold": 0.27835313542582735,
+   "oracle_ball_radius": 29.24305707876599
+  },
+  {
+   "cell_id": "vol-breast_cancer-d5-n200",
+   "config": {
+    "dataset": "breast_cancer",
+    "d": 5,
+    "n": 200
+   },
+   "tilt": 5.775705800473634e-07,
+   "log_partition_pos": 1.6094379233642107,
+   "log_partition_neg": 1.609437923363207,
+   "fiber_threshold": 1.553975708112886e-08,
+   "oracle_ball_radius": 4.072794427322778
+  },
+  {
+   "cell_id": "vol-breast_cancer-d5-n50",
+   "config": {
+    "dataset": "breast_cancer",
+    "d": 5,
+    "n": 50
+   },
+   "tilt": 1.1551411600947268e-06,
+   "log_partition_pos": 1.6094379233644793,
+   "log_partition_neg": 1.6094379233629206,
+   "fiber_threshold": 1.908061518229862e-08,
+   "oracle_ball_radius": 8.853195342176203
+  },
+  {
+   "cell_id": "vol-breast_cancer-d8-n10",
+   "config": {
+    "dataset": "breast_cancer",
+    "d": 8,
+    "n": 10
+   },
+   "tilt": 0.049418358367562004,
+   "log_partition_pos": 133.58530439164696,
+   "log_partition_neg": 3.6983032419860304,
+   "fiber_threshold": 0.04026332629740816,
+   "oracle_ball_radius": 29.492758345270342
+  },
+  {
+   "cell_id": "vol-breast_cancer-d8-n200",
+   "config": {
+    "dataset": "breast_cancer",
+    "d": 8,
+    "n": 200
+   },
+   "tilt": 5.525140432315708e-07,
+   "log_partition_pos": 2.079441549007075,
+   "log_partition_neg": 2.0794415490065696,
+   "fiber_threshold": 9.333734091176993e-09,
+   "oracle_ball_radius": 4.239696776190276
+  },
+  {
+   "cell_id": "vol-breast_cancer-d8-n50",
+   "config": {
+    "dataset": "breast_cancer",
+    "d": 8,
+    "n": 50
+   },
+   "tilt": 1.1050280864631416e-06,
+   "log_partition_pos": 2.079441549007333,
+   "log_partition_neg": 2.079441549006285,
+   "fiber_threshold": 1.1449548653619245e-08,
+   "oracle_ball_radius": 9.03563618532333
+  },
+  {
+   "cell_id": "vol-california_housing-d2-n10",
+   "config": {
+    "dataset": "california_housing",
+    "d": 2,
+    "n": 10
+   },
+   "tilt": 0.017289159498474052,
+   "log_partition_pos": 0.7385138208743517,
+   "log_partition_neg": 0.7090988572597244,
+   "fiber_threshold": -0.00318088468442623,
+   "oracle_ball_radius": 1.9277516434680944
+  },
+  {
+   "cell_id": "vol-california_housing-d2-n200",
+   "config": {
+    "dataset": "california_housing",
+    "d": 2,
+    "n": 200
+   },
+   "tilt": 0.015910789847067168,
+   "log_partition_pos": 1.5802991617374005,
+   "log_partition_neg": 0.9862237279011146,
+   "fiber_threshold": 0.3688271298034186,
+   "oracle_ball_radius": 0.7497883781501976
+  },
+  {
+   "cell_id": "vol-california_housing-d2-n50",
+   "config": {
+    "dataset": "california_housing",
+    "d": 2,
+    "n": 50
+   },
+   "tilt": 0.031821579694134336,
+   "log_partition_pos": 3.208471701851977,
+   "log_partition_neg": 0.9155514516997412,
+   "fiber_threshold": -0.1831962980219805,
+   "oracle_ball_radius": 1.9723753726166617
+  },
+  {
+   "cell_id": "vol-california_housing-d3-n10",
+   "config": {
+    "dataset": "california_housing",
+    "d": 3,
+    "n": 10
+   },
+   "tilt": 0.016288778788278144,
+   "log_partition_pos": 1.1355474975151283,
+   "log_partition_neg": 1.1141383803888747,
+   "fiber_threshold": 0.03280402486204922,
+   "oracle_ball_radius": 3.6197793804942866
+  },
+  {
+   "cell_id": "vol-california_housing-d3-n200",
+   "config": {
+    "dataset": "california_housing",
+    "d": 3,
+    "n": 200
+   },
+   "tilt": 0.014990163991981975,
+   "log_partition_pos": 1.8337776652609852,
+   "log_partition_neg": 1.377159556546995,
+   "fiber_threshold": 0.3430098759765441,
+   "oracle_ball_radius": 0.8071839739664395
+  },
+  {
+   "cell_id": "vol-california_housing-d3-n50",
+   "config": {
+    "dataset": "california_housing",
+    "d": 3,
+    "n": 50
+   },
+   "tilt": 0.02998032798396395,
+   "log_partition_pos": 3.3220896244181337,
+   "log_partition_neg": 1.322185883962823,
+   "fiber_threshold": -0.1895559745603114,
+   "oracle_ball_radius": 2.1262238880555104
+  },
+  {
+   "cell_id": "vol-california_housing-d5-n10",
+   "config": {
+    "dataset": "california_housing",
+    "d": 5,
+    "n": 10
+   },
+   "tilt": 0.015454139158063639,
+   "log_partition_pos": 1.6361179589432902,
+   "log_partition_neg": 1.621788743920405,
+   "fiber_threshold": 0.02993503064995199,
+   "oracle_ball_radius": 4.385450069680623
+  },
+  {
+   "cell_id": "vol-california_housing-d5-n200",
+   "config": {
+    "dataset": "california_housing",
+    "d": 5,
+    "n": 200
+   },
+   "tilt": 2.926614622149459e-06,
+   "log_partition_pos": 1.6094379241111507,
+   "log_partition_neg": 1.6094379241093477,
+   "fiber_threshold": 1.852020377612895e-08,
+   "oracle_ball_radius": 0.8425791339778979
+  },
+  {
+   "cell_id": "vol-california_housing-d5-n50",
+   "config": {
+    "dataset": "california_housing",
+    "d": 5,
+    "n": 50
+   },
+   "tilt": 0.02844413118324048,
+   "log_partition_pos": 3.54937527470314,
+   "log_partition_neg": 1.7936035000073565,
+   "fiber_threshold": -0.13127070573119096,
+   "oracle_ball_radius": 2.3886696339684566
+  },
+  {
+   "cell_id": "vol-california_housing-d8-n10",
+   "config": {
+    "dataset": "california_housing",
+    "d": 8,
+    "n": 10
+   },
+   "tilt": 0.2534748074442954,
+   "log_partition_pos": 323.06351031207436,
+   "log_partition_neg": 3.2412639913005084,
+   "fiber_threshold": -0.3165765594653836,
+   "oracle_ball_radius": 5.3771590078895795
+  },
+  {
+   "cell_id": "vol-california_housing-d8-n50",
+   "config": {
+    "dataset": "california_housing",
+    "d": 8,
+    "n": 50
+   },
+   "tilt": 0.11335738000582286,
+   "log_partition_pos": 529.1607183667069,
+   "log_partition_neg": 3.9636086615087756,
+   "fiber_threshold": -0.14644164674468468,
+   "oracle_ball_radius": 2.69493054483762
+  },
+  {
+   "cell_id": "vol-covtype-d2-n10",
+   "config": {
+    "dataset": "covtype",
+    "d": 2,
+    "n": 10
+   },
+   "tilt": 0.04338568747102323,
+   "log_partition_pos": 1.5494727684614746,
+   "log_partition_neg": 1.067612717607632,
+   "fiber_threshold": 0.5134384768516492,
+   "oracle_ball_radius": 5.775775110689035
+  },
+  {
+   "cell_id": "vol-covtype-d2-n200",
+   "config": {
+    "dataset": "covtype",
+    "d": 2,
+    "n": 200
+   },
+   "tilt": 1.9963392546147496e-06,
+   "log_partition_pos": 0.6931472022617856,
+   "log_partition_neg": 0.6931472022611195,
+   "fiber_threshold": 4.007675387107667e-08,
+   "oracle_ball_radius": 1.1869859641797034
+  },
+  {
+   "cell_id": "vol-covtype-d2-n50",
+   "config": {
+    "dataset": "covtype",
+    "d": 2,
+    "n": 50
+   },
+   "tilt": 3.992678509229499e-06,
+   "log_partition_pos": 0.693147202262313,
+   "log_partition_neg": 0.6931472022606032,
+   "fiber_threshold": 3.999497567019886e-08,
+   "oracle_ball_radius": 2.369083127210405
+  },
+  {
+   "cell_id": "vol-covtype-d3-n10",
+   "config": {
+    "dataset": "covtype",
+    "d": 3,
+    "n": 10
+   },
+   "tilt": 0.03929307339447463,
+   "log_partition_pos": 1.854542774935941,
+   "log_partition_neg": 1.4243999352017909,
+   "fiber_threshold": 0.47979257833661715,
+   "oracle_ball_radius": 6.704619124909339
+  },
+  {
+   "cell_id": "vol-covtype-d3-n200",
+   "config": {
+    "dataset": "covtype",
+    "d": 3,
+    "n": 200
+   },
+   "tilt": 1.808022631985232e-06,
+   "log_partition_pos": 1.098612307667593,
+   "log_partition_neg": 1.098612307666779,
+   "fiber_threshold": 2.5838710454584293e-08,
+   "oracle_ball_radius": 1.2982422808724852
+  },
+  {
+   "cell_id": "vol-covtype-d3-n50",
+   "config": {
+    "dataset": "covtype",
+    "d": 3,
+    "n": 50
+   },
+   "tilt": 0.0010374454832393152,
+   "log_partition_pos": 1.1001928437332242,
+   "log_partition_neg": 1.1001601340362164,
+   "fiber_threshold": 0.002305648884459049,
+   "oracle_ball_radius": 2.659998018327298
+  },
+  {
+   "cell_id": "vol-covtype-d5-n10",
+   "config": {
+    "dataset": "covtype",
+    "d": 5,
+    "n": 10
+   },
+   "tilt": 7.162668894378739e-06,
+   "log_partition_pos": 1.6094379270438464,
+   "log_partition_neg": 1.6094379270414017,
+   "fiber_threshold": 2.4846105184384008e-08,
+   "oracle_ball_radius": 8.063532827346384
+  },
+  {
+   "cell_id": "vol-covtype-d5-n200",
+   "config": {
+    "dataset": "covtype",
+    "d": 5,
+    "n": 200
+   },
+   "tilt": 1.6016214548154125e-06,
+   "log_partition_pos": 1.6094379270426724,
+   "log_partition_neg": 1.6094379270424415,
+   "fiber_threshold": 1.4744437365488139e-08,
+   "oracle_ball_radius": 1.439065300975095
+  },
+  {
+   "cell_id": "vol-covtype-d5-n50",
+   "config": {
+    "dataset": "covtype",
+    "d": 5,
+    "n": 50
+   },
+   "tilt": 3.203242909630825e-06,
+   "log_partition_pos": 1.6094379270431742,
+   "log_partition_neg": 1.609437927042095,
+   "fiber_threshold": 1.652980694544225e-08,
+   "oracle_ball_radius": 3.0163037560722996
+  },
+  {
+   "cell_id": "vol-covtype-d8-n10",
+   "config": {
+    "dataset": "covtype",
+    "d": 8,
+    "n": 10
+   },
+   "tilt": 6.603385235241443e-06,
+   "log_partition_pos": 2.0794415540768494,
+   "log_partition_neg": 2.079441554074247,
+   "fiber_threshold": 2.2368971558384124e-08,
+   "oracle_ball_radius": 10.20962281247891
+  },
+  {
+   "cell_id": "vol-covtype-d8-n200",
+   "config": {
+    "dataset": "covtype",
+    "d": 8,
+    "n": 200
+   },
+   "tilt": 1.4765618267618305e-06,
+   "log_partition_pos": 2.0794415540759035,
+   "log_partition_neg": 2.0794415540752986,
+   "fiber_threshold": 1.063118454935896e-08,
+   "oracle_ball_radius": 1.6208701263838647
+  },
+  {
+   "cell_id": "vol-covtype-d8-n50",
+   "config": {
+    "dataset": "covtype",
+    "d": 8,
+    "n": 50
+   },
+   "tilt": 2.953123653523661e-06,
+   "log_partition_pos": 2.0794415540761437,
+   "log_partition_neg": 2.079441554074972,
+   "fiber_threshold": 1.2398580190309259e-08,
+   "oracle_ball_radius": 3.518386879019851
+  },
+  {
+   "cell_id": "vol-digits-d2-n10",
+   "config": {
+    "dataset": "digits",
+    "d": 2,
+    "n": 10
+   },
+   "tilt": 0.02869686785514434,
+   "log_partition_pos": 1.7693861777244906,
+   "log_partition_neg": 1.1062384138994443,
+   "fiber_threshold": 0.369572235204022,
+   "oracle_ball_radius": 8.705889355853571
+  },
+  {
+   "cell_id": "vol-digits-d2-n200",
+   "config": {
+    "dataset": "digits",
+    "d": 2,
+    "n": 200
+   },
+   "tilt": 1.3204512161292646e-06,
+   "log_partition_pos": 0.6931472039467268,
+   "log_partition_neg": 0.6931472039455944,
+   "fiber_threshold": 4.008650607567609e-08,
+   "oracle_ball_radius": 1.7942138735278585
+  },
+  {
+   "cell_id": "vol-digits-d2-n50",
+   "config": {
+    "dataset": "digits",
+    "d": 2,
+    "n": 50
+   },
+   "tilt": 0.012833629453086267,
+   "log_partition_pos": 1.395687681052383,
+   "log_partition_neg": 1.174257700070536,
+   "fiber_threshold": 0.550507961449403,
+   "oracle_ball_radius": 3.5901854947814806
+  },
+  {
+   "cell_id": "vol-digits-d3-n10",
+   "config": {
+    "dataset": "digits",
+    "d": 3,
+    "n": 10
+   },
+   "tilt": 0.02647979955038865,
+   "log_partition_pos": 1.9227767843440282,
+   "log_partition_neg": 1.4659111932168531,
+   "fiber_threshold": 0.35054644039000943,
+   "oracle_ball_radius": 9.394795539495448
+  },
+  {
+   "cell_id": "vol-digits-d3-n200",
+   "config": {
+    "dataset": "digits",
+    "d": 3,
+    "n": 200
+   },
+   "tilt": 0.00034956986139567494,
+   "log_partition_pos": 1.1002399377117063,
+   "log_partition_neg": 1.1002265658246315,
+   "fiber_threshold": 0.002081727447054069,
+   "oracle_ball_radius": 1.9004758676671893
+  },
+  {
+   "cell_id": "vol-digits-d3-n50",
+   "config": {
+    "dataset": "digits",
+    "d": 3,
+    "n": 50
+   },
+   "tilt": 0.0028773774420675887,
+   "log_partition_pos": 1.1271090103123658,
+   "log_partition_neg": 1.1252247064834524,
+   "fiber_threshold": 0.034611859826230426,
+   "oracle_ball_radius": 3.8365004641029934
+  },
+  {
+   "cell_id": "vol-digits-d5-n10",
+   "config": {
+    "dataset": "digits",
+    "d": 5,
+    "n": 10
+   },
+   "tilt": 0.01868291986349857,
+   "log_partition_pos": 3.5877607142515493,
+   "log_partition_neg": 1.8413003277933009,
+   "fiber_threshold": -0.2905828873324292,
+   "oracle_ball_radius": 15.25204701753229
+  },
+  {
+   "cell_id": "vol-digits-d5-n200",
+   "config": {
+    "dataset": "digits",
+    "d": 5,
+    "n": 200
+   },
+   "tilt": 8.5967166797194e-07,
+   "log_partition_pos": 1.6094379265481171,
+   "log_partition_neg": 1.6094379265471224,
+   "fiber_threshold": 1.519446015674219e-08,
+   "oracle_ball_radius": 2.646731371965071
+  },
+  {
+   "cell_id": "vol-digits-d5-n50",
+   "config": {
+    "dataset": "digits",
+    "d": 5,
+    "n": 50
+   },
+   "tilt": 1.71934333594388e-06,
+   "log_partition_pos": 1.6094379265484013,
+   "log_partition_neg": 1.6094379265469492,
+   "fiber_threshold": 1.76490237757676e-08,
+   "oracle_ball_radius": 5.6820829369945205
+  },
+  {
+   "cell_id": "vol-digits-d8-n10",
+   "config": {
+    "dataset": "digits",
+    "d": 8,
+    "n": 10
+   },
+   "tilt": 2.7462051667449074e-06,
+   "log_partition_pos": 2.079441551579876,
+   "log_partition_neg": 2.0794415515747207,
+   "fiber_threshold": 2.000622265629913e-08,
+   "oracle_ball_radius": 23.732623575777684
+  },
+  {
+   "cell_id": "vol-digits-d8-n200",
+   "config": {
+    "dataset": "digits",
+    "d": 8,
+    "n": 200
+   },
+   "tilt": 6.140701433002757e-07,
+   "log_partition_pos": 2.0794415515779514,
+   "log_partition_neg": 2.0794415515768137,
+   "fiber_threshold": 1.353875485055055e-08,
+   "oracle_ball_radius": 4.379421444602206
+  },
+  {
+   "cell_id": "vol-digits-d8-n50",
+   "config": {
+    "dataset": "digits",
+    "d": 8,
+    "n": 50
+   },
+   "tilt": 1.2281402866005514e-06,
+   "log_partition_pos": 2.0794415515784914,
+   "log_partition_neg": 2.0794415515761475,
+   "fiber_threshold": 1.7052802830930236e-08,
+   "oracle_ball_radius": 9.660504476625224
+  },
+  {
+   "cell_id": "vol-olivetti_faces-d2-n10",
+   "config": {
+    "dataset": "olivetti_faces",
+    "d": 2,
+    "n": 10
+   },
+   "tilt": 0.013486159076500392,
+   "log_partition_pos": 1.3176974796709637,
+   "log_partition_neg": 1.0833661395089558,
+   "fiber_threshold": 0.5127048347085986,
+   "oracle_ball_radius": 16.38330799922183
+  },
+  {
+   "cell_id": "vol-olivetti_faces-d2-n200",
+   "config": {
+    "dataset": "olivetti_faces",
+    "d": 2,
+    "n": 200
+   },
+   "tilt": 6.20549087216337e-07,
+   "log_partition_pos": 0.6931472000616123,
+   "log_partition_neg": 0.6931472000612127,
+   "fiber_threshold": 3.9092675180318866e-08,
+   "oracle_ball_radius": 3.780066038341029
+  },
+  {
+   "cell_id": "vol-olivetti_faces-d2-n50",
+   "config": {
+    "dataset": "olivetti_faces",
+    "d": 2,
+    "n": 50
+   },
+   "tilt": 1.241098174432674e-06,
+   "log_partition_pos": 0.6931472000618233,
+   "log_partition_neg": 0.6931472000610461,
+   "fiber_threshold": 3.876259182522543e-08,
+   "oracle_ball_radius": 7.518856521102098
+  },
+  {
+   "cell_id": "vol-olivetti_faces-d3-n10",
+   "config": {
+    "dataset": "olivetti_faces",
+    "d": 3,
+    "n": 10
+   },
+   "tilt": 2.6683206220265295e-06,
+   "log_partition_pos": 1.0986123037201294,
+   "log_partition_neg": 1.0986123037188378,
+   "fiber_threshold": 2.3528944825823574e-08,
+   "oracle_ball_radius": 16.975768496470135
+  },
+  {
+   "cell_id": "vol-olivetti_faces-d3-n200",
+   "config": {
+    "dataset": "olivetti_faces",
+    "d": 3,
+    "n": 200
+   },
+   "tilt": 0.00017118055926008255,
+   "log_partition_pos": 1.099855004369237,
+   "log_partition_neg": 1.0998481802107627,
+   "fiber_threshold": 0.002002173613893641,
+   "oracle_ball_radius": 3.836144636053964
+  },
+  {
+   "cell_id": "vol-olivetti_faces-d3-n50",
+   "config": {
+    "dataset": "olivetti_faces",
+    "d": 3,
+    "n": 50
+   },
+   "tilt": 1.1933092593231684e-06,
+   "log_partition_pos": 1.0986123037197881,
+   "log_partition_neg": 1.0986123037192035,
+   "fiber_threshold": 2.46111170887353e-08,
+   "oracle_ball_radius": 7.73350278247165
+  },
+  {
+   "cell_id": "vol-olivetti_faces-d5-n10",
+   "config": {
+    "dataset": "olivetti_faces",
+    "d": 5,
+    "n": 10
+   },
+   "tilt": 2.4841594382741997e-06,
+   "log_partition_pos": 1.6094379232800549,
+   "log_partition_neg": 1.6094379232790619,
+   "fiber_threshold": 1.3978384383328543e-08,
+   "oracle_ball_radius": 18.514135638702662
+  },
+  {
+   "cell_id": "vol-olivetti_faces-d5-n200",
+   "config": {
+    "dataset": "olivetti_faces",
+    "d": 5,
+    "n": 200
+   },
+   "tilt": 5.554749370928803e-07,
+   "log_partition_pos": 1.609437923279727,
+   "log_partition_neg": 1.6094379232794782,
+   "fiber_threshold": 1.2909082353074178e-08,
+   "oracle_ball_radius": 4.005227020039126
+  },
+  {
+   "cell_id": "vol-olivetti_faces-d5-n50",
+   "config": {
+    "dataset": "olivetti_faces",
+    "d": 5,
+    "n": 50
+   },
+   "tilt": 1.1109498741857606e-06,
+   "log_partition_pos": 1.6094379232797982,
+   "log_partition_neg": 1.6094379232793494,
+   "fiber_threshold": 1.3090858691500154e-08,
+   "oracle_ball_radius": 8.050721596781086
+  },
+  {
+   "cell_id": "vol-olivetti_faces-d8-n10",
+   "config": {
+    "dataset": "olivetti_faces",
+    "d": 8,
+    "n": 10
+   },
+   "tilt": 2.356083835151161e-06,
+   "log_partition_pos": 2.079441549628829,
+   "log_partition_neg": 2.07944154962808,
+   "fiber_threshold": 8.711885590706443e-09,
+   "oracle_ball_radius": 19.780763202500488
+  },
+  {
+   "cell_id": "vol-olivetti_faces-d8-n200",
+   "config": {
+    "dataset": "olivetti_faces",
+    "d": 8,
+    "n": 200
+   },
+   "tilt": 5.268363616086406e-07,
+   "log_partition_pos": 2.079441549628478,
+   "log_partition_neg": 2.079441549628461,
+   "fiber_threshold": 7.846917959852815e-09,
+   "oracle_ball_radius": 4.193556558615679
+  },
+  {
+   "cell_id": "vol-olivetti_faces-d8-n50",
+   "config": {
+    "dataset": "olivetti_faces",
+    "d": 8,
+    "n": 50
+   },
+   "tilt": 1.0536727232172811e-06,
+   "log_partition_pos": 2.0794415496286347,
+   "log_partition_neg": 2.0794415496282874,
+   "fiber_threshold": 7.835221160767953e-09,
+   "oracle_ball_radius": 8.41700454042149
+  },
+  {
+   "cell_id": "vol-wine-d2-n10",
+   "config": {
+    "dataset": "wine",
+    "d": 2,
+    "n": 10
+   },
+   "tilt": 0.07336372472690438,
+   "log_partition_pos": 1.3621572481717474,
+   "log_partition_neg": 1.19604293866958,
+   "fiber_threshold": 0.5767551780480361,
+   "oracle_ball_radius": 3.08361787792276
+  },
+  {
+   "cell_id": "vol-wine-d2-n200",
+   "config": {
+    "dataset": "wine",
+    "d": 2,
+    "n": 200
+   },
+   "tilt": 0.01640462755719404,
+   "log_partition_pos": 1.2925351448037474,
+   "log_partition_neg": 1.2551031035319415,
+   "fiber_threshold": 0.5925177936384761,
+   "oracle_ball_radius": 0.6855389196627804
+  },
+  {
+   "cell_id": "vol-wine-d2-n50",
+   "config": {
+    "dataset": "wine",
+    "d": 2,
+    "n": 50
+   },
+   "tilt": 0.03280925511438808,
+   "log_partition_pos": 1.3120674555815883,
+   "log_partition_neg": 1.2372924030426637,
+   "fiber_threshold": 0.6129726353504082,
+   "oracle_ball_radius": 1.3868182134109024
+  },
+  {
+   "cell_id": "vol-wine-d3-n10",
+   "config": {
+    "dataset": "wine",
+    "d": 3,
+    "n": 10
+   },
+   "tilt": 0.06720360872973939,
+   "log_partition_pos": 1.784899260810548,
+   "log_partition_neg": 1.5365196929061142,
+   "fiber_threshold": 0.4681439815397286,
+   "oracle_ball_radius": 3.655195112969567
+  },
+  {
+   "cell_id": "vol-wine-d3-n200",
+   "config": {
+    "dataset": "wine",
+    "d": 3,
+    "n": 200
+   },
+   "tilt": 0.0008871802879111812,
+   "log_partition_pos": 1.1004498482458402,
+   "log_partition_neg": 1.1004390348704582,
+   "fiber_threshold": 0.002271648615006143,
+   "oracle_ball_radius": 0.7553636105421264
+  },
+  {
+   "cell_id": "vol-wine-d3-n50",
+   "config": {
+    "dataset": "wine",
+    "d": 3,
+    "n": 50
+   },
+   "tilt": 0.030054367490599115,
+   "log_partition_pos": 1.6915173605746454,
+   "log_partition_neg": 1.5854406970665815,
+   "fiber_threshold": 0.45494422200504403,
+   "oracle_ball_radius": 1.5421994115468098
+  },
+  {
+   "cell_id": "vol-wine-d5-n10",
+   "config": {
+    "dataset": "wine",
+    "d": 5,
+    "n": 10
+   },
+   "tilt": 0.0008724758710239696,
+   "log_partition_pos": 1.6095183080483715,
+   "log_partition_neg": 1.6095177625306252,
+   "fiber_threshold": 8.830112488896199e-05,
+   "oracle_ball_radius": 4.034999703725617
+  },
+  {
+   "cell_id": "vol-wine-d5-n200",
+   "config": {
+    "dataset": "wine",
+    "d": 5,
+    "n": 200
+   },
+   "tilt": 2.7985937355118506e-06,
+   "log_partition_pos": 1.6094379289217204,
+   "log_partition_neg": 1.609437928921223,
+   "fiber_threshold": 1.5287069038416582e-08,
+   "oracle_ball_radius": 0.8101397172157859
+  },
+  {
+   "cell_id": "vol-wine-d5-n50",
+   "config": {
+    "dataset": "wine",
+    "d": 5,
+    "n": 50
+   },
+   "tilt": 5.597187471023701e-06,
+   "log_partition_pos": 1.6094379289217893,
+   "log_partition_neg": 1.6094379289210898,
+   "fiber_threshold": 1.5861878349676662e-08,
+   "oracle_ball_radius": 1.6531834710559745
+  },
+  {
+   "cell_id": "vol-wine-d8-n10",
+   "config": {
+    "dataset": "wine",
+    "d": 8,
+    "n": 10
+   },
+   "tilt": 1.1426577594638402e-05,
+   "log_partition_pos": 2.0794415535248896,
+   "log_partition_neg": 2.079441553523612,
+   "fiber_threshold": 1.1508678593452613e-08,
+   "oracle_ball_radius": 4.458864138460148
+  },
+  {
+   "cell_id": "vol-wine-d8-n200",
+   "config": {
+    "dataset": "wine",
+    "d": 8,
+    "n": 200
+   },
+   "tilt": 2.5550604251787504e-06,
+   "log_partition_pos": 2.079441553524389,
+   "log_partition_neg": 2.0794415535240396,
+   "fiber_threshold": 8.639916621033802e-09,
+   "oracle_ball_radius": 0.8577612400746341
+  },
+  {
+   "cell_id": "vol-wine-d8-n50",
+   "config": {
+    "dataset": "wine",
+    "d": 8,
+    "n": 50
+   },
+   "tilt": 5.110120850357501e-06,
+   "log_partition_pos": 2.079441553524532,
+   "log_partition_neg": 2.0794415535239588,
+   "fiber_threshold": 9.197918154901778e-09,
+   "oracle_ball_radius": 1.7710792022957422
+  }
+ ]
+}

@@ -1,0 +1,118 @@
+{
+ "seed": 247,
+ "n_gauss_cells": 60,
+ "n_cat_cells": 48,
+ "n_simplex_cells": 166,
+ "min_B_simplex": 0.06927045284541108,
+ "min_B_gauss": -1.0931221228590587e-16,
+ "max_two_formulae_residual_gauss": 0.0,
+ "max_two_formulae_residual_cat": 0.0,
+ "pass_nonneg_gauss": true,
+ "pass_nonneg_cat": true,
+ "pass_zero_at_delta0": true,
+ "pass_two_formulae_le_1e-10": true,
+ "rows_gauss_summary": [
+  {
+   "k": 2,
+   "delta": 0.0,
+   "scheme": "uniform",
+   "alphas": [
+    0.5,
+    0.5
+   ],
+   "B_jensen": 2.6965268011124135e-19,
+   "B_paper": 2.6965268011124135e-19,
+   "two_formulae_residual": 0.0
+  },
+  {
+   "k": 2,
+   "delta": 0.0,
+   "scheme": "dirichlet1",
+   "alphas": [
+    0.8615071394160905,
+    0.13849286058390947
+   ],
+   "B_jensen": -4.8172766812104184e-17,
+   "B_paper": -4.8172766812104184e-17,
+   "two_formulae_residual": 0.0
+  },
+  {
+   "k": 2,
+   "delta": 0.0,
+   "scheme": "edge",
+   "alphas": [
+    0.95,
+    0.05
+   ],
+   "B_jensen": -3.738874423195046e-17,
+   "B_paper": -3.738874423195046e-17,
+   "two_formulae_residual": 0.0
+  },
+  {
+   "k": 2,
+   "delta": 0.1,
+   "scheme": "uniform",
+   "alphas": [
+    0.5,
+    0.5
+   ],
+   "B_jensen": 0.0012484426808640025,
+   "B_paper": 0.0012484426808640025,
+   "two_formulae_residual": 0.0
+  },
+  {
+   "k": 2,
+   "delta": 0.1,
+   "scheme": "dirichlet1",
+   "alphas": [
+    0.27361396335383636,
+    0.7263860366461635
+   ],
+   "B_jensen": 0.0009927612214047268,
+   "B_paper": 0.0009927612214047268,
+   "two_formulae_residual": 0.0
+  }
+ ],
+ "rows_cat_summary": [
+  {
+   "k": 2,
+   "K": 3,
+   "sep": 0.0,
+   "B_jensen": 2.220446049250313e-16,
+   "B_paper": 2.220446049250313e-16,
+   "two_formulae_residual": 0.0
+  },
+  {
+   "k": 2,
+   "K": 3,
+   "sep": 0.05,
+   "B_jensen": 0.000664352526032533,
+   "B_paper": 0.000664352526032533,
+   "two_formulae_residual": 0.0
+  },
+  {
+   "k": 2,
+   "K": 3,
+   "sep": 0.2,
+   "B_jensen": 0.0013825030093046232,
+   "B_paper": 0.0013825030093046232,
+   "two_formulae_residual": 0.0
+  },
+  {
+   "k": 2,
+   "K": 3,
+   "sep": 0.5,
+   "B_jensen": 0.007352247375679338,
+   "B_paper": 0.007352247375679338,
+   "two_formulae_residual": 0.0
+  },
+  {
+   "k": 2,
+   "K": 5,
+   "sep": 0.0,
+   "B_jensen": 0.0,
+   "B_paper": 0.0,
+   "two_formulae_residual": 0.0
+  }
+ ]
+}

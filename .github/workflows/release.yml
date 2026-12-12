@@ -1,0 +1,52 @@
+name: release
+
+# Publishes the package to PyPI when its tag is pushed, by trusted publishing. A tag names the package and its
+# version, for example conf-fiber-v0.1.0. The wheel is built and tested first. A version already on PyPI, such as
+# one uploaded by hand, is not uploaded again.
+on:
+  push:
+    tags: ["conf-fiber-v*"]
+
+permissions:
+  contents: read
+
+# One release at a time, and never cancelled part way through an upload.
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    name: publish conf-fiber
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    environment: pypi
+    permissions:
+      contents: read
+      id-token: write  # trusted publishing: PyPI accepts this job's identity token instead of a stored password
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: "3.13"
+      - name: Check the tag against the package version and PyPI
+        id: tag
+        run: python .github/release_check.py
+      - run: python -m pip install --upgrade pip build
+      - run: python -m build --outdir dist packages/conf-fiber
+      - name: Install the built wheel, without an index
+        run: python -m pip install --no-index --find-links dist --no-deps conf-fiber
+      # By path, so the wheel under test is never resolved against PyPI; numpy, scipy and
+      # pytest come from the index.
+      - name: Add the dependencies and the test runner
+        run: python -m pip install dist/*.whl pytest
+      - name: Test the built wheel
+        run: python -m pytest -q
+        working-directory: packages/conf-fiber
+      - name: Upload to PyPI
+        if: steps.tag.outputs.on_pypi == 'false'
+        uses: pypa/gh-action-pypi-publish@7245906fb61fa33a13554f9d5fb856fe61758086 # v1.14.3
+        with:
+          packages-dir: dist

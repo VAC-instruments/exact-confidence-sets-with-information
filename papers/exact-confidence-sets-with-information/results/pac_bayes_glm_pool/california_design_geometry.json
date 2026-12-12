@@ -1,0 +1,57 @@
+{
+ "what": "the California-housing design after the scaling of the GLM threshold ladder's two run designs: the mean squared row norm at d = 2 and d = 5 (the table has 8 columns, so no d = 10)",
+ "source": "the California-housing table (20,640 block groups, 8 features), loaded with sklearn.datasets.fetch_california_housing",
+ "archive": {
+  "url": "https://ndownloader.figshare.com/files/5976036",
+  "sha256": "aaa5c9a6afe2225cc2aed2723682ae403280c4a3695a2ddda4ffb5d8215ea681",
+  "file": "cal_housing.tgz"
+ },
+ "library": {
+  "scikit-learn": "1.8.0",
+  "numpy": "2.4.4"
+ },
+ "input_sha256_float64": "c8f43774aa27b7ec034e60db31b6124e12b4a0d42b55b0c8eb1320089e2ebc37",
+ "feature_names": [
+  "MedInc",
+  "HouseAge",
+  "AveRooms",
+  "AveBedrms",
+  "Population",
+  "AveOccup",
+  "Latitude",
+  "Longitude"
+ ],
+ "N": 20640,
+ "columns": 8,
+ "scaling": "each column standardized by its mean and sd over all rows (a constant column stays at zero); projected on the d leading principal directions of the standardized second moment, each signed so that its largest-magnitude loading is positive; divided by the largest row norm",
+ "geometry": {
+  "d2": {
+   "d": 2,
+   "variance_explained": 0.48853112669227206,
+   "max_norm_scale": 80.82155923794477,
+   "mean_sq_norm": 0.0005983120883322675,
+   "unit_ball_mean_sq_norm": 0.5,
+   "norm_quantiles": {
+    "0.1": 0.009408341608757226,
+    "0.5": 0.01738052854157196,
+    "0.9": 0.0267926294538164,
+    "0.99": 0.04470748082439244
+   },
+   "projected_design_sha256_float64": "843153b2b4975879fb1d9ac515a43f0addeade7984babba2aa9f1cb075ed1795"
+  },
+  "d5": {
+   "d": 5,
+   "variance_explained": 0.9016791323526414,
+   "max_norm_scale": 118.61928044437131,
+   "mean_sq_norm": 0.0005126623634992453,
+   "unit_ball_mean_sq_norm": 0.7142857142857143,
+   "norm_quantiles": {
+    "0.1": 0.010407809751607967,
+    "0.5": 0.015900269482590476,
+    "0.9": 0.024138061126417434,
+    "0.99": 0.0500305831139795
+   },
+   "projected_design_sha256_float64": "ded45654fe0967a81460181b904aea7c68f550346488794b2bfc0142fd9db60b"
+  }
+ }
+}

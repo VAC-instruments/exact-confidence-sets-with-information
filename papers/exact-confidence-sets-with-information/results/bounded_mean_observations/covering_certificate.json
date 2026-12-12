@@ -1,0 +1,99 @@
+{
+ "note": "covering certificate, iid two-point layer",
+ "cells": [
+  {
+   "n": 25,
+   "m": 0.1,
+   "alpha": 0.05,
+   "exhibited_floor": 1.9272,
+   "markov": 2.995732273553991,
+   "by_resolution": {
+    "40x40": null,
+    "120x120": 2.603712620569387,
+    "300x300": 2.3608944773028036
+   },
+   "certified_c": 2.3608944773028036,
+   "bracket_width": 0.4336944773028035,
+   "proves_below_markov": true
+  },
+  {
+   "n": 25,
+   "m": 0.3,
+   "alpha": 0.05,
+   "exhibited_floor": 1.7731,
+   "markov": 2.995732273553991,
+   "by_resolution": {
+    "40x40": 2.670999575932416,
+    "120x120": 1.957172745124629,
+    "300x300": 1.8840347501648147
+   },
+   "certified_c": 1.8840347501648147,
+   "bracket_width": 0.1109347501648148,
+   "proves_below_markov": true
+  },
+  {
+   "n": 25,
+   "m": 0.5,
+   "alpha": 0.05,
+   "exhibited_floor": 1.5747,
+   "markov": 2.995732273553991,
+   "by_resolution": {
+    "40x40": 2.018608660890873,
+    "120x120": 1.8577050719792818,
+    "300x300": 1.7699394780275046
+   },
+   "certified_c": 1.7699394780275046,
+   "bracket_width": 0.19523947802750463,
+   "proves_below_markov": true
+  },
+  {
+   "n": 100,
+   "m": 0.1,
+   "alpha": 0.05,
+   "exhibited_floor": 1.812,
+   "markov": 2.995732273553991,
+   "by_resolution": {
+    "40x40": null,
+    "120x120": null,
+    "300x300": null
+   },
+   "certified_c": null,
+   "bracket_width": null,
+   "proves_below_markov": false
+  },
+  {
+   "n": 100,
+   "m": 0.3,
+   "alpha": 0.05,
+   "exhibited_floor": 1.6588,
+   "markov": 2.995732273553991,
+   "by_resolution": {
+    "40x40": null,
+    "120x120": 2.802647966860081,
+    "300x300": 1.8898857897615997
+   },
+   "certified_c": 1.8898857897615997,
+   "bracket_width": 0.23108578976159966,
+   "proves_below_markov": true
+  },
+  {
+   "n": 100,
+   "m": 0.5,
+   "alpha": 0.05,
+   "exhibited_floor": 1.6263,
+   "markov": 2.995732273553991,
+   "by_resolution": {
+    "40x40": null,
+    "120x120": 2.0098321014956952,
+    "300x300": 1.8225988343985708
+   },
+   "certified_c": 1.8225988343985708,
+   "bracket_width": 0.19629883439857077,
+   "proves_below_markov": true
+  }
+ ],
+ "self_checks": {
+  "certified_ge_floor": true,
+  "refinement_monotone": true
+ }
+}

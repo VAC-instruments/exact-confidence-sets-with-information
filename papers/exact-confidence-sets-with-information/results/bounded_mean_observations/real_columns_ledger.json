@@ -1,0 +1,1641 @@
+{
+ "alpha": 0.05,
+ "parents": {
+  "bc_mean_area": {
+   "N": 569,
+   "m0": 0.2169200864011391,
+   "v0": 0.02224365109522565,
+   "sd": 0.14914305580624815
+  },
+  "ca_aveoccup": {
+   "N": 20640,
+   "m0": 0.0019139457156597528,
+   "v0": 6.985353102319506e-05,
+   "sd": 0.00835784248614408
+  },
+  "ca_houseage": {
+   "N": 20640,
+   "m0": 0.5419507143942848,
+   "v0": 0.06089526573254848,
+   "sd": 0.24676966128871775
+  },
+  "ca_medinc": {
+   "N": 20640,
+   "m0": 0.23246375932104224,
+   "v0": 0.017165508342746424,
+   "sd": 0.13101720628507701
+  },
+  "ca_population": {
+   "N": 20640,
+   "m0": 0.03986873915149097,
+   "v0": 0.0010073977590834328,
+   "sd": 0.031739529912767024
+  },
+  "covtype_pool1": {
+   "N": 211840,
+   "m0": 0.8106873111782478,
+   "v0": 0.15347339467283067,
+   "sd": 0.3917568055220364
+  },
+  "diabetes_target": {
+   "N": 442,
+   "m0": 0.39605446779718356,
+   "v0": 0.05754879025737699,
+   "sd": 0.2398932893129297
+  },
+  "wine_malic_acid": {
+   "N": 178,
+   "m0": 0.3154838566416486,
+   "v0": 0.048469905830591235,
+   "sd": 0.2201588195612232
+  }
+ },
+ "certificate_columns": [
+  "ca_houseage",
+  "ca_medinc",
+  "diabetes_target",
+  "covtype_pool1",
+  "wine_malic_acid",
+  "bc_mean_area"
+ ],
+ "mixture_over_hedged_n100_n1000": {
+  "ca_houseage:0.05": [
+   1.0863809394406234,
+   1.2124625569186465
+  ],
+  "ca_houseage:0.01": [
+   1.049865917235106,
+   1.178062918418245
+  ],
+  "ca_houseage:0.001": [
+   1.003306279758404,
+   1.1342713637371702
+  ],
+  "ca_medinc:0.05": [
+   0.8612108778144948,
+   1.1920768971578102
+  ],
+  "ca_medinc:0.01": [
+   0.8198384043178123,
+   1.1335622565432022
+  ],
+  "ca_medinc:0.001": [
+   0.7807145223678771,
+   1.0756263796970253
+  ],
+  "ca_population:0.05": [
+   0.7214334596510708,
+   0.8894294014101108
+  ],
+  "ca_population:0.01": [
+   0.6725864710360939,
+   0.8086361089851773
+  ],
+  "ca_population:0.001": [
+   0.6396952412517913,
+   0.7428531301000312
+  ],
+  "ca_aveoccup:0.05": [
+   0.7969487526982761,
+   0.8078267537042497
+  ],
+  "ca_aveoccup:0.01": [
+   0.7234276142863793,
+   0.7141902537297588
+  ],
+  "ca_aveoccup:0.001": [
+   0.6766969360671232,
+   0.6504245549502119
+  ],
+  "diabetes_target:0.05": [
+   1.070131042119209,
+   1.2340341783504691
+  ],
+  "diabetes_target:0.01": [
+   1.0215171085712036,
+   1.1854461159816938
+  ],
+  "diabetes_target:0.001": [
+   0.971019384651945,
+   1.1373788183221396
+  ],
+  "covtype_pool1:0.05": [
+   1.152604935849291,
+   1.328486374985423
+  ],
+  "covtype_pool1:0.01": [
+   1.1093718574813938,
+   1.2459943761283971
+  ],
+  "covtype_pool1:0.001": [
+   1.059542323293399,
+   1.1749835226446987
+  ],
+  "wine_malic_acid:0.05": [
+   1.0300279729536659,
+   1.2477433577020096
+  ],
+  "wine_malic_acid:0.01": [
+   0.9841272968490331,
+   1.1853692142324146
+  ],
+  "wine_malic_acid:0.001": [
+   0.9356134218403418,
+   1.1313921105431757
+  ],
+  "bc_mean_area:0.05": [
+   0.8971593161304907,
+   1.2057936228030155
+  ],
+  "bc_mean_area:0.01": [
+   0.851125553793505,
+   1.1538176612930444
+  ],
+  "bc_mean_area:0.001": [
+   0.8086981421815508,
+   1.103016723747097
+  ]
+ },
+ "cells": [
+  {
+   "column": "bc_mean_area",
+   "n": 100,
+   "v0": 0.02224365109522565,
+   "nv0": 2.224365109522565,
+   "levels_measured": [
+    0.001,
+    0.01,
+    0.05
+   ],
+   "ratio_interp": {
+    "flat_over_up_end": 0.9940048592339884,
+    "flat_over_up_sup": 0.9684637815959339,
+    "hc_anytime_g801_over_up_sup": 1.150907173639471,
+    "hc_anytime_over_up_sup": 1.1652924813456549,
+    "hc_fixed_g801_over_up_end": 0.988253176856574,
+    "hc_fixed_over_up_end": 1.001146374147748,
+    "mp_over_up_end": 3.088897765100321,
+    "prpl_ci_over_up_end": 1.727301738049918,
+    "prpl_cs_over_up_sup": 1.9230964226161407
+   },
+   "coverage": {
+    "flat_end": 0.9975,
+    "flat_sup": 0.9825,
+    "up_end": 1.0,
+    "up_sup": 0.9725
+   },
+   "lever": {
+    "d_rate": 0.05430911471683886,
+    "d_threshold": 0.6301818004637991,
+    "rho": 11.603610254917442,
+    "hedged_over": {
+     "adaptive|markov": 1.0569471703535926,
+     "flat|calibrated": 1.5078120752395041,
+     "flat|markov": 1.009383132201507,
+     "flat|oracle_const": 1.4484480817067154,
+     "up|calibrated": 1.632819856100553,
+     "up|markov": 1.0026380556367538,
+     "up|oracle_const": 1.626609008092996
+    }
+   },
+   "calibrated_coverage": {
+    "adaptive|markov": 0.9933333333333333,
+    "flat|calibrated": 0.9633333333333334,
+    "flat|markov": 0.9966666666666667,
+    "flat|oracle_const": 0.9633333333333334,
+    "up|calibrated": 0.96,
+    "up|markov": 1.0,
+    "up|oracle_const": 0.96
+   },
+   "certificate": {
+    "in_domain": true,
+    "certified_over_v0_mean": 0.45178058705285834,
+    "uncond_over_cert_interp": 0.993932748088822
+   }
+  },
+  {
+   "column": "bc_mean_area",
+   "n": 1000,
+   "v0": 0.02224365109522565,
+   "nv0": 22.24365109522565,
+   "levels_measured": [
+    0.001,
+    0.01,
+    0.05
+   ]
+  },
+  {
+   "column": "bc_mean_area",
+   "n": 25,
+   "v0": 0.02224365109522565,
+   "nv0": 0.5560912773806412,
+   "levels_measured": [],
+   "ratio_interp": {
+    "flat_over_up_end": 0.9360714269738505,
+    "flat_over_up_sup": 0.9227074316003773,
+    "hc_anytime_g801_over_up_sup": 1.3009799123340973,
+    "hc_anytime_over_up_sup": 1.3067763674595774,
+    "hc_fixed_g801_over_up_end": 1.242749474895655,
+    "hc_fixed_over_up_end": 1.2483676911743207,
+    "mp_over_up_end": 3.348259126220974,
+    "prpl_ci_over_up_end": 2.399614192945024,
+    "prpl_cs_over_up_sup": 2.4971046328873086
+   },
+   "coverage": {
+    "flat_end": 1.0,
+    "flat_sup": 0.985,
+    "up_end": 0.9975,
+    "up_sup": 0.99
+   },
+   "lever": {
+    "d_rate": 0.03460169558413617,
+    "d_threshold": 0.8742172185725099,
+    "rho": 25.26515547328588,
+    "hedged_over": {
+     "adaptive|markov": 1.2866272092053017,
+     "flat|calibrated": 2.2331553887601006,
+     "flat|markov": 1.3391155338500702,
+     "flat|oracle_const": 2.3719592015265647,
+     "up|calibrated": 2.1262427321936754,
+     "up|markov": 1.2520255136211655,
+     "up|oracle_const": 2.176567979324002
+    }
+   },
+   "calibrated_coverage": {
+    "adaptive|markov": 1.0,
+    "flat|calibrated": 0.9533333333333334,
+    "flat|markov": 1.0,
+    "flat|oracle_const": 0.9533333333333334,
+    "up|calibrated": 0.95,
+    "up|markov": 0.9966666666666667,
+    "up|oracle_const": 0.95
+   }
+  },
+  {
+   "column": "bc_mean_area",
+   "n": 300,
+   "v0": 0.02224365109522565,
+   "nv0": 6.673095328567695,
+   "levels_measured": [],
+   "ratio_interp": {
+    "flat_over_up_end": 1.0580020868345195,
+    "flat_over_up_sup": 1.04095454406383,
+    "hc_anytime_g801_over_up_sup": 1.0471208596008628,
+    "hc_anytime_over_up_sup": 1.0727918435919601,
+    "hc_fixed_g801_over_up_end": 0.7831228814827378,
+    "hc_fixed_over_up_end": 0.8062574200446565,
+    "mp_over_up_end": 2.1449915894576987,
+    "prpl_ci_over_up_end": 1.1586381281287794,
+    "prpl_cs_over_up_sup": 1.3617440233679992
+   },
+   "coverage": {
+    "flat_end": 0.9975,
+    "flat_sup": 0.97,
+    "up_end": 1.0,
+    "up_sup": 0.975
+   }
+  },
+  {
+   "column": "bc_mean_area",
+   "n": 50,
+   "v0": 0.02224365109522565,
+   "nv0": 1.1121825547612825,
+   "levels_measured": [],
+   "ratio_interp": {
+    "flat_over_up_end": 0.9507317447347519,
+    "flat_over_up_sup": 0.9303687207054988,
+    "hc_anytime_g801_over_up_sup": 1.2461423496409234,
+    "hc_anytime_over_up_sup": 1.256045511448091,
+    "hc_fixed_g801_over_up_end": 1.1343964690931905,
+    "hc_fixed_over_up_end": 1.1432970089080214,
+    "mp_over_up_end": 3.4693547162159017,
+    "prpl_ci_over_up_end": 2.234623144132264,
+    "prpl_cs_over_up_sup": 2.4064234027392146
+   },
+   "coverage": {
+    "flat_end": 0.9975,
+    "flat_sup": 0.985,
+    "up_end": 0.9975,
+    "up_sup": 0.985
+   },
+   "lever": {
+    "d_rate": 0.059985307642378194,
+    "d_threshold": 0.7901340877709955,
+    "rho": 13.172126956181259,
+    "hedged_over": {
+     "adaptive|markov": 1.204279158073825,
+     "flat|calibrated": 1.839263872541618,
+     "flat|markov": 1.2030216958226547,
+     "flat|oracle_const": 1.798127788393508,
+     "up|calibrated": 1.9344279382024423,
+     "up|markov": 1.1442938504314468,
+     "up|oracle_const": 1.973200311198204
+    }
+   },
+   "calibrated_coverage": {
+    "adaptive|markov": 1.0,
+    "flat|calibrated": 0.96,
+    "flat|markov": 0.9966666666666667,
+    "flat|oracle_const": 0.96,
+    "up|calibrated": 0.9766666666666667,
+    "up|markov": 0.9966666666666667,
+    "up|oracle_const": 0.9766666666666667
+   }
+  },
+  {
+   "column": "ca_aveoccup",
+   "n": 100,
+   "v0": 6.985353102319506e-05,
+   "nv0": 0.006985353102319506,
+   "levels_measured": [
+    0.001,
+    0.01,
+    0.05
+   ],
+   "ratio_interp": {
+    "flat_over_up_end": 1.024911693258047,
+    "flat_over_up_sup": 1.024931350625756,
+    "hc_anytime_g801_over_up_sup": 1.2484677951765628,
+    "hc_anytime_over_up_sup": 1.254785276093603,
+    "hc_fixed_g801_over_up_end": 1.2464455417657352,
+    "hc_fixed_over_up_end": 1.2527533400525708,
+    "mp_over_up_end": 1.8492108262710627,
+    "prpl_ci_over_up_end": 1.3502530705720166,
+    "prpl_cs_over_up_sup": 1.3524437429968836
+   },
+   "coverage": {
+    "flat_end": 1.0,
+    "flat_sup": 0.995,
+    "up_end": 1.0,
+    "up_sup": 0.99
+   },
+   "lever": {
+    "d_rate": 0.5853609351958817,
+    "d_threshold": 1.7838001403987642,
+    "rho": 3.0473508448284883,
+    "hedged_over": {
+     "adaptive|markov": 1.8395536010370923,
+     "flat|calibrated": 3.0782952478798307,
+     "flat|markov": 1.2233786933733521,
+     "flat|oracle_const": 2.7252095203668314,
+     "up|calibrated": 3.037992806239975,
+     "up|markov": 1.2541926658412106,
+     "up|oracle_const": 3.4329988289789055
+    }
+   },
+   "calibrated_coverage": {
+    "adaptive|markov": 1.0,
+    "flat|calibrated": 0.9466666666666667,
+    "flat|markov": 1.0,
+    "flat|oracle_const": 0.9466666666666667,
+    "up|calibrated": 0.9566666666666667,
+    "up|markov": 1.0,
+    "up|oracle_const": 0.9566666666666667
+   },
+   "certificate": {
+    "in_domain": false,
+    "certified_over_v0_mean": 0.7157834295219433,
+    "uncond_over_cert_interp": 0.9548970964518053
+   }
+  },
+  {
+   "column": "ca_aveoccup",
+   "n": 1000,
+   "v0": 6.985353102319506e-05,
+   "nv0": 0.06985353102319505,
+   "levels_measured": [
+    0.001,
+    0.01,
+    0.05
+   ]
+  },
+  {
+   "column": "ca_aveoccup",
+   "n": 25,
+   "v0": 6.985353102319506e-05,
+   "nv0": 0.0017463382755798765,
+   "levels_measured": [],
+   "ratio_interp": {
+    "flat_over_up_end": 1.0366876057578724,
+    "flat_over_up_sup": 1.0366882143291785,
+    "hc_anytime_g801_over_up_sup": 1.294555965791282,
+    "hc_anytime_over_up_sup": 1.2958918925081044,
+    "hc_fixed_g801_over_up_end": 1.2944398883823507,
+    "hc_fixed_over_up_end": 1.295775694891629,
+    "mp_over_up_end": 2.288472701250551,
+    "prpl_ci_over_up_end": 1.6185349529513542,
+    "prpl_cs_over_up_sup": 1.618680093212628
+   },
+   "coverage": {
+    "flat_end": 0.9975,
+    "flat_sup": 0.9975,
+    "up_end": 0.995,
+    "up_sup": 0.995
+   },
+   "lever": {
+    "d_rate": 0.4306889633769042,
+    "d_threshold": 1.702065251666165,
+    "rho": 3.9519592940593995,
+    "hedged_over": {
+     "adaptive|markov": 1.7261257513350998,
+     "flat|calibrated": 2.9358350417297867,
+     "flat|markov": 1.2495878526082393,
+     "flat|oracle_const": 2.835806080706262,
+     "up|calibrated": 2.9975020396243606,
+     "up|markov": 1.2954367879581956,
+     "up|oracle_const": 2.6214306896517114
+    }
+   },
+   "calibrated_coverage": {
+    "adaptive|markov": 1.0,
+    "flat|calibrated": 0.95,
+    "flat|markov": 0.9966666666666667,
+    "flat|oracle_const": 0.95,
+    "up|calibrated": 0.9433333333333334,
+    "up|markov": 0.9933333333333333,
+    "up|oracle_const": 0.9433333333333334
+   }
+  },
+  {
+   "column": "ca_aveoccup",
+   "n": 300,
+   "v0": 6.985353102319506e-05,
+   "nv0": 0.020956059306958517,
+   "levels_measured": [],
+   "ratio_interp": {
+    "flat_over_up_end": 0.9952739605931563,
+    "flat_over_up_sup": 0.9952595627838069,
+    "hc_anytime_g801_over_up_sup": 1.1827369137082824,
+    "hc_anytime_over_up_sup": 1.22494145419584,
+    "hc_fixed_g801_over_up_end": 1.1789827109328097,
+    "hc_fixed_over_up_end": 1.2235321965508836,
+    "mp_over_up_end": 1.7136411431074376,
+    "prpl_ci_over_up_end": 1.259212408111727,
+    "prpl_cs_over_up_sup": 1.2729291871118376
+   },
+   "coverage": {
+    "flat_end": 1.0,
+    "flat_sup": 1.0,
+    "up_end": 1.0,
+    "up_sup": 0.9925
+   }
+  },
+  {
+   "column": "ca_aveoccup",
+   "n": 50,
+   "v0": 6.985353102319506e-05,
+   "nv0": 0.003492676551159753,
+   "levels_measured": [],
+   "ratio_interp": {
+    "flat_over_up_end": 1.03326985397062,
+    "flat_over_up_sup": 1.0332897375703312,
+    "hc_anytime_g801_over_up_sup": 1.2783925706491963,
+    "hc_anytime_over_up_sup": 1.284178899576772,
+    "hc_fixed_g801_over_up_end": 1.2778376999831162,
+    "hc_fixed_over_up_end": 1.283621517467375,
+    "mp_over_up_end": 2.018440209051933,
+    "prpl_ci_over_up_end": 1.4567393294434672,
+    "prpl_cs_over_up_sup": 1.4573718838923178
+   },
+   "coverage": {
+    "flat_end": 0.9975,
+    "flat_sup": 0.995,
+    "up_end": 0.9925,
+    "up_sup": 0.99
+   },
+   "lever": {
+    "d_rate": 0.5264419185499036,
+    "d_threshold": 1.2939157332182434,
+    "rho": 2.4578508808386004,
+    "hedged_over": {
+     "adaptive|markov": 1.8098890133473091,
+     "flat|calibrated": 2.5801362331397644,
+     "flat|markov": 1.242223177481894,
+     "flat|oracle_const": 2.817936302745812,
+     "up|calibrated": 2.577362828015649,
+     "up|markov": 1.2834470947974055,
+     "up|oracle_const": 2.9942693808462795
+    }
+   },
+   "calibrated_coverage": {
+    "adaptive|markov": 1.0,
+    "flat|calibrated": 0.95,
+    "flat|markov": 0.9966666666666667,
+    "flat|oracle_const": 0.95,
+    "up|calibrated": 0.95,
+    "up|markov": 0.99,
+    "up|oracle_const": 0.95
+   }
+  },
+  {
+   "column": "ca_houseage",
+   "n": 100,
+   "v0": 0.06089526573254848,
+   "nv0": 6.089526573254847,
+   "levels_measured": [
+    0.001,
+    0.01,
+    0.05
+   ],
+   "ratio_interp": {
+    "flat_over_up_end": 1.0508293297809341,
+    "flat_over_up_sup": 1.0467728912306744,
+    "hc_anytime_g801_over_up_sup": 1.0414324929985155,
+    "hc_anytime_over_up_sup": 1.0508643756356273,
+    "hc_fixed_g801_over_up_end": 0.7828481652500757,
+    "hc_fixed_over_up_end": 0.7911160643277115,
+    "mp_over_up_end": 2.3178966009169777,
+    "prpl_ci_over_up_end": 1.2534797100609865,
+    "prpl_cs_over_up_sup": 1.4588132216468663
+   },
+   "coverage": {
+    "flat_end": 0.9925,
+    "flat_sup": 0.9575,
+    "up_end": 0.9925,
+    "up_sup": 0.9675
+   },
+   "lever": {
+    "d_rate": 0.10081173096563023,
+    "d_threshold": 0.42853275684659664,
+    "rho": 4.250822327341016,
+    "hedged_over": {
+     "adaptive|markov": 0.891928773538468,
+     "flat|calibrated": 1.205072687332458,
+     "flat|markov": 0.7530477235000511,
+     "flat|oracle_const": 1.1656004189072418,
+     "up|calibrated": 1.2196497994194344,
+     "up|markov": 0.7911170425728378,
+     "up|oracle_const": 1.162407009539211
+    }
+   },
+   "calibrated_coverage": {
+    "adaptive|markov": 0.99,
+    "flat|calibrated": 0.96,
+    "flat|markov": 0.9933333333333333,
+    "flat|oracle_const": 0.96,
+    "up|calibrated": 0.9533333333333334,
+    "up|markov": 0.9933333333333333,
+    "up|oracle_const": 0.9533333333333334
+   },
+   "certificate": {
+    "in_domain": true,
+    "certified_over_v0_mean": 0.5392815082576643,
+    "uncond_over_cert_interp": 0.9731774637234151
+   }
+  },
+  {
+   "column": "ca_houseage",
+   "n": 1000,
+   "v0": 0.06089526573254848,
+   "nv0": 60.89526573254848,
+   "levels_measured": [
+    0.001,
+    0.01,
+    0.05
+   ]
+  },
+  {
+   "column": "ca_houseage",
+   "n": 25,
+   "v0": 0.06089526573254848,
+   "nv0": 1.5223816433137118,
+   "levels_measured": [],
+   "ratio_interp": {
+    "flat_over_up_end": 1.0156802341764744,
+    "flat_over_up_sup": 0.9895454768195469,
+    "hc_anytime_g801_over_up_sup": 1.133309137702072,
+    "hc_anytime_over_up_sup": 1.1381503860419167,
+    "hc_fixed_g801_over_up_end": 1.017220679101374,
+    "hc_fixed_over_up_end": 1.0214820053834457,
+    "mp_over_up_end": 3.489960999009083,
+    "prpl_ci_over_up_end": 2.25276972290645,
+    "prpl_cs_over_up_sup": 2.4733310527670516
+   },
+   "coverage": {
+    "flat_end": 0.9975,
+    "flat_sup": 0.9875,
+    "up_end": 0.9975,
+    "up_sup": 0.9975
+   },
+   "lever": {
+    "d_rate": 0.038368536046140544,
+    "d_threshold": 0.47538077302874915,
+    "rho": 12.38985955724436,
+    "hedged_over": {
+     "adaptive|markov": 1.0609691771303906,
+     "flat|calibrated": 1.3822406144235277,
+     "flat|markov": 1.0077725559791098,
+     "flat|oracle_const": 1.4246015032106736,
+     "up|calibrated": 1.4979814141129992,
+     "up|markov": 1.02260064108425,
+     "up|oracle_const": 1.4876658718312548
+    }
+   },
+   "calibrated_coverage": {
+    "adaptive|markov": 0.9966666666666667,
+    "flat|calibrated": 0.9466666666666667,
+    "flat|markov": 1.0,
+    "flat|oracle_const": 0.9466666666666667,
+    "up|calibrated": 0.9433333333333334,
+    "up|markov": 1.0,
+    "up|oracle_const": 0.9433333333333334
+   }
+  },
+  {
+   "column": "ca_houseage",
+   "n": 300,
+   "v0": 0.06089526573254848,
+   "nv0": 18.268579719764542,
+   "levels_measured": [],
+   "ratio_interp": {
+    "flat_over_up_end": 1.0446345894685019,
+    "flat_over_up_sup": 1.0525674764900776,
+    "hc_anytime_g801_over_up_sup": 1.0359727306656863,
+    "hc_anytime_over_up_sup": 1.0517982327640127,
+    "hc_fixed_g801_over_up_end": 0.7166769039851197,
+    "hc_fixed_over_up_end": 0.7299289583814292,
+    "mp_over_up_end": 1.6383239340095341,
+    "prpl_ci_over_up_end": 0.9583590329516307,
+    "prpl_cs_over_up_sup": 1.1973845447591944
+   },
+   "coverage": {
+    "flat_end": 1.0,
+    "flat_sup": 0.9675,
+    "up_end": 1.0,
+    "up_sup": 0.97
+   }
+  },
+  {
+   "column": "ca_houseage",
+   "n": 50,
+   "v0": 0.06089526573254848,
+   "nv0": 3.0447632866274237,
+   "levels_measured": [],
+   "ratio_interp": {
+    "flat_over_up_end": 1.0488055795219917,
+    "flat_over_up_sup": 1.0326264739342352,
+    "hc_anytime_g801_over_up_sup": 1.066992788355847,
+    "hc_anytime_over_up_sup": 1.0738392574833047,
+    "hc_fixed_g801_over_up_end": 0.8783304768465829,
+    "hc_fixed_over_up_end": 0.8842942657586048,
+    "mp_over_up_end": 3.0204597500242354,
+    "prpl_ci_over_up_end": 1.649256441804547,
+    "prpl_cs_over_up_sup": 1.8735222521485335
+   },
+   "coverage": {
+    "flat_end": 1.0,
+    "flat_sup": 0.975,
+    "up_end": 0.9975,
+    "up_sup": 0.9775
+   },
+   "lever": {
+    "d_rate": 0.06492656982625711,
+    "d_threshold": 0.41344764580980886,
+    "rho": 6.367926827432758,
+    "hedged_over": {
+     "adaptive|markov": 0.9466672107398175,
+     "flat|calibrated": 1.2679574569525525,
+     "flat|markov": 0.8395613442231032,
+     "flat|oracle_const": 1.2971742233408727,
+     "up|calibrated": 1.2951882867233693,
+     "up|markov": 0.8817406409135604,
+     "up|oracle_const": 1.3118040177828594
+    }
+   },
+   "calibrated_coverage": {
+    "adaptive|markov": 0.9933333333333333,
+    "flat|calibrated": 0.9533333333333334,
+    "flat|markov": 1.0,
+    "flat|oracle_const": 0.9533333333333334,
+    "up|calibrated": 0.9566666666666667,
+    "up|markov": 0.9966666666666667,
+    "up|oracle_const": 0.9566666666666667
+   }
+  },
+  {
+   "column": "ca_medinc",
+   "n": 100,
+   "v0": 0.017165508342746424,
+   "nv0": 1.7165508342746425,
+   "levels_measured": [
+    0.001,
+    0.01,
+    0.05
+   ],
+   "ratio_interp": {
+    "flat_over_up_end": 0.9753690046115284,
+    "flat_over_up_sup": 0.9496320099580243,
+    "hc_anytime_g801_over_up_sup": 1.1916508322413224,
+    "hc_anytime_over_up_sup": 1.2078444793769125,
+    "hc_fixed_g801_over_up_end": 1.03326792574296,
+    "hc_fixed_over_up_end": 1.0475285367004359,
+    "mp_over_up_end": 3.3197200274948346,
+    "prpl_ci_over_up_end": 1.8851997357482826,
+    "prpl_cs_over_up_sup": 2.0896906556141195
+   },
+   "coverage": {
+    "flat_end": 0.995,
+    "flat_sup": 0.97,
+    "up_end": 0.995,
+    "up_sup": 0.975
+   },
+   "lever": {
+    "d_rate": 0.06330677436339838,
+    "d_threshold": 0.6776423938128378,
+    "rho": 10.704105534156316,
+    "hedged_over": {
+     "adaptive|markov": 1.1101808329922733,
+     "flat|calibrated": 1.6041410697270035,
+     "flat|markov": 1.0726913599043513,
+     "flat|oracle_const": 1.5365728109213233,
+     "up|calibrated": 1.7245164524417127,
+     "up|markov": 1.046874058628875,
+     "up|oracle_const": 1.6903783923607236
+    }
+   },
+   "calibrated_coverage": {
+    "adaptive|markov": 0.99,
+    "flat|calibrated": 0.9533333333333334,
+    "flat|markov": 0.9933333333333333,
+    "flat|oracle_const": 0.9533333333333334,
+    "up|calibrated": 0.9566666666666667,
+    "up|markov": 0.9933333333333333,
+    "up|oracle_const": 0.9566666666666667
+   },
+   "certificate": {
+    "in_domain": true,
+    "certified_over_v0_mean": 0.4654485955480699,
+    "uncond_over_cert_interp": 0.9951633482922791
+   }
+  },
+  {
+   "column": "ca_medinc",
+   "n": 1000,
+   "v0": 0.017165508342746424,
+   "nv0": 17.165508342746424,
+   "levels_measured": [
+    0.001,
+    0.01,
+    0.05
+   ]
+  },
+  {
+   "column": "ca_medinc",
+   "n": 25,
+   "v0": 0.017165508342746424,
+   "nv0": 0.4291377085686606,
+   "levels_measured": [],
+   "ratio_interp": {
+    "flat_over_up_end": 0.9122659832018155,
+    "flat_over_up_sup": 0.8989299390946922,
+    "hc_anytime_g801_over_up_sup": 1.3178354778714456,
+    "hc_anytime_over_up_sup": 1.3240657008677017,
+    "hc_fixed_g801_over_up_end": 1.2759948890287645,
+    "hc_fixed_over_up_end": 1.2819969465301884,
+    "mp_over_up_end": 3.551735427140826,
+    "prpl_ci_over_up_end": 2.5976508381769214,
+    "prpl_cs_over_up_sup": 2.6693419860631917
+   },
+   "coverage": {
+    "flat_end": 0.9975,
+    "flat_sup": 0.99,
+    "up_end": 0.9975,
+    "up_sup": 0.9925
+   },
+   "lever": {
+    "d_rate": 0.052179227736849354,
+    "d_threshold": 0.9450517893452279,
+    "rho": 18.111647686917095,
+    "hedged_over": {
+     "adaptive|markov": 1.336790844637762,
+     "flat|calibrated": 2.4308564227110976,
+     "flat|markov": 1.4089140916193594,
+     "flat|oracle_const": 2.6351495570336487,
+     "up|calibrated": 2.2296634062461407,
+     "up|markov": 1.2846116169009127,
+     "up|oracle_const": 2.2619104362043108
+    }
+   },
+   "calibrated_coverage": {
+    "adaptive|markov": 1.0,
+    "flat|calibrated": 0.95,
+    "flat|markov": 0.9966666666666667,
+    "flat|oracle_const": 0.95,
+    "up|calibrated": 0.9566666666666667,
+    "up|markov": 0.9966666666666667,
+    "up|oracle_const": 0.9566666666666667
+   }
+  },
+  {
+   "column": "ca_medinc",
+   "n": 300,
+   "v0": 0.017165508342746424,
+   "nv0": 5.149652502823927,
+   "levels_measured": [],
+   "ratio_interp": {
+    "flat_over_up_end": 1.0615373952294123,
+    "flat_over_up_sup": 1.04266512698499,
+    "hc_anytime_g801_over_up_sup": 1.0571440102506142,
+    "hc_anytime_over_up_sup": 1.0867390013698193,
+    "hc_fixed_g801_over_up_end": 0.8203020611791587,
+    "hc_fixed_over_up_end": 0.8467335115857149,
+    "mp_over_up_end": 2.339503886593121,
+    "prpl_ci_over_up_end": 1.2649467180117915,
+    "prpl_cs_over_up_sup": 1.4642589469261724
+   },
+   "coverage": {
+    "flat_end": 0.9975,
+    "flat_sup": 0.965,
+    "up_end": 0.9975,
+    "up_sup": 0.9675
+   }
+  },
+  {
+   "column": "ca_medinc",
+   "n": 50,
+   "v0": 0.017165508342746424,
+   "nv0": 0.8582754171373213,
+   "levels_measured": [],
+   "ratio_interp": {
+    "flat_over_up_end": 0.9333439302801158,
+    "flat_over_up_sup": 0.9084706037211647,
+    "hc_anytime_g801_over_up_sup": 1.276625015280535,
+    "hc_anytime_over_up_sup": 1.2870176555492232,
+    "hc_fixed_g801_over_up_end": 1.1696284510733779,
+    "hc_fixed_over_up_end": 1.1792767527815906,
+    "mp_over_up_end": 3.8082894967608314,
+    "prpl_ci_over_up_end": 2.3870964629017415,
+    "prpl_cs_over_up_sup": 2.539300989780721
+   },
+   "coverage": {
+    "flat_end": 1.0,
+    "flat_sup": 0.9925,
+    "up_end": 1.0,
+    "up_sup": 0.9925
+   },
+   "lever": {
+    "d_rate": 0.06662592660312416,
+    "d_threshold": 0.8311615484073347,
+    "rho": 12.475046739062696,
+    "hedged_over": {
+     "adaptive|markov": 1.249326550545968,
+     "flat|calibrated": 1.976200357821344,
+     "flat|markov": 1.267686725053375,
+     "flat|oracle_const": 1.9648977919528168,
+     "up|calibrated": 2.0138621723501786,
+     "up|markov": 1.182700623942844,
+     "up|oracle_const": 2.104479071613726
+    }
+   },
+   "calibrated_coverage": {
+    "adaptive|markov": 1.0,
+    "flat|calibrated": 0.96,
+    "flat|markov": 1.0,
+    "flat|oracle_const": 0.96,
+    "up|calibrated": 0.9633333333333334,
+    "up|markov": 1.0,
+    "up|oracle_const": 0.9633333333333334
+   }
+  },
+  {
+   "column": "ca_population",
+   "n": 100,
+   "v0": 0.0010073977590834328,
+   "nv0": 0.10073977590834328,
+   "levels_measured": [
+    0.001,
+    0.01,
+    0.05
+   ],
+   "ratio_interp": {
+    "flat_over_up_end": 0.8647876375452354,
+    "flat_over_up_sup": 0.8621436574349819,
+    "hc_anytime_g801_over_up_sup": 1.410843199251871,
+    "hc_anytime_over_up_sup": 1.431858144374582,
+    "hc_fixed_g801_over_up_end": 1.3391907963791112,
+    "hc_fixed_over_up_end": 1.3602942061004621,
+    "mp_over_up_end": 2.528916041730313,
+    "prpl_ci_over_up_end": 1.9155629722599632,
+    "prpl_cs_over_up_sup": 1.9519437781343623
+   },
+   "coverage": {
+    "flat_end": 1.0,
+    "flat_sup": 0.99,
+    "up_end": 1.0,
+    "up_sup": 0.9825
+   },
+   "lever": {
+    "d_rate": 0.24568368529198126,
+    "d_threshold": 2.119876602867764,
+    "rho": 8.628479340613968,
+    "hedged_over": {
+     "adaptive|markov": 1.606605739212004,
+     "flat|calibrated": 4.216560959643642,
+     "flat|markov": 1.5757180563538293,
+     "flat|oracle_const": 5.984102765092524,
+     "up|calibrated": 3.4807986567877864,
+     "up|markov": 1.3609220539200226,
+     "up|oracle_const": 2.8926316477738596
+    }
+   },
+   "calibrated_coverage": {
+    "adaptive|markov": 1.0,
+    "flat|calibrated": 0.96,
+    "flat|markov": 1.0,
+    "flat|oracle_const": 0.96,
+    "up|calibrated": 0.9466666666666667,
+    "up|markov": 1.0,
+    "up|oracle_const": 0.9466666666666667
+   },
+   "certificate": {
+    "in_domain": false,
+    "certified_over_v0_mean": 1.2902053714935398,
+    "uncond_over_cert_interp": 0.9429327872840211
+   }
+  },
+  {
+   "column": "ca_population",
+   "n": 1000,
+   "v0": 0.0010073977590834328,
+   "nv0": 1.0073977590834329,
+   "levels_measured": [
+    0.001,
+    0.01,
+    0.05
+   ]
+  },
+  {
+   "column": "ca_population",
+   "n": 25,
+   "v0": 0.0010073977590834328,
+   "nv0": 0.02518494397708582,
+   "levels_measured": [],
+   "ratio_interp": {
+    "flat_over_up_end": 0.9843683964201135,
+    "flat_over_up_sup": 0.9829841433242285,
+    "hc_anytime_g801_over_up_sup": 1.4390906440563194,
+    "hc_anytime_over_up_sup": 1.4424114604545277,
+    "hc_fixed_g801_over_up_end": 1.4303979331126222,
+    "hc_fixed_over_up_end": 1.4337234686796947,
+    "mp_over_up_end": 2.5472597876899634,
+    "prpl_ci_over_up_end": 1.7976735164780362,
+    "prpl_cs_over_up_sup": 1.8084106503385993
+   },
+   "coverage": {
+    "flat_end": 0.9975,
+    "flat_sup": 0.9975,
+    "up_end": 0.9975,
+    "up_sup": 0.995
+   },
+   "lever": {
+    "d_rate": 0.12827057073803383,
+    "d_threshold": 1.7395691449953048,
+    "rho": 13.561716728835766,
+    "hedged_over": {
+     "adaptive|markov": 1.5619526786499354,
+     "flat|calibrated": 3.120899712751614,
+     "flat|markov": 1.4580143003634791,
+     "flat|oracle_const": 3.8853196572706157,
+     "up|calibrated": 3.1732512529072063,
+     "up|markov": 1.4336821079119015,
+     "up|oracle_const": 2.5610830641812847
+    }
+   },
+   "calibrated_coverage": {
+    "adaptive|markov": 1.0,
+    "flat|calibrated": 0.9366666666666666,
+    "flat|markov": 0.9966666666666667,
+    "flat|oracle_const": 0.9366666666666666,
+    "up|calibrated": 0.9366666666666666,
+    "up|markov": 0.9966666666666667,
+    "up|oracle_const": 0.9366666666666666
+   }
+  },
+  {
+   "column": "ca_population",
+   "n": 300,
+   "v0": 0.0010073977590834328,
+   "nv0": 0.30221932772502985,
+   "levels_measured": [],
+   "ratio_interp": {
+    "flat_over_up_end": 0.7904953822261764,
+    "flat_over_up_sup": 0.7784307075402068,
+    "hc_anytime_g801_over_up_sup": 1.2877181189313867,
+    "hc_anytime_over_up_sup": 1.340993857446027,
+    "hc_fixed_g801_over_up_end": 1.173475830695701,
+    "hc_fixed_over_up_end": 1.2257582742439879,
+    "mp_over_up_end": 3.286100343702002,
+    "prpl_ci_over_up_end": 2.1104781749212864,
+    "prpl_cs_over_up_sup": 2.202474548989443
+   },
+   "coverage": {
+    "flat_end": 0.9975,
+    "flat_sup": 0.9675,
+    "up_end": 0.9975,
+    "up_sup": 0.9625
+   }
+  },
+  {
+   "column": "ca_population",
+   "n": 50,
+   "v0": 0.0010073977590834328,
+   "nv0": 0.05036988795417164,
+   "levels_measured": [],
+   "ratio_interp": {
+    "flat_over_up_end": 0.9322728514468812,
+    "flat_over_up_sup": 0.9312475851495327,
+    "hc_anytime_g801_over_up_sup": 1.4691944873128306,
+    "hc_anytime_over_up_sup": 1.4812638772558209,
+    "hc_fixed_g801_over_up_end": 1.430368244133646,
+    "hc_fixed_over_up_end": 1.4420177763137156,
+    "mp_over_up_end": 2.426319668674425,
+    "prpl_ci_over_up_end": 1.771245296865405,
+    "prpl_cs_over_up_sup": 1.7889950472338023
+   },
+   "coverage": {
+    "flat_end": 0.9975,
+    "flat_sup": 0.975,
+    "up_end": 0.995,
+    "up_sup": 0.975
+   },
+   "lever": {
+    "d_rate": 0.15062865329368957,
+    "d_threshold": 2.0027507565516203,
+    "rho": 13.295948099905925,
+    "hedged_over": {
+     "adaptive|markov": 1.592688965971497,
+     "flat|calibrated": 3.87375940904507,
+     "flat|markov": 1.5466789259072995,
+     "flat|oracle_const": 6.734297739642528,
+     "up|calibrated": 3.4448110692294276,
+     "up|markov": 1.4420603126778073,
+     "up|oracle_const": 2.877498941876989
+    }
+   },
+   "calibrated_coverage": {
+    "adaptive|markov": 1.0,
+    "flat|calibrated": 0.9333333333333333,
+    "flat|markov": 1.0,
+    "flat|oracle_const": 0.9333333333333333,
+    "up|calibrated": 0.9333333333333333,
+    "up|markov": 0.9966666666666667,
+    "up|oracle_const": 0.9333333333333333
+   }
+  },
+  {
+   "column": "covtype_pool1",
+   "n": 100,
+   "v0": 0.15347339467283067,
+   "nv0": 15.347339467283067,
+   "levels_measured": [
+    0.001,
+    0.01,
+    0.05
+   ],
+   "ratio_interp": {
+    "flat_over_up_end": 0.9971119143431606,
+    "flat_over_up_sup": 0.9983110185032495,
+    "hc_anytime_g801_over_up_sup": 1.0047505983930893,
+    "hc_anytime_over_up_sup": 1.0106123571967018,
+    "hc_fixed_g801_over_up_end": 0.7423162241359227,
+    "hc_fixed_over_up_end": 0.7473587566531598,
+    "mp_over_up_end": 1.5955050787180807,
+    "prpl_ci_over_up_end": 0.9999800416204978,
+    "prpl_cs_over_up_sup": 1.2067164063084568
+   },
+   "coverage": {
+    "flat_end": 1.0,
+    "flat_sup": 0.9575,
+    "up_end": 1.0,
+    "up_sup": 0.9575
+   },
+   "lever": {
+    "d_rate": 0.0765346843217296,
+    "d_threshold": 0.47765353729243487,
+    "rho": 6.241007479491494,
+    "hedged_over": {
+     "adaptive|markov": 0.8208934195842108,
+     "flat|calibrated": 1.2502390263044703,
+     "flat|markov": 0.7465875086476309,
+     "flat|oracle_const": 1.2158849651215515,
+     "up|calibrated": 1.222012272554916,
+     "up|markov": 0.7443587352624812,
+     "up|oracle_const": 1.2434841185533108
+    }
+   },
+   "calibrated_coverage": {
+    "adaptive|markov": 0.99,
+    "flat|calibrated": 0.9266666666666666,
+    "flat|markov": 1.0,
+    "flat|oracle_const": 0.9266666666666666,
+    "up|calibrated": 0.9266666666666666,
+    "up|markov": 1.0,
+    "up|oracle_const": 0.9266666666666666
+   },
+   "certificate": {
+    "in_domain": true,
+    "certified_over_v0_mean": 0.3807228062203278,
+    "uncond_over_cert_interp": 0.9787659978923505
+   }
+  },
+  {
+   "column": "covtype_pool1",
+   "n": 1000,
+   "v0": 0.15347339467283067,
+   "nv0": 153.47339467283066,
+   "levels_measured": [
+    0.001,
+    0.01,
+    0.05
+   ]
+  },
+  {
+   "column": "covtype_pool1",
+   "n": 25,
+   "v0": 0.15347339467283067,
+   "nv0": 3.836834866820767,
+   "levels_measured": [],
+   "ratio_interp": {
+    "flat_over_up_end": 0.9979367743068647,
+    "flat_over_up_sup": 0.9999806778444693,
+    "hc_anytime_g801_over_up_sup": 1.0171764958238445,
+    "hc_anytime_over_up_sup": 1.0200426283820592,
+    "hc_fixed_g801_over_up_end": 0.8909843464643918,
+    "hc_fixed_over_up_end": 0.8934573781578276,
+    "mp_over_up_end": 1.8908581090010144,
+    "prpl_ci_over_up_end": 1.214639075364227,
+    "prpl_cs_over_up_sup": 1.357611449504521
+   },
+   "coverage": {
+    "flat_end": 1.0,
+    "flat_sup": 0.985,
+    "up_end": 0.99,
+    "up_sup": 0.975
+   },
+   "lever": {
+    "d_rate": -0.07059692519585359,
+    "d_threshold": 0.42235524761008436,
+    "rho": null,
+    "hedged_over": {
+     "adaptive|markov": 0.8236548139419367,
+     "flat|calibrated": 1.3708211036714184,
+     "flat|markov": 0.8958507645573976,
+     "flat|oracle_const": 1.27816547063494,
+     "up|calibrated": 1.3166069867478747,
+     "up|markov": 0.8942517391377903,
+     "up|oracle_const": 1.3478117891069974
+    }
+   },
+   "calibrated_coverage": {
+    "adaptive|markov": 0.9833333333333333,
+    "flat|calibrated": 0.9466666666666667,
+    "flat|markov": 1.0,
+    "flat|oracle_const": 0.9466666666666667,
+    "up|calibrated": 0.9566666666666667,
+    "up|markov": 0.9866666666666667,
+    "up|oracle_const": 0.9566666666666667
+   }
+  },
+  {
+   "column": "covtype_pool1",
+   "n": 300,
+   "v0": 0.15347339467283067,
+   "nv0": 46.0420184018492,
+   "levels_measured": [],
+   "ratio_interp": {
+    "flat_over_up_end": 0.9963012002481448,
+    "flat_over_up_sup": 0.9957513844903465,
+    "hc_anytime_g801_over_up_sup": 1.0605395546656626,
+    "hc_anytime_over_up_sup": 1.0699474881168234,
+    "hc_fixed_g801_over_up_end": 0.6921560983417573,
+    "hc_fixed_over_up_end": 0.7001820673680297,
+    "mp_over_up_end": 1.2962405124729535,
+    "prpl_ci_over_up_end": 0.8675803637638408,
+    "prpl_cs_over_up_sup": 1.1289666794250923
+   },
+   "coverage": {
+    "flat_end": 1.0,
+    "flat_sup": 0.9725,
+    "up_end": 1.0,
+    "up_sup": 0.975
+   }
+  },
+  {
+   "column": "covtype_pool1",
+   "n": 50,
+   "v0": 0.15347339467283067,
+   "nv0": 7.673669733641534,
+   "levels_measured": [],
+   "ratio_interp": {
+    "flat_over_up_end": 0.9968479573468035,
+    "flat_over_up_sup": 0.9975135508390648,
+    "hc_anytime_g801_over_up_sup": 0.9844400520563612,
+    "hc_anytime_over_up_sup": 0.9886577298924477,
+    "hc_fixed_g801_over_up_end": 0.7978556117459873,
+    "hc_fixed_over_up_end": 0.8016174161234176,
+    "mp_over_up_end": 1.6547254500778337,
+    "prpl_ci_over_up_end": 1.1153072299216868,
+    "prpl_cs_over_up_sup": 1.2733130225964555
+   },
+   "coverage": {
+    "flat_end": 1.0,
+    "flat_sup": 0.975,
+    "up_end": 1.0,
+    "up_sup": 0.98
+   },
+   "lever": {
+    "d_rate": -0.008599008790256657,
+    "d_threshold": 0.42444647312931805,
+    "rho": null,
+    "hedged_over": {
+     "adaptive|markov": 0.7910122160744012,
+     "flat|calibrated": 1.275486444507137,
+     "flat|markov": 0.8025618906674274,
+     "flat|oracle_const": 1.2545176631647226,
+     "up|calibrated": 1.224057697993976,
+     "up|markov": 0.7996112248646579,
+     "up|oracle_const": 1.3388868896203006
+    }
+   },
+   "calibrated_coverage": {
+    "adaptive|markov": 1.0,
+    "flat|calibrated": 0.9433333333333334,
+    "flat|markov": 1.0,
+    "flat|oracle_const": 0.9433333333333334,
+    "up|calibrated": 0.9433333333333334,
+    "up|markov": 1.0,
+    "up|oracle_const": 0.9433333333333334
+   }
+  },
+  {
+   "column": "diabetes_target",
+   "n": 100,
+   "v0": 0.05754879025737699,
+   "nv0": 5.754879025737699,
+   "levels_measured": [
+    0.001,
+    0.01,
+    0.05
+   ],
+   "ratio_interp": {
+    "flat_over_up_end": 1.037874832240617,
+    "flat_over_up_sup": 1.0470387031150779,
+    "hc_anytime_g801_over_up_sup": 1.04448231331236,
+    "hc_anytime_over_up_sup": 1.0547254019699128,
+    "hc_fixed_g801_over_up_end": 0.7907821958586008,
+    "hc_fixed_over_up_end": 0.7990553984684378,
+    "mp_over_up_end": 2.3862333967124743,
+    "prpl_ci_over_up_end": 1.2843223168624915,
+    "prpl_cs_over_up_sup": 1.502064705515114
+   },
+   "coverage": {
+    "flat_end": 1.0,
+    "flat_sup": 0.9775,
+    "up_end": 1.0,
+    "up_sup": 0.9775
+   },
+   "lever": {
+    "d_rate": 0.08998130894451939,
+    "d_threshold": 0.42132515708741314,
+    "rho": 4.682363059946077,
+    "hedged_over": {
+     "adaptive|markov": 0.8894495493064399,
+     "flat|calibrated": 1.2078178005549474,
+     "flat|markov": 0.7697672761246794,
+     "flat|oracle_const": 1.2196426628026236,
+     "up|calibrated": 1.2207933974493337,
+     "up|markov": 0.7994682403619205,
+     "up|oracle_const": 1.2413783095727555
+    }
+   },
+   "calibrated_coverage": {
+    "adaptive|markov": 0.9933333333333333,
+    "flat|calibrated": 0.9566666666666667,
+    "flat|markov": 1.0,
+    "flat|oracle_const": 0.9566666666666667,
+    "up|calibrated": 0.96,
+    "up|markov": 1.0,
+    "up|oracle_const": 0.96
+   },
+   "certificate": {
+    "in_domain": true,
+    "certified_over_v0_mean": 0.5328652520383617,
+    "uncond_over_cert_interp": 0.9643395138692098
+   }
+  },
+  {
+   "column": "diabetes_target",
+   "n": 1000,
+   "v0": 0.05754879025737699,
+   "nv0": 57.54879025737699,
+   "levels_measured": [
+    0.001,
+    0.01,
+    0.05
+   ]
+  },
+  {
+   "column": "diabetes_target",
+   "n": 25,
+   "v0": 0.05754879025737699,
+   "nv0": 1.4387197564344247,
+   "levels_measured": [],
+   "ratio_interp": {
+    "flat_over_up_end": 1.0057211316843182,
+    "flat_over_up_sup": 0.9879730590768172,
+    "hc_anytime_g801_over_up_sup": 1.1745781157365052,
+    "hc_anytime_over_up_sup": 1.1797070625483497,
+    "hc_fixed_g801_over_up_end": 1.0646984369160801,
+    "hc_fixed_over_up_end": 1.0695170378114065,
+    "mp_over_up_end": 3.55227380884108,
+    "prpl_ci_over_up_end": 2.3662822252261835,
+    "prpl_cs_over_up_sup": 2.565743294593631
+   },
+   "coverage": {
+    "flat_end": 0.995,
+    "flat_sup": 0.9875,
+    "up_end": 0.995,
+    "up_sup": 0.99
+   },
+   "lever": {
+    "d_rate": 0.021994785041004272,
+    "d_threshold": 0.5031078801555364,
+    "rho": 22.873962133187764,
+    "hedged_over": {
+     "adaptive|markov": 1.0916225314022667,
+     "flat|calibrated": 1.4766944740524846,
+     "flat|markov": 1.064933497592154,
+     "flat|oracle_const": 1.4397239382005977,
+     "up|calibrated": 1.5727356265167989,
+     "up|markov": 1.0696277463612625,
+     "up|oracle_const": 1.5200891072240712
+    }
+   },
+   "calibrated_coverage": {
+    "adaptive|markov": 0.9933333333333333,
+    "flat|calibrated": 0.9433333333333334,
+    "flat|markov": 0.9933333333333333,
+    "flat|oracle_const": 0.9433333333333334,
+    "up|calibrated": 0.9466666666666667,
+    "up|markov": 0.9933333333333333,
+    "up|oracle_const": 0.9466666666666667
+   }
+  },
+  {
+   "column": "diabetes_target",
+   "n": 300,
+   "v0": 0.05754879025737699,
+   "nv0": 17.2646370772131,
+   "levels_measured": [],
+   "ratio_interp": {
+    "flat_over_up_end": 1.0271607074239981,
+    "flat_over_up_sup": 1.0355095223612374,
+    "hc_anytime_g801_over_up_sup": 1.0357607292972266,
+    "hc_anytime_over_up_sup": 1.0523595618827333,
+    "hc_fixed_g801_over_up_end": 0.7215405782499962,
+    "hc_fixed_over_up_end": 0.7351041938859573,
+    "mp_over_up_end": 1.6649547345810396,
+    "prpl_ci_over_up_end": 0.9698508606356081,
+    "prpl_cs_over_up_sup": 1.2099079997925049
+   },
+   "coverage": {
+    "flat_end": 1.0,
+    "flat_sup": 0.96,
+    "up_end": 1.0,
+    "up_sup": 0.965
+   }
+  },
+  {
+   "column": "diabetes_target",
+   "n": 50,
+   "v0": 0.05754879025737699,
+   "nv0": 2.8774395128688495,
+   "levels_measured": [],
+   "ratio_interp": {
+    "flat_over_up_end": 1.0410969449790854,
+    "flat_over_up_sup": 1.0319797266800144,
+    "hc_anytime_g801_over_up_sup": 1.0934602233602915,
+    "hc_anytime_over_up_sup": 1.100597093041101,
+    "hc_fixed_g801_over_up_end": 0.913429132959406,
+    "hc_fixed_over_up_end": 0.9197991208137524,
+    "mp_over_up_end": 3.1485613240666352,
+    "prpl_ci_over_up_end": 1.7260314682379703,
+    "prpl_cs_over_up_sup": 1.9470717540446616
+   },
+   "coverage": {
+    "flat_end": 0.995,
+    "flat_sup": 0.9625,
+    "up_end": 0.995,
+    "up_sup": 0.9775
+   },
+   "lever": {
+    "d_rate": 0.0485198549292728,
+    "d_threshold": 0.41819285048598087,
+    "rho": 8.61900455175678,
+    "hedged_over": {
+     "adaptive|markov": 0.9681561467933882,
+     "flat|calibrated": 1.3001842586185537,
+     "flat|markov": 0.8826695899168953,
+     "flat|oracle_const": 1.3004790814448266,
+     "up|calibrated": 1.3378291423500963,
+     "up|markov": 0.9196362918641154,
+     "up|oracle_const": 1.334441680227829
+    }
+   },
+   "calibrated_coverage": {
+    "adaptive|markov": 0.9833333333333333,
+    "flat|calibrated": 0.92,
+    "flat|markov": 0.9933333333333333,
+    "flat|oracle_const": 0.92,
+    "up|calibrated": 0.9233333333333333,
+    "up|markov": 0.9933333333333333,
+    "up|oracle_const": 0.9233333333333333
+   }
+  },
+  {
+   "column": "wine_malic_acid",
+   "n": 100,
+   "v0": 0.048469905830591235,
+   "nv0": 4.846990583059124,
+   "levels_measured": [
+    0.001,
+    0.01,
+    0.05
+   ],
+   "ratio_interp": {
+    "flat_over_up_end": 1.0432810731482645,
+    "flat_over_up_sup": 1.0331926009530334,
+    "hc_anytime_g801_over_up_sup": 1.0516253660083528,
+    "hc_anytime_over_up_sup": 1.0623164545459178,
+    "hc_fixed_g801_over_up_end": 0.8328250966480263,
+    "hc_fixed_over_up_end": 0.8418072202380057,
+    "mp_over_up_end": 2.499893354044343,
+    "prpl_ci_over_up_end": 1.3518714797301254,
+    "prpl_cs_over_up_sup": 1.5591045339962988
+   },
+   "coverage": {
+    "flat_end": 1.0,
+    "flat_sup": 0.9625,
+    "up_end": 1.0,
+    "up_sup": 0.97
+   },
+   "lever": {
+    "d_rate": 0.06770244110460277,
+    "d_threshold": 0.4418748027741227,
+    "rho": 6.526718912415726,
+    "hedged_over": {
+     "adaptive|markov": 0.9091341643635692,
+     "flat|calibrated": 1.2446758392684243,
+     "flat|markov": 0.8055947848738593,
+     "flat|oracle_const": 1.2678635183892035,
+     "up|calibrated": 1.2833065260330891,
+     "up|markov": 0.8414317232589664,
+     "up|oracle_const": 1.2989417936283452
+    }
+   },
+   "calibrated_coverage": {
+    "adaptive|markov": 0.9966666666666667,
+    "flat|calibrated": 0.94,
+    "flat|markov": 1.0,
+    "flat|oracle_const": 0.94,
+    "up|calibrated": 0.94,
+    "up|markov": 1.0,
+    "up|oracle_const": 0.94
+   },
+   "certificate": {
+    "in_domain": true,
+    "certified_over_v0_mean": 0.49259140214650515,
+    "uncond_over_cert_interp": 0.9756111000328355
+   }
+  },
+  {
+   "column": "wine_malic_acid",
+   "n": 1000,
+   "v0": 0.048469905830591235,
+   "nv0": 48.46990583059124,
+   "levels_measured": [
+    0.001,
+    0.01,
+    0.05
+   ]
+  },
+  {
+   "column": "wine_malic_acid",
+   "n": 25,
+   "v0": 0.048469905830591235,
+   "nv0": 1.211747645764781,
+   "levels_measured": [],
+   "ratio_interp": {
+    "flat_over_up_end": 0.9935697208320761,
+    "flat_over_up_sup": 0.9720540147306517,
+    "hc_anytime_g801_over_up_sup": 1.1981735890149203,
+    "hc_anytime_over_up_sup": 1.2035331971001462,
+    "hc_fixed_g801_over_up_end": 1.1006406424605684,
+    "hc_fixed_over_up_end": 1.1056097080052796,
+    "mp_over_up_end": 3.3602702564120555,
+    "prpl_ci_over_up_end": 2.376732393502173,
+    "prpl_cs_over_up_sup": 2.545854004512504
+   },
+   "coverage": {
+    "flat_end": 0.9975,
+    "flat_sup": 0.985,
+    "up_end": 0.995,
+    "up_sup": 0.9875
+   },
+   "lever": {
+    "d_rate": 0.0037329471486424737,
+    "d_threshold": 0.5737221381930557,
+    "rho": 153.6914709338159,
+    "hedged_over": {
+     "adaptive|markov": 1.1094215509574323,
+     "flat|calibrated": 1.5811969823881882,
+     "flat|markov": 1.1142730043765183,
+     "flat|oracle_const": 1.5409987780084307,
+     "up|calibrated": 1.6794107420018456,
+     "up|markov": 1.1056886038087899,
+     "up|oracle_const": 1.739881800606284
+    }
+   },
+   "calibrated_coverage": {
+    "adaptive|markov": 0.9966666666666667,
+    "flat|calibrated": 0.9466666666666667,
+    "flat|markov": 0.9966666666666667,
+    "flat|oracle_const": 0.9466666666666667,
+    "up|calibrated": 0.9566666666666667,
+    "up|markov": 0.9966666666666667,
+    "up|oracle_const": 0.9566666666666667
+   }
+  },
+  {
+   "column": "wine_malic_acid",
+   "n": 300,
+   "v0": 0.048469905830591235,
+   "nv0": 14.54097174917737,
+   "levels_measured": [],
+   "ratio_interp": {
+    "flat_over_up_end": 1.0330818492510248,
+    "flat_over_up_sup": 1.0387523535586405,
+    "hc_anytime_g801_over_up_sup": 1.032608626779019,
+    "hc_anytime_over_up_sup": 1.0501809578577563,
+    "hc_fixed_g801_over_up_end": 0.7211169563388264,
+    "hc_fixed_over_up_end": 0.7362775447042168,
+    "mp_over_up_end": 1.7371203954642802,
+    "prpl_ci_over_up_end": 0.9852032422271063,
+    "prpl_cs_over_up_sup": 1.234048440403581
+   },
+   "coverage": {
+    "flat_end": 0.9975,
+    "flat_sup": 0.9575,
+    "up_end": 0.9975,
+    "up_sup": 0.9625
+   }
+  },
+  {
+   "column": "wine_malic_acid",
+   "n": 50,
+   "v0": 0.048469905830591235,
+   "nv0": 2.423495291529562,
+   "levels_measured": [],
+   "ratio_interp": {
+    "flat_over_up_end": 1.0301677369914752,
+    "flat_over_up_sup": 1.0125747324131615,
+    "hc_anytime_g801_over_up_sup": 1.1183534867581708,
+    "hc_anytime_over_up_sup": 1.1262622483818614,
+    "hc_fixed_g801_over_up_end": 0.9577349039024464,
+    "hc_fixed_over_up_end": 0.9646308681425839,
+    "mp_over_up_end": 3.2522267223059242,
+    "prpl_ci_over_up_end": 1.811551864376765,
+    "prpl_cs_over_up_sup": 2.030226714177177
+   },
+   "coverage": {
+    "flat_end": 0.9975,
+    "flat_sup": 0.9825,
+    "up_end": 1.0,
+    "up_sup": 0.985
+   },
+   "lever": {
+    "d_rate": 0.020885446351755932,
+    "d_threshold": 0.4776853604703245,
+    "rho": 22.871685499322037,
+    "hedged_over": {
+     "adaptive|markov": 0.9837301247690602,
+     "flat|calibrated": 1.3591881255340554,
+     "flat|markov": 0.9342165445545242,
+     "flat|oracle_const": 1.3375448740462645,
+     "up|calibrated": 1.4405300388876288,
+     "up|markov": 0.9628446784173043,
+     "up|oracle_const": 1.4221744494606665
+    }
+   },
+   "calibrated_coverage": {
+    "adaptive|markov": 1.0,
+    "flat|calibrated": 0.9666666666666667,
+    "flat|markov": 1.0,
+    "flat|oracle_const": 0.9666666666666667,
+    "up|calibrated": 0.9566666666666667,
+    "up|markov": 1.0,
+    "up|oracle_const": 0.9566666666666667
+   }
+  }
+ ]
+}

@@ -1,0 +1,1085 @@
+{
+ "alpha": 0.05,
+ "cells": [
+  {
+   "cell_id": "arm1-digits-n50-theta_zero",
+   "arm": 1,
+   "config": {
+    "dataset": "digits",
+    "n_sub": 50,
+    "theta": "zero",
+    "alpha": 0.05
+   },
+   "measurements": {
+    "tilt_eta": 0.002321244231862854,
+    "coverage": {
+     "fiber_markov": {
+      "point": 0.9996240000000001,
+      "clopper_pearson": [
+       0.999539890581339,
+       0.9996961433710396
+      ],
+      "n_trials": 250000
+     }
+    },
+    "evalue_mean_test": {
+     "mean": 0.6047338891678737,
+     "standard_error": 0.027663271920978217,
+     "material_excess": 0.05,
+     "resolvable": false,
+     "n_draws": 250000
+    }
+   }
+  },
+  {
+   "cell_id": "arm1-digits-n50-theta_nonzero",
+   "arm": 1,
+   "config": {
+    "dataset": "digits",
+    "n_sub": 50,
+    "theta": "nonzero",
+    "alpha": 0.05
+   },
+   "measurements": {
+    "tilt_eta": 0.002321244231862854,
+    "coverage": {
+     "fiber_markov": {
+      "point": 0.999568,
+      "clopper_pearson": [
+       0.999478452519359,
+       0.9996456089799857
+      ],
+      "n_trials": 250000
+     }
+    },
+    "evalue_mean_test": {
+     "mean": 0.5780095542771382,
+     "standard_error": 0.004316630325284285,
+     "material_excess": 0.05,
+     "resolvable": true,
+     "n_draws": 250000
+    }
+   }
+  },
+  {
+   "cell_id": "arm1-digits-n200-theta_zero",
+   "arm": 1,
+   "config": {
+    "dataset": "digits",
+    "n_sub": 200,
+    "theta": "zero",
+    "alpha": 0.05
+   },
+   "measurements": {
+    "tilt_eta": 0.0016790822075048166,
+    "coverage": {
+     "fiber_markov": {
+      "point": 0.9995160000000001,
+      "clopper_pearson": [
+       0.9994217090359232,
+       0.9995983738903392
+      ],
+      "n_trials": 250000
+     }
+    },
+    "evalue_mean_test": {
+     "mean": 0.6859941578700701,
+     "standard_error": 0.02916872974765251,
+     "material_excess": 0.05,
+     "resolvable": false,
+     "n_draws": 250000
+    }
+   }
+  },
+  {
+   "cell_id": "arm1-digits-n200-theta_nonzero",
+   "arm": 1,
+   "config": {
+    "dataset": "digits",
+    "n_sub": 200,
+    "theta": "nonzero",
+    "alpha": 0.05
+   },
+   "measurements": {
+    "tilt_eta": 0.0016790822075048166,
+    "coverage": {
+     "fiber_markov": {
+      "point": 0.9994719999999999,
+      "clopper_pearson": [
+       0.9993738900942122,
+       0.9995582086005796
+      ],
+      "n_trials": 250000
+     }
+    },
+    "evalue_mean_test": {
+     "mean": 0.6729503958089292,
+     "standard_error": 0.01279746533475653,
+     "material_excess": 0.05,
+     "resolvable": true,
+     "n_draws": 250000
+    }
+   }
+  },
+  {
+   "cell_id": "arm1-digits-n1000-theta_zero",
+   "arm": 1,
+   "config": {
+    "dataset": "digits",
+    "n_sub": 1000,
+    "theta": "zero",
+    "alpha": 0.05
+   },
+   "measurements": {
+    "tilt_eta": 0.0008785656185682646,
+    "coverage": {
+     "fiber_markov": {
+      "point": 0.9994120000000001,
+      "clopper_pearson": [
+       0.9993089293658811,
+       0.9995031881259209
+      ],
+      "n_trials": 250000
+     }
+    },
+    "evalue_mean_test": {
+     "mean": 0.9512302158084175,
+     "standard_error": 0.005330816677093169,
+     "material_excess": 0.05,
+     "resolvable": true,
+     "n_draws": 250000
+    }
+   }
+  },
+  {
+   "cell_id": "arm1-digits-n1000-theta_nonzero",
+   "arm": 1,
+   "config": {
+    "dataset": "digits",
+    "n_sub": 1000,
+    "theta": "nonzero",
+    "alpha": 0.05
+   },
+   "measurements": {
+    "tilt_eta": 0.0008785656185682646,
+    "coverage": {
+     "fiber_markov": {
+      "point": 0.99942,
+      "clopper_pearson": [
+       0.9993175757330366,
+       0.9995105394079355
+      ],
+      "n_trials": 250000
+     }
+    },
+    "evalue_mean_test": {
+     "mean": 0.9644928209291903,
+     "standard_error": 0.010840148156582272,
+     "material_excess": 0.05,
+     "resolvable": true,
+     "n_draws": 250000
+    }
+   }
+  },
+  {
+   "cell_id": "arm1-covtype-n50-theta_zero",
+   "arm": 1,
+   "config": {
+    "dataset": "covtype",
+    "n_sub": 50,
+    "theta": "zero",
+    "alpha": 0.05
+   },
+   "measurements": {
+    "tilt_eta": 0.000984448794265147,
+    "coverage": {
+     "fiber_markov": {
+      "point": 0.9998440000000001,
+      "clopper_pearson": [
+       0.9997867489698935,
+       0.999889066472015
+      ],
+      "n_trials": 250000
+     }
+    },
+    "evalue_mean_test": {
+     "mean": 1.0671961728811536,
+     "standard_error": 0.08559657383879875,
+     "material_excess": 0.05,
+     "resolvable": false,
+     "n_draws": 250000
+    }
+   }
+  },
+  {
+   "cell_id": "arm1-covtype-n50-theta_nonzero",
+   "arm": 1,
+   "config": {
+    "dataset": "covtype",
+    "n_sub": 50,
+    "theta": "nonzero",
+    "alpha": 0.05
+   },
+   "measurements": {
+    "tilt_eta": 0.000984448794265147,
+    "coverage": {
+     "fiber_markov": {
+      "point": 0.9998400000000001,
+      "clopper_pearson": [
+       0.999782131716964,
+       0.9998856912711762
+      ],
+      "n_trials": 250000
+     }
+    },
+    "evalue_mean_test": {
+     "mean": 0.9838036170287497,
+     "standard_error": 0.003978855441996956,
+     "material_excess": 0.05,
+     "resolvable": true,
+     "n_draws": 250000
+    }
+   }
+  },
+  {
+   "cell_id": "arm1-covtype-n200-theta_zero",
+   "arm": 1,
+   "config": {
+    "dataset": "covtype",
+    "n_sub": 200,
+    "theta": "zero",
+    "alpha": 0.05
+   },
+   "measurements": {
+    "tilt_eta": 0.0007287509695355233,
+    "coverage": {
+     "fiber_markov": {
+      "point": 0.999964,
+      "clopper_pearson": [
+       0.9999316618912097,
+       0.9999835383797151
+      ],
+      "n_trials": 250000
+     }
+    },
+    "evalue_mean_test": {
+     "mean": 0.9879085618662273,
+     "standard_error": 0.0046977676742040375,
+     "material_excess": 0.05,
+     "resolvable": true,
+     "n_draws": 250000
+    }
+   }
+  },
+  {
+   "cell_id": "arm1-covtype-n200-theta_nonzero",
+   "arm": 1,
+   "config": {
+    "dataset": "covtype",
+    "n_sub": 200,
+    "theta": "nonzero",
+    "alpha": 0.05
+   },
+   "measurements": {
+    "tilt_eta": 0.0007287509695355233,
+    "coverage": {
+     "fiber_markov": {
+      "point": 0.9999520000000001,
+      "clopper_pearson": [
+       0.9999161551625982,
+       0.999975197461487
+      ],
+      "n_trials": 250000
+     }
+    },
+    "evalue_mean_test": {
+     "mean": 0.9954876673478119,
+     "standard_error": 0.0057309464424196805,
+     "material_excess": 0.05,
+     "resolvable": true,
+     "n_draws": 250000
+    }
+   }
+  },
+  {
+   "cell_id": "arm1-covtype-n1000-theta_zero",
+   "arm": 1,
+   "config": {
+    "dataset": "covtype",
+    "n_sub": 1000,
+    "theta": "zero",
+    "alpha": 0.05
+   },
+   "measurements": {
+    "tilt_eta": 0.0005394673432409401,
+    "coverage": {
+     "fiber_markov": {
+      "point": 0.999704,
+      "clopper_pearson": [
+       0.9996284131533212,
+       0.999767569410886
+      ],
+      "n_trials": 250000
+     }
+    },
+    "evalue_mean_test": {
+     "mean": 0.9699572031587416,
+     "standard_error": 0.014300284824271429,
+     "material_excess": 0.05,
+     "resolvable": true,
+     "n_draws": 250000
+    }
+   }
+  },
+  {
+   "cell_id": "arm1-covtype-n1000-theta_nonzero",
+   "arm": 1,
+   "config": {
+    "dataset": "covtype",
+    "n_sub": 1000,
+    "theta": "nonzero",
+    "alpha": 0.05
+   },
+   "measurements": {
+    "tilt_eta": 0.0005394673432409401,
+    "coverage": {
+     "fiber_markov": {
+      "point": 0.9997,
+      "clopper_pearson": [
+       0.9996239617027657,
+       0.9997640238857801
+      ],
+      "n_trials": 250000
+     }
+    },
+    "evalue_mean_test": {
+     "mean": 0.9696435621390498,
+     "standard_error": 0.014499775187436992,
+     "material_excess": 0.05,
+     "resolvable": true,
+     "n_draws": 250000
+    }
+   }
+  },
+  {
+   "cell_id": "arm1-breast_cancer-n50-theta_zero",
+   "arm": 1,
+   "config": {
+    "dataset": "breast_cancer",
+    "n_sub": 50,
+    "theta": "zero",
+    "alpha": 0.05
+   },
+   "measurements": {
+    "tilt_eta": 0.007921443610345726,
+    "coverage": {
+     "fiber_markov": {
+      "point": 0.9991999999999999,
+      "clopper_pearson": [
+       0.9990811667041967,
+       0.9993070007604986
+      ],
+      "n_trials": 250000
+     }
+    },
+    "evalue_mean_test": {
+     "mean": 0.7822940577316329,
+     "standard_error": 0.015883559259439656,
+     "material_excess": 0.05,
+     "resolvable": true,
+     "n_draws": 250000
+    }
+   }
+  },
+  {
+   "cell_id": "arm1-breast_cancer-n50-theta_nonzero",
+   "arm": 1,
+   "config": {
+    "dataset": "breast_cancer",
+    "n_sub": 50,
+    "theta": "nonzero",
+    "alpha": 0.05
+   },
+   "measurements": {
+    "tilt_eta": 0.007921443610345726,
+    "coverage": {
+     "fiber_markov": {
+      "point": 0.999312,
+      "clopper_pearson": [
+       0.9992011922791683,
+       0.9994109513571098
+      ],
+      "n_trials": 250000
+     }
+    },
+    "evalue_mean_test": {
+     "mean": 0.7475561793363961,
+     "standard_error": 0.005722111470596604,
+     "material_excess": 0.05,
+     "resolvable": true,
+     "n_draws": 250000
+    }
+   }
+  },
+  {
+   "cell_id": "arm1-breast_cancer-n200-theta_zero",
+   "arm": 1,
+   "config": {
+    "dataset": "breast_cancer",
+    "n_sub": 200,
+    "theta": "zero",
+    "alpha": 0.05
+   },
+   "measurements": {
+    "tilt_eta": 0.005496500750426378,
+    "coverage": {
+     "fiber_markov": {
+      "point": 0.999484,
+      "clopper_pearson": [
+       0.9993869153874593,
+       0.9995691791924259
+      ],
+      "n_trials": 250000
+     }
+    },
+    "evalue_mean_test": {
+     "mean": 0.7382866365959408,
+     "standard_error": 0.09827368070905389,
+     "material_excess": 0.05,
+     "resolvable": false,
+     "n_draws": 250000
+    }
+   }
+  },
+  {
+   "cell_id": "arm1-breast_cancer-n200-theta_nonzero",
+   "arm": 1,
+   "config": {
+    "dataset": "breast_cancer",
+    "n_sub": 200,
+    "theta": "nonzero",
+    "alpha": 0.05
+   },
+   "measurements": {
+    "tilt_eta": 0.005496500750426378,
+    "coverage": {
+     "fiber_markov": {
+      "point": 0.999424,
+      "clopper_pearson": [
+       0.9993219005821777,
+       0.9995142133666821
+      ],
+      "n_trials": 250000
+     }
+    },
+    "evalue_mean_test": {
+     "mean": 0.6359970852302718,
+     "standard_error": 0.012887242083744777,
+     "material_excess": 0.05,
+     "resolvable": true,
+     "n_draws": 250000
+    }
+   }
+  },
+  {
+   "cell_id": "arm1-breast_cancer-n1000-theta_zero",
+   "arm": 1,
+   "config": {
+    "dataset": "breast_cancer",
+    "n_sub": 1000,
+    "theta": "zero",
+    "alpha": 0.05
+   },
+   "measurements": {
+    "tilt_eta": 0.0026463678076586836,
+    "coverage": {
+     "fiber_markov": {
+      "point": 0.9992360000000001,
+      "clopper_pearson": [
+       0.999119681400189,
+       0.9993404789123966
+      ],
+      "n_trials": 250000
+     }
+    },
+    "evalue_mean_test": {
+     "mean": 0.6870613506526996,
+     "standard_error": 0.007340086175219222,
+     "material_excess": 0.05,
+     "resolvable": true,
+     "n_draws": 250000
+    }
+   }
+  },
+  {
+   "cell_id": "arm1-breast_cancer-n1000-theta_nonzero",
+   "arm": 1,
+   "config": {
+    "dataset": "breast_cancer",
+    "n_sub": 1000,
+    "theta": "nonzero",
+    "alpha": 0.05
+   },
+   "measurements": {
+    "tilt_eta": 0.0026463678076586836,
+    "coverage": {
+     "fiber_markov": {
+      "point": 0.9992560000000001,
+      "clopper_pearson": [
+       0.9991411040495066,
+       0.9993590520950415
+      ],
+      "n_trials": 250000
+     }
+    },
+    "evalue_mean_test": {
+     "mean": 0.6861833662886592,
+     "standard_error": 0.006975258505657695,
+     "material_excess": 0.05,
+     "resolvable": true,
+     "n_draws": 250000
+    }
+   }
+  },
+  {
+   "cell_id": "arm1-wine-n50-theta_zero",
+   "arm": 1,
+   "config": {
+    "dataset": "wine",
+    "n_sub": 50,
+    "theta": "zero",
+    "alpha": 0.05
+   },
+   "measurements": {
+    "tilt_eta": 0.052381679621997246,
+    "coverage": {
+     "fiber_markov": {
+      "point": 0.999932,
+      "clopper_pearson": [
+       0.9998911276378434,
+       0.9999603870110841
+      ],
+      "n_trials": 250000
+     }
+    },
+    "evalue_mean_test": {
+     "mean": 0.6032706431998537,
+     "standard_error": 0.0013198502053577248,
+     "material_excess": 0.05,
+     "resolvable": true,
+     "n_draws": 250000
+    }
+   }
+  },
+  {
+   "cell_id": "arm1-wine-n50-theta_nonzero",
+   "arm": 1,
+   "config": {
+    "dataset": "wine",
+    "n_sub": 50,
+    "theta": "nonzero",
+    "alpha": 0.05
+   },
+   "measurements": {
+    "tilt_eta": 0.052381679621997246,
+    "coverage": {
+     "fiber_markov": {
+      "point": 0.999896,
+      "clopper_pearson": [
+       0.999847619590182,
+       0.9999320626579511
+      ],
+      "n_trials": 250000
+     }
+    },
+    "evalue_mean_test": {
+     "mean": 0.6060032559997286,
+     "standard_error": 0.0015061857627887026,
+     "material_excess": 0.05,
+     "resolvable": true,
+     "n_draws": 250000
+    }
+   }
+  },
+  {
+   "cell_id": "arm1-wine-n200-theta_zero",
+   "arm": 1,
+   "config": {
+    "dataset": "wine",
+    "n_sub": 200,
+    "theta": "zero",
+    "alpha": 0.05
+   },
+   "measurements": {
+    "tilt_eta": 0.025219898433015076,
+    "coverage": {
+     "fiber_markov": {
+      "point": 0.9999800000000001,
+      "clopper_pearson": [
+       0.9999533272941464,
+       0.9999935060235734
+      ],
+      "n_trials": 250000
+     }
+    },
+    "evalue_mean_test": {
+     "mean": 0.6659563188798838,
+     "standard_error": 0.000847934534037182,
+     "material_excess": 0.05,
+     "resolvable": true,
+     "n_draws": 250000
+    }
+   }
+  },
+  {
+   "cell_id": "arm1-wine-n200-theta_nonzero",
+   "arm": 1,
+   "config": {
+    "dataset": "wine",
+    "n_sub": 200,
+    "theta": "nonzero",
+    "alpha": 0.05
+   },
+   "measurements": {
+    "tilt_eta": 0.025219898433015076,
+    "coverage": {
+     "fiber_markov": {
+      "point": 0.9999759999999999,
+      "clopper_pearson": [
+       0.9999477628414511,
+       0.9999911923736965
+      ],
+      "n_trials": 250000
+     }
+    },
+    "evalue_mean_test": {
+     "mean": 0.6644522347984961,
+     "standard_error": 0.0008179443894636867,
+     "material_excess": 0.05,
+     "resolvable": true,
+     "n_draws": 250000
+    }
+   }
+  },
+  {
+   "cell_id": "arm1-wine-n1000-theta_zero",
+   "arm": 1,
+   "config": {
+    "dataset": "wine",
+    "n_sub": 1000,
+    "theta": "zero",
+    "alpha": 0.05
+   },
+   "measurements": {
+    "tilt_eta": 0.012142475796146393,
+    "coverage": {
+     "fiber_markov": {
+      "point": 0.9999839999999999,
+      "clopper_pearson": [
+       0.9999590341566862,
+       0.9999956405218511
+      ],
+      "n_trials": 250000
+     }
+    },
+    "evalue_mean_test": {
+     "mean": 0.5676919818866069,
+     "standard_error": 0.0008492913442842843,
+     "material_excess": 0.05,
+     "resolvable": true,
+     "n_draws": 250000
+    }
+   }
+  },
+  {
+   "cell_id": "arm1-wine-n1000-theta_nonzero",
+   "arm": 1,
+   "config": {
+    "dataset": "wine",
+    "n_sub": 1000,
+    "theta": "nonzero",
+    "alpha": 0.05
+   },
+   "measurements": {
+    "tilt_eta": 0.012142475796146393,
+    "coverage": {
+     "fiber_markov": {
+      "point": 0.999992,
+      "clopper_pearson": [
+       0.9999711015513014,
+       0.9999990311614174
+      ],
+      "n_trials": 250000
+     }
+    },
+    "evalue_mean_test": {
+     "mean": 0.5659576388760165,
+     "standard_error": 0.0008259714251091032,
+     "material_excess": 0.05,
+     "resolvable": true,
+     "n_draws": 250000
+    }
+   }
+  },
+  {
+   "cell_id": "arm1-california_housing-n50-theta_zero",
+   "arm": 1,
+   "config": {
+    "dataset": "california_housing",
+    "n_sub": 50,
+    "theta": "zero",
+    "alpha": 0.05
+   },
+   "measurements": {
+    "tilt_eta": 0.0006569046195352988,
+    "coverage": {
+     "fiber_markov": {
+      "point": 0.999884,
+      "clopper_pearson": [
+       0.9998334088647653,
+       0.9999223116465578
+      ],
+      "n_trials": 250000
+     }
+    },
+    "evalue_mean_test": {
+     "mean": 0.9918766436835441,
+     "standard_error": 0.016804905170811197,
+     "material_excess": 0.05,
+     "resolvable": false,
+     "n_draws": 250000
+    }
+   }
+  },
+  {
+   "cell_id": "arm1-california_housing-n50-theta_nonzero",
+   "arm": 1,
+   "config": {
+    "dataset": "california_housing",
+    "n_sub": 50,
+    "theta": "nonzero",
+    "alpha": 0.05
+   },
+   "measurements": {
+    "tilt_eta": 0.0006569046195352988,
+    "coverage": {
+     "fiber_markov": {
+      "point": 0.9999520000000001,
+      "clopper_pearson": [
+       0.9999161551625982,
+       0.999975197461487
+      ],
+      "n_trials": 250000
+     }
+    },
+    "evalue_mean_test": {
+     "mean": 0.9376762684685392,
+     "standard_error": 0.010131088353165877,
+     "material_excess": 0.05,
+     "resolvable": true,
+     "n_draws": 250000
+    }
+   }
+  },
+  {
+   "cell_id": "arm1-california_housing-n200-theta_zero",
+   "arm": 1,
+   "config": {
+    "dataset": "california_housing",
+    "n_sub": 200,
+    "theta": "zero",
+    "alpha": 0.05
+   },
+   "measurements": {
+    "tilt_eta": 0.00048601100165725637,
+    "coverage": {
+     "fiber_markov": {
+      "point": 0.998724,
+      "clopper_pearson": [
+       0.9985761124599626,
+       0.998860122692073
+      ],
+      "n_trials": 250000
+     }
+    },
+    "evalue_mean_test": {
+     "mean": 0.9837409866024162,
+     "standard_error": 0.01641329165019415,
+     "material_excess": 0.05,
+     "resolvable": true,
+     "n_draws": 250000
+    }
+   }
+  },
+  {
+   "cell_id": "arm1-california_housing-n200-theta_nonzero",
+   "arm": 1,
+   "config": {
+    "dataset": "california_housing",
+    "n_sub": 200,
+    "theta": "nonzero",
+    "alpha": 0.05
+   },
+   "measurements": {
+    "tilt_eta": 0.00048601100165725637,
+    "coverage": {
+     "fiber_markov": {
+      "point": 0.998884,
+      "clopper_pearson": [
+       0.9987451547533306,
+       0.9990110617302073
+      ],
+      "n_trials": 250000
+     }
+    },
+    "evalue_mean_test": {
+     "mean": 0.9853919489223043,
+     "standard_error": 0.019290672539505217,
+     "material_excess": 0.05,
+     "resolvable": false,
+     "n_draws": 250000
+    }
+   }
+  },
+  {
+   "cell_id": "arm1-california_housing-n1000-theta_zero",
+   "arm": 1,
+   "config": {
+    "dataset": "california_housing",
+    "n_sub": 1000,
+    "theta": "zero",
+    "alpha": 0.05
+   },
+   "measurements": {
+    "tilt_eta": 0.00035957532753991706,
+    "coverage": {
+     "fiber_markov": {
+      "point": 0.998064,
+      "clopper_pearson": [
+       0.9978837792460914,
+       0.9982325119466567
+      ],
+      "n_trials": 250000
+     }
+    },
+    "evalue_mean_test": {
+     "mean": 0.9840703128521351,
+     "standard_error": 0.060063369321373426,
+     "material_excess": 0.05,
+     "resolvable": false,
+     "n_draws": 250000
+    }
+   }
+  },
+  {
+   "cell_id": "arm1-california_housing-n1000-theta_nonzero",
+   "arm": 1,
+   "config": {
+    "dataset": "california_housing",
+    "n_sub": 1000,
+    "theta": "nonzero",
+    "alpha": 0.05
+   },
+   "measurements": {
+    "tilt_eta": 0.00035957532753991706,
+    "coverage": {
+     "fiber_markov": {
+      "point": 0.997772,
+      "clopper_pearson": [
+       0.9975792814005304,
+       0.9979530285180164
+      ],
+      "n_trials": 250000
+     }
+    },
+    "evalue_mean_test": {
+     "mean": 0.9206586131614783,
+     "standard_error": 0.013884995100783974,
+     "material_excess": 0.05,
+     "resolvable": true,
+     "n_draws": 250000
+    }
+   }
+  },
+  {
+   "cell_id": "arm1-olivetti_faces-n50-theta_zero",
+   "arm": 1,
+   "config": {
+    "dataset": "olivetti_faces",
+    "n_sub": 50,
+    "theta": "zero",
+    "alpha": 0.05
+   },
+   "measurements": {
+    "tilt_eta": 0.009926985952346298,
+    "coverage": {
+     "fiber_markov": {
+      "point": 0.999916,
+      "clopper_pearson": [
+       0.9998715999278068,
+       0.9999480019480088
+      ],
+      "n_trials": 250000
+     }
+    },
+    "evalue_mean_test": {
+     "mean": 0.751662896090266,
+     "standard_error": 0.00119125317393291,
+     "material_excess": 0.05,
+     "resolvable": true,
+     "n_draws": 250000
+    }
+   }
+  },
+  {
+   "cell_id": "arm1-olivetti_faces-n50-theta_nonzero",
+   "arm": 1,
+   "config": {
+    "dataset": "olivetti_faces",
+    "n_sub": 50,
+    "theta": "nonzero",
+    "alpha": 0.05
+   },
+   "measurements": {
+    "tilt_eta": 0.009926985952346298,
+    "coverage": {
+     "fiber_markov": {
+      "point": 0.9998959999999999,
+      "clopper_pearson": [
+       0.999847619590182,
+       0.9999320626579511
+      ],
+      "n_trials": 250000
+     }
+    },
+    "evalue_mean_test": {
+     "mean": 0.7513120190906107,
+     "standard_error": 0.0013089629531333193,
+     "material_excess": 0.05,
+     "resolvable": true,
+     "n_draws": 250000
+    }
+   }
+  },
+  {
+   "cell_id": "arm1-olivetti_faces-n200-theta_zero",
+   "arm": 1,
+   "config": {
+    "dataset": "olivetti_faces",
+    "n_sub": 200,
+    "theta": "zero",
+    "alpha": 0.05
+   },
+   "measurements": {
+    "tilt_eta": 0.006888098738124084,
+    "coverage": {
+     "fiber_markov": {
+      "point": 0.9998760000000001,
+      "clopper_pearson": [
+       0.9998239964749659,
+       0.9999157465100963
+      ],
+      "n_trials": 250000
+     }
+    },
+    "evalue_mean_test": {
+     "mean": 0.23350289534919896,
+     "standard_error": 0.0012781700798289546,
+     "material_excess": 0.05,
+     "resolvable": true,
+     "n_draws": 250000
+    }
+   }
+  },
+  {
+   "cell_id": "arm1-olivetti_faces-n200-theta_nonzero",
+   "arm": 1,
+   "config": {
+    "dataset": "olivetti_faces",
+    "n_sub": 200,
+    "theta": "nonzero",
+    "alpha": 0.05
+   },
+   "measurements": {
+    "tilt_eta": 0.006888098738124084,
+    "coverage": {
+     "fiber_markov": {
+      "point": 0.999852,
+      "clopper_pearson": [
+       0.9997960072073325,
+       0.9998957922682267
+      ],
+      "n_trials": 250000
+     }
+    },
+    "evalue_mean_test": {
+     "mean": 0.23532808919207102,
+     "standard_error": 0.0017807124104988442,
+     "material_excess": 0.05,
+     "resolvable": true,
+     "n_draws": 250000
+    }
+   }
+  },
+  {
+   "cell_id": "arm1-olivetti_faces-n1000-theta_zero",
+   "arm": 1,
+   "config": {
+    "dataset": "olivetti_faces",
+    "n_sub": 1000,
+    "theta": "zero",
+    "alpha": 0.05
+   },
+   "measurements": {
+    "tilt_eta": 0.003316372285609522,
+    "coverage": {
+     "fiber_markov": {
+      "point": 0.9999040000000001,
+      "clopper_pearson": [
+       0.9998571629549983,
+       0.999938490050813
+      ],
+      "n_trials": 250000
+     }
+    },
+    "evalue_mean_test": {
+     "mean": 0.10808278186654045,
+     "standard_error": 0.0011041159533311026,
+     "material_excess": 0.05,
+     "resolvable": true,
+     "n_draws": 250000
+    }
+   }
+  },
+  {
+   "cell_id": "arm1-olivetti_faces-n1000-theta_nonzero",
+   "arm": 1,
+   "config": {
+    "dataset": "olivetti_faces",
+    "n_sub": 1000,
+    "theta": "nonzero",
+    "alpha": 0.05
+   },
+   "measurements": {
+    "tilt_eta": 0.003316372285609522,
+    "coverage": {
+     "fiber_markov": {
+      "point": 0.9999080000000001,
+      "clopper_pearson": [
+       0.9998619580065976,
+       0.9999416790263552
+      ],
+      "n_trials": 250000
+     }
+    },
+    "evalue_mean_test": {
+     "mean": 0.10810049480565999,
+     "standard_error": 0.0010863664205039171,
+     "material_excess": 0.05,
+     "resolvable": true,
+     "n_draws": 250000
+    }
+   }
+  }
+ ]
+}

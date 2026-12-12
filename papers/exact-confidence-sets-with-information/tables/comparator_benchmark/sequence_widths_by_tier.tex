@@ -1,0 +1,19 @@
+\begin{tabular}{lrrrrrr}
+\toprule
+Tier & $t$ & Laws & Median ratio & Range over laws & \shortstack[r]{This paper\\narrower} & \shortstack[r]{Narrowest published\\tuned to the horizon} \\
+\midrule
+range & 100 & 3 & $[0.862, 0.863]$ & $0.743$--$1.068$ & 2 & 0 \\
+ & 400 & 3 & $[0.926, 0.929]$ & $0.909$--$1.032$ & 2 & 0 \\
+ & 1600 & 3 & $[0.942, 0.947]$ & $0.920$--$0.949$ & 3 & 0 \\
+\addlinespace
+sub-Gaussian proxy & 100 & 5 & $1.029$ & $1.000$--$1.057$ & 0 & 0 \\
+ & 400 & 5 & $1.479$ & $1.000$--$1.592$ & 0 & 0 \\
+ & 1600 & 5 & $1.889$ & $1.048$--$2.068$ & 0 & 1 \\
+ & 10000 & 5 & $2.488$ & $1.285$--$2.872$ & 0 & 1 \\
+\bottomrule
+\multicolumn{7}{l}{\footnotesize Range tier: each ratio is an interval, from the ledger's mean width between its accepted ends, each located} \\
+\multicolumn{7}{l}{\footnotesize to a 32nd of a grid step, to its mean width between the rejected candidates that far beyond them, over} \\
+\multicolumn{7}{l}{\footnotesize hedged capital's mean width on the same paths; the median and the range are taken of each end. A law counts as} \\
+\multicolumn{7}{l}{\footnotesize narrower when the whole band lies below one and the two mean widths, at the band's end nearer one, differ} \\
+\multicolumn{7}{l}{\footnotesize by more than three standard errors of a paired difference.} \\
+\end{tabular}

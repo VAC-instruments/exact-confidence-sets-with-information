@@ -1,0 +1,375 @@
+{
+ "seed": 252,
+ "width_bootstrap_seed": 253,
+ "width_bootstrap_seed_new_arms": 254,
+ "n_sims": 3000,
+ "n": 200,
+ "alpha": 0.05,
+ "true_support_bounded_laws": {
+  "uniform": [
+   -1.2320508075688772,
+   2.232050807568877
+  ]
+ },
+ "catoni_variance_bound": {
+  "gaussian": 1.0,
+  "uniform": 1.0,
+  "laplace": 1.0,
+  "t4": 1.0,
+  "t2": null
+ },
+ "p_moment_bound": {
+  "t2": {
+   "p": 1.5,
+   "v": 3.118169499511
+  }
+ },
+ "not_applicable": {
+  "gaussian": {
+   "hoeffding": "unbounded law: no range to price",
+   "emp_bernstein_mp": "unbounded law: no range to price",
+   "prpl_eb": "unbounded law: no range to price",
+   "hedged_capital": "unbounded law: no range to price",
+   "ge_betting": "unbounded law: no range to price"
+  },
+  "laplace": {
+   "hoeffding": "unbounded law: no range to price",
+   "emp_bernstein_mp": "unbounded law: no range to price",
+   "prpl_eb": "unbounded law: no range to price",
+   "hedged_capital": "unbounded law: no range to price",
+   "ge_betting": "unbounded law: no range to price"
+  },
+  "t4": {
+   "hoeffding": "unbounded law: no range to price",
+   "emp_bernstein_mp": "unbounded law: no range to price",
+   "prpl_eb": "unbounded law: no range to price",
+   "hedged_capital": "unbounded law: no range to price",
+   "ge_betting": "unbounded law: no range to price"
+  },
+  "t2": {
+   "hoeffding": "unbounded law: no range to price",
+   "emp_bernstein_mp": "unbounded law: no range to price",
+   "prpl_eb": "unbounded law: no range to price",
+   "hedged_capital": "unbounded law: no range to price",
+   "ge_betting": "unbounded law: no range to price",
+   "catoni": "infinite variance: no variance bound v exists; the p-Catoni arms run instead"
+  }
+ },
+ "rows": [
+  {
+   "distribution": "gaussian",
+   "method": "wald",
+   "coverage_mean": 0.9546666666666667,
+   "coverage_ci95": [
+    0.9466176401506423,
+    0.9615367046143424
+   ],
+   "width_mean": 0.2771807648699356,
+   "width_bootstrap95": [
+    0.2771807648699356,
+    0.2771807648699356
+   ],
+   "n_sims": 3000
+  },
+  {
+   "distribution": "gaussian",
+   "method": "bellman",
+   "coverage_mean": 0.9956666666666667,
+   "coverage_ci95": [
+    0.9926037291718204,
+    0.997447264202927
+   ],
+   "width_mean": 0.38621095271208955,
+   "width_bootstrap95": [
+    0.38621095271208955,
+    0.38621095271208955
+   ],
+   "n_sims": 3000
+  },
+  {
+   "distribution": "gaussian",
+   "method": "catoni",
+   "coverage_mean": 0.996,
+   "coverage_ci95": [
+    0.9930255616535638,
+    0.9976914965605902
+   ],
+   "width_mean": 0.3914163921431599,
+   "width_bootstrap95": [
+    0.39141639214315976,
+    0.3914163921431599
+   ],
+   "n_sims": 3000
+  },
+  {
+   "distribution": "uniform",
+   "method": "wald",
+   "coverage_mean": 0.9516666666666667,
+   "coverage_ci95": [
+    0.943392199232159,
+    0.9587699062979044
+   ],
+   "width_mean": 0.2771807648699356,
+   "width_bootstrap95": [
+    0.2771807648699356,
+    0.2771807648699356
+   ],
+   "n_sims": 3000
+  },
+  {
+   "distribution": "uniform",
+   "method": "bellman",
+   "coverage_mean": 0.9923333333333333,
+   "coverage_ci95": [
+    0.988522136531837,
+    0.994869430202162
+   ],
+   "width_mean": 0.38621095271208955,
+   "width_bootstrap95": [
+    0.38621095271208955,
+    0.38621095271208955
+   ],
+   "n_sims": 3000
+  },
+  {
+   "distribution": "uniform",
+   "method": "catoni",
+   "coverage_mean": 0.9923333333333333,
+   "coverage_ci95": [
+    0.988522136531837,
+    0.994869430202162
+   ],
+   "width_mean": 0.3914163921431599,
+   "width_bootstrap95": [
+    0.39141639214315976,
+    0.3914163921431599
+   ],
+   "n_sims": 3000
+  },
+  {
+   "distribution": "uniform",
+   "method": "hoeffding",
+   "coverage_mean": 1.0,
+   "coverage_ci95": [
+    1.0,
+    1.0
+   ],
+   "width_mean": 0.6653311464929867,
+   "width_bootstrap95": [
+    0.6653311464929867,
+    0.6653311464929867
+   ],
+   "n_sims": 3000
+  },
+  {
+   "distribution": "uniform",
+   "method": "emp_bernstein_mp",
+   "coverage_mean": 1.0,
+   "coverage_ci95": [
+    1.0,
+    1.0
+   ],
+   "width_mean": 0.7744203117026882,
+   "width_bootstrap95": [
+    0.7739279532854159,
+    0.7749533285687504
+   ],
+   "n_sims": 3000
+  },
+  {
+   "distribution": "uniform",
+   "method": "prpl_eb",
+   "coverage_mean": 0.9956666666666667,
+   "coverage_ci95": [
+    0.9926037291718204,
+    0.997447264202927
+   ],
+   "width_mean": 0.44855705168016335,
+   "width_bootstrap95": [
+    0.44775889468566166,
+    0.44934718659239026
+   ],
+   "n_sims": 3000
+  },
+  {
+   "distribution": "uniform",
+   "method": "hedged_capital",
+   "coverage_mean": 0.9656666666666667,
+   "coverage_ci95": [
+    0.9585276371834487,
+    0.971598281932789
+   ],
+   "width_mean": 0.336244948858315,
+   "width_bootstrap95": [
+    0.3351289835380551,
+    0.33717488507702253
+   ],
+   "n_sims": 3000
+  },
+  {
+   "distribution": "uniform",
+   "method": "ge_betting",
+   "coverage_mean": 0.9656666666666667,
+   "coverage_ci95": [
+    0.9585276371834487,
+    0.971598281932789
+   ],
+   "width_mean": 0.3004335941651685,
+   "width_bootstrap95": [
+    0.2999669883200299,
+    0.3009783520565345
+   ],
+   "n_sims": 3000
+  },
+  {
+   "distribution": "laplace",
+   "method": "wald",
+   "coverage_mean": 0.9436666666666667,
+   "coverage_ci95": [
+    0.9348288616400842,
+    0.9513539499073536
+   ],
+   "width_mean": 0.2771807648699356,
+   "width_bootstrap95": [
+    0.2771807648699356,
+    0.2771807648699356
+   ],
+   "n_sims": 3000
+  },
+  {
+   "distribution": "laplace",
+   "method": "bellman",
+   "coverage_mean": 0.9933333333333333,
+   "coverage_ci95": [
+    0.9897259838380373,
+    0.9956632679546825
+   ],
+   "width_mean": 0.38621095271208955,
+   "width_bootstrap95": [
+    0.38621095271208955,
+    0.38621095271208955
+   ],
+   "n_sims": 3000
+  },
+  {
+   "distribution": "laplace",
+   "method": "catoni",
+   "coverage_mean": 0.9943333333333333,
+   "coverage_ci95": [
+    0.9909455857578552,
+    0.9964414458579006
+   ],
+   "width_mean": 0.3914163921431599,
+   "width_bootstrap95": [
+    0.39141639214315976,
+    0.3914163921431599
+   ],
+   "n_sims": 3000
+  },
+  {
+   "distribution": "t4",
+   "method": "wald",
+   "coverage_mean": 0.952,
+   "coverage_ci95": [
+    0.9437501685325973,
+    0.959077741230803
+   ],
+   "width_mean": 0.2771807648699356,
+   "width_bootstrap95": [
+    0.2771807648699356,
+    0.2771807648699356
+   ],
+   "n_sims": 3000
+  },
+  {
+   "distribution": "t4",
+   "method": "bellman",
+   "coverage_mean": 0.9913333333333333,
+   "coverage_ci95": [
+    0.9873311584184616,
+    0.9940627860262002
+   ],
+   "width_mean": 0.38621095271208955,
+   "width_bootstrap95": [
+    0.38621095271208955,
+    0.38621095271208955
+   ],
+   "n_sims": 3000
+  },
+  {
+   "distribution": "t4",
+   "method": "catoni",
+   "coverage_mean": 0.9943333333333333,
+   "coverage_ci95": [
+    0.9909455857578552,
+    0.9964414458579006
+   ],
+   "width_mean": 0.3914163921431599,
+   "width_bootstrap95": [
+    0.39141639214315976,
+    0.3914163921431599
+   ],
+   "n_sims": 3000
+  },
+  {
+   "distribution": "t2",
+   "method": "wald",
+   "coverage_mean": 0.522,
+   "coverage_ci95": [
+    0.5041070205788513,
+    0.5398359189496433
+   ],
+   "width_mean": 0.2771807648699356,
+   "width_bootstrap95": [
+    0.2771807648699356,
+    0.2771807648699356
+   ],
+   "n_sims": 3000
+  },
+  {
+   "distribution": "t2",
+   "method": "bellman",
+   "coverage_mean": 0.6666666666666666,
+   "coverage_ci95": [
+    0.6495902984034397,
+    0.6833107611079898
+   ],
+   "width_mean": 0.38621095271208955,
+   "width_bootstrap95": [
+    0.38621095271208955,
+    0.38621095271208955
+   ],
+   "n_sims": 3000
+  },
+  {
+   "distribution": "t2",
+   "method": "p_catoni_cs",
+   "coverage_mean": 1.0,
+   "coverage_ci95": [
+    1.0,
+    1.0
+   ],
+   "width_mean": 2.0382631215525855,
+   "width_bootstrap95": [
+    2.036730897141646,
+    2.03999928748576
+   ],
+   "n_sims": 3000
+  },
+  {
+   "distribution": "t2",
+   "method": "p_catoni_ci",
+   "coverage_mean": 0.9993333333333333,
+   "coverage_ci95": [
+    0.997594667985348,
+    0.9997937972129333
+   ],
+   "width_mean": 1.645639955671932,
+   "width_bootstrap95": [
+    1.6455122544374412,
+    1.6457574419720176
+   ],
+   "n_sims": 3000
+  }
+ ]
+}

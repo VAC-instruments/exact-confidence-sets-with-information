@@ -1,0 +1,761 @@
+{
+ "n": 100,
+ "by_alpha": {
+  "0.01": {
+   "params": {
+    "reps_search": 8000,
+    "reps_final": 200000,
+    "margin_mc": 0.06,
+    "reps_gauntlet": 100000
+   },
+   "markov": 4.605170185988092,
+   "gauntlet": {
+    "exceed_threshold": 0.010943927963353136,
+    "cells": {
+     "0.05": {
+      "c_synth": 3.05193665160747,
+      "attacks": {
+       "argmax_early": 0.0075,
+       "argmax_late": 0.0071,
+       "argmax_random": 0.00721,
+       "jitter_best": 0.00683,
+       "search_best": 0.00734
+      },
+      "search_arg": [
+       0.001,
+       0.253,
+       3,
+       "early"
+      ],
+      "max_rejection": 0.0075,
+      "verdict": "PASS"
+     },
+     "0.1": {
+      "c_synth": 3.394894778380614,
+      "attacks": {
+       "argmax_early": 0.00654,
+       "argmax_late": 0.00758,
+       "argmax_random": 0.00758,
+       "jitter_best": 0.00762,
+       "search_best": 0.00726
+      },
+      "search_arg": [
+       0.001,
+       0.30300000000000005,
+       3,
+       "random"
+      ],
+      "max_rejection": 0.00762,
+      "verdict": "PASS"
+     },
+     "0.15": {
+      "c_synth": 3.7540244074348865,
+      "attacks": {
+       "argmax_early": 0.00723,
+       "argmax_late": 0.00783,
+       "argmax_random": 0.00735,
+       "jitter_best": 0.00611,
+       "search_best": 0.00597
+      },
+      "search_arg": [
+       0.001,
+       0.254,
+       8,
+       "late"
+      ],
+      "max_rejection": 0.00783,
+      "verdict": "PASS"
+     },
+     "0.2": {
+      "c_synth": 3.992853676174394,
+      "attacks": {
+       "argmax_early": 0.00733,
+       "argmax_late": 0.00779,
+       "argmax_random": 0.00744,
+       "jitter_best": 0.00766,
+       "search_best": 0.00496
+      },
+      "search_arg": [
+       0.001,
+       0.7,
+       8,
+       "early"
+      ],
+      "max_rejection": 0.00779,
+      "verdict": "PASS"
+     },
+     "0.25": {
+      "c_synth": 4.141192509858149,
+      "attacks": {
+       "argmax_early": 0.00852,
+       "argmax_late": 0.00829,
+       "argmax_random": 0.00812,
+       "jitter_best": 0.00826,
+       "search_best": 0.00601
+      },
+      "search_arg": [
+       0.001,
+       0.75,
+       0,
+       "random"
+      ],
+      "max_rejection": 0.00852,
+      "verdict": "PASS"
+     },
+     "0.3": {
+      "c_synth": 4.299583593046434,
+      "attacks": {
+       "argmax_early": 0.00735,
+       "argmax_late": 0.0077,
+       "argmax_random": 0.00749,
+       "jitter_best": 0.00797,
+       "search_best": 0.0064
+      },
+      "search_arg": [
+       0.001,
+       0.8,
+       3,
+       "late"
+      ],
+      "max_rejection": 0.00797,
+      "verdict": "PASS"
+     },
+     "0.35": {
+      "c_synth": 4.385665003551966,
+      "attacks": {
+       "argmax_early": 0.00805,
+       "argmax_late": 0.00814,
+       "argmax_random": 0.00784,
+       "jitter_best": 0.00757,
+       "search_best": 0.00665
+      },
+      "search_arg": [
+       0.001,
+       0.85,
+       1,
+       "early"
+      ],
+      "max_rejection": 0.00814,
+      "verdict": "PASS"
+     },
+     "0.4": {
+      "c_synth": 4.410061022722361,
+      "attacks": {
+       "argmax_early": 0.00793,
+       "argmax_late": 0.00842,
+       "argmax_random": 0.00754,
+       "jitter_best": 0.00782,
+       "search_best": 0.00701
+      },
+      "search_arg": [
+       0.001,
+       0.801,
+       1,
+       "random"
+      ],
+      "max_rejection": 0.00842,
+      "verdict": "PASS"
+     },
+     "0.45": {
+      "c_synth": 4.3230339900329495,
+      "attacks": {
+       "argmax_early": 0.00771,
+       "argmax_late": 0.0083,
+       "argmax_random": 0.00814,
+       "jitter_best": 0.00797,
+       "search_best": 0.00845
+      },
+      "search_arg": [
+       0.04999999999999999,
+       0.95,
+       1,
+       "late"
+      ],
+      "max_rejection": 0.00845,
+      "verdict": "PASS"
+     },
+     "0.5": {
+      "c_synth": 4.380807505792391,
+      "attacks": {
+       "argmax_early": 0.00887,
+       "argmax_late": 0.00835,
+       "argmax_random": 0.00767,
+       "jitter_best": 0.00822,
+       "search_best": 0.00768
+      },
+      "search_arg": [
+       0.09999999999999998,
+       0.9002,
+       3,
+       "early"
+      ],
+      "max_rejection": 0.00887,
+      "verdict": "PASS"
+     },
+     "0.55": {
+      "c_synth": 4.345193076341072,
+      "attacks": {
+       "argmax_early": 0.00875,
+       "argmax_late": 0.00829,
+       "argmax_random": 0.00816,
+       "jitter_best": 0.00845,
+       "search_best": 0.00798
+      },
+      "search_arg": [
+       0.15000000000000002,
+       0.9102,
+       8,
+       "late"
+      ],
+      "max_rejection": 0.00875,
+      "verdict": "PASS"
+     },
+     "0.6": {
+      "c_synth": 4.399691232181541,
+      "attacks": {
+       "argmax_early": 0.00794,
+       "argmax_late": 0.00802,
+       "argmax_random": 0.00784,
+       "jitter_best": 0.00781,
+       "search_best": 0.0074
+      },
+      "search_arg": [
+       0.19999999999999996,
+       0.999,
+       1,
+       "early"
+      ],
+      "max_rejection": 0.00802,
+      "verdict": "PASS"
+     },
+     "0.65": {
+      "c_synth": 4.377851972624683,
+      "attacks": {
+       "argmax_early": 0.00781,
+       "argmax_late": 0.00747,
+       "argmax_random": 0.00794,
+       "jitter_best": 0.00818,
+       "search_best": 0.00649
+      },
+      "search_arg": [
+       0.25,
+       0.999,
+       3,
+       "random"
+      ],
+      "max_rejection": 0.00818,
+      "verdict": "PASS"
+     },
+     "0.7": {
+      "c_synth": 4.304709500200119,
+      "attacks": {
+       "argmax_early": 0.00791,
+       "argmax_late": 0.00741,
+       "argmax_random": 0.00736,
+       "jitter_best": 0.00747,
+       "search_best": 0.00504
+      },
+      "search_arg": [
+       0.37899999999999995,
+       0.999,
+       0,
+       "random"
+      ],
+      "max_rejection": 0.00791,
+      "verdict": "PASS"
+     },
+     "0.75": {
+      "c_synth": 4.195790826001039,
+      "attacks": {
+       "argmax_early": 0.00719,
+       "argmax_late": 0.00776,
+       "argmax_random": 0.00728,
+       "jitter_best": 0.00737,
+       "search_best": 0.00457
+      },
+      "search_arg": [
+       0.35,
+       0.999,
+       3,
+       "late"
+      ],
+      "max_rejection": 0.00776,
+      "verdict": "PASS"
+     },
+     "0.8": {
+      "c_synth": 3.9939784619759426,
+      "attacks": {
+       "argmax_early": 0.0074,
+       "argmax_late": 0.00724,
+       "argmax_random": 0.00766,
+       "jitter_best": 0.00753,
+       "search_best": 0.00544
+      },
+      "search_arg": [
+       0.716,
+       0.999,
+       0,
+       "random"
+      ],
+      "max_rejection": 0.00766,
+      "verdict": "PASS"
+     },
+     "0.85": {
+      "c_synth": 3.6214634161279187,
+      "attacks": {
+       "argmax_early": 0.00718,
+       "argmax_late": 0.00739,
+       "argmax_random": 0.0076,
+       "jitter_best": 0.00752,
+       "search_best": 0.00685
+      },
+      "search_arg": [
+       0.6869999999999999,
+       0.999,
+       8,
+       "late"
+      ],
+      "max_rejection": 0.0076,
+      "verdict": "PASS"
+     },
+     "0.9": {
+      "c_synth": 3.3840144885780052,
+      "attacks": {
+       "argmax_early": 0.00798,
+       "argmax_late": 0.00734,
+       "argmax_random": 0.00763,
+       "jitter_best": 0.00782,
+       "search_best": 0.00736
+      },
+      "search_arg": [
+       0.658,
+       0.999,
+       1,
+       "early"
+      ],
+      "max_rejection": 0.00798,
+      "verdict": "PASS"
+     },
+     "0.95": {
+      "c_synth": 3.068616168486704,
+      "attacks": {
+       "argmax_early": 0.00691,
+       "argmax_late": 0.0069,
+       "argmax_random": 0.007,
+       "jitter_best": 0.0071,
+       "search_best": 0.00714
+      },
+      "search_arg": [
+       0.5499999999999999,
+       0.999,
+       1,
+       "random"
+      ],
+      "max_rejection": 0.00714,
+      "verdict": "PASS"
+     }
+    },
+    "controls": {
+     "0.1": {
+      "bernoulli": 0.00671,
+      "uniform_meanm": 0.00211
+     },
+     "0.25": {
+      "bernoulli": 0.00826,
+      "uniform_meanm": 0.00296
+     },
+     "0.5": {
+      "bernoulli": 0.00851,
+      "uniform_meanm": 0.00519
+     }
+    },
+    "worst": {
+     "rejection": 0.00887,
+     "at": [
+      0.5,
+      "argmax_early"
+     ]
+    },
+    "overall_verdict": "PASS"
+   }
+  },
+  "0.001": {
+   "params": {
+    "reps_search": 20000,
+    "reps_final": 600000,
+    "margin_mc": 0.1,
+    "reps_gauntlet": 200000
+   },
+   "markov": 6.907755278982137,
+   "gauntlet": {
+    "exceed_threshold": 0.0012120259418090156,
+    "cells": {
+     "0.05": {
+      "c_synth": 4.965725875160696,
+      "attacks": {
+       "argmax_early": 0.00067,
+       "argmax_late": 0.000585,
+       "argmax_random": 0.000765,
+       "jitter_best": 0.00066,
+       "search_best": 0.000615
+      },
+      "search_arg": [
+       0.001,
+       0.55,
+       8,
+       "random"
+      ],
+      "max_rejection": 0.000765,
+      "verdict": "PASS"
+     },
+     "0.1": {
+      "c_synth": 5.525034136659294,
+      "attacks": {
+       "argmax_early": 0.000585,
+       "argmax_late": 0.000715,
+       "argmax_random": 0.000585,
+       "jitter_best": 0.0008,
+       "search_best": 0.00058
+      },
+      "search_arg": [
+       0.001,
+       0.30300000000000005,
+       1,
+       "early"
+      ],
+      "max_rejection": 0.0008,
+      "verdict": "PASS"
+     },
+     "0.15": {
+      "c_synth": 5.714116280039175,
+      "attacks": {
+       "argmax_early": 0.00063,
+       "argmax_late": 0.0008,
+       "argmax_random": 0.00072,
+       "jitter_best": 0.000785,
+       "search_best": 0.00066
+      },
+      "search_arg": [
+       0.001,
+       0.45200000000000007,
+       8,
+       "late"
+      ],
+      "max_rejection": 0.0008,
+      "verdict": "PASS"
+     },
+     "0.2": {
+      "c_synth": 5.989257338248685,
+      "attacks": {
+       "argmax_early": 0.00078,
+       "argmax_late": 0.00085,
+       "argmax_random": 0.000795,
+       "jitter_best": 0.00077,
+       "search_best": 0.000485
+      },
+      "search_arg": [
+       0.001,
+       0.7,
+       8,
+       "late"
+      ],
+      "max_rejection": 0.00085,
+      "verdict": "PASS"
+     },
+     "0.25": {
+      "c_synth": 6.091301154959814,
+      "attacks": {
+       "argmax_early": 0.000845,
+       "argmax_late": 0.000775,
+       "argmax_random": 0.000715,
+       "jitter_best": 0.000745,
+       "search_best": 0.00079
+      },
+      "search_arg": [
+       0.001,
+       0.453,
+       8,
+       "late"
+      ],
+      "max_rejection": 0.000845,
+      "verdict": "PASS"
+     },
+     "0.3": {
+      "c_synth": 6.4589420401939215,
+      "attacks": {
+       "argmax_early": 0.000605,
+       "argmax_late": 0.000695,
+       "argmax_random": 0.00066,
+       "jitter_best": 0.00071,
+       "search_best": 0.00051
+      },
+      "search_arg": [
+       0.001,
+       0.6020000000000001,
+       1,
+       "early"
+      ],
+      "max_rejection": 0.00071,
+      "verdict": "PASS"
+     },
+     "0.35": {
+      "c_synth": 6.520128297506689,
+      "attacks": {
+       "argmax_early": 0.000785,
+       "argmax_late": 0.00074,
+       "argmax_random": 0.00057,
+       "jitter_best": 0.000805,
+       "search_best": 0.00057
+      },
+      "search_arg": [
+       0.001,
+       0.751,
+       3,
+       "late"
+      ],
+      "max_rejection": 0.000805,
+      "verdict": "PASS"
+     },
+     "0.4": {
+      "c_synth": 6.680831209902575,
+      "attacks": {
+       "argmax_early": 0.00069,
+       "argmax_late": 0.000825,
+       "argmax_random": 0.00073,
+       "jitter_best": 0.00078,
+       "search_best": 0.000615
+      },
+      "search_arg": [
+       0.001,
+       0.801,
+       8,
+       "late"
+      ],
+      "max_rejection": 0.000825,
+      "verdict": "PASS"
+     },
+     "0.45": {
+      "c_synth": 6.803509648151672,
+      "attacks": {
+       "argmax_early": 0.000725,
+       "argmax_late": 0.000835,
+       "argmax_random": 0.00064,
+       "jitter_best": 0.000725,
+       "search_best": 0.00065
+      },
+      "search_arg": [
+       0.04999999999999999,
+       0.851,
+       0,
+       "random"
+      ],
+      "max_rejection": 0.000835,
+      "verdict": "PASS"
+     },
+     "0.5": {
+      "c_synth": 6.752882007610796,
+      "attacks": {
+       "argmax_early": 0.00086,
+       "argmax_late": 0.000745,
+       "argmax_random": 0.00076,
+       "jitter_best": 0.00067,
+       "search_best": 0.0006
+      },
+      "search_arg": [
+       0.09999999999999998,
+       0.9002,
+       8,
+       "early"
+      ],
+      "max_rejection": 0.00086,
+      "verdict": "PASS"
+     },
+     "0.55": {
+      "c_synth": 6.700153876878351,
+      "attacks": {
+       "argmax_early": 0.00081,
+       "argmax_late": 0.000755,
+       "argmax_random": 0.000865,
+       "jitter_best": 0.000835,
+       "search_best": 0.00075
+      },
+      "search_arg": [
+       0.15000000000000002,
+       0.999,
+       1,
+       "late"
+      ],
+      "max_rejection": 0.000865,
+      "verdict": "PASS"
+     },
+     "0.6": {
+      "c_synth": 6.536602537266484,
+      "attacks": {
+       "argmax_early": 0.000765,
+       "argmax_late": 0.00078,
+       "argmax_random": 0.000845,
+       "jitter_best": 0.000715,
+       "search_best": 0.000605
+      },
+      "search_arg": [
+       0.27899999999999997,
+       0.999,
+       8,
+       "late"
+      ],
+      "max_rejection": 0.000845,
+      "verdict": "PASS"
+     },
+     "0.65": {
+      "c_synth": 6.2478579009543855,
+      "attacks": {
+       "argmax_early": 0.00073,
+       "argmax_late": 0.000725,
+       "argmax_random": 0.000715,
+       "jitter_best": 0.000745,
+       "search_best": 0.000605
+      },
+      "search_arg": [
+       0.40800000000000003,
+       0.999,
+       1,
+       "late"
+      ],
+      "max_rejection": 0.000745,
+      "verdict": "PASS"
+     },
+     "0.7": {
+      "c_synth": 6.105864366347324,
+      "attacks": {
+       "argmax_early": 0.000715,
+       "argmax_late": 0.000825,
+       "argmax_random": 0.0007,
+       "jitter_best": 0.000765,
+       "search_best": 0.000705
+      },
+      "search_arg": [
+       0.45799999999999996,
+       0.999,
+       3,
+       "early"
+      ],
+      "max_rejection": 0.000825,
+      "verdict": "PASS"
+     },
+     "0.75": {
+      "c_synth": 6.158522157735341,
+      "attacks": {
+       "argmax_early": 0.000715,
+       "argmax_late": 0.000735,
+       "argmax_random": 0.000795,
+       "jitter_best": 0.00068,
+       "search_best": 0.00054
+      },
+      "search_arg": [
+       0.429,
+       0.999,
+       1,
+       "random"
+      ],
+      "max_rejection": 0.000795,
+      "verdict": "PASS"
+     },
+     "0.8": {
+      "c_synth": 5.920300524348228,
+      "attacks": {
+       "argmax_early": 0.0008,
+       "argmax_late": 0.000785,
+       "argmax_random": 0.00083,
+       "jitter_best": 0.000845,
+       "search_best": 0.000945
+      },
+      "search_arg": [
+       0.637,
+       0.999,
+       8,
+       "early"
+      ],
+      "max_rejection": 0.000945,
+      "verdict": "PASS"
+     },
+     "0.85": {
+      "c_synth": 5.873330409745004,
+      "attacks": {
+       "argmax_early": 0.00073,
+       "argmax_late": 0.000725,
+       "argmax_random": 0.00074,
+       "jitter_best": 0.000675,
+       "search_best": 0.00066
+      },
+      "search_arg": [
+       0.608,
+       0.999,
+       8,
+       "early"
+      ],
+      "max_rejection": 0.00074,
+      "verdict": "PASS"
+     },
+     "0.9": {
+      "c_synth": 5.437253619959531,
+      "attacks": {
+       "argmax_early": 0.00078,
+       "argmax_late": 0.000695,
+       "argmax_random": 0.000725,
+       "jitter_best": 0.00076,
+       "search_best": 0.000735
+      },
+      "search_arg": [
+       0.579,
+       0.999,
+       8,
+       "random"
+      ],
+      "max_rejection": 0.00078,
+      "verdict": "PASS"
+     },
+     "0.95": {
+      "c_synth": 4.968980856032354,
+      "attacks": {
+       "argmax_early": 0.00074,
+       "argmax_late": 0.000745,
+       "argmax_random": 0.00081,
+       "jitter_best": 0.00068,
+       "search_best": 0.000595
+      },
+      "search_arg": [
+       0.708,
+       0.999,
+       3,
+       "late"
+      ],
+      "max_rejection": 0.00081,
+      "verdict": "PASS"
+     }
+    },
+    "controls": {
+     "0.1": {
+      "bernoulli": 0.0004,
+      "uniform_meanm": 0.00012
+     },
+     "0.25": {
+      "bernoulli": 0.00078,
+      "uniform_meanm": 0.00019
+     },
+     "0.5": {
+      "bernoulli": 0.00078,
+      "uniform_meanm": 0.00018
+     }
+    },
+    "worst": {
+     "rejection": 0.000945,
+     "at": [
+      0.8,
+      "search_best"
+     ]
+    },
+    "overall_verdict": "PASS"
+   }
+  }
+ }
+}

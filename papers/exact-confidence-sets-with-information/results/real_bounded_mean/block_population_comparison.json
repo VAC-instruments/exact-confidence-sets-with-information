@@ -1,0 +1,523 @@
+{
+ "alpha": 0.05,
+ "reps": 8000,
+ "calibration_reps": 200000,
+ "substrate": {
+  "label": "Heavy-tailed real",
+  "column": "Population",
+  "n_population": 20640,
+  "mean": 1425.4767441860465,
+  "sd": 1132.462121765341,
+  "median": 1166.0,
+  "min": 3.0,
+  "max": 35682.0,
+  "range": 35679.0,
+  "skewness": 4.9354995088585225,
+  "kurtosis": 76.53500881922277,
+  "draw": "i.i.d. with replacement from the fully observed finite population"
+ },
+ "panel_n": 40,
+ "panel_a_row": {
+  "Exact (budget spent)": {
+   "coverage": 0.9515,
+   "coverage_ci": [
+    0.9465719802568329,
+    0.9559946072678379
+   ],
+   "width": 691.1756249999999,
+   "width_over_calibrated_threshold": 1.0,
+   "width_over_markov_threshold": 0.5911764027515047
+  },
+  "Exact (budget granted)": {
+   "coverage": 0.992875,
+   "coverage_ci": [
+    0.9907806460538389,
+    0.9944962239931645
+   ],
+   "width": 1169.1529326662398,
+   "width_over_calibrated_threshold": 1.6915424826595122,
+   "width_over_markov_threshold": 1.0
+  },
+  "Wald (Gaussian CGF)": {
+   "coverage": 0.912375,
+   "coverage_ci": [
+    0.9059793930944634,
+    0.9183747520450407
+   ],
+   "width": 652.1784558503227,
+   "width_over_calibrated_threshold": 0.9435784947571363,
+   "width_over_markov_threshold": 0.5578213402442034
+  },
+  "Hoeffding (range bound)": {
+   "coverage": 1.0,
+   "coverage_ci": [
+    0.999520030481363,
+    1.0000000000000002
+   ],
+   "width": 15323.03902040325,
+   "width_over_calibrated_threshold": 22.169530385859968,
+   "width_over_markov_threshold": 13.106103224202872
+  },
+  "Emp. Bernstein (var+range)": {
+   "coverage": 1.0,
+   "coverage_ci": [
+    0.999520030481363,
+    1.0000000000000002
+   ],
+   "width": 11269.180731819339,
+   "width_over_calibrated_threshold": 16.30436653754875,
+   "width_over_markov_threshold": 9.638756758810073
+  },
+  "PrPl-EB (WSR Thm 2)": {
+   "coverage": 1.0,
+   "coverage_ci": [
+    0.999520030481363,
+    1.0000000000000002
+   ],
+   "width": 8136.123032001705,
+   "width_over_calibrated_threshold": 11.771426447513548,
+   "width_over_markov_threshold": 6.958989542494984
+  },
+  "Hedged capital (WSR Thm 3)": {
+   "coverage": 1.0,
+   "coverage_ci": [
+    0.999520030481363,
+    1.0000000000000002
+   ],
+   "width": 6756.508682236859,
+   "width_over_calibrated_threshold": 9.775386222910944,
+   "width_over_markov_threshold": 5.77897766276711
+  },
+  "_diagnostics": {
+   "granted_radius_upper": 786.2372644055386,
+   "granted_radius_lower": 382.9156682607013,
+   "granted_asymmetry_ratio": 2.053290919060128,
+   "spent_radius_upper": 392.3488808139534,
+   "spent_radius_lower": 298.8267441860464,
+   "spent_over_granted_width": 0.5911764027515047,
+   "calibration_reps": 200000,
+   "calibration_stream_disjoint_from_evaluation": true,
+   "median_sample_3sigma": 2891.5454521925985,
+   "range_over_median_3sigma": 12.339076313998579,
+   "hedged_capital_empty_sets": 0,
+   "spent_is_tightest_valid": true
+  }
+ },
+ "sweep_n": {
+  "40": {
+   "Exact (budget spent)": {
+    "coverage": 0.9515,
+    "coverage_ci": [
+     0.9465719802568329,
+     0.9559946072678379
+    ],
+    "width": 691.1756249999999,
+    "width_over_calibrated_threshold": 1.0,
+    "width_over_markov_threshold": 0.5911764027515047
+   },
+   "Exact (budget granted)": {
+    "coverage": 0.992875,
+    "coverage_ci": [
+     0.9907806460538389,
+     0.9944962239931645
+    ],
+    "width": 1169.1529326662398,
+    "width_over_calibrated_threshold": 1.6915424826595122,
+    "width_over_markov_threshold": 1.0
+   },
+   "Wald (Gaussian CGF)": {
+    "coverage": 0.912375,
+    "coverage_ci": [
+     0.9059793930944634,
+     0.9183747520450407
+    ],
+    "width": 652.1784558503227,
+    "width_over_calibrated_threshold": 0.9435784947571363,
+    "width_over_markov_threshold": 0.5578213402442034
+   },
+   "Hoeffding (range bound)": {
+    "coverage": 1.0,
+    "coverage_ci": [
+     0.999520030481363,
+     1.0000000000000002
+    ],
+    "width": 15323.03902040325,
+    "width_over_calibrated_threshold": 22.169530385859968,
+    "width_over_markov_threshold": 13.106103224202872
+   },
+   "Emp. Bernstein (var+range)": {
+    "coverage": 1.0,
+    "coverage_ci": [
+     0.999520030481363,
+     1.0000000000000002
+    ],
+    "width": 11269.180731819339,
+    "width_over_calibrated_threshold": 16.30436653754875,
+    "width_over_markov_threshold": 9.638756758810073
+   },
+   "PrPl-EB (WSR Thm 2)": {
+    "coverage": 1.0,
+    "coverage_ci": [
+     0.999520030481363,
+     1.0000000000000002
+    ],
+    "width": 8136.123032001705,
+    "width_over_calibrated_threshold": 11.771426447513548,
+    "width_over_markov_threshold": 6.958989542494984
+   },
+   "Hedged capital (WSR Thm 3)": {
+    "coverage": 1.0,
+    "coverage_ci": [
+     0.999520030481363,
+     1.0000000000000002
+    ],
+    "width": 6756.508682236859,
+    "width_over_calibrated_threshold": 9.775386222910944,
+    "width_over_markov_threshold": 5.77897766276711
+   },
+   "_diagnostics": {
+    "granted_radius_upper": 786.2372644055386,
+    "granted_radius_lower": 382.9156682607013,
+    "granted_asymmetry_ratio": 2.053290919060128,
+    "spent_radius_upper": 392.3488808139534,
+    "spent_radius_lower": 298.8267441860464,
+    "spent_over_granted_width": 0.5911764027515047,
+    "calibration_reps": 200000,
+    "calibration_stream_disjoint_from_evaluation": true,
+    "median_sample_3sigma": 2891.5454521925985,
+    "range_over_median_3sigma": 12.339076313998579,
+    "hedged_capital_empty_sets": 0,
+    "spent_is_tightest_valid": true
+   }
+  },
+  "100": {
+   "Exact (budget spent)": {
+    "coverage": 0.9505,
+    "coverage_ci": [
+     0.9455267578964237,
+     0.9550407895672843
+    ],
+    "width": 443.83074999999974,
+    "width_over_calibrated_threshold": 1.0,
+    "width_over_markov_threshold": 0.6556467770000753
+   },
+   "Exact (budget granted)": {
+    "coverage": 0.99375,
+    "coverage_ci": [
+     0.9917702521435775,
+     0.9952557779567685
+    ],
+    "width": 676.9357610980046,
+    "width_over_calibrated_threshold": 1.5252114935659709,
+    "width_over_markov_threshold": 1.0
+   },
+   "Wald (Gaussian CGF)": {
+    "coverage": 0.931375,
+    "coverage_ci": [
+     0.9256253533380085,
+     0.9367105529597872
+    ],
+    "width": 427.00827802301853,
+    "width_over_calibrated_threshold": 0.9620971012554195,
+    "width_over_markov_threshold": 0.630795863599231
+   },
+   "Hoeffding (range bound)": {
+    "coverage": 1.0,
+    "coverage_ci": [
+     0.999520030481363,
+     1.0000000000000002
+    ],
+    "width": 9691.140796021913,
+    "width_over_calibrated_threshold": 21.835217131805127,
+    "width_over_markov_threshold": 14.316189737564862
+   },
+   "Emp. Bernstein (var+range)": {
+    "coverage": 1.0,
+    "coverage_ci": [
+     0.999520030481363,
+     1.0000000000000002
+    ],
+    "width": 5429.856032641255,
+    "width_over_calibrated_threshold": 12.234069028883777,
+    "width_over_markov_threshold": 8.021227928384091
+   },
+   "PrPl-EB (WSR Thm 2)": {
+    "coverage": 1.0,
+    "coverage_ci": [
+     0.999520030481363,
+     1.0000000000000002
+    ],
+    "width": 4115.9438275043585,
+    "width_over_calibrated_threshold": 9.273678823525321,
+    "width_over_markov_threshold": 6.0802576315782275
+   },
+   "Hedged capital (WSR Thm 3)": {
+    "coverage": 1.0,
+    "coverage_ci": [
+     0.999520030481363,
+     1.0000000000000002
+    ],
+    "width": 2916.242876783832,
+    "width_over_calibrated_threshold": 6.57061926597883,
+    "width_over_markov_threshold": 4.308005344633621
+   },
+   "_diagnostics": {
+    "granted_radius_upper": 416.401218161717,
+    "granted_radius_lower": 260.5345429362876,
+    "granted_asymmetry_ratio": 1.5982572347941815,
+    "spent_radius_upper": 244.87400581395323,
+    "spent_radius_lower": 198.95674418604654,
+    "spent_over_granted_width": 0.6556467770000753,
+    "calibration_reps": 200000,
+    "calibration_stream_disjoint_from_evaluation": true,
+    "median_sample_3sigma": 3094.719547559119,
+    "range_over_median_3sigma": 11.528992999750463,
+    "hedged_capital_empty_sets": 0,
+    "spent_is_tightest_valid": true
+   }
+  },
+  "400": {
+   "Exact (budget spent)": {
+    "coverage": 0.94975,
+    "coverage_ci": [
+     0.9447431929313944,
+     0.9543250744865914
+    ],
+    "width": 222.21275000000006,
+    "width_over_calibrated_threshold": 1.0,
+    "width_over_markov_threshold": 0.7015813603104769
+   },
+   "Exact (budget granted)": {
+    "coverage": 0.994375,
+    "coverage_ci": [
+     0.9924821347645703,
+     0.9957932953738774
+    ],
+    "width": 316.73126250341414,
+    "width_over_calibrated_threshold": 1.42535143687036,
+    "width_over_markov_threshold": 1.0
+   },
+   "Wald (Gaussian CGF)": {
+    "coverage": 0.9455,
+    "coverage_ci": [
+     0.9403083797869002,
+     0.9502639673719941
+    ],
+    "width": 218.06726273324614,
+    "width_over_calibrated_threshold": 0.9813445121094361,
+    "width_over_markov_threshold": 0.6884930177389594
+   },
+   "Hoeffding (range bound)": {
+    "coverage": 1.0,
+    "coverage_ci": [
+     0.999520030481363,
+     1.0000000000000002
+    ],
+    "width": 4845.5703980109565,
+    "width_over_calibrated_threshold": 21.805996271640378,
+    "width_over_markov_threshold": 15.298680527182645
+   },
+   "Emp. Bernstein (var+range)": {
+    "coverage": 1.0,
+    "coverage_ci": [
+     0.999520030481363,
+     1.0000000000000002
+    ],
+    "width": 2157.9902523598194,
+    "width_over_calibrated_threshold": 9.711370082768962,
+    "width_over_markov_threshold": 6.813316233147518
+   },
+   "PrPl-EB (WSR Thm 2)": {
+    "coverage": 1.0,
+    "coverage_ci": [
+     0.999520030481363,
+     1.0000000000000002
+    ],
+    "width": 1354.967118883817,
+    "width_over_calibrated_threshold": 6.09761194568636,
+    "width_over_markov_threshold": 4.277970883500051
+   },
+   "Hedged capital (WSR Thm 3)": {
+    "coverage": 0.9985,
+    "coverage_ci": [
+     0.9973797573328824,
+     0.9991417130570366
+    ],
+    "width": 793.071225854376,
+    "width_over_calibrated_threshold": 3.5689726438036335,
+    "width_over_markov_threshold": 2.5039246823506325
+   },
+   "_diagnostics": {
+    "granted_radius_upper": 176.58944594025618,
+    "granted_radius_lower": 140.14181656315796,
+    "granted_asymmetry_ratio": 1.2600767584646821,
+    "spent_radius_upper": 117.45338081395352,
+    "spent_radius_lower": 104.75936918604654,
+    "spent_over_granted_width": 0.7015813603104769,
+    "calibration_reps": 200000,
+    "calibration_stream_disjoint_from_evaluation": true,
+    "median_sample_3sigma": 3231.555290997226,
+    "range_over_median_3sigma": 11.040813721924533,
+    "hedged_capital_empty_sets": 0,
+    "spent_is_tightest_valid": true
+   }
+  },
+  "1000": {
+   "Exact (budget spent)": {
+    "coverage": 0.951625,
+    "coverage_ci": [
+     0.9467026714304745,
+     0.9561137961018167
+    ],
+    "width": 140.16819999999987,
+    "width_over_calibrated_threshold": 1.0,
+    "width_over_markov_threshold": 0.7117293743915641
+   },
+   "Exact (budget granted)": {
+    "coverage": 0.995375,
+    "coverage_ci": [
+     0.9936318699202472,
+     0.9966426002791631
+    ],
+    "width": 196.9403049014598,
+    "width_over_calibrated_threshold": 1.4050284222916465,
+    "width_over_markov_threshold": 1.0
+   },
+   "Wald (Gaussian CGF)": {
+    "coverage": 0.94875,
+    "coverage_ci": [
+     0.9436988966521708,
+     0.9533703307048524
+    ],
+    "width": 139.00550886495085,
+    "width_over_calibrated_threshold": 0.9917050291360735,
+    "width_over_markov_threshold": 0.7058255999679854
+   },
+   "Hoeffding (range bound)": {
+    "coverage": 1.0,
+    "coverage_ci": [
+     0.999520030481363,
+     1.0000000000000002
+    ],
+    "width": 3064.60780408065,
+    "width_over_calibrated_threshold": 21.863787963893756,
+    "width_over_markov_threshold": 15.561100129371914
+   },
+   "Emp. Bernstein (var+range)": {
+    "coverage": 1.0,
+    "coverage_ci": [
+     0.999520030481363,
+     1.0000000000000002
+    ],
+    "width": 940.306478126927,
+    "width_over_calibrated_threshold": 6.708415162118996,
+    "width_over_markov_threshold": 4.7745761264938364
+   },
+   "PrPl-EB (WSR Thm 2)": {
+    "coverage": 1.0,
+    "coverage_ci": [
+     0.999520030481363,
+     1.0000000000000002
+    ],
+    "width": 554.5568991004952,
+    "width_over_calibrated_threshold": 3.9563674150092227,
+    "width_over_markov_threshold": 2.815862905147684
+   },
+   "Hedged capital (WSR Thm 3)": {
+    "coverage": 0.994875,
+    "coverage_ci": [
+     0.9930551808105925,
+     0.9962197693583363
+    ],
+    "width": 342.78307699497486,
+    "width_over_calibrated_threshold": 2.4455124414451723,
+    "width_over_markov_threshold": 1.740543040016559
+   },
+   "_diagnostics": {
+    "granted_radius_upper": 105.54153571808216,
+    "granted_radius_lower": 91.39876918337765,
+    "granted_asymmetry_ratio": 1.1547369473469518,
+    "spent_radius_upper": 72.49638081395341,
+    "spent_radius_lower": 67.67181918604646,
+    "spent_over_granted_width": 0.7117293743915641,
+    "calibration_reps": 200000,
+    "calibration_stream_disjoint_from_evaluation": true,
+    "median_sample_3sigma": 3283.508952376551,
+    "range_over_median_3sigma": 10.86611930026142,
+    "hedged_capital_empty_sets": 0,
+    "spent_is_tightest_valid": true
+   }
+  }
+ },
+ "controls": {
+  "budget_log_2_over_alpha": 3.6888794541139363,
+  "cgf_derivatives_at_zero": {
+   "step": 8.830531339340598e-09,
+   "Lambda_at_0": 0.0,
+   "Lambda_prime_at_0": 8.756517931612613e-08,
+   "Lambda_double_prime_at_0": 1282408.6312926237,
+   "population_variance": 1282408.3220366864,
+   "rel_err_second_derivative": 2.411524722921609e-07
+  },
+  "gaussian_closed_form_radius": {
+   "closed_form_radius": 0.4294694083467375,
+   "shrinkage_ladder": [
+    {
+     "n_pop": 25000,
+     "radius": 0.4261561830376891,
+     "rel_diff_vs_closed_form": 0.007714694561838161
+    },
+    {
+     "n_pop": 100000,
+     "radius": 0.42846198662010604,
+     "rel_diff_vs_closed_form": 0.002345735707950893
+    },
+    {
+     "n_pop": 400000,
+     "radius": 0.4289692504804493,
+     "rel_diff_vs_closed_form": 0.0011645948618635956
+    },
+    {
+     "n_pop": 1600000,
+     "radius": 0.4293436061348622,
+     "rel_diff_vs_closed_form": 0.0002929247332413844
+    }
+   ],
+   "shrinks_toward_zero": true
+  },
+  "bernoulli_closed_form_rate": {
+   "p": 0.3,
+   "n": 40,
+   "radius": 0.20587314538736415,
+   "n_times_KL": 3.688879454113938,
+   "rel_err": 4.81543748310672e-16
+  },
+  "independent_dual_maximiser": {
+   "upper": {
+    "radius": 786.2372644055386,
+    "n_times_rate": 3.6888794541139447,
+    "rel_err": 2.2873328044756922e-15
+   },
+   "lower": {
+    "radius": 382.9156682607013,
+    "n_times_rate": 3.688879454113938,
+    "rel_err": 4.81543748310672e-16
+   }
+  },
+  "monte_carlo_tail_probabilities": {
+   "reps": 300000,
+   "P_upper_exceeds_radius": 0.0017433333333333333,
+   "P_lower_exceeds_radius": 0.00396,
+   "chernoff_bound_per_tail": 0.025,
+   "joint_coverage": 0.9942966666666667
+  }
+ },
+ "units": {
+  "width_over_calibrated_threshold": "width / width of the calibrated-threshold member (key 'Exact (budget spent)'); the unit the headline figure plots",
+  "width_over_markov_threshold": "width / width of the Markov-threshold member (key 'Exact (budget granted)', the two Chernoff radii at alpha/2 per tail)"
+ },
+ "display_names": {
+  "Exact (budget spent)": "Calibrated threshold",
+  "Exact (budget granted)": "Markov threshold"
+ }
+}

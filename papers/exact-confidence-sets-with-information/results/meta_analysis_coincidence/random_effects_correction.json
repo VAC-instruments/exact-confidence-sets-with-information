@@ -1,0 +1,449 @@
+{
+ "alpha": 0.05,
+ "corpora": [
+  {
+   "corpus": "bcg",
+   "name": "dat.bcg (log RR, k=13)",
+   "effect": "log risk ratio",
+   "k": 13,
+   "Q": 152.2330080823734,
+   "I2_percent": 92.11734685456207,
+   "tau2": {
+    "DL": 0.3087602628623764,
+    "REML": 0.3132432581281396,
+    "dbar_w": 0.8193114770391811
+   },
+   "loo_hits": {
+    "markov_threshold": {
+     "FE": 9,
+     "DL": 13,
+     "REML": 13,
+     "dbar_w": 13
+    },
+    "wald": {
+     "FE": 7,
+     "DL": 13,
+     "REML": 13,
+     "dbar_w": 13
+    }
+   },
+   "bootstrap": {
+    "n_boot": 2000,
+    "n_used": 2000,
+    "tau2_dbar_w_minus_dl_percentile_95": [
+     -0.0669537321479606,
+     1.0011647360535014
+    ],
+    "tau2_percentile_95": {
+     "DL": [
+      0.06653337387183414,
+      0.5239065980290741
+     ],
+     "REML": [
+      0.09203469411371736,
+      0.4398542996126313
+     ],
+     "dbar_w": [
+      0.02654158284458672,
+      1.5091144324291044
+     ]
+    }
+   }
+  },
+  {
+   "corpus": "normand",
+   "name": "dat.normand1999 (mean diff, k=9)",
+   "effect": "mean difference",
+   "k": 9,
+   "Q": 238.91581086200952,
+   "I2_percent": 96.65154015084396,
+   "tau2": {
+    "DL": 205.4093754679108,
+    "REML": 684.6461519296537,
+    "dbar_w": 122.31244531993818
+   },
+   "loo_hits": {
+    "markov_threshold": {
+     "FE": 6,
+     "DL": 7,
+     "REML": 9,
+     "dbar_w": 7
+    },
+    "wald": {
+     "FE": 4,
+     "DL": 7,
+     "REML": 8,
+     "dbar_w": 7
+    }
+   },
+   "bootstrap": {
+    "n_boot": 2000,
+    "n_used": 2000,
+    "tau2_dbar_w_minus_dl_percentile_95": [
+     -164.68932403979338,
+     290.26983207182207
+    ],
+    "tau2_percentile_95": {
+     "DL": [
+      9.779513416702798,
+      815.3813780812011
+     ],
+     "REML": [
+      16.257872684064786,
+      1179.7061302982183
+     ],
+     "dbar_w": [
+      0.6512276506071296,
+      1105.570985964709
+     ]
+    }
+   }
+  },
+  {
+   "corpus": "bcg_high_latitude",
+   "name": "dat.bcg high-latitude subset (k=6)",
+   "effect": "log risk ratio",
+   "k": 6,
+   "Q": 20.346359403475063,
+   "I2_percent": 75.42557908838461,
+   "tau2": {
+    "DL": 0.1383286565564266,
+    "REML": 0.09183853424879772,
+    "dbar_w": 0.3184195904160088
+   },
+   "loo_hits": {
+    "markov_threshold": {
+     "FE": 5,
+     "DL": 5,
+     "REML": 5,
+     "dbar_w": 5
+    },
+    "wald": {
+     "FE": 4,
+     "DL": 5,
+     "REML": 5,
+     "dbar_w": 5
+    }
+   },
+   "bootstrap": {
+    "n_boot": 2000,
+    "n_used": 2000,
+    "tau2_dbar_w_minus_dl_percentile_95": [
+     -0.033210797445826994,
+     0.19724068829562694
+    ],
+    "tau2_percentile_95": {
+     "DL": [
+      0.0,
+      0.14944825721209576
+     ],
+     "REML": [
+      0.0,
+      0.11220626995631762
+     ],
+     "dbar_w": [
+      0.0,
+      0.34995058846589716
+     ]
+    }
+   }
+  }
+ ],
+ "power_arm": {
+  "n_corpora_per_design": 4000,
+  "designs": [
+   {
+    "corpus": "bcg",
+    "k": 13,
+    "observed_hits": 13,
+    "tau2_estimator": "DL",
+    "tau2": 0.3087602628623764,
+    "mu": -0.7141172220732271,
+    "effect_law": "normal",
+    "n_corpora": 4000,
+    "hits_histogram": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     65,
+     1275,
+     2660
+    ],
+    "p_hits_le_observed": 1.0,
+    "p_hits_le_observed_mc_se": 0.0
+   },
+   {
+    "corpus": "bcg",
+    "k": 13,
+    "observed_hits": 13,
+    "tau2_estimator": "DL",
+    "tau2": 0.3087602628623764,
+    "mu": -0.7141172220732271,
+    "effect_law": "t3",
+    "n_corpora": 4000,
+    "hits_histogram": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     4,
+     118,
+     1939,
+     1939
+    ],
+    "p_hits_le_observed": 1.0,
+    "p_hits_le_observed_mc_se": 0.0
+   },
+   {
+    "corpus": "bcg",
+    "k": 13,
+    "observed_hits": 13,
+    "tau2_estimator": "REML",
+    "tau2": 0.3132432581281396,
+    "mu": -0.7145323421573759,
+    "effect_law": "normal",
+    "n_corpora": 4000,
+    "hits_histogram": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     74,
+     1307,
+     2618
+    ],
+    "p_hits_le_observed": 1.0,
+    "p_hits_le_observed_mc_se": 0.0
+   },
+   {
+    "corpus": "bcg",
+    "k": 13,
+    "observed_hits": 13,
+    "tau2_estimator": "REML",
+    "tau2": 0.3132432581281396,
+    "mu": -0.7145323421573759,
+    "effect_law": "t3",
+    "n_corpora": 4000,
+    "hits_histogram": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     118,
+     1952,
+     1929
+    ],
+    "p_hits_le_observed": 1.0,
+    "p_hits_le_observed_mc_se": 0.0
+   },
+   {
+    "corpus": "normand",
+    "k": 9,
+    "observed_hits": 7,
+    "tau2_estimator": "DL",
+    "tau2": 205.4093754679108,
+    "mu": -13.981721817043937,
+    "effect_law": "normal",
+    "n_corpora": 4000,
+    "hits_histogram": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     3,
+     105,
+     1490,
+     2402
+    ],
+    "p_hits_le_observed": 0.027,
+    "p_hits_le_observed_mc_se": 0.002562762181709415
+   },
+   {
+    "corpus": "normand",
+    "k": 9,
+    "observed_hits": 7,
+    "tau2_estimator": "DL",
+    "tau2": 205.4093754679108,
+    "mu": -13.981721817043937,
+    "effect_law": "t3",
+    "n_corpora": 4000,
+    "hits_histogram": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     103,
+     1902,
+     1995
+    ],
+    "p_hits_le_observed": 0.02575,
+    "p_hits_le_observed_mc_se": 0.0025043431024921485
+   },
+   {
+    "corpus": "normand",
+    "k": 9,
+    "observed_hits": 7,
+    "tau2_estimator": "REML",
+    "tau2": 684.6461519296537,
+    "mu": -15.106027473478287,
+    "effect_law": "normal",
+    "n_corpora": 4000,
+    "hits_histogram": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     14,
+     208,
+     1484,
+     2294
+    ],
+    "p_hits_le_observed": 0.0555,
+    "p_hits_le_observed_mc_se": 0.003620074239570233
+   },
+   {
+    "corpus": "normand",
+    "k": 9,
+    "observed_hits": 7,
+    "tau2_estimator": "REML",
+    "tau2": 684.6461519296537,
+    "mu": -15.106027473478287,
+    "effect_law": "t3",
+    "n_corpora": 4000,
+    "hits_histogram": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     10,
+     219,
+     2039,
+     1732
+    ],
+    "p_hits_le_observed": 0.05725,
+    "p_hits_le_observed_mc_se": 0.0036732967991982353
+   },
+   {
+    "corpus": "bcg_high_latitude",
+    "k": 6,
+    "observed_hits": 5,
+    "tau2_estimator": "DL",
+    "tau2": 0.1383286565564266,
+    "mu": -1.2097123827533565,
+    "effect_law": "normal",
+    "n_corpora": 4000,
+    "hits_histogram": [
+     0,
+     0,
+     0,
+     0,
+     50,
+     1253,
+     2697
+    ],
+    "p_hits_le_observed": 0.32575,
+    "p_hits_le_observed_mc_se": 0.007410076543126933
+   },
+   {
+    "corpus": "bcg_high_latitude",
+    "k": 6,
+    "observed_hits": 5,
+    "tau2_estimator": "DL",
+    "tau2": 0.1383286565564266,
+    "mu": -1.2097123827533565,
+    "effect_law": "t3",
+    "n_corpora": 4000,
+    "hits_histogram": [
+     0,
+     0,
+     0,
+     0,
+     46,
+     1041,
+     2913
+    ],
+    "p_hits_le_observed": 0.27175,
+    "p_hits_le_observed_mc_se": 0.007033881174358862
+   },
+   {
+    "corpus": "bcg_high_latitude",
+    "k": 6,
+    "observed_hits": 5,
+    "tau2_estimator": "REML",
+    "tau2": 0.09183853424879772,
+    "mu": -1.1969881973867527,
+    "effect_law": "normal",
+    "n_corpora": 4000,
+    "hits_histogram": [
+     0,
+     0,
+     0,
+     0,
+     61,
+     1072,
+     2867
+    ],
+    "p_hits_le_observed": 0.28325,
+    "p_hits_le_observed_mc_se": 0.007124244477486719
+   },
+   {
+    "corpus": "bcg_high_latitude",
+    "k": 6,
+    "observed_hits": 5,
+    "tau2_estimator": "REML",
+    "tau2": 0.09183853424879772,
+    "mu": -1.1969881973867527,
+    "effect_law": "t3",
+    "n_corpora": 4000,
+    "hits_histogram": [
+     0,
+     0,
+     0,
+     0,
+     43,
+     910,
+     3047
+    ],
+    "p_hits_le_observed": 0.23825,
+    "p_hits_le_observed_mc_se": 0.006735854390869803
+   }
+  ]
+ }
+}

@@ -1,0 +1,441 @@
+{
+ "large-scale-meta-analysis-real": {
+  "_in": "large-scale-meta-analysis-real",
+  "empirical_i2_range": {
+   "at": "studies and empirical $I^2$ from",
+   "low": 0.0,
+   "high": 0.9665154015084395
+  },
+  "markov_threshold_factor": {
+   "value": 1.3933540911228646,
+   "at": [
+    "z_\\ast/z_{\\alpha/2} =",
+    "z_{\\ast} / z_{\\alpha/2} =",
+    "markov-threshold factor of"
+   ]
+  },
+  "bcg_cochran_q": {
+   "value": 152.2330080823734,
+   "at": "and reproduce its $Q ="
+  },
+  "bcg_tau2_dersimonian_laird": {
+   "value": 0.3087602628623764,
+   "at": "\\hat\\tau^2_{\\mathrm{DL}} ="
+  },
+  "bcg_empirical_i2": {
+   "value": 0.9211734685456207,
+   "at": "and $I^2 ="
+  },
+  "conservative_ratio_extremes": {
+   "at": "arithmetic-mean combinations the ratio runs from",
+   "low": 0.2736281325059177,
+   "high": 2.152664664375896
+  },
+  "random_effects_ratio_extremes": {
+   "at": [
+    "against DL and REML the ratio runs from",
+    "widen to as much as"
+   ],
+   "low": 0.7176926571436902,
+   "high": 8.39519382108018
+  },
+  "width_contrast_extremes": {
+   "at": "over the other six it runs from",
+   "low": -0.5703170721150095,
+   "high": 0.23016395523141467
+  },
+  "width_contrast_mean": {
+   "value": -0.0016766199203348358,
+   "at": "(lidocaine), with mean"
+  },
+  "width_contrast_median": {
+   "value": 0.1000152328630774,
+   "at": "and median"
+  },
+  "width_contrast_i2_spearman": {
+   "value": -0.7714285714285715,
+   "at": [
+    "its rank correlation is",
+    "(rank correlation"
+   ]
+  },
+  "width_contrast_i2_pearson": {
+   "value": -0.7444781450348956,
+   "at": "with $I^2$ (Pearson"
+  },
+  "width_contrast_q_spearman": {
+   "value": -0.3714285714285715,
+   "at": "), against"
+  },
+  "width_contrast_q_pearson": {
+   "value": -0.1390064051801642,
+   "at": "with Cochran's $Q$ (Pearson"
+  },
+  "width_contrast_k_spearman": {
+   "value": -0.08571428571428573,
+   "at": [
+    "$) and",
+    "flat in the number of studies ("
+   ]
+  },
+  "width_contrast_k_pearson": {
+   "value": 0.2912949045283739,
+   "at": "with the number of studies $k$ (Pearson"
+  },
+  "magnesium_combined_interval": {
+   "at": "on the magnesium trials the MCI gives",
+   "lo": -0.0685739597251324,
+   "hi": 0.09808286926549638
+  },
+  "magnesium_dl_interval": {
+   "at": "while DL gives",
+   "lo": -1.1123546608032935,
+   "hi": -0.34281116661575023
+  },
+  "magnesium_reml_interval": {
+   "at": "]$ and REML $[",
+   "lo": -1.1817124480541457,
+   "hi": -0.3514673123868006
+  },
+  "magnesium_ivw_interval": {
+   "at": "the fixed-effect IVW interval",
+   "lo": -0.045049736444530974,
+   "hi": 0.07455864598489496
+  },
+  "lidocaine_empirical_i2": {
+   "value": 0.0,
+   "at": "on the lidocaine trials, where $I^2 ="
+  },
+  "lidocaine_ivw_interval": {
+   "at": "coincide with IVW at",
+   "lo": 0.009748226945618388,
+   "hi": 1.125618173037332
+  },
+  "lidocaine_lower_endpoint": {
+   "value": 0.009748226945618388,
+   "at": [
+    "clears zero by",
+    "whose endpoint sits",
+    "whose lower endpoint sits"
+   ]
+  },
+  "lidocaine_combined_interval": {
+   "at": "back across zero, to",
+   "lo": -0.2097177772824944,
+   "hi": 1.345084177265445
+  },
+  "stroke_reml_interval": {
+   "at": "REML alone fails to exclude zero, at",
+   "lo": -32.64094882519178,
+   "hi": 2.4288938782338363
+  },
+  "stroke_dl_interval": {
+   "at": "against DL's",
+   "lo": -24.029865921538644,
+   "hi": -3.93357771254923
+  },
+  "stroke_combined_interval": {
+   "at": "and the MCI's",
+   "lo": -5.552298335983119,
+   "hi": -1.374926919570329
+  },
+  "stroke_empirical_i2": {
+   "value": 0.9665154015084395,
+   "at": "; with $I^2 ="
+  },
+  "significance_agreement_counts": {
+   "at": [
+    "the MCI agrees with DL on",
+    "the random-effects significance verdict on"
+   ],
+   "dl": 6.0,
+   "reml": 5.0,
+   "meta_analyses": 8.0
+  },
+  "i2_tier_edges": {
+   "at": [
+    "two low-$I^2$ ($I^2 \\le",
+    "two moderate ($",
+    "< I^2 \\le",
+    "four high-$I^2$ ($I^2 >"
+   ],
+   "low_moderate": 0.25,
+   "moderate_high": 0.5
+  },
+  "high_tier_mci_over_dl": {
+   "value": 0.3378044536390842,
+   "at": "W_{\\mathrm{MCI}}/W_{\\mathrm{DL}} ="
+  },
+  "high_tier_mci_over_reml": {
+   "value": 0.2975909825052728,
+   "at": "W_{\\mathrm{MCI}}/W_{\\mathrm{REML}} ="
+  },
+  "low_tier_mci_over_random_effects": {
+   "at": [
+    "in the low tier it is wider than both, by",
+    "against DerSimonian--Laird and REML it is"
+   ],
+   "dl": 1.2481816665138468,
+   "reml": 1.2228046364665748
+  },
+  "moderate_tier_mci_over_random_effects": {
+   "at": "the moderate tier sits between the two, at",
+   "dl": 0.9632189659212761,
+   "reml": 1.128466453609654
+  },
+  "interval_level": {
+   "value": 0.95,
+   "at": "top:"
+  },
+  "empty_set_random_effects_ratio_covering_range": {
+   "at": "and DL and REML are",
+   "low": 3.1,
+   "high": 8.4,
+   "low_extremum": 3.167551585242249,
+   "high_extremum": 8.39519382108018
+  },
+  "diuretics_bonferroni_over_combined": {
+   "value": 0.2736281325059177,
+   "at": "so the Bonferroni intersection is"
+  },
+  "diuretics_width_contrast": {
+   "value": -0.5703170721150095,
+   "at": "of the MCI's width and $R_W ="
+  }
+ },
+ "coincidence-bonus-correction-recovers-calibration": {
+  "_in": "coincidence-bonus-correction-recovers-calibration",
+  "bcg_i2_percent": {
+   "value": 92.11734685456207,
+   "at": "$13$ trials, $I^2 ="
+  },
+  "normand_i2_percent": {
+   "value": 96.65154015084396,
+   "at": "$9$ studies, $I^2 ="
+  },
+  "subset_i2_percent": {
+   "value": 75.42557908838461,
+   "at": "$6$ trials, $I^2 ="
+  },
+  "subset_shortfall_probability_covering_range": {
+   "at": "or fewer of $6$ has probability",
+   "low": 0.23,
+   "high": 0.33,
+   "low_extremum": 0.23825,
+   "high_extremum": 0.32575
+  },
+  "nominal_coverage": {
+   "value": 0.95,
+   "at": "consistent with a coverage of"
+  },
+  "normand_shortfall_probability_dl_covering_range": {
+   "at": "or fewer of $9$ has probability",
+   "low": 0.025,
+   "high": 0.027,
+   "low_extremum": 0.02575,
+   "high_extremum": 0.027
+  },
+  "normand_shortfall_probability_reml_covering_range": {
+   "at": "at the DerSimonian--Laird variance and",
+   "low": 0.055,
+   "high": 0.058,
+   "low_extremum": 0.0555,
+   "high_extremum": 0.05725
+  },
+  "bcg_variance_estimates": {
+   "at": "departs from DL in its point value,",
+   "dbar_w": 0.8193114770391811,
+   "dl": 0.3087602628623764
+  },
+  "subset_variance_estimates": {
+   "at": "on Normand and",
+   "dbar_w": 0.3184195904160088,
+   "dl": 0.1383286565564266
+  },
+  "bcg_variance_difference_interval": {
+   "at": "includes zero on every corpus,",
+   "lo": -0.0669537321479606,
+   "hi": 1.0011647360535014
+  },
+  "variance_interval_level": {
+   "value": 0.95,
+   "at": "the study-level bootstrap"
+  },
+  "bcg_variance_intervals": {
+   "at": "_{\\bar D}$ are $[",
+   "dl_lo": 0.06653337387183414,
+   "dl_hi": 0.5239065980290741,
+   "dbar_w_lo": 0.02654158284458672,
+   "dbar_w_hi": 1.5091144324291044
+  },
+  "normand_variance_intervals": {
+   "at": "on BCG, $[",
+   "dl_lo": 9.779513416702798,
+   "dl_hi": 815.3813780812011,
+   "dbar_w_lo": 0.6512276506071296,
+   "dbar_w_hi": 1105.570985964709
+  },
+  "bcg_high_latitude_variance_intervals": {
+   "at": "on Normand and $[",
+   "dl_lo": 0.0,
+   "dl_hi": 0.14944825721209576,
+   "dbar_w_lo": 0.0,
+   "dbar_w_hi": 0.34995058846589716
+  }
+ },
+ "coincidence-bonus-measures-domain-gap": {
+  "_in": "coincidence-bonus-measures-domain-gap",
+  "spearman_with_severity": {
+   "value": 0.8869685939836239,
+   "at": [
+    "increases with corruption severity with Spearman $\\rho =",
+    "ranks the domain gap (Spearman $\\rho ="
+   ]
+  },
+  "severity_exact_permutation_p": {
+   "value": 0.00046176046176046176,
+   "at": "exact permutation $p ="
+  },
+  "spearman_with_mmd": {
+   "value": 0.8111888111888113,
+   "at": "features per domain, is $\\rho ="
+  },
+  "spearman_with_mmd_other_subsample": {
+   "value": 0.7832167832167832,
+   "at": "on this subsample and"
+  },
+  "spearman_with_shortfall": {
+   "value": 0.8881118881118882,
+   "at": "transfer-risk signal ($\\rho ="
+  },
+  "fiber_radius": {
+   "value": 2.730923836312355,
+   "at": "with $z_\\ast ="
+  },
+  "level": {
+   "value": 0.05,
+   "at": "the symmetric-fiber radius at level"
+  },
+  "affine_fit_r2": {
+   "value": 0.47941773469569093,
+   "at": "explains only $R^2 ="
+  },
+  "affine_fit_r2_bar": {
+   "value": 0.8,
+   "at": "of its variance, below the"
+  },
+  "sd_ratio_other_configurations_covering_range": {
+   "at": "where $s$ lies between",
+   "low": 0.48,
+   "high": 0.99,
+   "low_extremum": 0.4886979613918274,
+   "high_extremum": 0.9848901723921497
+  },
+  "factor_variation_bound": {
+   "at": "varies by at most",
+   "value": 0.08,
+   "extremum": 0.0799500909955595
+  },
+  "affine_fit_r2_other_configurations": {
+   "value": 0.9678622739903676,
+   "at": "and the same fit explains $R^2 ="
+  },
+  "contrast_severity5_sd_ratio": {
+   "value": 0.14848346498741452,
+   "at": "the ratio $s$ falls to"
+  },
+  "contrast_severity5_factor_ratio_covering_range": {
+   "at": "and the factor is",
+   "low": 2.4,
+   "high": 2.7,
+   "low_extremum": 2.466343957790359,
+   "high_extremum": 2.663528381642047
+  },
+  "contrast_statistic": {
+   "at": "For \\texttt{contrast}, $\\bar D_w$ is",
+   "severity3": 98.63534233915229,
+   "severity5": 82.92899659903206
+  },
+  "contrast_widening": {
+   "at": "the widening rises from",
+   "severity3": 10.514312867323884,
+   "severity5": 24.20449074084466
+  },
+  "contrast_sd_ratio_step": {
+   "at": "over the same step $s$ falls from",
+   "severity3": 0.7822899432657672,
+   "severity5": 0.14848346498741452
+  },
+  "dbar_interval_level": {
+   "value": 0.95,
+   "at": [
+    "each entry's",
+    "the two values'"
+   ]
+  },
+  "dbar_interval_reach_bound": {
+   "at": "interval lies within",
+   "value": 16.8,
+   "extremum": 16.702574728604844
+  }
+ },
+ "plugin-budget-cost-divergence": {
+  "_in": "plugin-budget-cost-divergence",
+  "levels": {
+   "at": "and level $\\alpha \\in \\{",
+   "first": 0.01,
+   "second": 0.05,
+   "third": 0.1
+  },
+  "level_of_the_falling_excess": {
+   "value": 0.01,
+   "at": "over-covers. at $\\alpha ="
+  },
+  "gaussian_proxy_excess_at_level_0_01": {
+   "at": "falls in magnitude from",
+   "n100": -0.5829701152695879,
+   "n10000": -0.09974687113303893
+  }
+ },
+ "bellman-fiber-vs-bootstrap-undercoverage": {
+  "_in": "bellman-fiber-vs-bootstrap-undercoverage",
+  "median_width_premium": {
+   "value": 1.3844574360745228,
+   "at": "bounded median width premium of"
+  },
+  "fiber_coverage_at_its_miss": {
+   "value": 0.948,
+   "at": "lowest coverage estimate,"
+  },
+  "nominal_coverage": {
+   "value": 0.95,
+   "at": [
+    "within Monte Carlo error of",
+    "the dashed line marks the nominal"
+   ]
+  },
+  "coverage_subsamples": {
+   "value": 1500.0,
+   "at": "each coverage estimated on"
+  },
+  "coverage_interval_level": {
+   "value": 0.95,
+   "at": "and drawn with its"
+  },
+  "control_width_ratio_covering_range": {
+   "at": "on the near-symmetric control the fiber is",
+   "low": 1.27,
+   "high": 1.54,
+   "low_extremum": 1.2766386983834739,
+   "high_extremum": 1.5381092730195587
+  },
+  "fiber_over_wald_ratio": {
+   "value": 1.3933540911228646,
+   "at": "the ratio is exactly"
+  },
+  "level": {
+   "value": 0.05,
+   "at": "at $\\alpha ="
+  }
+ }
+}

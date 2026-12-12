@@ -1,0 +1,54 @@
+{
+ "alphas": [
+  0.1,
+  0.05,
+  0.01
+ ],
+ "n_grid": [
+  20,
+  50,
+  100,
+  200,
+  500
+ ],
+ "n_rep": 1500,
+ "n_boot": 2000,
+ "columns": [
+  {
+   "column": "MedInc",
+   "source": "sklearn California housing",
+   "N": 20640,
+   "skewness": 1.64653702990008
+  },
+  {
+   "column": "Population",
+   "source": "sklearn California housing",
+   "N": 20640,
+   "skewness": 4.93549950885852
+  },
+  {
+   "column": "HouseAge",
+   "source": "sklearn California housing",
+   "N": 20640,
+   "skewness": 0.06032625301661101
+  },
+  {
+   "column": "MedHouseVal",
+   "source": "sklearn California housing (target)",
+   "N": 20640,
+   "skewness": 0.9776922140978419
+  },
+  {
+   "column": "mean area",
+   "source": "sklearn breast cancer",
+   "N": 569,
+   "skewness": 1.6413905092044112
+  },
+  {
+   "column": "malic_acid",
+   "source": "sklearn wine",
+   "N": 178,
+   "skewness": 1.0308694978039965
+  }
+ ]
+}

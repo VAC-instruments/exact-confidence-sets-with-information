@@ -1,0 +1,20 @@
+{
+ "schema": 1,
+ "volume": "information-in-confidence-sets",
+ "title": "Information in confidence sets",
+ "edition": "1",
+ "built": "2026-12-12T22:50:27+00:00",
+ "asset": "information-in-confidence-sets-edition-1.pdf",
+ "release_tag": "information-in-confidence-sets-edition-1",
+ "pages": 232,
+ "sha256": "f2c9210253843b1529a2307d99f2e5b94bd5c5f681cbb02e7452702ee9f1a886",
+ "chapters": [
+  {
+   "number": 1,
+   "slug": "exact-confidence-sets-with-information",
+   "repo": "exact-confidence-sets-with-information",
+   "pages": 230,
+   "sha256": "4fa1c39ae91c8abf995a5a51e1d1e67a7999186347341ecf80f9cc21cb1cb0ad"
+  }
+ ]
+}

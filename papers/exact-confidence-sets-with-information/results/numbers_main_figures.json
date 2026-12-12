@@ -1,0 +1,180 @@
+{
+ "fiber_geometry_caption": {
+  "contour_levels_alpha": {
+   "at": "$\\log(1/\\alpha)$ for $\\alpha \\in \\{",
+   "level_0": 0.5,
+   "level_1": 0.2,
+   "level_2": 0.1,
+   "level_3": 0.05,
+   "level_4": 0.01,
+   "level_5": 0.001
+  },
+  "bernoulli_true_p1": {
+   "value": 0.1,
+   "at": "bernoulli components with $p_1 ="
+  },
+  "gaussian_log_normalizer": {
+   "value": -0.9900582977524315,
+   "at": "the gaussian normalizer is $\\log z_n ="
+  },
+  "bernoulli_log_normalizer_over_window": {
+   "at": "normalizer depends on the candidate, from $",
+   "minimum": -1.5713454257804318,
+   "maximum": -0.0020228334711206233
+  },
+  "bernoulli_log_normalizer_at_truth": {
+   "value": -0.9583072226925216,
+   "at": "over the plotted window and $"
+  },
+  "over_coverage_largest_and_smallest_level": {
+   "at": "with the budget, from about $+",
+   "gauss_over_coverage_alpha_0p5": 0.39834758633731726,
+   "gauss_over_coverage_alpha_0p001": 0.0009999429665608073,
+   "bern_over_coverage_alpha_0p5": 0.4030496686318029,
+   "bern_over_coverage_alpha_0p001": 0.0009999110792358046,
+   "level_largest": 0.5,
+   "level_smallest": 0.001
+  }
+ },
+ "tail_regimes_caption": {
+  "level": {
+   "value": 0.05,
+   "at": "coverage (a) and mean width (b) at"
+  },
+  "bar_level": {
+   "value": 0.95,
+   "at": "except $t_2$. bars are $"
+  },
+  "t2_coverage_fiber_and_wald": {
+   "at": "at $t_2$ the fiber covers",
+   "fiber": 0.6666666666666666,
+   "wald": 0.522
+  },
+  "p_catoni_on_t2": {
+   "at": "central moment of order $",
+   "central_moment_order": 1.5,
+   "sequence_coverage": 1.0,
+   "fixed_n_coverage": 0.9993333333333333,
+   "sequence_width_over_fiber_width": 5.27759015439435,
+   "fixed_n_width_over_fiber_width": 4.260987276812719
+  },
+  "fiber_coverage_range_finite_variance": {
+   "at": "fiber at the true variance covers $",
+   "smallest": 0.9913333333333333,
+   "largest": 0.9956666666666667
+  }
+ },
+ "fixed_n_price_caption": {
+  "level": {
+   "value": 0.05,
+   "at": "gaussian data with known unit variance, $\\alpha ="
+  },
+  "bellman_coverage": {
+   "value": 0.9936842934479463,
+   "at": "(a) coverage: $1 - 2\\phi(-z_\\ast) ="
+  },
+  "bellman_over_wald_width": {
+   "value": 1.3933540911228646,
+   "at": "the bellman interval is $z_\\ast/z_{\\alpha/2} ="
+  },
+  "wald_critical_value": {
+   "value": 1.959963984540054,
+   "at": "the critical value is $z_{\\alpha/2} ="
+  },
+  "likelihood_ratio_critical_value": {
+   "value": 2.4477468306808166,
+   "at": "for wald and $\\sqrt{2\\log(1/\\alpha)} ="
+  },
+  "mixture_critical_value_n50_and_n500": {
+   "at": "that critical value rises from $",
+   "n50": 3.1814707264768214,
+   "n500": 3.497497217938741
+  },
+  "power_panel_effect_size": {
+   "value": 0.5,
+   "at": "(c) power at $\\delta ="
+  },
+  "wald_size": {
+   "value": 0.05,
+   "at": "(d) size under $h_0$, on a log scale:"
+  },
+  "likelihood_ratio_size": {
+   "value": 0.0143752624246437,
+   "at": "for wald, $2\\phi(-\\sqrt{2\\log(1/\\alpha)}) ="
+  },
+  "mixture_size_n50_and_n500": {
+   "at": "and for the mixture e-value $",
+   "n50": 0.0014652933045055316,
+   "n500": 0.0004696456111019442
+  },
+  "gap_panel_effect_size": {
+   "value": 0.2,
+   "at": "power given up to wald at $n = 200$. at $\\delta ="
+  },
+  "power_at_n200_effect_0p2": {
+   "at": "the mixture e-value has power $",
+   "mixture": 0.29434564326443774,
+   "wald": 0.8074304194325572
+  }
+ },
+ "nonconvex_fibers_caption": {
+  "latitude_barrier_nats": {
+   "value": 6.4721408240242795,
+   "at": "the two intervals merge once the budget reaches the barrier of $"
+  },
+  "longitude_latitude_merge_budget_nats": {
+   "value": 8.061674199916325,
+   "at": "the barrier between the two clusters at $"
+  },
+  "representative_split_level": {
+   "value": 0.05,
+   "at": "among those whose fiber splits at $\\alpha ="
+  }
+ },
+ "calibration_caption": {
+  "gaussian_mean_level": {
+   "value": 0.05,
+   "at": "varies in $[-3, 3]$ at $n = 100$, $\\alpha ="
+  },
+  "wald_exact_coverage": {
+   "value": 0.95,
+   "at": "independent of $\\theta$ by construction, at $"
+  },
+  "bellman_exact_coverage": {
+   "value": 0.9936842934479463,
+   "at": "by construction, at $0.95$ and $"
+  },
+  "moderate_prior_scale": {
+   "value": 0.3,
+   "at": "a moderately informative prior ($\\tau ="
+  },
+  "moderate_prior_coverage_at_prior_mean": {
+   "value": 0.9611699568354763,
+   "at": "as the truth moves off the prior mean ($"
+  },
+  "moderate_prior_coverage_at_edge": {
+   "value": 0.10251507059807041,
+   "at": "0.96$ at $\\theta = 0$ down to $"
+  },
+  "strong_prior_scale": {
+   "value": 0.1,
+   "at": "a strongly informative prior ($\\tau ="
+  },
+  "strong_prior_collapse_abs_theta": {
+   "value": 0.6,
+   "at": "collapsing to zero once $|\\theta| \\gtrsim"
+  },
+  "weak_prior_coverage_at_prior_mean": {
+   "value": 0.9511317580931808,
+   "at": "its exact coverage falls from $"
+  },
+  "weak_prior_coverage_at_edge": {
+   "value": 0.9409028363833903,
+   "at": "0.951$ at $\\theta = 0$ to $"
+  },
+  "weak_prior_below_nominal_from_abs_theta": {
+   "value": 1.0007150378184442,
+   "at": "is below nominal from $|\\theta| \\approx"
+  }
+ }
+}

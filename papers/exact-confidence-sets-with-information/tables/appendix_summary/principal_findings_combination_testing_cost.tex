@@ -1,0 +1,67 @@
+\begin{tabular}{@{}p{0.15\linewidth}p{0.52\linewidth}p{0.30\linewidth}@{}}
+    \toprule
+    \textbf{Setting} & \textbf{Principal finding} & \textbf{Governing quantity} \\
+    \midrule
+    \multicolumn{3}{@{}l}{\textbf{Combination across sources}} \\
+    \midrule
+    Meta-analysis combination
+      & On eight published meta-analyses the combination on the pooled
+        statistic is centered at the inverse-variance-weighted (IVW)
+        fixed-effect estimate. It is
+        $z_\ast/z_{\alpha/2} = 1.39$ times as wide as the IVW interval in
+        every one, with strictly less budget than Bonferroni. The Bonferroni
+        intersection is empty on the two most heterogeneous. Under
+        heterogeneity the fixed-effect interval under-covers in
+        leave-one-study-out prediction.
+      & $\bar D_w = Q/(2k)$ at equal
+        variances, above the bonus of the study posteriors; $6$ to $37$ studies per meta-analysis \\
+    \midrule
+    \multicolumn{3}{@{}l}{\textbf{Testing and sequential deployment}} \\
+    \midrule
+    Sequential monitoring (clinical trial)
+      & The Markov-threshold fiber with its tilt fixed in advance keeps
+        Type-I below $\alpha$ under any schedule of looks by Ville's
+        inequality ($0.0063$ to $0.0230$ over $1$ to $300$ looks); when $5$ or
+        more looks are fixed in advance, Lan--DeMets calibrated to them has
+        more power and a smaller expected sample size. On five real streams
+        the fixed-tilt e-process covers at its level at each of six
+        rules. The one-shot construction, re-tuned at every $n$, falls below
+        its level at the first crossing on four of the five.
+      & Overshoot $\Delta_\tau$ at the first crossing $0.136$ to $0.261$ on
+        seven lattice laws, two of them real columns; the anytime non-coverage
+        at the Markov threshold is $74$ to $86$ percent of $\alpha$ \\
+    \midrule
+    A/B testing (detection time); CGF substitution (fixed $n$)
+      & Calibrated from the null law, the fiber with its tilt fixed at the
+        sample budget $N$ detects most often where some member detects in between
+        $10$ and $95$ percent of runs, and the mixtures
+        detect sooner than the fixed tilt where every member detects in every
+        run; on Bernoulli data the mixture on the exact null law of the
+        discordant pairs detects sooner than its Gaussian approximation at
+        every lift at which either detects in at least $10$
+        percent of runs.
+        At a fixed $n$, substituting the family-exact conditional CGF into
+        the one-shot e-process keeps coverage at level $\alpha$ in every
+        configuration checked, small samples included; the Gaussian CGF, even
+        with the correct variance, falls below nominal at small samples.
+      & Detection by $N = 102{,}400$ per arm over $11$ geometric looks, at a lift of $0.005$ on a $5\%$ baseline: $0.98$
+        (fixed tilt), $0.87$ (exact-law mixture), $0.82$ (Gaussian mixture),
+        Type-I at most $0.02$; at a fixed $n$, average half-width within $5\%$ of the set's half-width when
+        the sample mean equals the true mean, at $54$ configurations
+        (Bernoulli / Poisson / Gamma; panels in the supplementary
+        material) \\
+    \midrule
+    \textbf{Computational cost}
+      & With a known CGF the Markov-threshold fiber is a closed form after
+        one pass over the data; with an estimated CGF the benchmarked
+        root-finding, which nests a maximization over the tilt, takes
+        $1.9 \times 10^4$ to $4.2 \times 10^4$ times as long on five real
+        columns, timed in one Linux container. On
+        each column it takes $0.84$ to $1.16$ times as long as on a synthetic
+        Gaussian sample timed in alternating calls. The supplementary material
+        plots these ratios, and wall-clock curves from another container, where the
+        root-finding on a synthetic Gaussian sample takes $2.4 \times 10^4$
+        to $9.7 \times 10^4$ times the closed form.
+      & Closed form $O(n)$; single-root inversion $O(n)$ per step; hedged-capital inversion
+        $O(n\,n_{\mathrm{grid}})$ \\
+    \bottomrule\end{tabular}

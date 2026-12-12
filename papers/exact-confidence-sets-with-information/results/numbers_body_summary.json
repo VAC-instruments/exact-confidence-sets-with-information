@@ -1,0 +1,239 @@
+{
+ "comparison_figure_caption": {
+  "level": {
+   "value": 0.05,
+   "at": "in units of that set's own width, at $\\alpha ="
+  },
+  "bernoulli_parameter": {
+   "value": 0.08,
+   "at": "a gaussian, a bernoulli$("
+  },
+  "wilson_interval_level": {
+   "value": 0.95,
+   "at": "drawn lighter as synthetic controls. bars are $"
+  },
+  "calibrated_coverage_three_substrates": {
+   "at": "puts the set on the nominal level, at coverage $",
+   "gaussian": 0.9535,
+   "skewed_mixture": 0.945,
+   "real_block_population": 0.9515
+  },
+  "monte_carlo_half_width_largest": {
+   "at": "(monte-carlo half-width at most $\\pm",
+   "wilson_value": 0.011,
+   "wilson_extremum": 0.010018482742871204,
+   "normal_approximation_value": 0.01,
+   "normal_approximation_extremum": 0.009991675535164264
+  },
+  "bernoulli_calibrated_coverage": {
+   "value": 0.986,
+   "at": [
+    "half-width at most $\\pm 0.011$) and $",
+    "half-width at most $\\pm 0.010$) and $"
+   ]
+  },
+  "lattice_acceptance_region_probability": {
+   "value": 0.9517075862351185,
+   "at": "the lattice itself admits an acceptance region at $"
+  },
+  "wald_coverage_off_gaussian_range": {
+   "at": "into the shaded under-coverage region, at coverage $",
+   "low": 0.845,
+   "high": 0.912375
+  },
+  "catoni_width_over_calibrated_range": {
+   "at": "needs no range and covers at $",
+   "low": 1.5336144256713318,
+   "high": 1.5583323220731184
+  }
+ },
+ "application_panels_caption": {
+  "anytime_exceedance_by_tilt": {
+   "at": "the anytime exceedance is $",
+   "tilt_4": 0.0,
+   "tilt_10": 0.02425,
+   "tilt_25": 0.04675
+  },
+  "ville_budget": {
+   "value": 0.05,
+   "at": "$25$ against the level $\\alpha ="
+  },
+  "clt_band_anytime_exit": {
+   "value": 0.4425,
+   "at": "on the same functional is left anytime by $"
+  },
+  "full_boundary_crossing": {
+   "value": 0.0175,
+   "at": "the full boundary is crossed on $"
+  },
+  "leading_term_crossing": {
+   "value": 0.095,
+   "at": "of runs and the leading term alone on $"
+  },
+  "best_arm_level": {
+   "value": 0.05,
+   "at": "best-arm identification at $\\delta ="
+  },
+  "hedged_and_bernstein_pulls_over_mixture_range": {
+   "at": "the hedged-capital and empirical-bernstein sequences need $",
+   "low": 1.352941176470588,
+   "high": 1.798079668760708
+  },
+  "operator_level": {
+   "value": 0.05,
+   "at": "six real noise geometries at $n = 1{,}000$ and $\\alpha ="
+  },
+  "competitor_over_fiber_range": {
+   "at": "sit above the markov-threshold fiber, by factors of $",
+   "low": 1.074589816758113,
+   "high": 11.902921667087835
+  },
+  "oracle_intrinsic_dimension_over_fiber_range": {
+   "at": "the closest is the oracle intrinsic-dimension bound, at $",
+   "low": 1.074589816758113,
+   "high": 1.3288435276192256
+  },
+  "fiber_over_calibrated_threshold_range": {
+   "at": "the calibrated threshold tightens the same fiber by a further $",
+   "low": 1.530501010272139,
+   "high": 2.644057879866703
+  }
+ },
+ "glm_threshold_ladder_caption": {
+  "level": {
+   "value": 0.05,
+   "at": "bernoulli responses at a planted parameter, $\\alpha ="
+  },
+  "published_at_measured_constant_over_calibrated": {
+   "at": "at the measured constant the published threshold stands at $",
+   "low": 3.0003168512098024,
+   "high": 6.183504075757289
+  },
+  "mixture_threshold_breast_cancer_10_1000_4": {
+   "value": 11.125929042600786,
+   "at": "at breast cancer $(10, 1000, 4)$ it is $"
+  },
+  "wilson_interval_level": {
+   "value": 0.95,
+   "at": "at the measured constant, with wilson"
+  },
+  "published_at_tabulated_bound_coverage": {
+   "value": 1.0,
+   "at": "the published set at the tabulated bound covers $"
+  }
+ },
+ "experiments_calibration_and_width": {
+  "published_at_measured_constant_over_calibrated": {
+   "at": "an optimistic choice in its favor, still leaves its threshold at $",
+   "low": 3.0003168512098024,
+   "high": 6.183504075757289
+  }
+ },
+ "experiments_scope_boundary": {
+  "level_kept": {
+   "value": 0.05,
+   "at": "fiber at the true variance keeps its level at $\\alpha ="
+  },
+  "largest_tail_column_miss_n1000": {
+   "value": 0.05077976494584519,
+   "at": "above its mean it misses with probability $"
+  },
+  "largest_tail_column_miss_level": {
+   "value": 0.05,
+   "at": "it misses with probability $0.051$ at $\\alpha ="
+  },
+  "largest_tail_column_under_coverage_level_a": {
+   "value": 0.001,
+   "at": "it also under-covers there at $\\alpha ="
+  },
+  "largest_tail_column_under_coverage_level_b": {
+   "value": 0.01,
+   "at": "for every $n \\le 500$, at $\\alpha ="
+  },
+  "largest_tail_column_under_coverage_level_c": {
+   "value": 0.025,
+   "at": "for $n$ from $100$ to $1000$ and at $\\alpha ="
+  },
+  "block_population_under_coverage_level": {
+   "value": 0.001,
+   "at": "above its mean, it under-covers at $\\alpha ="
+  }
+ },
+ "experiments_remaining_directions": {
+  "ellipsoid_over_sidak_box_volume": {
+   "at": "is then exactly nominal, is $",
+   "d10": 0.17312493042208316,
+   "d50": 1.2683853933380426e-08
+  },
+  "ellipsoid_over_bonferroni_box_volume": {
+   "at": "which over-covers slightly, it is $",
+   "d10": 0.16860956590315326,
+   "d50": 1.1394561535958307e-08
+  },
+  "three_clouds_shortfall_bound": {
+   "at": "configurations at $n \\ge 200$, by up to $",
+   "value": 0.032,
+   "extremum": 0.03189999999999993
+  },
+  "mnist_d653_shortfall_bound": {
+   "at": "on mnist pixels at $d = 653$ and $n = 100$ it under-covers by up to $",
+   "value": 0.15,
+   "extremum": 0.1499999999999999
+  },
+  "dimension_free_ball_d3_coverage_range": {
+   "at": "for which no markov guarantee holds, covers $",
+   "low": 0.8805000000000001,
+   "high": 0.9027000000000001
+  },
+  "dimension_free_ball_level": {
+   "value": 0.05,
+   "at": "at $d = 3$ on the real clouds at $\\alpha ="
+  },
+  "meta_analysis_heterogeneity_percent_range": {
+   "at": "on three published meta-analyses spanning $i^2$ from $",
+   "low": 75.42557908838461,
+   "high": 96.65154015084396
+  },
+  "fixed_effect_held_out_coverage_range": {
+   "at": "predictive coverage at the markov-threshold radius is $",
+   "low": 0.6666666666666666,
+   "high": 0.8333333333333334
+  },
+  "nominal_coverage": {
+   "value": 0.95,
+   "at": "$0.83$ against the nominal $"
+  },
+  "fiber_over_ball_log10_volume_range": {
+   "at": "fiber's volume at matched coverage is $10^{",
+   "largest": -0.02283671319367097,
+   "smallest": -8.530215046753426
+  },
+  "markov_fiber_over_ball_log10_excess_range": {
+   "at": "where both volumes are resolved, by $",
+   "low": 0.6845944235841814,
+   "high": 28.583888898526947
+  }
+ },
+ "experiments_sequential_deployment": {
+  "fiber_type1_one_look": {
+   "value": 0.006315706552053683,
+   "at": "that error runs from $"
+  },
+  "fiber_type1_300_looks": {
+   "value": 0.023024083077675582,
+   "at": "from $0.0063$ at one look to $"
+  },
+  "likelihood_ratio_critical_value": {
+   "value": 2.4477468306808166,
+   "at": "through its critical value, $\\sqrt{2\\log(1/\\alpha)} ="
+  },
+  "wald_critical_value": {
+   "value": 1.959963984540054,
+   "at": "2.448$ against wald's $"
+  },
+  "hedged_comparison_level": {
+   "value": 0.05,
+   "at": "in 15 of 32 configurations at $\\alpha ="
+  }
+ }
+}

@@ -1,0 +1,216 @@
+{
+ "settings": {
+  "reps": 10000,
+  "large_reps": 10000,
+  "heavy_reps": 3000
+ },
+ "parents": {
+  "bc_mean_area": {
+   "label": "breast-cancer Wisconsin mean nucleus area",
+   "is_control": false,
+   "N": 569,
+   "skewness": 1.641266249987695,
+   "excess_kurtosis": 3.6098600378508285,
+   "lattice_points": 1966,
+   "pin": {
+    "lattice_points": 1966,
+    "occupied_atoms": 398,
+    "pin_spacing_raw": 1.2000000000000002,
+    "raw_mean": 654.8891036906855,
+    "raw_sd": 351.60475406323
+   }
+  },
+  "ca_aveoccup": {
+   "label": "California housing AveOccup (residents per household)",
+   "is_control": false,
+   "N": 20640,
+   "skewness": 97.5722384996168,
+   "excess_kurtosis": 10638.511039461739,
+   "lattice_points": 2048,
+   "pin": {
+    "lattice_points": 2048,
+    "occupied_atoms": 38,
+    "pin_spacing_raw": 0.6070547267420741,
+    "raw_mean": 3.0706551594363742,
+    "raw_sd": 10.385797959128217
+   }
+  },
+  "ca_aveoccup_p32768": {
+   "label": "California housing AveOccup (residents per household)",
+   "is_control": false,
+   "N": 20640,
+   "skewness": 97.63158433611524,
+   "excess_kurtosis": 10648.252617756538,
+   "lattice_points": 32768,
+   "pin": {
+    "lattice_points": 32768,
+    "occupied_atoms": 213,
+    "pin_spacing_raw": 0.03792355191628851,
+    "raw_mean": 3.0706551594363742,
+    "raw_sd": 10.385797959128217
+   }
+  },
+  "ca_houseage": {
+   "label": "California housing HouseAge (median house age per block group, years)",
+   "is_control": false,
+   "N": 20640,
+   "skewness": 0.06032625301661103,
+   "excess_kurtosis": -0.8007255995444988,
+   "lattice_points": 52,
+   "pin": {
+    "lattice_points": 52,
+    "occupied_atoms": 52,
+    "pin_spacing_raw": 1.0,
+    "raw_mean": 28.639486434108527,
+    "raw_sd": 12.585252725724606
+   }
+  },
+  "ca_medinc": {
+   "label": "California housing MedInc (median income per block group, $10k)",
+   "is_control": false,
+   "N": 20640,
+   "skewness": 1.6463348456230091,
+   "excess_kurtosis": 4.949452084666539,
+   "lattice_points": 2043,
+   "pin": {
+    "lattice_points": 2043,
+    "occupied_atoms": 1401,
+    "pin_spacing_raw": 0.0071,
+    "raw_mean": 3.8706710029069766,
+    "raw_sd": 1.8997756945748738
+   }
+  },
+  "ca_population": {
+   "label": "California housing Population (residents per block group)",
+   "is_control": false,
+   "N": 20640,
+   "skewness": 4.934567382233594,
+   "excess_kurtosis": 73.5050534064486,
+   "lattice_points": 1983,
+   "pin": {
+    "lattice_points": 1983,
+    "occupied_atoms": 461,
+    "pin_spacing_raw": 18.0,
+    "raw_mean": 1425.4767441860465,
+    "raw_sd": 1132.4346877576147
+   }
+  },
+  "control_gauss": {
+   "label": "discretized standard Gaussian (spacing 0.01, truncated at 8 sigma); positive control, not data",
+   "is_control": true,
+   "N": null,
+   "skewness": 6.958073897717207e-17,
+   "excess_kurtosis": -4.746869564087319e-12,
+   "lattice_points": 1601,
+   "pin": null
+  },
+  "diabetes_target": {
+   "label": "diabetes progression one year after baseline (Efron et al. 2004)",
+   "is_control": false,
+   "N": 442,
+   "skewness": 0.4390663993247728,
+   "excess_kurtosis": -0.886643605568139,
+   "lattice_points": 322,
+   "pin": {
+    "lattice_points": 322,
+    "occupied_atoms": 214,
+    "pin_spacing_raw": 1.0,
+    "raw_mean": 152.13348416289594,
+    "raw_sd": 77.00574586945044
+   }
+  },
+  "sp500_logret": {
+   "label": "S&P 500 daily log-returns, closes 2006-08-17 to 2026-08-17",
+   "is_control": false,
+   "N": 5029,
+   "skewness": -0.47789127910975915,
+   "excess_kurtosis": 12.726419081813638,
+   "lattice_points": 2048,
+   "pin": {
+    "lattice_points": 2048,
+    "occupied_atoms": 594,
+    "pin_spacing_raw": 0.00011588869812806835,
+    "raw_mean": 0.0003552657231477309,
+    "raw_sd": 0.012329980787496676
+   }
+  },
+  "wine_malic_acid": {
+   "label": "wine malic acid",
+   "is_control": false,
+   "N": 178,
+   "skewness": 1.0308694978039965,
+   "excess_kurtosis": 0.25734828583309444,
+   "lattice_points": 507,
+   "pin": {
+    "lattice_points": 507,
+    "occupied_atoms": 133,
+    "pin_spacing_raw": 0.01,
+    "raw_mean": 2.3363483146067416,
+    "raw_sd": 1.1140036269797893
+   }
+  }
+ },
+ "pin_effect_aveoccup": {
+  "pairs": 465,
+  "max_abs_q_change": 0.023986433372346502,
+  "median_abs_q_change": 2.306071835295187e-07,
+  "n_verdict_flips": 0
+ },
+ "instrument": {
+  "exact_vs_mc_pinned": {
+   "checks": 4757,
+   "beyond_4se": 6
+  },
+  "exact_vs_mc_unpinned": {
+   "checks": 4175,
+   "beyond_4se": 7
+  },
+  "control_continuity_corrected": {
+   "checks": 283,
+   "max_rel_err": [
+    [
+     4.3309761993404194e-06,
+     "levels:control_gauss:20",
+     "0.025",
+     "ratio_3/2"
+    ],
+    [
+     4.153673054507756e-06,
+     "levels:control_gauss:20",
+     "0.2",
+     "ratio_2"
+    ],
+    [
+     3.682930804771445e-06,
+     "levels:control_gauss:20",
+     "0.05",
+     "ratio_3/2"
+    ]
+   ]
+  },
+  "round_trip_max_abs": 1.2074785615823203e-12,
+  "heavy_control_plugin_vs_t": {
+   "checks": 3,
+   "largest_abs_z": [
+    [
+     1.2269798301146928,
+     "heavy:control_gauss:50"
+    ],
+    [
+     0.8194769762232268,
+     "heavy:control_gauss:500"
+    ],
+    [
+     0.33180651713979414,
+     "heavy:control_gauss:100"
+    ]
+   ]
+  }
+ },
+ "light_column_side_reading": {
+  "statement": "light columns: q > alpha where q_G > 1.5 alpha and q <= alpha where q_G < alpha/1.5",
+  "pass": true,
+  "checked": 1250,
+  "n_failures": 0
+ }
+}

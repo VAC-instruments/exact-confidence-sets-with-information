@@ -1,0 +1,543 @@
+{
+ "bounded-mean-general-observations": {
+  "_in": "bounded-mean-general-observations",
+  "level": {
+   "value": 0.05,
+   "at": [
+    "replicates per configuration at $\\alpha =",
+    "at the single level $\\alpha ="
+   ]
+  },
+  "coverage_standard_error": {
+   "value": 0.009746794344808964,
+   "at": "has a standard error of about"
+  },
+  "enumerated_coverage_randomized": {
+   "value": 0.950471,
+   "at": "a coverage of exactly"
+  },
+  "enumerated_coverage_deterministic": {
+   "value": 0.975465,
+   "at": "and the deterministic one"
+  },
+  "anchor_control_level": {
+   "value": 0.01,
+   "at": "at the anchor's level $\\alpha ="
+  },
+  "product_bet_limiting_ratio": {
+   "value": 1.2637666855301617,
+   "at": "z_{\\alpha/2} ="
+  },
+  "product_bet_ratio_to_wald": {
+   "at": "measured ratios of",
+   "n500": 1.2628189761593358,
+   "n2000": 1.2653981668255323
+  },
+  "gaussian_efficient_ratio_to_wald_n2000_deterministic": {
+   "value": 1.0190413821741011,
+   "at": "ratios fall to"
+  },
+  "gaussian_efficient_ratio_to_wald_n2000_randomized": {
+   "value": 1.0021701258790905,
+   "at": "under the deterministic calibration and"
+  },
+  "ge_certified_median_left_over_n100": {
+   "value": 0.1663814646191133,
+   "at": [
+    "sample by construction. a median",
+    "candidate means, against"
+   ]
+  },
+  "ge_certified_median_left_over_n300": {
+   "value": 0.06590998705764406,
+   "at": "two-point adversary at $n = 100$, and"
+  },
+  "monte_carlo_margins": {
+   "at": "with margins of",
+   "monte_carlo": 0.06,
+   "search": 0.25
+  },
+  "recalculating_certified_median_left_over_n100": {
+   "value": 1.0577001145383744,
+   "at": "the composition finds a median"
+  },
+  "range_only_clopper_pearson_gap": {
+   "value": 8.612798842178027e-10,
+   "at": "clopper--pearson endpoints to within"
+  },
+  "continuous_law_ratio_covering_range": {
+   "at": "the ratio stays between",
+   "low": 0.993,
+   "high": 1.002,
+   "low_extremum": 0.9938489297137701,
+   "high_extremum": 1.0011867423921337
+  },
+  "continuous_law_within_pct_bound": {
+   "at": "matches it to within $",
+   "value": 0.7,
+   "extremum": 0.6151070286229854
+  },
+  "coverage_band_level": {
+   "value": 0.95,
+   "at": "has its whole"
+  },
+  "range_only_rung_coverage_beta_10_30_n100": {
+   "value": 0.93,
+   "at": "rung on beta$(10,30)$ at $n = 100$ at"
+  },
+  "range_only_rung_band_beta_10_30_n100": {
+   "at": "with band $[",
+   "low": 0.9042022712346763,
+   "high": 0.9492405568287469
+  },
+  "lattice_width_reduction_pct_n25": {
+   "at": "gaussian-efficient interval's by $",
+   "bernoulli_half": 4.234536217461904,
+   "bernoulli_tenth": 4.347466732787863
+  },
+  "lattice_width_reduction_pct_n1000": {
+   "at": "bernoulli$(\\tfrac1{10})$, and by $",
+   "bernoulli_half": 0.1528629274876958,
+   "bernoulli_tenth": 1.2438546060231426
+  },
+  "real_rung2_over_rung3_range": {
+   "at": "over the third's lies between",
+   "low": 0.9983342206929073,
+   "high": 1.0032488378573643
+  },
+  "real_rung3_returns_rung2_within_pct_bound": {
+   "at": "the second rung's interval to within",
+   "value": 0.33,
+   "extremum": 0.3248837857364295
+  },
+  "average_occupancy_skewness": {
+   "value": 97.63246492211685,
+   "at": "the column of skewness"
+  },
+  "real_ge_over_rung3_range": {
+   "at": "over the third rung's lies between $",
+   "low": 0.9966434633861456,
+   "high": 1.0703238764365748
+  },
+  "audit_true_mean_range": {
+   "at": "six true means from",
+   "low": 0.1,
+   "high": 0.5
+  },
+  "audit_mean_of_the_worst_case": {
+   "value": 0.1,
+   "at": [
+    "each time at a mean of",
+    "holds it below",
+    "\\textbf{at a mean of",
+    "at the true mean"
+   ]
+  },
+  "audit_worst_coverage_upper_bound": {
+   "at": "holds it below",
+   "value": 0.86,
+   "extremum": 0.8539208037491031
+  },
+  "no_jump_statistic_and_threshold_n100": {
+   "at": "quantile at that variance,",
+   "statistic": 0.16489745249381116,
+   "threshold": 0.16479393159075548
+  },
+  "certification_level": {
+   "value": 0.01,
+   "at": "\\alpha_{\\mathrm{cert}} ="
+  },
+  "remaining_level": {
+   "value": 0.04,
+   "at": "quantile at the remaining"
+  }
+ },
+ "ville-overshoot-deficit": {
+  "_in": "ville-overshoot-deficit",
+  "markov_threshold_nats": {
+   "value": 2.995732273553991,
+   "at": "\\log(1/\\alpha)="
+  },
+  "level": {
+   "value": 0.05,
+   "at": [
+    "at every null, $\\alpha =",
+    "intervals at $\\alpha="
+   ]
+  },
+  "markov_coverage_at_n_range": {
+   "at": "returns coverage between",
+   "low": 0.9983316251005236,
+   "high": 0.9997148796973307
+  },
+  "nominal_coverage": {
+   "value": 0.95,
+   "at": "against a nominal"
+  },
+  "calibrated_below_markov_at_n_range": {
+   "at": "calibrated threshold sits between",
+   "low": 1.6518024359491617,
+   "high": 3.5093215110209504
+  },
+  "markov_coverage_uniform_range": {
+   "at": "coverage runs between",
+   "low": 0.9633282695759497,
+   "high": 0.9879083352550125
+  },
+  "nats_remaining_uniform_range": {
+   "at": "and between",
+   "low": 0.3213700238947417,
+   "high": 1.3725108689850294
+  },
+  "prpl_eb_over_ledger_range": {
+   "at": "in all nine configurations, by",
+   "low": 1.157991766329461,
+   "high": 1.5727735576887294
+  },
+  "ledger_narrower_than_hedged_pct_range": {
+   "at": "configurations by between",
+   "low": 1.3582988146407793,
+   "high": 7.709915299675529
+  },
+  "losing_configuration_mean": {
+   "value": 0.1,
+   "at": "with $\\mu="
+  },
+  "ledger_wider_than_hedged_pct": {
+   "at": "$\\mu=0.1$) by",
+   "n50": 1.8359751134964908,
+   "n100": 5.60954198234771
+  },
+  "paired_standard_error_of_ratio_pct": {
+   "at": "standard error of the width ratio is",
+   "n50": 0.257,
+   "n100": 0.244
+  },
+  "hedged_upper_endpoint_lower_pct": {
+   "at": "sequence ends lower by",
+   "n50": 6.099,
+   "n100": 9.011
+  },
+  "hedged_lower_endpoint_lower_pct": {
+   "at": "also sits lower, by",
+   "n50": 4.263,
+   "n100": 3.402
+  },
+  "paired_standard_error_mean_every_horizon": {
+   "value": 0.1,
+   "at": "at $\\mu ="
+  },
+  "paired_standard_error_mean_also_at_n25": {
+   "value": 0.3,
+   "at": "with $\\mu ="
+  },
+  "hedged_ratio_paired_standard_error_bound": {
+   "at": "paired standard error of at most $",
+   "value": 0.003,
+   "extremum": 0.00293
+  }
+ },
+ "ville-overshoot-ledger": {
+  "_in": "ville-overshoot-ledger",
+  "largest_mass_conservation_defect": {
+   "value": 3.6988190288411715e-12,
+   "at": "departure from one is at most"
+  },
+  "level": {
+   "value": 0.05,
+   "at": "/\\sqrt{40}$ at $\\alpha ="
+  },
+  "two_point_up_probabilities": {
+   "at": [
+    "up-probability $p =",
+    "for the law with $p =",
+    "two-point law with $p =",
+    "two-point laws with $p =",
+    "and $p =",
+    "on the law with $p ="
+   ],
+   "p_0_10": 0.1,
+   "p_0_02": 0.02
+  },
+  "overshoot_symmetric_two_point": {
+   "value": 0.13610766398799046,
+   "at": "the overshoot runs from"
+  },
+  "overshoot_two_point_p_0_02": {
+   "value": 0.2610139837212484,
+   "at": "on symmetric two-point increments to"
+  },
+  "skewness_two_point_p_0_02": {
+   "value": 6.857142857142858,
+   "at": "(skewness"
+  },
+  "overshoot_spread_factor": {
+   "value": 1.9177023253024101,
+   "at": "a factor of"
+  },
+  "markov_attains_pct_range": {
+   "at": "markov threshold attains between",
+   "low": 73.89434321161373,
+   "high": 86.38923360087622
+  },
+  "overshoot_dwelling_age": {
+   "value": 0.17981812079218928,
+   "at": "inside that ordering, at"
+  },
+  "overshoot_median_income": {
+   "value": 0.2477142535704595,
+   "at": "for dwelling age and"
+  },
+  "surviving_mass_at_1280": {
+   "at": "four laws. it is",
+   "two_point_p_0_10": 2.062300308303122e-08,
+   "median_income": 2.4436896950419396e-10,
+   "two_point_p_0_02": 4.258416261415654e-05
+  },
+  "surviving_mass_at_40_smallest": {
+   "value": 0.5369278243845286,
+   "at": "it falls from above"
+  },
+  "surviving_mass_two_point_p_0_02": {
+   "at": [
+    "then falls to",
+    "at $n = 640$,",
+    "at $n = 1280$ and"
+   ],
+   "N640": 0.0028909553133589228,
+   "N1280": 4.258416261415654e-05,
+   "N2560": 6.94684831881176e-09
+  },
+  "refinement_symmetric_two_point": {
+   "at": "the overshoot falls monotonically, from",
+   "m1": 0.13603025330251206,
+   "m16": 0.04092777006655035
+  },
+  "refinement_two_point_p_0_10": {
+   "at": "two-point increments and from",
+   "m1": 0.18915103475068495,
+   "m16": 0.05460845501576461
+  },
+  "refinement_surviving_mass_largest": {
+   "value": 0.00562010679536773,
+   "at": "with surviving mass at most"
+  },
+  "refinement_slopes": {
+   "at": "on $\\log m$ are",
+   "symmetric_two_point": -0.43360997290708325,
+   "two_point_p_0_10": -0.44723593925625604
+  },
+  "non_coverage_at_m16": {
+   "at": "rises toward $\\alpha$, to",
+   "symmetric_two_point": 0.04793236310609978,
+   "two_point_p_0_10": 0.04723978949509457
+  },
+  "simulated_paths": {
+   "value": 200000.0,
+   "at": "simulating"
+  },
+  "simulated_overshoot_symmetric_two_point": {
+   "at": "gives $\\delta_\\tau =",
+   "estimate": 0.13442792024578773,
+   "interval_level": 0.95
+  },
+  "simulated_interval_symmetric_two_point": {
+   "at": "bca interval $[",
+   "low": 0.13105906913844229,
+   "high": 0.13780491974059889
+  },
+  "simulated_overshoot_two_point_p_0_10": {
+   "value": 0.19037384611284752,
+   "at": "two-point increments and"
+  },
+  "simulated_interval_two_point_p_0_10": {
+   "at": "with interval $[",
+   "low": 0.18310344449350194,
+   "high": 0.19809344099522258
+  },
+  "computed_overshoot": {
+   "at": "the computed values",
+   "symmetric_two_point": 0.13610766398799046,
+   "two_point_p_0_10": 0.1893422190930859
+  },
+  "direct_route_error_factor_N160": {
+   "value": 212714.48976322717,
+   "at": "off by a factor of"
+  },
+  "direct_route_error_factor_N640": {
+   "value": 8.727478002723643e+70,
+   "at": "at $n = 160$ and"
+  },
+  "anytime_threshold": {
+   "at": [
+    "\\alpha$. it is",
+    "two-point increments,",
+    "$p = 0.02$, and"
+   ],
+   "rademacher": 17.22317347396165,
+   "skewed_p0.10": 16.789940748363733,
+   "skewed_p0.02": 14.20004106964916,
+   "ca_houseage": 16.411631420254707
+  },
+  "anytime_threshold_nats_recovered": {
+   "at": "so its logarithm sits",
+   "rademacher": 0.14947650152433622,
+   "skewed_p0.10": 0.17495233145446498,
+   "skewed_p0.02": 0.3424874167221441,
+   "ca_houseage": 0.197741957168307
+  },
+  "markov_threshold_nats": {
+   "value": 2.995732273553991,
+   "at": "nats below $\\log(1/\\alpha) ="
+  },
+  "anytime_threshold_attained_level": {
+   "at": "the returned threshold attains level",
+   "rademacher": 0.04990698423117765,
+   "skewed_p0.10": 0.0497187553171567,
+   "skewed_p0.02": 0.049900690719951575,
+   "ca_houseage": 0.04999468030383655
+  },
+  "anytime_bound_largest": {
+   "value": 0.04999468030393357,
+   "at": "the largest being"
+  },
+  "average_occupancy_tilted_mass_off_largest_atom": {
+   "value": 3.937494774675088e-11,
+   "at": "places all but"
+  }
+ },
+ "randomized-versus-exact-threshold": {
+  "_in": "randomized-versus-exact-threshold",
+  "gaussian_randomization_adds_pct_covering_range": {
+   "at": "fiber randomization adds between",
+   "low": 57.3,
+   "high": 65.1,
+   "low_extremum": 57.39674574788187,
+   "high_extremum": 65.02608854327156
+  },
+  "gaussian_markov_attains_pct_covering_range": {
+   "at": "to the markov threshold's",
+   "low": 9.4,
+   "high": 14.7,
+   "low_extremum": 9.484825372580397,
+   "high_extremum": 14.619735681961252
+  },
+  "gaussian_calibrated_only_pct_at_largest_level": {
+   "value": 20.35417577476719,
+   "at": "as the level tightens, from"
+  },
+  "gaussian_level_largest": {
+   "value": 0.2,
+   "at": "percent of the level at $\\alpha ="
+  },
+  "gaussian_calibrated_only_pct_at_smallest_level": {
+   "value": 33.118428879537724,
+   "at": "$\\alpha = 0.2$ to"
+  },
+  "gaussian_level_smallest": {
+   "value": 0.001,
+   "at": "percent at $\\alpha ="
+  },
+  "level": {
+   "value": 0.05,
+   "at": [
+    "increment laws at $\\alpha =",
+    "at $\\alpha=",
+    "all at $\\alpha =",
+    "left by randomization, all at $\\alpha =",
+    "against a nominal $\\alpha ="
+   ]
+  },
+  "laws_markov_attains_pct_covering_range": {
+   "at": "markov threshold attains between",
+   "low": 0.27,
+   "high": 13.2,
+   "low_extremum": 0.2739238212902632,
+   "high_extremum": 13.144489358395658
+  },
+  "laws_randomization_adds_pct_covering_range": {
+   "at": "level. randomization adds between",
+   "low": 45.8,
+   "high": 68.6,
+   "low_extremum": 45.86362922604463,
+   "high_extremum": 68.58058105101428
+  },
+  "calibrated_only_pct_symmetric_two_point": {
+   "value": 22.95924764839116,
+   "at": "the gap left by randomization runs from"
+  },
+  "calibrated_only_pct_block_population": {
+   "value": 51.61648749622504,
+   "at": "two-point increments to"
+  },
+  "simulation_draws": {
+   "value": 40000000.0,
+   "at": "\\min(\\alpha e, 1)$ over"
+  },
+  "simulation_at_0_05": {
+   "at": "symmetric fiber gives",
+   "measured": 0.036917215008829295,
+   "half_width_level": 0.95
+  },
+  "simulation_half_width_at_0_05": {
+   "value": 3.475817106167756e-05,
+   "at": "half-width of"
+  },
+  "predicted_at_0_05": {
+   "value": 0.03688967211299993,
+   "at": "against a predicted"
+  },
+  "simulation_deviation_largest_in_se": {
+   "value": 1.7877934573051806,
+   "at": "the two agree within"
+  },
+  "simulation_levels": {
+   "at": "each of $\\alpha \\in \\{",
+   "alpha_0": 0.2,
+   "alpha_1": 0.05,
+   "alpha_2": 0.01
+  },
+  "monitored_size_bracket_symmetric_two_point": {
+   "at": "brackets the size in $[",
+   "low": 0.1765559060964925,
+   "high": 0.1861239599284881
+  },
+  "monitored_size_bracket_two_point_p_0_10": {
+   "at": "two-point increments and in $[",
+   "low": 0.16817227301173387,
+   "high": 0.17776694413159194
+  },
+  "two_point_up_probability": {
+   "value": 0.1,
+   "at": "two-point law with $p ="
+  },
+  "monitored_size_simulated": {
+   "at": "paths it gives",
+   "symmetric_two_point": 0.18078771649353914,
+   "two_point_p_0_10": 0.17368830269771063,
+   "half_width_level": 0.95
+  },
+  "monitored_size_half_width_bound": {
+   "at": "half-width below",
+   "value": 0.0005,
+   "extremum": 0.00044864707800583
+  },
+  "monitored_size_over_level": {
+   "at": "rejects at about",
+   "symmetric_two_point": 3.6157543298707826,
+   "two_point_p_0_10": 3.4737660539542126
+  },
+  "continuous_path_size": {
+   "value": 0.19978661367769956,
+   "at": "\\log(1/\\alpha))$ and gives"
+  },
+  "randomization_at_the_crossing_adds": {
+   "at": [
+    "r_n$, which is",
+    "symmetric two-point increments and"
+   ],
+   "symmetric_two_point": 1.623590151211829e-13,
+   "two_point_p_0_10": 1.0311501541515611e-09
+  }
+ }
+}

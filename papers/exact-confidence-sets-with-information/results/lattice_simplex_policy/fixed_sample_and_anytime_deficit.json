@@ -1,0 +1,115 @@
+{
+ "alpha": 0.05,
+ "results": {
+  "nat_ledger": {
+   "n100_m0.05": {
+    "coverage_delivered_at_ville_anytime": 0.9856779056598769,
+    "coverage_delivered_at_ville_fixed_n": 0.9995367266167962,
+    "exact_anytime_threshold_nats": 2.308142743741409,
+    "exact_fixed_n_threshold_nats": -0.09573643751357164,
+    "nats_recovered_anytime": 0.6875895298125818,
+    "nats_recovered_fixed_n": 3.0914687110675625,
+    "ville_markov_threshold_nats": 2.995732273553991
+   },
+   "n100_m0.1": {
+    "coverage_delivered_at_ville_anytime": 0.9760985614025796,
+    "coverage_delivered_at_ville_fixed_n": 0.9993663939418174,
+    "exact_anytime_threshold_nats": 1.9395884772019913,
+    "exact_fixed_n_threshold_nats": -0.23191418842640443,
+    "nats_recovered_anytime": 1.0561437963519995,
+    "nats_recovered_fixed_n": 3.2276464619803953,
+    "ville_markov_threshold_nats": 2.995732273553991
+   },
+   "n100_m0.25": {
+    "coverage_delivered_at_ville_anytime": 0.9633282695759497,
+    "coverage_delivered_at_ville_fixed_n": 0.9992825167969839,
+    "exact_anytime_threshold_nats": 2.382274390809002,
+    "exact_fixed_n_threshold_nats": -0.5135892374669595,
+    "nats_recovered_anytime": 0.613457882744989,
+    "nats_recovered_fixed_n": 3.5093215110209504,
+    "ville_markov_threshold_nats": 2.995732273553991
+   },
+   "n100_m0.5": {
+    "coverage_delivered_at_ville_anytime": 0.9689294437210234,
+    "coverage_delivered_at_ville_fixed_n": 0.9991262801630876,
+    "exact_anytime_threshold_nats": 2.674362249659249,
+    "exact_fixed_n_threshold_nats": -0.09105178988541951,
+    "nats_recovered_anytime": 0.3213700238947417,
+    "nats_recovered_fixed_n": 3.0867840634394104,
+    "ville_markov_threshold_nats": 2.995732273553991
+   },
+   "n25_m0.05": {
+    "coverage_delivered_at_ville_anytime": 0.9879083352550125,
+    "coverage_delivered_at_ville_fixed_n": 0.9987870386779027,
+    "exact_anytime_threshold_nats": 2.3406331606315747,
+    "exact_fixed_n_threshold_nats": 0.21741559904220642,
+    "nats_recovered_anytime": 0.6550991129224162,
+    "nats_recovered_fixed_n": 2.7783166745117844,
+    "ville_markov_threshold_nats": 2.995732273553991
+   },
+   "n25_m0.1": {
+    "coverage_delivered_at_ville_anytime": 0.9832503434649624,
+    "coverage_delivered_at_ville_fixed_n": 0.9995424507069018,
+    "exact_anytime_threshold_nats": 1.6232214045689615,
+    "exact_fixed_n_threshold_nats": 1.3439298376048292,
+    "nats_recovered_anytime": 1.3725108689850294,
+    "nats_recovered_fixed_n": 1.6518024359491617,
+    "ville_markov_threshold_nats": 2.995732273553991
+   },
+   "n25_m0.25": {
+    "coverage_delivered_at_ville_anytime": 0.9712185343886155,
+    "coverage_delivered_at_ville_fixed_n": 0.9983316251005236,
+    "exact_anytime_threshold_nats": 2.2120412796667326,
+    "exact_fixed_n_threshold_nats": 0.5591182552928902,
+    "nats_recovered_anytime": 0.7836909938872583,
+    "nats_recovered_fixed_n": 2.4366140182611007,
+    "ville_markov_threshold_nats": 2.995732273553991
+   },
+   "n25_m0.5": {
+    "coverage_delivered_at_ville_anytime": 0.9761772155761719,
+    "coverage_delivered_at_ville_fixed_n": 0.9990894794464111,
+    "exact_anytime_threshold_nats": 2.387139841660516,
+    "exact_fixed_n_threshold_nats": 0.6580244188042621,
+    "nats_recovered_anytime": 0.608592431893475,
+    "nats_recovered_fixed_n": 2.3377078547497288,
+    "ville_markov_threshold_nats": 2.995732273553991
+   },
+   "n50_m0.05": {
+    "coverage_delivered_at_ville_anytime": 0.9867099684989857,
+    "coverage_delivered_at_ville_fixed_n": 0.9992440153087785,
+    "exact_anytime_threshold_nats": 2.3406331606315747,
+    "exact_fixed_n_threshold_nats": 0.737179519023822,
+    "nats_recovered_anytime": 0.6550991129224162,
+    "nats_recovered_fixed_n": 2.258552754530169,
+    "ville_markov_threshold_nats": 2.995732273553991
+   },
+   "n50_m0.1": {
+    "coverage_delivered_at_ville_anytime": 0.9819235234713987,
+    "coverage_delivered_at_ville_fixed_n": 0.9997148796973307,
+    "exact_anytime_threshold_nats": 1.9809657853734635,
+    "exact_fixed_n_threshold_nats": 0.33925410611583917,
+    "nats_recovered_anytime": 1.0147664881805274,
+    "nats_recovered_fixed_n": 2.6564781674381517,
+    "ville_markov_threshold_nats": 2.995732273553991
+   },
+   "n50_m0.25": {
+    "coverage_delivered_at_ville_anytime": 0.9665580175919019,
+    "coverage_delivered_at_ville_fixed_n": 0.9991355645203798,
+    "exact_anytime_threshold_nats": 2.2606071535562435,
+    "exact_fixed_n_threshold_nats": -0.13247535359542617,
+    "nats_recovered_anytime": 0.7351251199977473,
+    "nats_recovered_fixed_n": 3.128207627149417,
+    "ville_markov_threshold_nats": 2.995732273553991
+   },
+   "n50_m0.5": {
+    "coverage_delivered_at_ville_anytime": 0.9720250194629614,
+    "coverage_delivered_at_ville_fixed_n": 0.9990637770891482,
+    "exact_anytime_threshold_nats": 2.613094956068222,
+    "exact_fixed_n_threshold_nats": 0.41840258927222473,
+    "nats_recovered_anytime": 0.3826373174857687,
+    "nats_recovered_fixed_n": 2.577329684281766,
+    "ville_markov_threshold_nats": 2.995732273553991
+   }
+  }
+ }
+}

@@ -1,0 +1,291 @@
+{
+ "computational-cost-benchmarks": {
+  "_in": "computational-cost-benchmarks",
+  "alpha": {
+   "value": 0.05,
+   "at": "and $\\alpha ="
+  },
+  "bernoulli_rate": {
+   "value": 0.3,
+   "at": "bernoulli$("
+  },
+  "fiber_given_mean_median_us_by_n": {
+   "at": "markov-threshold fiber takes",
+   "n100": 2.624999999589761,
+   "n1000": 2.6300000008916413,
+   "n10000": 2.6255000005193097,
+   "n100000": 2.6045000041108324
+  },
+  "library_wald_given_mean_median_us_range": {
+   "at": "the library's wald interval",
+   "low": 73.81500000036567,
+   "high": 76.8449999997145
+  },
+  "fiber_raw_sample_median_us": {
+   "at": "from the raw sample the fiber takes",
+   "n100": 7.174999999914888,
+   "n100000": 28.635000001386857
+  },
+  "plugin_wald_median_us_range": {
+   "at": "lower-level routine, takes",
+   "low": 5.11500000044407,
+   "high": 26.39000000925762
+  },
+  "clopper_pearson_and_ball_median_us_range": {
+   "at": "relative-entropy ball take",
+   "low": 90.0549999940381,
+   "high": 185.58899999732148
+  },
+  "loglog_slope_clopper_pearson_and_ball": {
+   "at": "log-log slopes",
+   "clopper_pearson": 0.022761902352293677,
+   "relative_entropy_ball": 0.09510613936270373
+  },
+  "maurer_pontil_median": {
+   "at": "bernstein intervals grow with $n$, from $",
+   "n100_us": 30.72000000514663,
+   "n100000_ms": 0.2594549999983542
+  },
+  "predictable_plugin_median": {
+   "at": "for maurer--pontil and from $",
+   "n100_us": 66.06500000572169,
+   "n100000_ms": 4.222519999999008
+  },
+  "catoni_median_ms_range": {
+   "at": "catoni's interval takes",
+   "low": 2.0904150000049526,
+   "high": 141.2487074999973
+  },
+  "hedged_capital_loglog_slope": {
+   "value": 0.9622571848183166,
+   "at": "times the grid (slope"
+  },
+  "hedged_capital_median": {
+   "at": "ms at $n = 10^2$ and",
+   "n100_ms": 13.44444899999786,
+   "n10000_s": 1.3261396064999929
+  },
+  "search_n100000_median_s": {
+   "value": 2.784530544999999,
+   "at": "container, its median at $n = 10^5$ is $"
+  },
+  "search_over_closed_form_n100000": {
+   "value": 97242.2051637904,
+   "at": "its ratio to the closed form is $"
+  },
+  "search_over_closed_form_range": {
+   "at": "the fiber then takes",
+   "low": 18990.68400021002,
+   "high": 42206.478185167565
+  },
+  "search_over_closed_form_synthetic_n100000_range": {
+   "at": "from the raw sample over the four sizes, and",
+   "low": 37747.286392065296,
+   "high": 38077.14397691013
+  },
+  "paired_search_ratio_all_cells_range": {
+   "at": "generating function takes",
+   "low": 0.8376838102129414,
+   "high": 1.1644266377534223
+  },
+  "population_skewness_range": {
+   "at": "population skewness runs from",
+   "low": 0.5961166556214367,
+   "high": 97.63246492211687
+  },
+  "population_rows": {
+   "at": [
+    "occupancy ($n =",
+    "index ($n =",
+    "area ($n =",
+    "acid ($n ="
+   ],
+   "california__MedInc": 20640.0,
+   "california__AveOccup": 20640.0,
+   "diabetes__bmi": 442.0,
+   "breast_cancer__mean_area": 569.0,
+   "wine__malic_acid": 178.0
+  },
+  "draws_per_row_n100000_range": {
+   "at": "each row is drawn about",
+   "low": 4.844961240310077,
+   "high": 561.7977528089888
+  },
+  "closed_form_n100_median_us_range": {
+   "at": "in this container it takes",
+   "low": 3.8060000022710483,
+   "high": 3.8559999997467287
+  },
+  "closed_form_n100000_median_us_range": {
+   "at": "\\mu$s at $n = 10^2$ and $",
+   "low": 17.732499998146523,
+   "high": 17.932000000442372
+  },
+  "closed_form_n100_iqr_over_median_pct_range": {
+   "at": "on a column there spread by",
+   "low": 0.935619189795248,
+   "high": 1.9475461595757428
+  },
+  "closed_form_n100_paired_deviation_pct_bound": {
+   "at": "the closed form takes within",
+   "value": 0.4,
+   "extremum": 0.39308745824029323
+  },
+  "search_n100_median_s_range": {
+   "at": "the search takes",
+   "low": 0.07322807750000004,
+   "high": 0.08218339750000325
+  },
+  "search_n100000_median_s_range": {
+   "at": "on every column and",
+   "low": 0.5652718989999954,
+   "high": 0.7564667084999996
+  },
+  "search_over_closed_form_n100_n1000_range": {
+   "at": "its time is about",
+   "low": 18804.489382617012,
+   "high": 21593.115462681093
+  },
+  "synthetic_evaluations_n100000": {
+   "value": 1801.0,
+   "at": "times the synthetic sample's"
+  },
+  "evaluations_column_over_synthetic_n100000_range": {
+   "at": "a column needs",
+   "low": 0.8578567462520822,
+   "high": 1.2109938922820656
+  },
+  "paired_search_ratio_n100000_range": {
+   "at": "its time there is",
+   "low": 0.8376838102129414,
+   "high": 1.1157353199363613
+  },
+  "most_evaluations_n100000": {
+   "value": 2181.0,
+   "at": "needs the most evaluations ("
+  },
+  "average_occupancy_paired_search_ratio_n100000": {
+   "value": 1.0984674403534318,
+   "at": "evaluations ($2{,}181$) and takes"
+  },
+  "evaluation_count_and_paired_search_log_correlation": {
+   "value": 0.9497572129248724,
+   "at": "follows the count of evaluations"
+  },
+  "search_loglog_slope_range": {
+   "at": "the search's time is",
+   "low": 0.4162028427202207,
+   "high": 0.4904880247123179
+  },
+  "synthetic_loglog_slope_by_column": {
+   "at": "timed with those columns it is",
+   "california__MedInc": 0.4678963788726386,
+   "california__AveOccup": 0.4675746725426806,
+   "diabetes__bmi": 0.4670463440544529,
+   "breast_cancer__mean_area": 0.46688612879720365,
+   "wine__malic_acid": 0.4657017054148153
+  }
+ },
+ "quantile-curve-traceability-fiber-boundary": {
+  "_in": "quantile-curve-traceability-fiber-boundary",
+  "alpha_sweep_upper_end": {
+   "value": 0.5,
+   "at": "the sweep covers"
+  },
+  "anchor_level": {
+   "value": 0.5,
+   "at": "\\alpha_0="
+  },
+  "grid_over_trace_speedup_large_grid": {
+   "value": 45.677576293675365,
+   "at": [
+    "the dense-output trace is",
+    "the implicit-function trace runs"
+   ]
+  },
+  "trace_over_grid_time_small_grid": {
+   "value": 2.9398951189995968,
+   "at": "grid method a is $\\sim"
+  },
+  "trace_native_steps": {
+   "value": 57.0,
+   "at": "the rk45 trace takes"
+  }
+ },
+ "predictive-interval-head-to-head": {
+  "_in": "predictive-interval-head-to-head",
+  "nominal_levels_alpha": {
+   "at": "three nominal levels",
+   "level_1": 0.2,
+   "level_2": 0.1,
+   "level_3": 0.05
+  },
+  "split_conformal_exchangeable_deviation_bound": {
+   "at": "covers within",
+   "value": 0.08,
+   "extremum": 0.0767123287671232
+  },
+  "width_ratio_exchangeable_range": {
+   "at": "interval is between",
+   "low": 1.3408784040350203,
+   "high": 2.2726093118569355,
+   "remaining_configuration": 28.228000438916347
+  },
+  "widest_configuration_residual_sd": {
+   "value": 13.728059367242928,
+   "at": "residuals have standard deviation"
+  },
+  "residual_sd_other_exchangeable_range": {
+   "at": "$13.7$ against",
+   "low": 0.5893303415357127,
+   "high": 0.8028657956434356
+  },
+  "split_conformal_largest_shortfall_shifted": {
+   "value": 0.2027149321266969,
+   "at": "its largest shortfall below nominal is $"
+  },
+  "split_conformal_largest_shortfall_heavy_tail": {
+   "value": 0.32604166666666673,
+   "at": "on the shifted regime and"
+  },
+  "exact_radius_shortfall_bound": {
+   "at": "falls at most",
+   "value": 0.07,
+   "extremum": 0.06303462321792253
+  },
+  "split_conformal_resolved_below_nominal_count": {
+   "at": "is resolved below nominal in $",
+   "count": 23.0,
+   "configurations": 24.0,
+   "in": [
+    "predictive-interval-head-to-head",
+    "confidence_with_information_submission"
+   ]
+  },
+  "nominal_coverage": {
+   "value": 0.9,
+   "at": "at nominal level"
+  },
+  "figure_level": {
+   "value": 0.1,
+   "at": "($\\alpha ="
+  },
+  "diabetes_coverage_interval_half_width_bound": {
+   "at": "has half-width below",
+   "value": 0.07,
+   "extremum": 0.06510416666666669
+  },
+  "california_coverage_interval_half_width_bound": {
+   "at": "test set) and below",
+   "value": 0.01,
+   "extremum": 0.00789728682170543
+  }
+ },
+ "confidence_with_information_eval": {
+  "_in": "confidence_with_information_eval",
+  "large_sample_comparison_largest_n": {
+   "value": 300000.0,
+   "at": "five real columns out to $n ="
+  }
+ }
+}

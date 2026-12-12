@@ -1,0 +1,389 @@
+{
+ "alpha": 0.05,
+ "cells": [
+  {
+   "arm": 1,
+   "config": {
+    "dataset": "digits",
+    "n_sub": 1000,
+    "theta": "zero",
+    "d_effective": 61,
+    "atom_count_K": 1797,
+    "alpha": 0.05,
+    "n_mc": 50000,
+    "n_batches": 5
+   },
+   "measurements": {
+    "radius": {
+     "fiber_markov": {
+      "point": 9.359233547563802,
+      "ci": null,
+      "ci_omitted_reason": "deterministic given the known atom law"
+     },
+     "fiber_exhausted": {
+      "point": 5.005848655496264,
+      "ci": [
+       4.972852414514832,
+       5.041065934660774
+      ],
+      "n_replicates": 5
+     },
+     "oracle_ball_exact": {
+      "point": 4.767105195655072,
+      "ci": [
+       4.714551344518243,
+       4.827143849950616
+      ],
+      "n_replicates": 5
+     },
+     "mtr_oracle": {
+      "point": 11.300922175414616,
+      "ci": null,
+      "ci_omitted_reason": "deterministic given the known atom law"
+     },
+     "matrix_bernstein_historical": {
+      "point": 15.92472050713895,
+      "ci": null,
+      "ci_omitted_reason": "deterministic given the known atom law"
+     },
+     "wang_ramdas_eb": {
+      "point": 74.36551526967123,
+      "ci": [
+       74.10302225871956,
+       74.64092054057546
+      ],
+      "n_replicates": 400
+     },
+     "mtr_empirical": {
+      "point": 70.42143245313024,
+      "ci": [
+       70.38510635715564,
+       70.45483601923523
+      ],
+      "n_replicates": 400
+     }
+    }
+   }
+  },
+  {
+   "arm": 1,
+   "config": {
+    "dataset": "covtype",
+    "n_sub": 1000,
+    "theta": "zero",
+    "d_effective": 50,
+    "atom_count_K": 4096,
+    "alpha": 0.05,
+    "n_mc": 50000,
+    "n_batches": 5
+   },
+   "measurements": {
+    "radius": {
+     "fiber_markov": {
+      "point": 14.923757296903783,
+      "ci": null,
+      "ci_omitted_reason": "deterministic given the known atom law"
+     },
+     "fiber_exhausted": {
+      "point": 8.832921835562457,
+      "ci": [
+       8.829479846313781,
+       8.836681112213117
+      ],
+      "n_replicates": 5
+     },
+     "oracle_ball_exact": {
+      "point": 8.792926922665355,
+      "ci": [
+       8.792890137023823,
+       8.79295351359808
+      ],
+      "n_replicates": 5
+     },
+     "mtr_oracle": {
+      "point": 19.833673803286835,
+      "ci": null,
+      "ci_omitted_reason": "deterministic given the known atom law"
+     },
+     "matrix_bernstein_historical": {
+      "point": 28.695763150451945,
+      "ci": null,
+      "ci_omitted_reason": "deterministic given the known atom law"
+     },
+     "wang_ramdas_eb": {
+      "point": 148.9140685670222,
+      "ci": [
+       148.25788921130186,
+       149.5736982375301
+      ],
+      "n_replicates": 400
+     },
+     "mtr_empirical": {
+      "point": 150.62515046874626,
+      "ci": [
+       150.56723650325023,
+       150.6905630623534
+      ],
+      "n_replicates": 400
+     }
+    }
+   }
+  },
+  {
+   "arm": 1,
+   "config": {
+    "dataset": "breast_cancer",
+    "n_sub": 1000,
+    "theta": "zero",
+    "d_effective": 30,
+    "atom_count_K": 569,
+    "alpha": 0.05,
+    "n_mc": 50000,
+    "n_batches": 5
+   },
+   "measurements": {
+    "radius": {
+     "fiber_markov": {
+      "point": 3.300019303278565,
+      "ci": null,
+      "ci_omitted_reason": "deterministic given the known atom law"
+     },
+     "fiber_exhausted": {
+      "point": 2.1402168266677086,
+      "ci": [
+       2.135077878485762,
+       2.142617848182077
+      ],
+      "n_replicates": 5
+     },
+     "oracle_ball_exact": {
+      "point": 1.9231336931966894,
+      "ci": [
+       1.9175553356205055,
+       1.92666413223986
+      ],
+      "n_replicates": 5
+     },
+     "mtr_oracle": {
+      "point": 3.746015904217985,
+      "ci": null,
+      "ci_omitted_reason": "deterministic given the known atom law"
+     },
+     "matrix_bernstein_historical": {
+      "point": 4.97634014598751,
+      "ci": null,
+      "ci_omitted_reason": "deterministic given the known atom law"
+     },
+     "wang_ramdas_eb": {
+      "point": 14.911735366334462,
+      "ci": [
+       14.868517556497464,
+       14.957510380600358
+      ],
+      "n_replicates": 400
+     },
+     "mtr_empirical": {
+      "point": 12.873918416848829,
+      "ci": [
+       12.861831578506232,
+       12.886429236547773
+      ],
+      "n_replicates": 400
+     }
+    }
+   }
+  },
+  {
+   "arm": 1,
+   "config": {
+    "dataset": "wine",
+    "n_sub": 1000,
+    "theta": "zero",
+    "d_effective": 13,
+    "atom_count_K": 178,
+    "alpha": 0.05,
+    "n_mc": 50000,
+    "n_batches": 5
+   },
+   "measurements": {
+    "radius": {
+     "fiber_markov": {
+      "point": 0.6706067962738828,
+      "ci": null,
+      "ci_omitted_reason": "deterministic given the known atom law"
+     },
+     "fiber_exhausted": {
+      "point": 0.42311363781371103,
+      "ci": [
+       0.42164492216858285,
+       0.42372854374421937
+      ],
+      "n_replicates": 5
+     },
+     "oracle_ball_exact": {
+      "point": 0.391137088174458,
+      "ci": [
+       0.3899798701085534,
+       0.3917469675007942
+      ],
+      "n_replicates": 5
+     },
+     "mtr_oracle": {
+      "point": 0.7671521058378603,
+      "ci": null,
+      "ci_omitted_reason": "deterministic given the known atom law"
+     },
+     "matrix_bernstein_historical": {
+      "point": 0.874419566275981,
+      "ci": null,
+      "ci_omitted_reason": "deterministic given the known atom law"
+     },
+     "wang_ramdas_eb": {
+      "point": 1.7646053737887877,
+      "ci": [
+       1.7631784542836155,
+       1.7661675901603537
+      ],
+      "n_replicates": 400
+     },
+     "mtr_empirical": {
+      "point": 1.4129888152903147,
+      "ci": [
+       1.4121085798632127,
+       1.4140321300432945
+      ],
+      "n_replicates": 400
+     }
+    }
+   }
+  },
+  {
+   "arm": 1,
+   "config": {
+    "dataset": "california_housing",
+    "n_sub": 1000,
+    "theta": "zero",
+    "d_effective": 8,
+    "atom_count_K": 4096,
+    "alpha": 0.05,
+    "n_mc": 50000,
+    "n_batches": 5
+   },
+   "measurements": {
+    "radius": {
+     "fiber_markov": {
+      "point": 18.81092828386905,
+      "ci": null,
+      "ci_omitted_reason": "deterministic given the known atom law"
+     },
+     "fiber_exhausted": {
+      "point": 6.49209324922384,
+      "ci": [
+       6.462433103937991,
+       6.525387825740301
+      ],
+      "n_replicates": 5
+     },
+     "oracle_ball_exact": {
+      "point": 6.35390045007812,
+      "ci": [
+       6.341007948703632,
+       6.362135869465904
+      ],
+      "n_replicates": 5
+     },
+     "mtr_oracle": {
+      "point": 23.499047618315487,
+      "ci": null,
+      "ci_omitted_reason": "deterministic given the known atom law"
+     },
+     "matrix_bernstein_historical": {
+      "point": 33.584145752173974,
+      "ci": null,
+      "ci_omitted_reason": "deterministic given the known atom law"
+     },
+     "wang_ramdas_eb": {
+      "point": 173.3116008477431,
+      "ci": [
+       172.4050293111293,
+       174.28311684283045
+      ],
+      "n_replicates": 400
+     },
+     "mtr_empirical": {
+      "point": 224.0024406286533,
+      "ci": [
+       223.92842001426894,
+       224.09029797501066
+      ],
+      "n_replicates": 400
+     }
+    }
+   }
+  },
+  {
+   "arm": 1,
+   "config": {
+    "dataset": "olivetti_faces",
+    "n_sub": 1000,
+    "theta": "zero",
+    "d_effective": 64,
+    "atom_count_K": 400,
+    "alpha": 0.05,
+    "n_mc": 50000,
+    "n_batches": 5
+   },
+   "measurements": {
+    "radius": {
+     "fiber_markov": {
+      "point": 3.6759436868862188,
+      "ci": null,
+      "ci_omitted_reason": "deterministic given the known atom law"
+     },
+     "fiber_exhausted": {
+      "point": 2.2932201417604667,
+      "ci": [
+       2.2864522105334815,
+       2.301066359025512
+      ],
+      "n_replicates": 5
+     },
+     "oracle_ball_exact": {
+      "point": 2.035570860854084,
+      "ci": [
+       2.032185010743073,
+       2.03957066526473
+      ],
+      "n_replicates": 5
+     },
+     "mtr_oracle": {
+      "point": 3.9502338262540238,
+      "ci": null,
+      "ci_omitted_reason": "deterministic given the known atom law"
+     },
+     "matrix_bernstein_historical": {
+      "point": 5.115579519362904,
+      "ci": null,
+      "ci_omitted_reason": "deterministic given the known atom law"
+     },
+     "wang_ramdas_eb": {
+      "point": 9.474655101867336,
+      "ci": [
+       9.460745873862187,
+       9.488508984670931
+      ],
+      "n_replicates": 400
+     },
+     "mtr_empirical": {
+      "point": 6.524670650506746,
+      "ci": [
+       6.516877586903901,
+       6.531969662678982
+      ],
+      "n_replicates": 400
+     }
+    }
+   }
+  }
+ ]
+}

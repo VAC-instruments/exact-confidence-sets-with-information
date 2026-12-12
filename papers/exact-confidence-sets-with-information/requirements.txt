@@ -1,0 +1,9 @@
+# Exact versions this folder was tested with.
+# They need Python 3.11 or later.
+numpy==2.4.4
+scipy==1.17.1
+matplotlib==3.10.9
+conf-fiber==0.1.0
+
+# Optional: pytest runs tests/, and Jupyter opens a notebook's .ipynb in place of its .py twin.
+#   pip install pytest "jupyter==1.1.1" "jupytext==1.19.1"

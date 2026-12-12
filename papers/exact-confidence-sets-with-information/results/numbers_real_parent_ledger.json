@@ -1,0 +1,288 @@
+{
+ "real-parent-ledger": {
+  "_in": "real-parent-ledger",
+  "levels": {
+   "at": [
+    "\\alpha =",
+    "\\alpha \\in"
+   ],
+   "level_0.1": 0.1,
+   "level_0.05": 0.05,
+   "level_0.01": 0.01,
+   "retention_level": 0.05
+  },
+  "retention_shifts": {
+   "at": "\\delta \\in",
+   "delta_0.25": 0.25,
+   "delta_0.5": 0.5,
+   "delta_1": 1.0
+  },
+  "largest_pin_rounding_sd": {
+   "value": 0.029225209497352567,
+   "at": "the largest rounding is"
+  },
+  "sample_to_population_ratio_largest": {
+   "at": "n/n$ reaches",
+   "ledger": 2.808988764044944,
+   "retention": 18.533936651583712
+  },
+  "wilson_interval_level": {
+   "value": 0.95,
+   "at": "with wilson"
+  },
+  "control_lattice_spacing_sd": {
+   "value": 0.010000000000000389,
+   "at": "with lattice spacing"
+  },
+  "control_tail_relative_error_largest": {
+   "at": "lattice boundary to within",
+   "value": 2.2e-05,
+   "extremum": 2.1078357565929018e-05
+  },
+  "flagged_check_exact_q": {
+   "value": 2.8194945324710167e-06,
+   "at": "at an exact $q$ of"
+  },
+  "flagged_check_standard_errors": {
+   "value": 5.787541757662731,
+   "at": "a single miss reads as"
+  },
+  "without_replacement_small_fraction": {
+   "value": 0.025,
+   "at": "without replacement at $n/n \\le"
+  },
+  "diabetes_fraction_at_n200": {
+   "value": 0.45248868778280543,
+   "at": "at $n/n ="
+  },
+  "without_replacement_q_ratio": {
+   "at": "it falls to between",
+   "smallest": 0.04784069685857171,
+   "largest": 0.22306799795238855
+  },
+  "without_replacement_q_floor": {
+   "value": 0.005,
+   "at": "whose exact $q$ is at least"
+  },
+  "bernstein_over_markov_at_500_at_least": {
+   "at": "by at least",
+   "value": 0.2,
+   "extremum": 0.2058395692272592
+  },
+  "smallest_envelope_margin_at_500": {
+   "value": 2.203018614506623,
+   "at": "the smallest margin being bernstein's"
+  },
+  "calibrated_margin_seven_columns_at_most": {
+   "at": "configurations, at most",
+   "value": 0.022,
+   "extremum": 0.021936135939860435
+  },
+  "skewness_cut": {
+   "value": 1.5,
+   "at": "columns with skewness above"
+  },
+  "student_t_q_over_alpha": {
+   "at": "their non-coverage runs from",
+   "smallest": 1.1159999999999999,
+   "largest": 14.219999999999999
+  },
+  "bootstrap_q_over_alpha": {
+   "at": "interval and from",
+   "smallest": 1.24,
+   "largest": 16.650000000000002
+  },
+  "occupancy_chernoff_width_sd": {
+   "at": "chernoff interval is",
+   "narrowest": 0.2794927799219711,
+   "widest": 5.482982386209048
+  },
+  "occupancy_calibrated_margin_up_to": {
+   "at": "leaves a margin of up to",
+   "value": 0.4,
+   "extremum": 0.39940088778696037
+  },
+  "occupancy_calibrated_margin_finer_lattice_at_most": {
+   "at": "the margin is at most",
+   "value": 0.0131,
+   "extremum": 0.013005243012080994
+  },
+  "block_population_calibrated_width_sd": {
+   "value": 12.599476680168753,
+   "at": "its calibrated fiber is"
+  },
+  "block_population_calibrated_over_chebyshev": {
+   "value": 6.299738340084376,
+   "at": "standard deviations wide,"
+  },
+  "calibrated_over_wald_six_columns": {
+   "at": "the calibrated fiber is",
+   "smallest": 0.993471972287744,
+   "largest": 1.1428619086429088
+  },
+  "markov_over_calibrated_six_columns": {
+   "at": "the markov-threshold fiber is",
+   "smallest": 1.2559929916661787,
+   "largest": 1.7284697320773723
+  },
+  "budget_nats_at_005": {
+   "value": 2.995732273553991,
+   "at": "where the budget is"
+  },
+  "near_zero_margin_wilson_half_width": {
+   "value": 0.07874400350524653,
+   "at": "wilson intervals of about $\\pm"
+  },
+  "leading_term_q_over_alpha_seven_at_most": {
+   "at": "with $q$ at most",
+   "value": 0.83,
+   "extremum": 0.8258726551374249
+  },
+  "occupancy_leading_term_q_at_001": {
+   "at": "misses with probability between",
+   "smallest": 0.014443264037837838,
+   "largest": 0.028556572478038028
+  },
+  "coverage_loss_vs_gaussian_percent_within": {
+   "at": "that loss lies within",
+   "value": 4.3,
+   "extremum": 4.250303131548727
+  },
+  "occupancy_exact_over_leading_radius_at_500": {
+   "at": "six columns and between",
+   "smallest": 0.17513015788077957,
+   "largest": 2.624953108846987
+  },
+  "plugin_over_oracle_heavy_columns": {
+   "at": "$n \\le 50$, by factors of",
+   "smallest": 2.095200140428299,
+   "largest": 43.795918640794895
+  },
+  "sp500_plugin_lower_tail_over_oracle": {
+   "at": "lower tail fall to between",
+   "smallest": 0.22404639826444653,
+   "largest": 0.6939921323300025
+  },
+  "hoeffding_cost_nats": {
+   "at": "inside the tail, from",
+   "smallest": 7.129848134377774,
+   "largest": 279.75852741473386
+  },
+  "malic_lower_bernstein_solution_cost": {
+   "value": 4.121189277546562,
+   "at": "bernstein's inequality reaches"
+  },
+  "malic_lower_bernstein_solution_reach": {
+   "value": 0.556499718242536,
+   "at": "short lower tail of the malic acid column, where its radius covers"
+  },
+  "malic_lower_bernstein_simplified_cost": {
+   "value": 12.82241900051575,
+   "at": "its cost reaches"
+  },
+  "malic_lower_bernstein_simplified_reach": {
+   "value": 0.7168534877257228,
+   "at": "on the lower tail of the malic acid column, where its radius covers"
+  },
+  "central_limit_long_upper_q_over_alpha_up_to": {
+   "at": "long upper tails, up to",
+   "value": 3.4,
+   "extremum": 3.3771952621922203
+  },
+  "tilted_slope_vs_chernoff_percent_within": {
+   "at": "p_{\\theta_0})$, to within",
+   "value": 1.0,
+   "extremum": 0.9851408024513675
+  },
+  "population_slope_vs_rate_percent_within": {
+   "at": "ratio vanishes, to within",
+   "value": 0.84,
+   "extremum": 0.8392840347874908
+  },
+  "chernoff_over_relative_entropy": {
+   "at": "$c/d$ runs from",
+   "smallest": 0.17488148609999848,
+   "largest": 0.332887869351498
+  },
+  "rate_over_chernoff": {
+   "at": "$i/c$ from",
+   "smallest": 0.1891270285737638,
+   "largest": 3.8664320055402275
+  },
+  "rate_over_chernoff_figure": {
+   "at": "the factor $i/c$, between",
+   "smallest": 0.1891270285737638,
+   "largest": 3.8664320055402275
+  },
+  "median_income_one_sd_rate_over_chernoff": {
+   "at": "median income, $i$ is",
+   "above": 0.1891270285737638,
+   "below": 3.8664320055402275
+  },
+  "mean_exit_time_over_bound": {
+   "at": "under both laws, by factors of",
+   "smallest": 1.0244911483163375,
+   "largest": 1.4531387723265599
+  },
+  "control_slope_at_delta_1": {
+   "value": 0.1248202903721131,
+   "at": "its slope at $\\delta = 1$ is"
+  },
+  "gaussian_rate_at_delta_1": {
+   "value": 0.125,
+   "at": "against the gaussian value"
+  }
+ },
+ "real-data-closure-budget-identity": {
+  "_in": "real-data-closure-budget-identity",
+  "levels": {
+   "at": [
+    "\\alpha \\in",
+    "\\alpha ="
+   ],
+   "level_0.001": 0.001,
+   "level_0.01": 0.01,
+   "level_0.05": 0.05,
+   "level_0.1": 0.1,
+   "level_0.2": 0.2
+  },
+  "surrogate_narrower_percent_covering_range": {
+   "at": "radius by between",
+   "low": 0.45,
+   "high": 3.8,
+   "low_extremum": 0.45154314861079803,
+   "high_extremum": 3.7914368346866913
+  },
+  "gap_at_0001_over_gap_at_005": {
+   "at": "is between",
+   "smallest": 1.4919203600366404,
+   "largest": 1.5260344479283632
+  },
+  "third_cumulant_growth_closed_form": {
+   "value": 1.5185076096354349,
+   "at": "at a fixed sample size"
+  },
+  "cifar_n10000_shortfall_at_0001_percent": {
+   "value": 1.3432932350925648,
+   "at": "n = 10000, \\alpha = 0.001)$ on cifar-10 is"
+  },
+  "diabetes_n200_shortfall_at_0001_percent": {
+   "value": 2.0062137739371497,
+   "at": "on diabetes is"
+  },
+  "cifar_n1000_shortfall_at_0001_percent": {
+   "value": 3.7914368346866913,
+   "at": "n = 1000, \\alpha = 0.001)$ on cifar-10 is"
+  },
+  "cifar_shortfall_at_02_percent": {
+   "at": "the shortfall is",
+   "n10000": 0.653958405503353,
+   "n1000": 1.8735796557376703
+  },
+  "diabetes_shortfall_at_02_percent": {
+   "at": "n = 1000$, and",
+   "n442": 0.45154314861079803,
+   "n200": 0.9293043657773572
+  }
+ }
+}

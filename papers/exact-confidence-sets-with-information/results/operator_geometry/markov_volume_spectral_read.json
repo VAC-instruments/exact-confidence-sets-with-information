@@ -1,0 +1,189 @@
+{
+ "vol-breast_cancer-d8-n10": {
+  "verdict": "markov larger",
+  "min_tilt_index": 6,
+  "min_log10_ratio": 7.220523103431491,
+  "min_ci95": [
+   7.199872980207552,
+   7.2404224811798965
+  ],
+  "min_fiber_ess": 49.60546637330987,
+  "min_ref_ess": 1996.7566032958664
+ },
+ "vol-breast_cancer-d8-n50": {
+  "verdict": "markov larger",
+  "min_tilt_index": 6,
+  "min_log10_ratio": 11.457807311211711,
+  "min_ci95": [
+   11.443224928439085,
+   11.473972470751958
+  ],
+  "min_fiber_ess": 47.191222962430686,
+  "min_ref_ess": 2002.5704778169056
+ },
+ "vol-california_housing-d5-n10": {
+  "verdict": "markov larger",
+  "min_tilt_index": 6,
+  "min_log10_ratio": 11.75238036056612,
+  "min_ci95": [
+   11.738875154868696,
+   11.765496034121503
+  ],
+  "min_fiber_ess": 1640.7279445887366,
+  "min_ref_ess": 23033.497963018184
+ },
+ "vol-california_housing-d5-n50": {
+  "verdict": "markov larger",
+  "min_tilt_index": 6,
+  "min_log10_ratio": 3.491929545913367,
+  "min_ci95": [
+   3.4868561915580383,
+   3.497406836536278
+  ],
+  "min_fiber_ess": 1647.121499057706,
+  "min_ref_ess": 22883.375491508617
+ },
+ "vol-california_housing-d8-n10": {
+  "verdict": "markov larger",
+  "min_tilt_index": 6,
+  "min_log10_ratio": 26.057608481929474,
+  "min_ci95": [
+   25.999971163948473,
+   26.113716647206317
+  ],
+  "min_fiber_ess": 60.34391334401203,
+  "min_ref_ess": 2116.3437507109397
+ },
+ "vol-california_housing-d8-n50": {
+  "verdict": "markov larger",
+  "min_tilt_index": 6,
+  "min_log10_ratio": 6.967231564716176,
+  "min_ci95": [
+   6.944884798251553,
+   6.987150365093415
+  ],
+  "min_fiber_ess": 307.8996277141465,
+  "min_ref_ess": 2087.2625966594846
+ },
+ "vol-covtype-d8-n10": {
+  "verdict": "markov larger",
+  "min_tilt_index": 6,
+  "min_log10_ratio": 7.602906059148395,
+  "min_ci95": [
+   7.586121256992199,
+   7.620804514686993
+  ],
+  "min_fiber_ess": 49.304769446482275,
+  "min_ref_ess": 2063.8169222822635
+ },
+ "vol-covtype-d8-n200": {
+  "verdict": "markov larger",
+  "min_tilt_index": 7,
+  "min_log10_ratio": 11.565231772924282,
+  "min_ci95": [
+   11.528528449475198,
+   11.601822490582718
+  ],
+  "min_fiber_ess": 835.4538173268528,
+  "min_ref_ess": 2055.89099858706
+ },
+ "vol-covtype-d8-n50": {
+  "verdict": "markov larger",
+  "min_tilt_index": 6,
+  "min_log10_ratio": 11.12762242512501,
+  "min_ci95": [
+   11.11311988981462,
+   11.141869640736367
+  ],
+  "min_fiber_ess": 68.10752790459789,
+  "min_ref_ess": 2186.3443407661753
+ },
+ "vol-digits-d8-n10": {
+  "verdict": "markov larger",
+  "min_tilt_index": 5,
+  "min_log10_ratio": 28.583888898526947,
+  "min_ci95": [
+   28.566285134587645,
+   28.59682154314698
+  ],
+  "min_fiber_ess": 95.1799724638039,
+  "min_ref_ess": 1905.5594057038222
+ },
+ "vol-digits-d8-n200": {
+  "verdict": "markov larger",
+  "min_tilt_index": 6,
+  "min_log10_ratio": 10.578426069139486,
+  "min_ci95": [
+   10.564654861289133,
+   10.593097262040745
+  ],
+  "min_fiber_ess": 32.380633579854845,
+  "min_ref_ess": 1984.5169089149917
+ },
+ "vol-digits-d8-n50": {
+  "verdict": "markov larger",
+  "min_tilt_index": 6,
+  "min_log10_ratio": 12.331299452569038,
+  "min_ci95": [
+   12.309975938557606,
+   12.351499466348143
+  ],
+  "min_fiber_ess": 310.0836551912482,
+  "min_ref_ess": 1975.9949476846753
+ },
+ "vol-olivetti_faces-d8-n10": {
+  "verdict": "markov larger",
+  "min_tilt_index": 7,
+  "min_log10_ratio": 9.052850553275146,
+  "min_ci95": [
+   9.016861832588985,
+   9.08896033643517
+  ],
+  "min_fiber_ess": 641.7951080801298,
+  "min_ref_ess": 2019.3129007929106
+ },
+ "vol-olivetti_faces-d8-n200": {
+  "verdict": "markov larger",
+  "min_tilt_index": 7,
+  "min_log10_ratio": 8.752495598507876,
+  "min_ci95": [
+   8.732510827872632,
+   8.776782315008337
+  ],
+  "min_fiber_ess": 2862.7853659633943,
+  "min_ref_ess": 2071.9506240266855
+ },
+ "vol-olivetti_faces-d8-n50": {
+  "verdict": "markov larger",
+  "min_tilt_index": 7,
+  "min_log10_ratio": 9.426287776233188,
+  "min_ci95": [
+   9.399617337978372,
+   9.451195500286289
+  ],
+  "min_fiber_ess": 1545.1176342197211,
+  "min_ref_ess": 2015.804517800255
+ },
+ "vol-wine-d8-n10": {
+  "verdict": "markov larger",
+  "min_tilt_index": 6,
+  "min_log10_ratio": 11.370794221125447,
+  "min_ci95": [
+   11.356668841946997,
+   11.384005848473606
+  ],
+  "min_fiber_ess": 457.8579364239106,
+  "min_ref_ess": 2134.688342807891
+ },
+ "vol-wine-d8-n50": {
+  "verdict": "markov larger",
+  "min_tilt_index": 7,
+  "min_log10_ratio": 9.136599135482253,
+  "min_ci95": [
+   9.10855776909703,
+   9.162158901372832
+  ],
+  "min_fiber_ess": 1931.8978407283262,
+  "min_ref_ess": 2008.7382036036745
+ }
+}

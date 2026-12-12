@@ -1,0 +1,248 @@
+{
+ "alpha": 0.05,
+ "n": 40,
+ "reps": 2000,
+ "panel_a": {
+  "Gaussian": {
+   "Exact (budget spent)": {
+    "coverage": 0.9535,
+    "coverage_ci": [
+     0.9433701034030341,
+     0.9618910709333007
+    ],
+    "width": 0.6201819807269398
+   },
+   "Exact (budget granted)": {
+    "coverage": 0.995,
+    "coverage_ci": [
+     0.9908202048768189,
+     0.9972818486986733
+    ],
+    "width": 0.8589388166934753
+   },
+   "Wald (Gaussian CGF)": {
+    "coverage": 0.953,
+    "coverage_ci": [
+     0.9428243534935965,
+     0.9614387379603387
+    ],
+    "width": 0.6197950323045618
+   },
+   "Catoni (true variance)": {
+    "coverage": 0.998,
+    "coverage_ci": [
+     0.9948685655953601,
+     0.9992219852745291
+    ],
+    "width": 0.9511200321842547
+   }
+  },
+  "Bernoulli(0.08)": {
+   "Exact (budget spent)": {
+    "coverage": 0.986,
+    "coverage_ci": [
+     0.9798402800868614,
+     0.99029628160544
+    ],
+    "width": 0.18740057382410286
+   },
+   "Exact (budget granted)": {
+    "coverage": 0.996,
+    "coverage_ci": [
+     0.9921264415501132,
+     0.9979717777901781
+    ],
+    "width": 0.22711212038643555
+   },
+   "Wald (Gaussian CGF)": {
+    "coverage": 0.845,
+    "coverage_ci": [
+     0.828478836073482,
+     0.860198352782164
+    ],
+    "width": 0.15217131447980792
+   },
+   "Hoeffding (range bound)": {
+    "coverage": 0.999,
+    "coverage_ci": [
+     0.9963609898107716,
+     0.9997257268239167
+    ],
+    "width": 0.29575614299006225
+   },
+   "Emp. Bernstein (var+range)": {
+    "coverage": 1.0,
+    "coverage_ci": [
+     0.9980828823994872,
+     1.0000000000000002
+    ],
+    "width": 0.46585984517626144
+   },
+   "PrPl-EB (WSR Thm 2)": {
+    "coverage": 1.0,
+    "coverage_ci": [
+     0.9980828823994872,
+     1.0000000000000002
+    ],
+    "width": 0.2924770261878518
+   },
+   "Hedged capital (WSR Thm 3)": {
+    "coverage": 0.997,
+    "coverage_ci": [
+     0.9934699962513177,
+     0.9986243888537725
+    ],
+    "width": 0.24446951106
+   },
+   "GE-betting (Martinez-Taboada & Ramdas)": {
+    "coverage": 0.996,
+    "coverage_ci": [
+     0.9921264415501132,
+     0.9979717777901781
+    ],
+    "width": 0.20613314319457327
+   }
+  },
+  "Skewed mixture": {
+   "Exact (budget spent)": {
+    "coverage": 0.945,
+    "coverage_ci": [
+     0.9341283999249005,
+     0.9541653654106429
+    ],
+    "width": 0.5033199977873537
+   },
+   "Exact (budget granted)": {
+    "coverage": 0.9945,
+    "coverage_ci": [
+     0.9901778357087017,
+     0.9969261349843912
+    ],
+    "width": 0.7008334266424197
+   },
+   "Wald (Gaussian CGF)": {
+    "coverage": 0.889,
+    "coverage_ci": [
+     0.8744797937577967,
+     0.9020286887490042
+    ],
+    "width": 0.4829239743988319
+   },
+   "Catoni (true variance)": {
+    "coverage": 1.0,
+    "coverage_ci": [
+     0.9980828823994872,
+     1.0000000000000002
+    ],
+    "width": 0.7761978640812988
+   }
+  }
+ },
+ "real_substrate_extra": {
+  "Catoni (true variance)": {
+   "coverage": 0.99775,
+   "coverage_ci": [
+    0.9964459298853752,
+    0.9985762604588218
+   ],
+   "width": 1077.0813166665887
+  },
+  "GE-betting (Martinez-Taboada & Ramdas)": {
+   "coverage": 1.0,
+   "coverage_ci": [
+    0.999520030481363,
+    1.0000000000000002
+   ],
+   "width": 4528.450534446389
+  }
+ },
+ "real_substrate_extra_meta": {
+  "population_size": 20640,
+  "population_mean": 1425.4767441860465,
+  "population_variance": 1282408.3220366866,
+  "range": [
+   3.0,
+   35682.0
+  ],
+  "n": 40,
+  "reps": 8000
+ },
+ "panel_b": {
+  "dims": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19,
+   20
+  ],
+  "log_vol_ratio": [
+   -5.551115123125783e-16,
+   -0.06543236945610642,
+   -0.18188587213110297,
+   -0.3377675652154032,
+   -0.5250332388200789,
+   -0.7380776123474733,
+   -0.972839953056913,
+   -1.2262697862366676,
+   -1.4960048856594488,
+   -1.7801694977572566,
+   -2.077242750112122,
+   -2.3859696943807327,
+   -2.705299259521608,
+   -3.034339785464661,
+   -3.3723263963375643,
+   -3.718596562976498,
+   -4.072571464876136,
+   -4.433741545702186,
+   -4.801655157959438,
+   -5.175909521354151
+  ]
+ },
+ "controls": {
+  "gaussian_spent_radius_mc": [
+   0.3091887763343281,
+   0.3109932043926115
+  ],
+  "gaussian_spent_radius_closed_form": 0.3098975161522808,
+  "rel_err_upper": 0.0022870135480672765,
+  "rel_err_lower": 0.0035356470549842284,
+  "bernoulli_oracle_radii_at_true_p_diagnostic": [
+   0.09499999999999999,
+   0.08
+  ],
+  "skewed_spent_radii_mc": [
+   0.28388991893693644,
+   0.2194300788504174
+  ],
+  "calibration_reps": 200000,
+  "calibration_streams_disjoint_from_evaluation": true,
+  "catoni_half_width_closed_form_per_sigma": 0.4755600160921273,
+  "skewed_mixture_exact_variance": 0.666
+ },
+ "display_names": {
+  "Exact (budget spent)": "Calibrated threshold",
+  "Exact (budget granted)": "Markov threshold",
+  "Wald (Gaussian CGF)": "Wald",
+  "Hoeffding (range bound)": "Hoeffding",
+  "Emp. Bernstein (var+range)": "Emp. Bernstein",
+  "PrPl-EB (WSR Thm 2)": "PrPl-EB",
+  "Hedged capital (WSR Thm 3)": "Hedged capital",
+  "GE-betting (Martinez-Taboada & Ramdas)": "GE-betting",
+  "Catoni (true variance)": "Catoni"
+ }
+}

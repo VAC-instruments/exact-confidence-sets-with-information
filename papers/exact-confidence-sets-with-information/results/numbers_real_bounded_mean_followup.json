@@ -1,0 +1,585 @@
+{
+ "real-bounded-mean-followup": {
+  "_in": "real-bounded-mean-followup",
+  "level_0_001": {
+   "value": 0.001,
+   "at": [
+    "\\alpha =",
+    "\\alpha \\le",
+    "\\alpha \\ge",
+    "\\alpha \\in \\{"
+   ]
+  },
+  "level_0_01": {
+   "value": 0.01,
+   "at": [
+    "\\alpha =",
+    "\\alpha \\le",
+    "\\alpha \\ge",
+    "\\alpha \\in \\{"
+   ]
+  },
+  "level_0_025": {
+   "value": 0.025,
+   "at": [
+    "\\alpha =",
+    "\\alpha \\le",
+    "\\alpha \\ge",
+    "\\alpha \\in \\{"
+   ]
+  },
+  "level_0_05": {
+   "value": 0.05,
+   "at": [
+    "\\alpha =",
+    "\\alpha \\le",
+    "\\alpha \\ge",
+    "\\alpha \\in \\{"
+   ]
+  },
+  "level_0_1": {
+   "value": 0.1,
+   "at": [
+    "\\alpha =",
+    "\\alpha \\le",
+    "\\alpha \\ge",
+    "\\alpha \\in \\{"
+   ]
+  },
+  "level_0_2": {
+   "value": 0.2,
+   "at": [
+    "\\alpha =",
+    "\\alpha \\le",
+    "\\alpha \\ge",
+    "\\alpha \\in \\{"
+   ]
+  },
+  "band_level": {
+   "value": 0.95,
+   "at": [
+    "narrower, with a $",
+    "1.000$, with a $",
+    "outside the two ratios' $",
+    "with wilson $"
+   ]
+  },
+  "largest_sample_size": {
+   "value": 300000.0,
+   "at": [
+    "sample size up to $",
+    "and $150$ at $n =",
+    "rows run to $n =",
+    "paths per size, $150$ at $n =",
+    "sample size from $20$ to $",
+    "($600$ at $",
+    "from $10^3$ to $",
+    "between $n = 10^3$ and $",
+    "three columns. at $n =",
+    "width by $n ="
+   ]
+  },
+  "ledger_largest_n_over_population": {
+   "value": 5.617977528089888,
+   "at": "ratio $n/N$ reaches $"
+  },
+  "hedged_sequence_over_mixture_block_population": {
+   "at": "at every $n$, by factors of $",
+   "low": 1.340993857446027,
+   "high": 1.4812638772558209
+  },
+  "hedged_sequence_narrower_binary_n50_pct": {
+   "value": 1.1342270107552288,
+   "at": "hedged capital's sequence is $"
+  },
+  "hedged_sequence_narrower_binary_n50_band_pct": {
+   "at": "narrower, with a $95\\%$ band of $",
+   "low": 0.20149031653491356,
+   "high": 2.066963704975544
+  },
+  "plugin_eb_sequence_over_mixture": {
+   "at": "in all 32, by factors of $",
+   "low": 1.1289666794250923,
+   "high": 2.6693419860631917
+  },
+  "maurer_pontil_over_mixture_final": {
+   "at": "32 configurations, by factors of $",
+   "low": 1.2962405124729535,
+   "high": 3.8082894967608314
+  },
+  "hedged_interval_over_mixture_final_min": {
+   "value": 0.7001820673680297,
+   "at": "width falls to $"
+  },
+  "mixture_final_coverage": {
+   "at": "final sample lies between $",
+   "low": 0.99,
+   "high": 1.0
+  },
+  "plugin_narrower_region_lower_edge": {
+   "at": [
+    "$n v_0$ lies between $",
+    "population. below $",
+    "variance lies between $",
+    "on average occupancy, below $"
+   ],
+   "value": 0.02,
+   "extremum": 0.020956059306958517,
+   "in": [
+    "real-bounded-mean-followup",
+    "bounded-mean-general-observations"
+   ]
+  },
+  "plugin_wider_lowest_nv0_pct": {
+   "at": "occupancy at $n \\le 100$, it is $",
+   "low": 2.493135062575602,
+   "high": 3.668821432917846
+  },
+  "plugin_wider_nv0_above_5_pct": {
+   "at": "exceeds $5$ it is $",
+   "low": 3.550952236123739,
+   "high": 5.256747649007765
+  },
+  "calibrated_quantile_level": {
+   "value": 0.95,
+   "at": "candidate mean $m$ is the $"
+  },
+  "hedged_over_mixture_where_markov_loses": {
+   "at": "over the mixture's moves from $",
+   "markov_low": 0.7443587352624812,
+   "markov_high": 0.9628446784173043,
+   "calibrated_low": 1.2196497994194344,
+   "calibrated_high": 1.4405300388876288
+  },
+  "calibrated_mixture_mean_coverage": {
+   "value": 0.9497222222222222,
+   "at": "coverage over the 24 configurations is $"
+  },
+  "calibrated_plugin_mean_coverage": {
+   "value": 0.9486111111111111,
+   "at": "for the mixture and $"
+  },
+  "calibrated_lowest_coverage": {
+   "value": 0.92,
+   "at": "the lowest at $"
+  },
+  "rate_lever": {
+   "at": "the same width ratio by $",
+   "low": -0.07059692519585359,
+   "high": 0.5853609351958817
+  },
+  "threshold_lever": {
+   "at": "$, against $",
+   "low": 0.41344764580980886,
+   "high": 2.119876602867764
+  },
+  "threshold_over_rate_lever_bound": {
+   "at": "lever is at least $",
+   "value": 2.4,
+   "extremum": 2.4578508808386004
+  },
+  "threshold_over_rate_lever_median": {
+   "value": 11.996734906080901,
+   "at": "its median over the 24 configurations is $"
+  },
+  "es_median_narrowing_pct": {
+   "value": 1.6177526996021263,
+   "at": "by a median $"
+  },
+  "es_largest_narrowing_pct": {
+   "value": 5.53807097854182,
+   "at": "the largest narrowing is $"
+  },
+  "es_median_narrowing_n25_pct": {
+   "value": 4.602780750482738,
+   "at": "shrinks with $n$, from a median $"
+  },
+  "es_median_narrowing_n300_pct": {
+   "value": 0.7515212694247264,
+   "at": "at $n = 25$ to $"
+  },
+  "es_nats_recovered_at_mean": {
+   "at": "recovers $",
+   "low": 0.05892943967139441,
+   "high": 0.2949896719957126
+  },
+  "es_flip_binary_n100_markov": {
+   "value": 0.9999800416204978,
+   "at": "the width ratio moves from $"
+  },
+  "es_flip_binary_n100_band_and_es": {
+   "at": "1.000$, with a $95\\%$ band of $",
+   "band_low": 0.9932244645985844,
+   "band_high": 1.0067356186424112,
+   "at_es": 1.0118563975476518
+  },
+  "es_mixture_coverage": {
+   "at": "the mixture covers between $",
+   "low": 0.99,
+   "high": 1.0
+  },
+  "bentkus_closest_excess_pct": {
+   "value": 0.17673423406374678,
+   "at": "comes closest, within $"
+  },
+  "plugin_eb_over_mixture_n100": {
+   "at": "100$ in every configuration, by factors of $",
+   "low": 1.1608650325571301,
+   "high": 2.5957991088091554
+  },
+  "mixture_over_hedged_n1000_bound": {
+   "at": "it exceeds $",
+   "value": 1.07,
+   "extremum": 1.0756263796970253
+  },
+  "average_occupancy_nv0_n1000": {
+   "value": 0.06985353102319505,
+   "at": "where $n v_0$ is $"
+  },
+  "average_occupancy_mixture_over_hedged": {
+   "at": "the ratio stays between $",
+   "low": 0.6504245549502119,
+   "high": 0.8078267537042497
+  },
+  "average_occupancy_fall_0_01": {
+   "at": "0.01$ it falls from $",
+   "n100": 0.7234276142863793,
+   "n1000": 0.7141902537297588
+  },
+  "average_occupancy_fall_0_001": {
+   "at": "0.001$ it falls from $",
+   "n100": 0.6766969360671232,
+   "n1000": 0.6504245549502119
+  },
+  "binary_n100_lower_edge_pct": {
+   "value": 1.25,
+   "at": "grid's edge on $"
+  },
+  "certificate_test_level": {
+   "value": 0.04,
+   "at": [
+    "at level $",
+    "the level-$",
+    "c(m, 0,",
+    "surface's level-$"
+   ]
+  },
+  "certificate_total_level": {
+   "value": 0.05,
+   "at": [
+    "at level $",
+    "c(m, 0,"
+   ]
+  },
+  "certificate_level": {
+   "value": 0.01,
+   "at": "\\alpha_{\\mathrm{cert}} ="
+  },
+  "certificate_quantile_096": {
+   "value": 0.96,
+   "at": [
+    "since a $",
+    "below an attainable $"
+   ]
+  },
+  "certificate_quantile_095": {
+   "value": 0.95,
+   "at": "never below a $"
+  },
+  "certificate_invalid_row_means": {
+   "at": "quantile. at means $",
+   "low": 0.25,
+   "high": 0.75
+  },
+  "certificate_two_point_law_quantile": {
+   "at": "either mean reaches $",
+   "mean_0_25": 1.8244,
+   "mean_0_75": 1.8244
+  },
+  "certificate_recorded_row": {
+   "at": "against the row's $",
+   "mean_0_25": 1.6515904844343507,
+   "mean_0_75": 1.6538520303800655
+  },
+  "certificate_surface_means": {
+   "at": "stay inside $[",
+   "low": 0.05,
+   "high": 0.95
+  },
+  "certified_share_of_variance": {
+   "at": "the data certify $",
+   "low": 0.3807228062203278,
+   "high": 0.5392815082576643
+  },
+  "certificate_floor_0_1": {
+   "value": 0.1,
+   "at": "a floor of $"
+  },
+  "certificate_floor_0_1_largest_pct": {
+   "value": 2.6,
+   "at": "is certified on at most $"
+  },
+  "surface_smallest_positive_variance": {
+   "value": 0.05,
+   "at": [
+    "of variance below $",
+    "certified variance is below $"
+   ]
+  },
+  "certificate_no_floor_least_pct": {
+   "value": 99.9,
+   "at": "0.05$ at least $"
+  },
+  "certified_class_wider_pct": {
+   "at": "member is therefore $",
+   "low": 0.4860158602123521,
+   "high": 3.69791817279268
+  },
+  "certificate_coverage": {
+   "at": "both rules cover between $",
+   "low": 0.983,
+   "high": 0.994
+  },
+  "certificate_bracketing_means": {
+   "at": "rows at means $",
+   "low": 0.2,
+   "high": 0.25
+  },
+  "certificate_disordered_means": {
+   "at": "of order at means $",
+   "low": 0.6,
+   "high": 0.65
+  },
+  "certificate_nominal_coverage": {
+   "value": 0.95,
+   "at": "nominal coverage is $"
+  },
+  "second_over_third_rung": {
+   "at": "third's lies between $",
+   "low": 0.9983342206929073,
+   "high": 1.0032488378573643
+  },
+  "second_third_rung_agreement_bound_pct": {
+   "at": "interval to within $",
+   "value": 0.33,
+   "extremum": 0.3248837857364295
+  },
+  "average_occupancy_skewness": {
+   "value": 97.63246492211681,
+   "at": "column of skewness $"
+  },
+  "gaussian_efficient_over_third_rung": {
+   "at": "the third rung's is $",
+   "low": 0.9966434633861456,
+   "high": 1.0703238764365748
+  },
+  "randomized_exact_coverage": {
+   "at": "member covers between $",
+   "low": 0.9261583534630232,
+   "high": 0.9622443909324625
+  },
+  "block_population_n100_lower_edge_pct": {
+   "at": "edge of the grid on $",
+   "low": 9.0,
+   "high": 15.5
+  },
+  "hedged_over_fiber_nv0_above_30": {
+   "at": "exceeds $30$ its width is $",
+   "low": 0.8467959229063964,
+   "high": 0.8890700436890587
+  },
+  "hedged_wider_region_upper_edge": {
+   "at": [
+    "$n v_0$ is below $",
+    "with $n v_0$ below $"
+   ],
+   "value": 2.8,
+   "extremum": 2.8774395128688495
+  },
+  "hedged_over_fiber_largest": {
+   "value": 28.37571950132197,
+   "at": "by a factor of up to $"
+  },
+  "fiber_exact_miss_average_occupancy_n1000": {
+   "value": 0.05078445398323071,
+   "at": [
+    "where it misses with probability $",
+    "whose exact miss probability is $",
+    "miss probability of section"
+   ]
+  },
+  "comparison_largest_n_over_population_3e5": {
+   "value": 14.534883720930232,
+   "at": "where $n/N$ reaches $"
+  },
+  "fiber_over_hedged_symmetric_columns": {
+   "at": "symmetric columns, the fiber is $",
+   "low": 1.1117187502355013,
+   "high": 1.169528606638995
+  },
+  "fiber_over_gaussian_efficient": {
+   "at": "$1000$ the fiber is $",
+   "low": 1.2100656729118817,
+   "high": 1.3410460976816414
+  },
+  "symmetric_columns_coverage_bound": {
+   "at": "at or above $",
+   "value": 0.96,
+   "extremum": 0.962
+  },
+  "fixed_over_fiber_800_paths_covering_range": {
+   "at": [
+    "on those paths it is $",
+    "at ratios from $"
+   ],
+   "low": 0.858,
+   "high": 0.878,
+   "low_extremum": 0.8585391454799483,
+   "high_extremum": 0.8770129684598125
+  },
+  "fixed_over_fiber_fitted_fall": {
+   "at": "10^5$ is $",
+   "low": 0.011252407345206836,
+   "high": 0.014914382464025797
+  },
+  "fixed_over_fiber_slope_z_bound": {
+   "at": "lies at least $",
+   "value": 3.0,
+   "extremum": 3.0621929971112682
+  },
+  "capital_at_time_n_over_fiber": {
+   "at": "alone lies between $",
+   "low": 0.9945869458944168,
+   "high": 0.9985765138362036
+  },
+  "capital_at_time_n_limit": {
+   "value": 0.994609587922088,
+   "at": "/z_\\ast ="
+  },
+  "hedged_sequence_over_fiber_3e5": {
+   "at": "the sequence is $",
+   "low": 1.7970554081107493,
+   "high": 2.439101907290324
+  },
+  "fixed_over_fiber_low_variance_n1000": {
+   "at": "than the fiber, at $",
+   "ca_population": 1.7977736679708847,
+   "ca_aveoccup": 6.04892103208306
+  },
+  "fixed_over_fiber_low_variance_3e5": {
+   "at": "it falls to $",
+   "ca_population": 0.8648764639809415,
+   "ca_aveoccup": 0.8979329755533544
+  },
+  "low_variance_nv0_n1000": {
+   "at": "10^3$ those two columns have",
+   "ca_population": 1.0073977590834329,
+   "ca_aveoccup": 0.06985353102319505
+  },
+  "loglog_slopes_hedged_plugin": {
+   "at": "widths lie between $",
+   "shallowest": -0.4973887546270688,
+   "steepest": -0.5448769634405649
+  },
+  "loglog_slopes_maurer_pontil": {
+   "at": "slope is steeper, $",
+   "shallowest": -0.5396893202215581,
+   "steepest": -0.5971086412283585
+  },
+  "loglog_slopes_low_variance": {
+   "at": "slopes run from $",
+   "shallowest": -0.6247880398652971,
+   "steepest": -0.8398078817472401
+  },
+  "hoeffding_gap_constant": {
+   "at": "constant runs from $",
+   "low": 0.26942222049814657,
+   "high": 58.5015752911703
+  },
+  "gap_decay_maurer_pontil": {
+   "at": "n^{-\\beta}$ with $\\beta$ from $",
+   "low": 0.26644063753018077,
+   "high": 0.461921313059136
+  },
+  "gap_decay_plugin_eb": {
+   "at": "0.01$, with $\\beta$ from $",
+   "low": 0.4360601710160827,
+   "high": 0.6747721314218851
+  },
+  "hedged_median_over_fiber_n5000": {
+   "at": "median width is $",
+   "low": 0.8003358688080899,
+   "high": 0.9236157224485617
+  },
+  "hedged_median_over_fiber_n5000_block_population": {
+   "at": "on block population it is $",
+   "low": 1.0268391864406339,
+   "high": 1.353691701616539
+  },
+  "hedged_median_over_fiber_n5000_average_occupancy": {
+   "at": "on average occupancy it is $",
+   "low": 2.238245336930616,
+   "high": 3.7561373333454124
+  },
+  "low_variance_nv0_n5000": {
+   "at": "level. those two columns have",
+   "ca_population": 5.036988795417164,
+   "ca_aveoccup": 0.3492676551159753
+  },
+  "fiber_coverage_alpha_0_05": {
+   "at": "coverage lies between $",
+   "low": 0.948,
+   "high": 1.0
+  },
+  "fiber_nominal_coverage": {
+   "value": 0.95,
+   "at": "it falls below $"
+  },
+  "fiber_miss_average_occupancy_n200_alpha_0_001": {
+   "value": 0.014,
+   "at": "misses the mean with probability $"
+  },
+  "fiber_miss_average_occupancy_n200_alpha_0_01": {
+   "value": 0.0235,
+   "at": "0.001$ and $"
+  },
+  "fiber_miss_average_occupancy_n50_alpha_0_001": {
+   "value": 0.01,
+   "at": "50$ it misses with probability $"
+  },
+  "fiber_coverage_average_occupancy_n1000_alpha_0_01": {
+   "value": 0.954,
+   "at": "it covers $"
+  },
+  "fiber_levels_at_n50_n200": {
+   "at": "every level from $",
+   "low": 0.001,
+   "high": 0.2
+  },
+  "fiber_exact_miss_block_population_n50": {
+   "value": 0.0027180336490171104,
+   "at": "miss probability of section"
+  },
+  "fiber_coverage_block_population_n50_alpha_0_001": {
+   "value": 0.998,
+   "at": "monte carlo coverage of $"
+  },
+  "sample_sd_fiber_coverage_average_occupancy_n1000": {
+   "value": 0.37,
+   "at": "coverage there falls to $"
+  },
+  "binary_no_zero_probability_n20": {
+   "value": 0.015033756455528633,
+   "at": "drawn with probability $"
+  },
+  "hedged_wider_n50_alpha_0_01_pct": {
+   "at": "wider there, by $",
+   "dwelling_age": 3.7092760924035684,
+   "diabetes_target": 5.373560610991701
+  },
+  "near_rows_sd_over_column_sd": {
+   "value": 0.09638,
+   "at": "the sample standard deviation is near"
+  }
+ }
+}

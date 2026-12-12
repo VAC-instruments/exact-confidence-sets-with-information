@@ -1,0 +1,77 @@
+Route 1 (the run's own controls) and route 2 (the unrefined hull), per failing reading
+  A2 covtype_pool1:25 hedged_end_over_tk99_end|a0.05: refined 0.8716 (se 0.0042), hull 0.8702 (se 0.0042)
+      controls: T_tk99_end=pass(0/4); T_tk99_sup=pass(0/4); T_hedged_rm=pass(0/4); T_sr_trunc=pass(0/4); T_agrapa50_stat_max_abs=0.0e+00; T_hedged_rm_vs_source_stat_max_abs=0.0e+00; bisect_tk99_sup max 8.6e-05 pass; bisect_hedged_rm max 3.6e-05 pass; ship pass (violations 0, worst gap 2.38e-04, step 2.50e-04); E[K]=1 z: agrapa50 +1.46 agrapa75 +1.65 hedged +1.71 kcap +1.46 lbow50 +1.76 lbow75 +1.84 sr_trunc +1.59 tk99 +1.80; binary enumeration max dev 2.2e-16
+  A2 covtype_pool1:50 hedged_end_over_tk99_end|a0.05: refined 0.8682 (se 0.0044), hull 0.8677 (se 0.0044)
+      controls: T_tk99_end=pass(0/4); T_tk99_sup=pass(0/4); T_hedged_rm=pass(0/4); T_sr_trunc=pass(0/4); T_agrapa50_stat_max_abs=0.0e+00; T_hedged_rm_vs_source_stat_max_abs=0.0e+00; bisect_tk99_sup max 4.6e-05 pass; bisect_hedged_rm max 5.8e-06 pass; ship pass (violations 0, worst gap 2.47e-04, step 2.50e-04)
+  A2 covtype_pool1:100 hedged_end_over_tk99_end|a0.05: refined 0.9381 (se 0.0030), hull 0.9379 (se 0.0030)
+      controls: T_tk99_end=pass(0/4); T_tk99_sup=pass(0/4); T_hedged_rm=pass(0/4); T_sr_trunc=pass(0/4); T_kcap_sup=pass(0/4); T_agrapa50_stat_max_abs=0.0e+00; T_hedged_rm_vs_source_stat_max_abs=0.0e+00; bisect_tk99_sup max 2.2e-04 pass; bisect_hedged_rm max 1.1e-05 pass; bisect_kcap_sup max 1.2e-04 pass; ship pass (violations 0, worst gap 2.36e-04, step 2.50e-04)
+  A2 wine_malic_acid:100 hedged_end_over_tk99_end|a0.05: refined 0.9899 (se 0.0019), hull 0.9895 (se 0.0019)
+      controls: T_tk99_end=pass(0/4); T_tk99_sup=pass(0/4); T_hedged_rm=pass(0/4); T_sr_trunc=pass(0/4); T_kcap_sup=pass(0/4); T_agrapa50_stat_max_abs=0.0e+00; T_hedged_rm_vs_source_stat_max_abs=0.0e+00; bisect_tk99_sup max 9.3e-06 pass; bisect_hedged_rm max 7.1e-06 pass; bisect_kcap_sup max 1.2e-03 pass; ship pass (violations 0, worst gap 2.40e-04, step 2.50e-04)
+  B3 covtype_pool1:25 hedged_rm_over_tk99_sup|a0.05: refined 0.9709 (se 0.0065), hull 0.9705 (se 0.0066)
+  B3 covtype_pool1:50 hedged_rm_over_tk99_sup|a0.05: refined 0.9346 (se 0.0060), hull 0.9339 (se 0.0060)
+  B3 covtype_pool1:100 hedged_rm_over_tk99_sup|a0.05: refined 0.9499 (se 0.0050), hull 0.9492 (se 0.0050)
+  C2 covtype_pool1:100 hedged_rm_over_tk99_sup|a0.01: refined 0.9256 (se 0.0039), hull 0.9248 (se 0.0040)
+  C2 covtype_pool1:100 hedged_rm_over_tk99_sup|a0.001: refined 0.9111 (se 0.0032), hull 0.9106 (se 0.0033)
+  C3 ca_aveoccup:100 hedged_rm_over_tk99_sup|a0.05: refined 1.8402 (se 0.0054), hull 1.8182 (se 0.0050)
+      controls: T_tk99_end=pass(0/4); T_tk99_sup=pass(0/4); T_hedged_rm=pass(0/4); T_sr_trunc=pass(0/4); T_kcap_sup=pass(0/4); T_agrapa50_stat_max_abs=0.0e+00; T_hedged_rm_vs_source_stat_max_abs=0.0e+00; bisect_tk99_sup max 5.8e-06 pass; bisect_hedged_rm max 2.0e-05 pass; bisect_kcap_sup max 1.8e-05 pass; ship pass (violations 0, worst gap 1.39e-04, step 2.50e-04)
+  C3 ca_aveoccup:100 hedged_rm_over_tk99_sup|a0.001: refined 1.8153 (se 0.0030), hull 1.7963 (se 0.0033)
+  E1 ca_houseage:25 agrapa50_over_hedged_rm|a0.05: refined 0.9533 (se 0.0016), hull 0.9526 (se 0.0017)
+      controls: T_tk99_end=pass(0/4); T_tk99_sup=pass(0/4); T_hedged_rm=pass(0/4); T_sr_trunc=pass(0/4); T_agrapa50_stat_max_abs=0.0e+00; T_hedged_rm_vs_source_stat_max_abs=0.0e+00; bisect_tk99_sup max 9.9e-05 pass; bisect_hedged_rm max 4.0e-05 pass; ship FAIL (violations 2, worst gap 2.30e-04, step 2.50e-04); E[K]=1 z: agrapa50 -0.11 agrapa75 +0.45 hedged +0.12 kcap +0.69 lbow50 +0.19 lbow75 +0.32 sr_trunc +0.21 tk99 +0.62
+  E1 ca_houseage:25 agrapa75_over_hedged_rm|a0.05: refined 0.9088 (se 0.0030), hull 0.9077 (se 0.0030)
+  E1 diabetes_target:25 agrapa75_over_hedged_rm|a0.05: refined 0.8989 (se 0.0025), hull 0.8979 (se 0.0025)
+      controls: T_tk99_end=pass(0/4); T_tk99_sup=pass(0/4); T_hedged_rm=pass(0/4); T_sr_trunc=pass(0/4); T_agrapa50_stat_max_abs=0.0e+00; T_hedged_rm_vs_source_stat_max_abs=0.0e+00; bisect_tk99_sup max 1.6e-05 pass; bisect_hedged_rm max 3.8e-04 pass; ship pass (violations 0, worst gap 2.23e-04, step 2.50e-04); E[K]=1 z: agrapa50 +0.26 agrapa75 +0.29 hedged +0.51 kcap +0.17 lbow50 +0.09 lbow75 +0.16 sr_trunc +0.64 tk99 +0.52
+  E1 diabetes_target:50 agrapa75_over_hedged_rm|a0.05: refined 0.9818 (se 0.0029), hull 0.9816 (se 0.0029)
+      controls: T_tk99_end=pass(0/4); T_tk99_sup=pass(0/4); T_hedged_rm=pass(0/4); T_sr_trunc=pass(0/4); T_agrapa50_stat_max_abs=0.0e+00; T_hedged_rm_vs_source_stat_max_abs=0.0e+00; bisect_tk99_sup max 1.5e-04 pass; bisect_hedged_rm max 5.9e-04 pass; ship FAIL (violations 1, worst gap 2.24e-04, step 2.50e-04)
+  E1 wine_malic_acid:25 agrapa75_over_hedged_rm|a0.05: refined 0.8898 (se 0.0023), hull 0.8885 (se 0.0023)
+      controls: T_tk99_end=pass(0/4); T_tk99_sup=pass(0/4); T_hedged_rm=pass(0/4); T_sr_trunc=pass(0/4); T_agrapa50_stat_max_abs=0.0e+00; T_hedged_rm_vs_source_stat_max_abs=0.0e+00; bisect_tk99_sup max 1.0e-05 pass; bisect_hedged_rm max 8.5e-05 pass; ship pass (violations 0, worst gap 2.36e-04, step 2.50e-04); E[K]=1 z: agrapa50 -0.91 agrapa75 -0.93 hedged -1.34 kcap -0.60 lbow50 -0.69 lbow75 -0.55 sr_trunc -1.43 tk99 -1.36
+  E1 wine_malic_acid:100 agrapa75_over_hedged_rm|a0.001: refined 0.9451 (se 0.0016), hull 0.9441 (se 0.0016)
+
+Route 3: independent re-computation on the redrawn paths (801-point grid + 44-step bisection)
+  covtype_pool1:25 alpha=0.05: hedged_end/tk99_end 0.8716 (se 0.0042; run 0.8716; diff -1.1e-05); hedged_rm/tk99_sup 0.9709 (se 0.0066; run 0.9709; diff +1.3e-05); tk99_end/tk99_sup 1.1728 (se 0.0105; run 1.1728; diff +2.5e-05)
+      widths here vs run: tk99_end 0.475498/0.475493; hedged_end 0.414456/0.414456; tk99_sup 0.405438/0.405442; hedged_rm 0.393649/0.393647
+      coverage here: tk99_end 0.986; hedged_end 0.996; tk99_sup 0.964; hedged_rm 0.990; edge hits 0
+  covtype_pool1:100 alpha=0.05: hedged_end/tk99_end 0.9381 (se 0.0030; run 0.9381; diff +4.0e-06); hedged_rm/tk99_sup 0.9499 (se 0.0050; run 0.9499; diff -3.7e-06); tk99_end/tk99_sup 1.1554 (se 0.0078; run 1.1554; diff -3.6e-05)
+      widths here vs run: tk99_end 0.228928/0.228929; hedged_end 0.214765/0.214765; tk99_sup 0.198137/0.198132; hedged_rm 0.188209/0.188204
+      coverage here: tk99_end 0.994; hedged_end 0.990; tk99_sup 0.966; hedged_rm 0.966; edge hits 0
+  covtype_pool1:100 alpha=0.01: hedged_end/tk99_end 0.9162 (se 0.0030; run 0.9162; diff +3.2e-06); hedged_rm/tk99_sup 0.9256 (se 0.0039; run 0.9256; diff +2.1e-06); tk99_end/tk99_sup 1.0943 (se 0.0050; run 1.0943; diff -5.6e-06)
+      widths here vs run: tk99_end 0.277922/0.277923; hedged_end 0.254637/0.254637; tk99_sup 0.253975/0.253974; hedged_rm 0.235086/0.235085
+      coverage here: tk99_end 1.000; hedged_end 1.000; tk99_sup 0.994; hedged_rm 0.996; edge hits 0
+  covtype_pool1:100 alpha=0.001: hedged_end/tk99_end 0.9019 (se 0.0029; run 0.9019; diff +1.9e-06); hedged_rm/tk99_sup 0.9111 (se 0.0032; run 0.9111; diff +2.3e-06); tk99_end/tk99_sup 1.0571 (se 0.0033; run 1.0571; diff -9.1e-08)
+      widths here vs run: tk99_end 0.337181/0.337181; hedged_end 0.304102/0.304102; tk99_sup 0.318972/0.318973; hedged_rm 0.290623/0.290623
+      coverage here: tk99_end 1.000; hedged_end 1.000; tk99_sup 1.000; hedged_rm 1.000; edge hits 0
+  wine_malic_acid:100 alpha=0.05: hedged_end/tk99_end 0.9899 (se 0.0019; run 0.9899; diff +9.5e-06); hedged_rm/tk99_sup 1.0413 (se 0.0038; run 1.0413; diff -2.3e-06); tk99_end/tk99_sup 1.1429 (se 0.0054; run 1.1430; diff -4.4e-05)
+      widths here vs run: tk99_end 0.124496/0.124497; hedged_end 0.123234/0.123234; tk99_sup 0.108928/0.108925; hedged_rm 0.113423/0.113420
+      coverage here: tk99_end 0.996; hedged_end 0.996; tk99_sup 0.968; hedged_rm 0.988; edge hits 0
+  ca_houseage:25 alpha=0.05: hedged_end/tk99_end 1.1008 (se 0.0031; run 1.1008; diff +3.0e-05); hedged_rm/tk99_sup 1.1764 (se 0.0045; run 1.1764; diff -8.7e-07); tk99_end/tk99_sup 1.1109 (se 0.0044; run 1.1109; diff -3.4e-05); agrapa50/hedged_rm 0.9533 (se 0.0016; run 0.9533; diff -8.1e-06); agrapa75/hedged_rm 0.9088 (se 0.0030; run 0.9088; diff -8.5e-06)
+      widths here vs run: tk99_end 0.273779/0.273781; hedged_end 0.301385/0.301379; tk99_sup 0.246456/0.246451; hedged_rm 0.289925/0.289918; agrapa50 0.276379/0.276376; agrapa75 0.263493/0.263490
+      coverage here: tk99_end 0.994; hedged_end 1.000; tk99_sup 0.982; hedged_rm 1.000; agrapa50 0.998; agrapa75 0.994; edge hits 0
+  diabetes_target:25 alpha=0.05: hedged_end/tk99_end 1.1304 (se 0.0033; run 1.1303; diff +1.9e-05); hedged_rm/tk99_sup 1.2033 (se 0.0044; run 1.2033; diff -2.0e-06); tk99_end/tk99_sup 1.1016 (se 0.0044; run 1.1016; diff -2.9e-05); agrapa50/hedged_rm 0.9627 (se 0.0014; run 0.9627; diff -5.8e-06); agrapa75/hedged_rm 0.8989 (se 0.0025; run 0.8989; diff -5.6e-06)
+      widths here vs run: tk99_end 0.262934/0.262935; hedged_end 0.297213/0.297208; tk99_sup 0.238693/0.238687; hedged_rm 0.287223/0.287217; agrapa50 0.276505/0.276501; agrapa75 0.258196/0.258192
+      coverage here: tk99_end 0.996; hedged_end 1.000; tk99_sup 0.984; hedged_rm 1.000; agrapa50 0.998; agrapa75 0.992; edge hits 0
+  diabetes_target:50 alpha=0.05: hedged_end/tk99_end 1.0367 (se 0.0017; run 1.0367; diff +2.6e-05); hedged_rm/tk99_sup 1.0889 (se 0.0038; run 1.0889; diff +4.1e-06); tk99_end/tk99_sup 1.1243 (se 0.0052; run 1.1243; diff -3.8e-05); agrapa50/hedged_rm 1.0065 (se 0.0015; run 1.0065; diff +1.5e-05); agrapa75/hedged_rm 0.9818 (se 0.0029; run 0.9818; diff +2.5e-05)
+      widths here vs run: tk99_end 0.186317/0.186319; hedged_end 0.193157/0.193155; tk99_sup 0.165718/0.165714; hedged_rm 0.180458/0.180453; agrapa50 0.181631/0.181624; agrapa75 0.177171/0.177162
+      coverage here: tk99_end 0.990; hedged_end 1.000; tk99_sup 0.960; hedged_rm 0.990; agrapa50 0.990; agrapa75 0.976; edge hits 0
+  ca_aveoccup:100 alpha=0.05: hedged_end/tk99_end 1.8343 (se 0.0071; run 1.8343; diff +2.7e-05); hedged_rm/tk99_sup 1.8402 (se 0.0054; run 1.8402; diff +2.7e-05); tk99_end/tk99_sup 1.0035 (se 0.0024; run 1.0035; diff +7.0e-08)
+      widths here vs run: tk99_end 0.039063/0.039062; hedged_end 0.071654/0.071652; tk99_sup 0.038927/0.038927; hedged_rm 0.071633/0.071631
+      coverage here: tk99_end 1.000; hedged_end 1.000; tk99_sup 1.000; hedged_rm 1.000; edge hits 0
+  ca_aveoccup:100 alpha=0.01: hedged_end/tk99_end 1.8328 (se 0.0050; run 1.8328; diff +4.2e-05); hedged_rm/tk99_sup 1.8363 (se 0.0040; run 1.8362; diff +4.2e-05); tk99_end/tk99_sup 1.0020 (se 0.0015; run 1.0020; diff -2.2e-08)
+      widths here vs run: tk99_end 0.054473/0.054473; hedged_end 0.099840/0.099837; tk99_sup 0.054364/0.054363; hedged_rm 0.099826/0.099823
+      coverage here: tk99_end 1.000; hedged_end 1.000; tk99_sup 1.000; hedged_rm 1.000; edge hits 0
+  ca_aveoccup:100 alpha=0.001: hedged_end/tk99_end 1.8134 (se 0.0035; run 1.8134; diff -3.0e-06); hedged_rm/tk99_sup 1.8153 (se 0.0030; run 1.8153; diff -3.1e-06); tk99_end/tk99_sup 1.0011 (se 0.0010; run 1.0011; diff -5.6e-10)
+      widths here vs run: tk99_end 0.076113/0.076112; hedged_end 0.138022/0.138022; tk99_sup 0.076031/0.076030; hedged_rm 0.138017/0.138016
+      coverage here: tk99_end 1.000; hedged_end 1.000; tk99_sup 1.000; hedged_rm 1.000; edge hits 0
+      C3 paired: ratio(0.001) - ratio(0.05) = -0.0249, paired delta-method se 0.0026, z = -9.5
+      mechanism (a sample at zero; the down-side clip kappa/(1-m) binds at every step):
+        alpha=0.05: closed-form upper ends 0.06990 / 0.03657 -> ratio 1.9140; inverted on the zero path 0.06990 / 0.03698 -> 1.8925
+        alpha=0.01: closed-form upper ends 0.09814 / 0.05210 -> ratio 1.8855; inverted on the zero path 0.09814 / 0.05243 -> 1.8735
+        alpha=0.001: closed-form upper ends 0.13640 / 0.07388 -> ratio 1.8475; inverted on the zero path 0.13640 / 0.07412 -> 1.8415
+
+Route 4: the shipped hedged routine against the exact ends of the kappa = 1/2 member
+  ca_houseage:25 endpoint: routine hull inside the exact ends on 6 of 6 paths, deepest 2.32e-04 (routine step 2.50e-04); per path (+1.99e-04,+1.22e-04) (+2.26e-04,+1.50e-04) (+1.40e-05,+4.24e-06) (+2.05e-04,+1.35e-04) (+2.32e-04,+1.04e-04) (+4.21e-06,+1.17e-04)
+  ca_houseage:25 running max: routine hull inside the exact ends on 6 of 6 paths, deepest 2.26e-04 (routine step 2.50e-04); per path (+1.99e-04,+1.69e-04) (+2.26e-04,+2.16e-04) (+1.87e-04,+4.24e-06) (+2.05e-04,+2.26e-04) (+1.49e-04,+1.04e-04) (+1.42e-04,+1.17e-04)
+  ca_houseage:50 endpoint: routine hull inside the exact ends on 6 of 6 paths, deepest 2.45e-04 (routine step 2.50e-04); per path (+2.19e-04,+7.96e-05) (+1.51e-04,+2.45e-04) (+1.90e-04,+9.96e-05) (+2.35e-04,+1.72e-04) (+4.69e-05,+1.89e-04) (+1.18e-04,+1.08e-04)
+  ca_houseage:50 running max: routine hull inside the exact ends on 6 of 6 paths, deepest 2.11e-04 (routine step 2.50e-04); per path (+2.00e-04,+2.11e-04) (+1.51e-04,+1.95e-04) (+1.90e-04,+9.96e-05) (+4.81e-05,+1.72e-04) (+6.95e-05,+4.42e-05) (+1.18e-04,+5.81e-05)
+  diabetes_target:50 endpoint: routine hull inside the exact ends on 6 of 6 paths, deepest 1.85e-04 (routine step 2.50e-04); per path (+8.86e-05,+1.02e-04) (+5.38e-06,+9.12e-06) (+1.37e-04,+1.57e-04) (+7.23e-05,+1.65e-04) (+8.23e-05,+1.85e-04) (+7.14e-05,+8.99e-06)
+  diabetes_target:50 running max: routine hull inside the exact ends on 6 of 6 paths, deepest 2.24e-04 (routine step 2.50e-04); per path (+1.11e-04,+2.56e-05) (+5.38e-06,+2.09e-04) (+1.56e-04,+1.57e-04) (+1.17e-04,+1.03e-06) (+8.23e-05,+2.24e-04) (+7.14e-05,+6.96e-06)
+  wine_malic_acid:1000 endpoint: routine hull inside the exact ends on 6 of 6 paths, deepest 2.26e-04 (routine step 2.50e-04); per path (+1.96e-05,+1.33e-04) (+6.22e-05,+1.09e-05) (+4.46e-06,+2.26e-04) (+9.04e-05,+1.80e-04) (+1.14e-04,+4.83e-05) (+7.36e-05,+3.77e-05)
+  wine_malic_acid:1000 running max: routine hull inside the exact ends on 6 of 6 paths, deepest 2.30e-04 (routine step 2.50e-04); per path (+2.15e-04,+2.10e-04) (+3.55e-05,+5.58e-07) (+1.09e-04,+1.44e-04) (+6.04e-06,+5.63e-05) (+4.05e-05,+2.30e-04) (+1.08e-05,+1.99e-04)

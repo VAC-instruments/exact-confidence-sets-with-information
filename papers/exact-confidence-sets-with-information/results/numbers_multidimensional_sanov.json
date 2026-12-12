@@ -1,0 +1,653 @@
+{
+ "real-multidimensional-parents": {
+  "_in": "real-multidimensional-parents",
+  "levels": {
+   "at": [
+    "\\alpha = ",
+    "\\alpha \\in \\{"
+   ],
+   "alpha_0": 0.1,
+   "alpha_1": 0.05,
+   "alpha_2": 0.01
+  },
+  "reading_tolerance_se": {
+   "at": [
+    "threshold covers within $",
+    "every departure beyond $",
+    "coverage falls more than $",
+    "exceeds nominal beyond $"
+   ],
+   "value": 3.29
+  },
+  "dispersion_flag": {
+   "at": [
+    "lies where $\\delta \\ge ",
+    "wherever $\\delta < "
+   ],
+   "value": 0.05
+  },
+  "wilson_interval_level": {
+   "at": [
+    "with wilson $"
+   ],
+   "value": 0.95
+  },
+  "pair_scales": {
+   "at": [
+    "\\sigma \\in \\{"
+   ],
+   "sigma_0": 0.5,
+   "sigma_1": 1.0,
+   "sigma_2": 2.0
+  },
+  "pair_replicates": {
+   "at": [
+    "on shared draws, with $"
+   ],
+   "value": 20000.0
+  },
+  "with_replacement_n_over_N_max": {
+   "value": 5.617977528089888,
+   "at": "with replacement $n/n$ reaches $"
+  },
+  "without_replacement_n_over_N_range": {
+   "at": [
+    "at $n/n$ from $"
+   ],
+   "low": 0.0024224806201550387,
+   "high": 0.5
+  },
+  "gaussian_arm_exception_mean_M_z": {
+   "value": 3.5961479415454276,
+   "at": "the mean of $m$ over the draws of that arm lies $"
+  },
+  "with_replacement_mean_M_z_bound": {
+   "at": "the mean of $m$ lies within $",
+   "value": 2.6,
+   "extremum": 2.5302462368877845
+  },
+  "independent_volume_ratio_d10": {
+   "value": 0.16860956590315265,
+   "at": "volume ratio to the bonferroni box is $"
+  },
+  "cloud_volume_ratio_d10_range": {
+   "at": [
+    "it runs from $",
+    "on digits to $"
+   ],
+   "high_digits": 0.10350868040852956,
+   "low_breast_cancer": 4.519907454643275e-05
+  },
+  "three_clouds_shortfall_bound": {
+   "at": "n \\ge 200$, by up to $",
+   "value": 0.032,
+   "extremum": 0.03189999999999993
+  },
+  "largest_shortfall_california_d8_n1000": {
+   "value": 0.03189999999999993,
+   "at": "the largest shortfall among them is $"
+  },
+  "mnist_shortfall_bound": {
+   "at": "on mnist at $n = 100$ it under-covers by up to $",
+   "value": 0.15,
+   "extremum": 0.1499999999999999
+  },
+  "mnist_shortfall_d653": {
+   "at": [
+    "reaching $"
+   ],
+   "alpha_0.1": 0.14890000000000003,
+   "alpha_0.05": 0.1499999999999999
+  },
+  "exception_coverage": {
+   "value": 0.9866,
+   "at": "with coverage $"
+  },
+  "exception_delta": {
+   "value": 0.045054598575978044,
+   "at": "and $\\delta = "
+  },
+  "two_moment_median_error": {
+   "value": 0.0014264735431271935,
+   "at": "its median error is $"
+  },
+  "two_moment_largest_error": {
+   "value": 0.018079666081363716,
+   "at": [
+    "and its largest $",
+    "is predicted to within $"
+   ]
+  },
+  "california_small_n_overcoverage": {
+   "at": [
+    "in four configurations, at $"
+   ],
+   "low": 0.9112,
+   "high": 0.9247
+  },
+  "california_mean_M_without_far_rows_n50": {
+   "value": 6.188,
+   "at": "the mean of $m$ is $"
+  },
+  "calibration_gap_six_clouds_bound": {
+   "at": "the gap is at most $",
+   "value": 1.4,
+   "extremum": 1.3605769862905654
+  },
+  "calibration_gap_mnist": {
+   "value": 29.747864531510796,
+   "at": "on mnist at $n = 100$ it is $"
+  },
+  "sidak_coverage_mnist_d653": {
+   "value": 0.17310000000000003,
+   "at": "at $d = 653$ it covers $"
+  },
+  "ball_gaussian_deviation_bound": {
+   "at": "each ball covers within $",
+   "value": 0.011,
+   "extremum": 0.010563491266175395
+  },
+  "constant_radius_ball_d3_range": {
+   "at": [
+    "(1/\\alpha)}$ covers $"
+   ],
+   "low": 0.8805000000000001,
+   "high": 0.9027000000000001
+  },
+  "california_d8_ball_excess": {
+   "at": [
+    "their gaussian values, by $"
+   ],
+   "zstar": 0.12372282690398406,
+   "constant_radius": 0.13348803696159656
+  },
+  "hotelling_diabetes_wine_deviation_bound": {
+   "at": "$\\alpha = 0.05$ covers within $",
+   "value": 0.003,
+   "extremum": 0.0025999999999999357
+  },
+  "hotelling_olivetti": {
+   "value": 0.9234,
+   "at": "nominal on diabetes and wine. it covers $"
+  },
+  "hotelling_breast_cancer": {
+   "value": 0.8714,
+   "at": "on the olivetti faces and $"
+  },
+  "hotelling_california": {
+   "value": 0.33230000000000004,
+   "at": "on california housing it covers $"
+  },
+  "hotelling_digits_defined": {
+   "value": 0.18588469184890655,
+   "at": "where it is defined the ellipsoid covers $"
+  },
+  "hotelling_digits_undefined_as_miss": {
+   "value": 0.09350000000000003,
+   "at": "counted as misses it covers $"
+  },
+  "mixture_miss_share_bound": {
+   "at": "every configuration and arm, at most $",
+   "value": 0.0014,
+   "extremum": 0.0014
+  },
+  "allocation_miss_share_bound_pct": {
+   "at": "misses in fewer than $",
+   "value": 0.5,
+   "extremum": 0.44999999999999996
+  },
+  "pooled_plugin_ratio_with_replacement": {
+   "at": [
+    "the plug-in allocation misses $"
+   ],
+   "low": 0.6848137535816619,
+   "high": 0.9118773946360154
+  },
+  "pooled_oracle_ratio_with_replacement": {
+   "at": [
+    "the oracle allocation misses $"
+   ],
+   "low": 0.3954154727793696,
+   "high": 0.7049808429118773
+  },
+  "pooled_plugin_ratio_without_replacement_max": {
+   "value": 1.139344262295082,
+   "at": "the plug-in ratio reaches $"
+  },
+  "pooled_argmax_ratio_with_replacement": {
+   "at": [
+    "the anticipating allocation misses $"
+   ],
+   "low": 3.458452722063037,
+   "high": 4.628352490421456
+  },
+  "control_argmax_ratio_N4": {
+   "value": 4.355263157894737,
+   "at": "at $n = 4$ it misses $"
+  },
+  "pooled_plugin_ratio_bound_caption": {
+   "at": "sample variances misses at most $",
+   "value": 1.14,
+   "extremum": 1.139344262295082
+  },
+  "per_configuration_ratio_bound": {
+   "at": "both ratios stay below $n$, at most $",
+   "value": 3.9,
+   "extremum": 3.9
+  },
+  "average_occupancy_sample_variance_median_bound": {
+   "at": "average occupancy lies below $",
+   "value": 0.01,
+   "extremum": 0.0083
+  },
+  "mixture_mean_bound": {
+   "at": "lies below one in every configuration, at most $",
+   "value": 0.61,
+   "extremum": 0.6073065235017581
+  },
+  "control_mean_below_closed_form": {
+   "at": [
+    "the monte carlo mean falls $"
+   ],
+   "low": 0.01995590985408971,
+   "high": 0.4555827343094191
+  },
+  "single_factor_tilt_half": {
+   "at": [
+    "at the tilts $u = \\pm "
+   ],
+   "value": 0.49999999999999994
+  },
+  "single_factor_z_bound": {
+   "at": "its monte carlo mean lies within $",
+   "value": 3.1,
+   "extremum": 3.011681466450391
+  },
+  "single_factor_informative_se": {
+   "at": [
+    "that standard error is at most $"
+   ],
+   "value": 0.1
+  },
+  "single_factor_without_replacement_z_bound": {
+   "at": "it exceeds one by at most $",
+   "value": 0.9,
+   "extremum": 0.8590362681791206
+  }
+ },
+ "real-sanov-normalizer-slope": {
+  "_in": "real-sanov-normalizer-slope",
+  "levels": {
+   "at": [
+    "\\alpha = ",
+    "\\alpha \\in \\{"
+   ],
+   "alpha_0": 0.2,
+   "alpha_1": 0.1,
+   "alpha_2": 0.05,
+   "alpha_3": 0.01
+  },
+  "relative_error_bar": {
+   "at": [
+    "of the $206$ have a measured error within $",
+    "$\\alpha$ lies within $",
+    "the dashed line is $"
+   ],
+   "value": 0.2
+  },
+  "value_bar": {
+   "at": [
+    "at the saturating radius is within $",
+    "$s = 1$ in $89$",
+    "it lies within $",
+    "on the digit classes it is within $",
+    "on the uniform law it is within $",
+    "the closed-form value lies within $",
+    "the predictor is within $"
+   ],
+   "value": 0.05
+  },
+  "gap_bar": {
+   "at": [
+    "exceeds its large-$n$ value by $"
+   ],
+   "value": 0.05
+  },
+  "coverage_quantile_level": {
+   "at": [
+    "reproduced by their $"
+   ],
+   "value": 0.95
+  },
+  "rarest_expected_count_smallest": {
+   "value": 0.010859414026019157,
+   "at": "of a law's rarest category runs from $"
+  },
+  "omitted_order_1_over_n_share_bound_pct": {
+   "at": [
+    "of order $1/n$ is at most $"
+   ],
+   "value": 3.9,
+   "extremum": 3.8653659529408193
+  },
+  "mean_relative_error": {
+   "at": [
+    "to a mean relative error of $",
+    "configurations the mean relative error is $"
+   ],
+   "value": 0.06553050035410486
+  },
+  "mean_relative_error_jackknife_se": {
+   "value": 0.000792858135648647,
+   "at": "with jackknife standard error $"
+  },
+  "mean_relative_error_alpha_005": {
+   "value": 0.03950705607498601,
+   "at": "alone it is $"
+  },
+  "mean_relative_error_by_n": {
+   "at": [
+    "the error falls with the sample size, from $",
+    "it falls at every step in $n$, from $"
+   ],
+   "n50": 0.1740314789741763,
+   "n5000": 0.013960619292989217
+  },
+  "well_populated_relative_error_bound": {
+   "at": [
+    "five times, the measured error is at most $",
+    "five times, the measured error lies within $"
+   ],
+   "value": 0.028,
+   "extremum": 0.027795586788249026
+  },
+  "misses_rarest_expected_count_bound": {
+   "at": [
+    "has a category expected fewer than $",
+    "above an expected count of $",
+    "category is expected more than $"
+   ],
+   "value": 1.3,
+   "extremum": 1.2630208333333333
+  },
+  "relative_error_above_cut_bound": {
+   "at": [
+    "at the saturating radius is at most $"
+   ],
+   "value": 0.041,
+   "extremum": 0.04055214476409371
+  },
+  "uniform_k17_n50_slope_range": {
+   "at": [
+    "the measured slope ranges from $"
+   ],
+   "low": 0.033905980858151,
+   "high": 9.081508274790579
+  },
+  "uniform_k17_n50_predicted_slope": {
+   "value": 6.598144058713183,
+   "at": "against a predicted $"
+  },
+  "mean_relative_error_other_half_widths": {
+   "at": [
+    "changes little, at $"
+   ],
+   "h1_32": 0.06726290858080083,
+   "h1_8": 0.06760948320505669
+  },
+  "mean_relative_error_half_width_1_4": {
+   "value": 0.08677980004170738,
+   "at": "at $1/4$ it is $"
+  },
+  "log_probability_slope_mean_relative_error": {
+   "value": 0.06528729585812679,
+   "at": "alone has a mean relative error of $"
+  },
+  "grid_secant_mean_relative_error": {
+   "value": 0.4562122934005107,
+   "at": "$2r_\\alpha$ has a mean relative error of $"
+  },
+  "one_sided_secant_end_range": {
+   "at": [
+    "to a point between $s = "
+   ],
+   "low": 1.0012101479017106,
+   "high": 3.578870958738841
+  },
+  "radius_ratio_alpha_005_range": {
+   "at": [
+    "by a factor of $",
+    "\\log(1/\\alpha)$ runs from $"
+   ],
+   "low": 2.088130870879033,
+   "high": 4.741073352354595
+  },
+  "eleven_laws_departure_bound": {
+   "at": [
+    "between the two radii lies within $",
+    "the two agree within $",
+    "the measured gap lies within $"
+   ],
+   "value": 0.022,
+   "extremum": 0.021074862440241482
+  },
+  "two_laws_departure_bound": {
+   "at": [
+    "the largest departure being $"
+   ],
+   "value": 0.098,
+   "extremum": 0.09714939931422117
+  },
+  "occupation_departure_bound": {
+   "at": [
+    "most at $\\alpha = 0.2$, by $"
+   ],
+   "value": 0.058,
+   "extremum": 0.05743970196824666
+  },
+  "workclass_departure_bound": {
+   "at": [
+    "by $0.057$ and $"
+   ],
+   "value": 0.098,
+   "extremum": 0.09714939931422117
+  },
+  "rarest_expected_count_occupation_workclass": {
+   "at": [
+    "the rarest categories are expected $"
+   ],
+   "occupation": 1.629265961375535,
+   "workclass": 1.0859414026019156
+  },
+  "order_statistic_band_effect_bound": {
+   "at": [
+    "in the table by at most $"
+   ],
+   "value": 0.0026,
+   "extremum": 0.002536245541592953
+  },
+  "departure_alpha_005_bound": {
+   "at": [
+    "the measured excess is at most $"
+   ],
+   "value": 0.025,
+   "extremum": 0.024634965993690416
+  },
+  "uniform_departure_bound": {
+   "at": [
+    "alphabet sizes lies within $"
+   ],
+   "value": 0.007,
+   "extremum": 0.006539606834826017
+  },
+  "largest_value_miss": {
+   "value": 2.497534241507238,
+   "at": "the largest miss is $"
+  },
+  "education_n50_ball_probability": {
+   "value": 5.100000510000051e-05,
+   "at": "probability at $s = 1$ is $"
+  },
+  "education_n50_chi_square_value": {
+   "value": 0.0006205586793142121,
+   "at": "below its chi-square value of $"
+  },
+  "enumeration_agreement_z_bound": {
+   "at": [
+    "normalizers and slopes lie within $"
+   ],
+   "value": 3.7,
+   "extremum": 3.6768864416734166
+  },
+  "uniform_n5000_slope_relative_error_bound": {
+   "at": [
+    "relative error of the slope is at most $"
+   ],
+   "value": 0.0068,
+   "extremum": 0.006718794594721895
+  },
+  "enumerated_mean_relative_error_range": {
+   "at": [
+    "its mean relative error runs from $"
+   ],
+   "low": 0.06448110696493223,
+   "high": 0.23828660854923456
+  },
+  "enumerated_grid_secant_mean_relative_error": {
+   "value": 0.1560190946854287,
+   "at": "on the grid has a mean relative error of $"
+  }
+ },
+ "sharp-sanov-real-data": {
+  "_in": "sharp-sanov-real-data",
+  "level": {
+   "at": [
+    "with $\\alpha = "
+   ],
+   "alpha": 0.05
+  },
+  "nominal_coverage": {
+   "at": [
+    "the largest deviation from $",
+    "at coverage $",
+    "the dotted line is $"
+   ],
+   "value": 0.95
+  },
+  "interval_level": {
+   "at": [
+    "(filled, with $"
+   ],
+   "value": 0.95
+  },
+  "exact_set_coverage_range": {
+   "at": [
+    "covers the truth in $"
+   ],
+   "low": 0.94836,
+   "high": 0.951925
+  },
+  "largest_coverage_deviation_combined_se": {
+   "value": 2.8189653938250636,
+   "at": "the largest deviation from $0.95$ is $"
+  },
+  "dkw_coverage_range": {
+   "at": [
+    "the dkw band covers $"
+   ],
+   "low": 0.978355,
+   "high": 0.999745
+  },
+  "orders_of_magnitude_n200_plus": {
+   "at": [
+    "realized samples, by $"
+   ],
+   "low": 2.4,
+   "high": 8.6,
+   "low_extremum": 2.4393098625120455,
+   "high_extremum": 8.533444675288866
+  },
+  "larger_sample_factor": {
+   "value": 1.1109879258485464,
+   "at": "by a factor of about $"
+  },
+  "larger_sample_log_ratio": {
+   "value": 0.045709339079621714,
+   "at": "a log ratio of $"
+  },
+  "larger_sample_estimation_se": {
+   "value": 0.009884338341896538,
+   "at": "estimation standard error of $"
+  },
+  "digits_pooled_n50": {
+   "at": [
+    "the log ratio are $"
+   ],
+   "median": -1.2094893318588804,
+   "low": -2.39,
+   "high": 0.05,
+   "low_extremum": -2.3809016051031886,
+   "high_extremum": 0.045709339079621714
+  },
+  "digits_pooled_n200": {
+   "at": [
+    "at $n = 50$, $"
+   ],
+   "median": -2.9962133647339524,
+   "low": -3.76,
+   "high": -2.45,
+   "low_extremum": -3.7582997682849957,
+   "high_extremum": -2.454937508400029
+  },
+  "digits_pooled_n1000": {
+   "at": [
+    "at $n = 200$, $"
+   ],
+   "median": -6.125778930325222,
+   "low": -6.42,
+   "high": -5.68,
+   "low_extremum": -6.411743166141125,
+   "high_extremum": -5.680110909247947
+  },
+  "digits_pooled_n5000": {
+   "at": [
+    "at $n = 1000$ and $"
+   ],
+   "median": -8.267193691612853,
+   "low": -8.54,
+   "high": -7.97,
+   "low_extremum": -8.533444675288866,
+   "high_extremum": -7.972151578333747
+  },
+  "radius_ratio_range": {
+   "at": [
+    "that radius is $"
+   ],
+   "low": 4.641147639461347,
+   "high": 10.609510415073023
+  },
+  "radius_effect_orders_range": {
+   "at": [
+    "r_{\\mathrm{mt}}$ is $10^{"
+   ],
+   "low": 2.1,
+   "high": 8.2,
+   "low_extremum": 2.1871745278630534,
+   "high_extremum": 8.125081047134689
+  },
+  "direction_effect_orders_bound": {
+   "at": [
+    "by at most a factor of $10^{"
+   ],
+   "value": 0.52,
+   "extremum": 0.5191571743360424
+  },
+  "exact_radius_ball_orders_bound": {
+   "at": [
+    "within a factor of $10^{"
+   ],
+   "value": 0.38,
+   "extremum": 0.3721956666157915
+  }
+ }
+}

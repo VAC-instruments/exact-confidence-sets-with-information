@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it and the paper below. The paper is a white paper with no arXiv identifier yet."
+title: "Exact confidence sets spend information budgets: reproduction code and the conf-fiber package"
+type: software
+authors:
+  - family-names: Balsubramani
+    given-names: Akshay
+repository-code: "https://github.com/VAC-instruments/exact-confidence-sets-with-information"
+license: MIT
+# The repository's own version, dated. Each package under packages/ has a semantic version
+# of its own in its pyproject.toml, released under the tag <package>-v<version>.
+version: 2026.12.0
+date-released: 2026-12-12
+keywords:
+  - confidence intervals
+  - confidence sequences
+  - e-values
+  - anytime-valid inference
+  - sequential testing
+  - benchmark
+preferred-citation:
+  type: unpublished
+  title: "Exact confidence sets spend information budgets"
+  authors:
+    - family-names: Balsubramani
+      given-names: Akshay
+  year: 2026
+  notes: "White paper. It has no arXiv identifier yet."
+  url: "https://github.com/VAC-instruments/exact-confidence-sets-with-information/blob/main/papers/exact-confidence-sets-with-information/paper/exact-confidence-sets-with-information.pdf"

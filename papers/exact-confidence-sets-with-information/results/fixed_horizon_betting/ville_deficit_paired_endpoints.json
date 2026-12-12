@@ -1,0 +1,51 @@
+{
+ "replicates": 1200,
+ "alpha": 0.05,
+ "what": "paired standard error of the hedged-capital over ledger width ratio, and the endpoint split of the width difference, from a replay of the run's own draw stream; values as printed by the replay",
+ "rows": [
+  {
+   "n": 25,
+   "mu": 0.1,
+   "banked_mean_match": true,
+   "hedged_over_ledger": 1.05,
+   "paired_se_of_ratio": 0.00293,
+   "z_ratio_minus_one": 17.07,
+   "upper_endpoint_lower_pct_of_ledger_width": -1.301,
+   "lower_endpoint_higher_pct_of_ledger_width": -3.698,
+   "net_pct_of_ledger_width": -5.0
+  },
+  {
+   "n": 25,
+   "mu": 0.3,
+   "banked_mean_match": true,
+   "hedged_over_ledger": 1.01732,
+   "paired_se_of_ratio": 0.00249,
+   "z_ratio_minus_one": 6.96,
+   "upper_endpoint_lower_pct_of_ledger_width": 1.9,
+   "lower_endpoint_higher_pct_of_ledger_width": -3.632,
+   "net_pct_of_ledger_width": -1.732
+  },
+  {
+   "n": 50,
+   "mu": 0.1,
+   "banked_mean_match": true,
+   "hedged_over_ledger": 0.98164,
+   "paired_se_of_ratio": 0.00257,
+   "z_ratio_minus_one": -7.15,
+   "upper_endpoint_lower_pct_of_ledger_width": 6.099,
+   "lower_endpoint_higher_pct_of_ledger_width": -4.263,
+   "net_pct_of_ledger_width": 1.836
+  },
+  {
+   "n": 100,
+   "mu": 0.1,
+   "banked_mean_match": true,
+   "hedged_over_ledger": 0.9439,
+   "paired_se_of_ratio": 0.00244,
+   "z_ratio_minus_one": -22.97,
+   "upper_endpoint_lower_pct_of_ledger_width": 9.011,
+   "lower_endpoint_higher_pct_of_ledger_width": -3.402,
+   "net_pct_of_ledger_width": 5.61
+  }
+ ]
+}

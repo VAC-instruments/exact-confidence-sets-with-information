@@ -1,0 +1,19 @@
+{
+ "source": "Ramdas and Martinez-Taboada (2026), Variance-adaptive Chernoff bounds: nonasymptotically valid, asymptotically sharp confidence sets for unbounded means, arXiv:2610.42058, version 1",
+ "locator": "Table 2 of arXiv:2610.42058v1, in its section of empirical results on confidence sequences: the second table environment of the TeX source GE-new-4.tex, lines 1270 to 1289, in the e-print https://arxiv.org/e-print/2610.42058v1 (a gzipped tar of 82,684 bytes, sha256 d974bba109c3ba64d94be15ded7f7efda8cdea572e252cc474e521d7264b064d), retrieved 2026-11-07",
+ "caption": "Mean half-width of the proposed confidence sequence divided by the normal-mixture half-width, for Gaussian observations. Values below one favor the proposed method. The same ratios for the symmetric two-point laws differ by at most 0.001 after rounding.",
+ "design": "2,000 independent paths through n = 10,000 in each of four designs: N(0, sigma^2) and the symmetric two-point law on {-sigma, sigma}, with sigma in {1/2, 1} and the reported proxy fixed at s = 1. The proposed sequence is the source's main confidence-sequence radius, with its four coarse bets and logarithmic repair; the baseline is the normal-mixture sequence of prior precision s^2.",
+ "times": [100, 1000, 10000],
+ "rows": [
+  {"sigma_over_s": 0.5, "confidence": 0.90, "printed": ["0.976", "0.641", "0.484"]},
+  {"sigma_over_s": 0.5, "confidence": 0.95, "printed": ["1.016", "0.667", "0.497"]},
+  {"sigma_over_s": 0.5, "confidence": 0.99, "printed": ["1.105", "0.723", "0.526"]},
+  {"sigma_over_s": 1.0, "confidence": 0.90, "printed": ["1.220", "0.990", "0.849"]},
+  {"sigma_over_s": 1.0, "confidence": 0.95, "printed": ["1.244", "0.996", "0.880"]},
+  {"sigma_over_s": 1.0, "confidence": 0.99, "printed": ["1.305", "1.018", "0.950"]}
+ ],
+ "two_point_statement": "The table prints the Gaussian designs only; its caption states that the ratios for the two-point designs differ from them by at most 0.001 after rounding.",
+ "two_point_max_difference": "0.001",
+ "standard_error_statement": "The text after the table states that the largest Monte Carlo standard error of a Gaussian width ratio was below 0.0011.",
+ "standard_error_bound": "0.0011"
+}
